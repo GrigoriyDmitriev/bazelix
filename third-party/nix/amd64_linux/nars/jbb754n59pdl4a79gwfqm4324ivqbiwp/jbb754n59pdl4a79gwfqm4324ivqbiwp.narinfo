@@ -1,0 +1,9 @@
+StorePath: /nix/store/jbb754n59pdl4a79gwfqm4324ivqbiwp-bash-5.3p9.drv
+URL: nar/1qy3cn652lvxn4f61c3f1a5vkh4l694rj297lp8a66pcmc2r51dj.nar
+Compression: none
+FileHash: sha256:1qy3cn652lvxn4f61c3f1a5vkh4l694rj297lp8a66pcmc2r51dj
+FileSize: 5224
+NarHash: sha256:1qy3cn652lvxn4f61c3f1a5vkh4l694rj297lp8a66pcmc2r51dj
+NarSize: 5224
+References: 5m2qv2cz76172lkh0xccbih0ad9f4b5y-bootstrap-stage3-stdenv-linux.drv 5m6vm7vkilsgas517yf8f321k5r3g1m3-bash53-003.drv avf6vbj4jmpnn5cdsjyj2693samnvqsa-bash53-001.drv avmqlilnsjmv8lg7442mjb21qx981d2j-bash53-007.drv gz9irkx06fl1lavrwxkghxnmlm4h5fgh-bash53-008.drv ii3jsqp9rrwv0g21lwbvb94ddg8c5m7n-bash53-002.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh lw7n1gm9yimbrnr00h6l6pb4c9hkb6dc-bash53-009.drv m1gq6x7srswfl66arij6spxqnrp7sdcl-bash53-006.drv n9w1dvf9k6617mqdqj9vr74ajzpq2b3a-bash53-004.drv nj0yl5bsjgmws5vn8h15lrl808vw645r-update-autotools-gnu-config-scripts-hook.drv r989dk196nl9frhnfsa1lb7knhbyjxw6-separate-debug-info.sh sf7cx6m8hjb2f8m0fhq0d2lwndq61xbg-bash53-005.drv shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh wij39is6hrkryf8dq8kx650ja2s5g3x9-bootstrap-stage3-gcc-wrapper-15.2.0.drv xp71jcsjk1jzpa9xdy6hrasn3w306rfp-bison-3.8.2.drv y84saga4qsmk7xrprd0qv8rgdqjk67g1-bash-5.3.tar.gz.drv yq0lz1byj4v2rym2ng23a3nj4n6pvqdj-pgrp-pipe-5.patch z1a6zj82v13glfvrfnhjkpic03y4kppc-bash-static-5.3.drv
+CA: text:sha256:0542q2r486ddgjn4mm147xn5lhgs35xdvkjaj6ylbgd0nhhbf0xs

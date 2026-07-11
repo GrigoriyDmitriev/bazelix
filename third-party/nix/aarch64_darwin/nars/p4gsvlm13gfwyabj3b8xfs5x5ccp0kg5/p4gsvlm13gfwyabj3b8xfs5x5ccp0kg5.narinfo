@@ -1,0 +1,9 @@
+StorePath: /nix/store/p4gsvlm13gfwyabj3b8xfs5x5ccp0kg5-0003-Inline-missing-definitions-instead-of-using-private-.patch
+URL: nar/060f0gigy2f9j8hf5dppgsry641lx9dhi6mhibyx6bzxkpgj6czq.nar
+Compression: none
+FileHash: sha256:060f0gigy2f9j8hf5dppgsry641lx9dhi6mhibyx6bzxkpgj6czq
+FileSize: 1864
+NarHash: sha256:060f0gigy2f9j8hf5dppgsry641lx9dhi6mhibyx6bzxkpgj6czq
+NarSize: 1864
+References: 
+CA: fixed:r:sha256:060f0gigy2f9j8hf5dppgsry641lx9dhi6mhibyx6bzxkpgj6czq

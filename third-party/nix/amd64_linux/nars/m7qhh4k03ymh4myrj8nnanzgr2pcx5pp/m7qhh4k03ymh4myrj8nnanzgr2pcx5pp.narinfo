@@ -1,0 +1,9 @@
+StorePath: /nix/store/m7qhh4k03ymh4myrj8nnanzgr2pcx5pp-yacc_remove_wchar.patch.drv
+URL: nar/19d8ljlcy5bviy11yy7xj6nh32c59fmbzdm8dpx5bp1bn67xhxbk.nar
+Compression: none
+FileHash: sha256:19d8ljlcy5bviy11yy7xj6nh32c59fmbzdm8dpx5bp1bn67xhxbk
+FileSize: 1056
+NarHash: sha256:19d8ljlcy5bviy11yy7xj6nh32c59fmbzdm8dpx5bp1bn67xhxbk
+NarSize: 1056
+References: 
+CA: text:sha256:04n6yf695nvzpyj42xr19378gvmb9il5hcvw7bk6a9kcdg162yr6

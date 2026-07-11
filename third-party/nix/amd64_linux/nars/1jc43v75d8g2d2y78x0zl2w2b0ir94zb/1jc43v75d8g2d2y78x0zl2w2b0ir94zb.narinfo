@@ -1,0 +1,9 @@
+StorePath: /nix/store/1jc43v75d8g2d2y78x0zl2w2b0ir94zb-libidn2-2.3.8.drv
+URL: nar/0f3cqrz9708kgfk5vh8ly9dc5kryhybmacnr9f5ps3i6dqywsgjj.nar
+Compression: none
+FileHash: sha256:0f3cqrz9708kgfk5vh8ly9dc5kryhybmacnr9f5ps3i6dqywsgjj
+FileSize: 3264
+NarHash: sha256:0f3cqrz9708kgfk5vh8ly9dc5kryhybmacnr9f5ps3i6dqywsgjj
+NarSize: 3264
+References: 8ky82wqb2hrwww20kbq2v3vlwvn0bddi-glibc-2.42-67.drv bxlz3hzl8k02rnxpgml6krqkrnpird91-stdenv-linux.drv g7p7rs03xah2w00a142hzas9h4fkwpck-bash-5.3p9.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh sjq210j20ij4gf71kz3xy82w8284f42l-libidn2-2.3.8.drv y6w1db9hfbyq855k0cziz05zxfabc5z2-libunistring-1.4.2.drv
+CA: text:sha256:0qd6iw6k9mf57ln5gan13661pzwh4rxv1r4bk7sw1mi13dcdqkrk

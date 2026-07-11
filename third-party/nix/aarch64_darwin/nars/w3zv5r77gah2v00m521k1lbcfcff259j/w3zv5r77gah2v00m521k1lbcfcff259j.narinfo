@@ -1,0 +1,9 @@
+StorePath: /nix/store/w3zv5r77gah2v00m521k1lbcfcff259j-Architectures.xcspec
+URL: nar/1g5ly5fxrm3462nqfi4v3s5ny0g834sqf4nf459q8d9xdj3f9q5m.nar
+Compression: none
+FileHash: sha256:1g5ly5fxrm3462nqfi4v3s5ny0g834sqf4nf459q8d9xdj3f9q5m
+FileSize: 2288
+NarHash: sha256:1g5ly5fxrm3462nqfi4v3s5ny0g834sqf4nf459q8d9xdj3f9q5m
+NarSize: 2288
+References: 
+CA: text:sha256:0s9ahynik47wxs7d19jccp6b5lk222k7hkz8lzk46agiz4fzhpfq

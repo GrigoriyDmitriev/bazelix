@@ -1,0 +1,9 @@
+StorePath: /nix/store/1accm7zc9acis8qq72sidnkpnd4r49zm-bootstrap-coreutils-musl-get-version-9.10.drv
+URL: nar/19d361f5bnin94lxy04dcy60yi1l3dhl7yksdkk1fdl5fy8fk4fc.nar
+Compression: none
+FileHash: sha256:19d361f5bnin94lxy04dcy60yi1l3dhl7yksdkk1fdl5fy8fk4fc
+FileSize: 1472
+NarHash: sha256:19d361f5bnin94lxy04dcy60yi1l3dhl7yksdkk1fdl5fy8fk4fc
+NarSize: 1472
+References: 54jdq8vp944qn49b18harrbjw34dlxcp-bash-2.05b.drv 9hvp9axa7zm732xi5jvg8pckvfk6ixcj-bash-builder.sh d9hngw468h7b7fpcyx284kqwdgcn3gzy-bootstrap-coreutils-5.0.drv jm8c5a9ysfm3fckryllnl6pd3nm1hd17-bootstrap-coreutils-musl-9.10.drv yjp7zwabw9xcm6g42736mbhlvcddw410-mescc-tools-extra-1.9.1.drv
+CA: text:sha256:1g44nykivysjbxd16s7cf75hmsrz49bhq63vbp9hiar8c273vp7r

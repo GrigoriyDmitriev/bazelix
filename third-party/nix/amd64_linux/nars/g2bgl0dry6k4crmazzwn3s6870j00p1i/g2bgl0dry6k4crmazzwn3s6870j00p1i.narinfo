@@ -1,0 +1,9 @@
+StorePath: /nix/store/g2bgl0dry6k4crmazzwn3s6870j00p1i-python-relax-deps-hook.sh
+URL: nar/0v0l8mzq5zs7ss8f7vhymj20r4dvj6sgxzhdzgkzh2bzip97ybvf.nar
+Compression: none
+FileHash: sha256:0v0l8mzq5zs7ss8f7vhymj20r4dvj6sgxzhdzgkzh2bzip97ybvf
+FileSize: 3480
+NarHash: sha256:0v0l8mzq5zs7ss8f7vhymj20r4dvj6sgxzhdzgkzh2bzip97ybvf
+NarSize: 3480
+References: 
+CA: fixed:r:sha256:0v0l8mzq5zs7ss8f7vhymj20r4dvj6sgxzhdzgkzh2bzip97ybvf

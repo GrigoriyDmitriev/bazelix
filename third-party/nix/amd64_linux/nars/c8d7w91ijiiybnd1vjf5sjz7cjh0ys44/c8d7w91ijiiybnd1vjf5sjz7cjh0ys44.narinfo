@@ -1,0 +1,9 @@
+StorePath: /nix/store/c8d7w91ijiiybnd1vjf5sjz7cjh0ys44-gzip-1.14.drv
+URL: nar/10ac9c5w0rndkccqnlhb021c27m534nzydzrnxnjl4a5daplgq6q.nar
+Compression: none
+FileHash: sha256:10ac9c5w0rndkccqnlhb021c27m534nzydzrnxnjl4a5daplgq6q
+FileSize: 2800
+NarHash: sha256:10ac9c5w0rndkccqnlhb021c27m534nzydzrnxnjl4a5daplgq6q
+NarSize: 2800
+References: 2cm45zg1k42c30wp23xycv42dp8zx4jx-update-autotools-gnu-config-scripts-hook.drv 2lblyyyyr9sppy6c94n4k13w2lagswwl-bootstrap-stage4-stdenv-linux.drv g7p7rs03xah2w00a142hzas9h4fkwpck-bash-5.3p9.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh mbfqb9y6ryn2axyvg797s3lw1w49liz5-gzip-1.14.tar.xz.drv shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh svi0qgss0j3kgxy1fw2fw5c3k97qjjzr-make-shell-wrapper-hook.drv z1a6zj82v13glfvrfnhjkpic03y4kppc-bash-static-5.3.drv
+CA: text:sha256:14c5w329n1jbnk1cjv649r5glxkc8v6hi3mpx14qxw8bzliij3s8

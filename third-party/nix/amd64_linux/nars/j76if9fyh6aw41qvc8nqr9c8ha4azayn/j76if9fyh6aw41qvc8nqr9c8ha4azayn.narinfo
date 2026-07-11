@@ -1,0 +1,9 @@
+StorePath: /nix/store/j76if9fyh6aw41qvc8nqr9c8ha4azayn-hex0-seed.drv
+URL: nar/1dz6zqa8nra7mjiq986snmkh8rvagcc2nbgm6rd5jnzvabjc7cmk.nar
+Compression: none
+FileHash: sha256:1dz6zqa8nra7mjiq986snmkh8rvagcc2nbgm6rd5jnzvabjc7cmk
+FileSize: 936
+NarHash: sha256:1dz6zqa8nra7mjiq986snmkh8rvagcc2nbgm6rd5jnzvabjc7cmk
+NarSize: 936
+References: 
+CA: text:sha256:0vnsji85q5pny7fqbz1mk5ly3jqw4p5dbrjjp8zlnqhjxhvhw3yp

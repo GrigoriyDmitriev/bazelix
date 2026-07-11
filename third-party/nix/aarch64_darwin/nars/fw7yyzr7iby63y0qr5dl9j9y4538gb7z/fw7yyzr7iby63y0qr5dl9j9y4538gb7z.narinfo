@@ -1,0 +1,9 @@
+StorePath: /nix/store/fw7yyzr7iby63y0qr5dl9j9y4538gb7z-0001-spawn-sh-instead-of-bin-sh.patch
+URL: nar/1b13ms9sljwsbdcii0d1wvmsi43sjhg5r348k9vjq89vqszbqgpv.nar
+Compression: none
+FileHash: sha256:1b13ms9sljwsbdcii0d1wvmsi43sjhg5r348k9vjq89vqszbqgpv
+FileSize: 1088
+NarHash: sha256:1b13ms9sljwsbdcii0d1wvmsi43sjhg5r348k9vjq89vqszbqgpv
+NarSize: 1088
+References: 
+CA: fixed:r:sha256:1b13ms9sljwsbdcii0d1wvmsi43sjhg5r348k9vjq89vqszbqgpv

@@ -1,0 +1,9 @@
+StorePath: /nix/store/7kaj69537nv722pgrifzyic4a3wpi7nf-gcc15.patch
+URL: nar/0bksja14kszs91hmcxxrn0a8xybzl47q51d0pnxrfq6g6kk54986.nar
+Compression: none
+FileHash: sha256:0bksja14kszs91hmcxxrn0a8xybzl47q51d0pnxrfq6g6kk54986
+FileSize: 1648
+NarHash: sha256:0bksja14kszs91hmcxxrn0a8xybzl47q51d0pnxrfq6g6kk54986
+NarSize: 1648
+References: 
+CA: fixed:r:sha256:0bksja14kszs91hmcxxrn0a8xybzl47q51d0pnxrfq6g6kk54986

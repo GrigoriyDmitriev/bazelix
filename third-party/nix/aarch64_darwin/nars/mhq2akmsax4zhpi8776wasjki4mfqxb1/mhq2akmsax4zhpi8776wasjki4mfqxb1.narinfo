@@ -1,0 +1,9 @@
+StorePath: /nix/store/mhq2akmsax4zhpi8776wasjki4mfqxb1-pkgconf-wrapper-2.5.1.drv
+URL: nar/1grg97vqbdl4czhng5hj25wdhj0n11wl5ig1hgwrz278sprzag68.nar
+Compression: none
+FileHash: sha256:1grg97vqbdl4czhng5hj25wdhj0n11wl5ig1hgwrz278sprzag68
+FileSize: 4520
+NarHash: sha256:1grg97vqbdl4czhng5hj25wdhj0n11wl5ig1hgwrz278sprzag68
+NarSize: 4520
+References: 3ppw48dbrmcmrlpkc0jzmy0jn3s8bzqf-pkgconf-2.5.1.drv 7pklannin3b2frkshrlrl4k4xm43xhzc-bootstrap-stage1-stdenv-darwin.drv 9pa7j0ww5793r356h2w39y3kkm7kfczr-add-flags.sh.drv crc9mjfi2ss7bjbvqvi0rqsrl5d9ly1v-pkgs-config-setup-hook.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh lypyhrdqir7lhwhsvrr1cp85ywh3dhas-pkg-config-wrapper.sh nljxfghag48s072ysw4na0hr09c68hmk-pkg-config-role-hook.drv p3zl5ikknwpx2kkfd7as38ch5hiix4jv-bootstrap-tools.drv shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh zxx78s1k387w3dh33a8z71vi407lzfkn-utils.bash.drv
+CA: text:sha256:015cn4nd951jf2cjipkiry2ba2q14jxyv3jc5zmp87g1rg6ihbz9

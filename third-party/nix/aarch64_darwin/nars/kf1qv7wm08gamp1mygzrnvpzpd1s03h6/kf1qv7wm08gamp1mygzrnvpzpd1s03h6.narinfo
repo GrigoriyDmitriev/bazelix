@@ -1,0 +1,9 @@
+StorePath: /nix/store/kf1qv7wm08gamp1mygzrnvpzpd1s03h6-copyfile-230.0.1.0.1.drv
+URL: nar/1bqb96xf64cflnd4w42d3rgy03ididnp1mxdvxlpfkng6ypv43pp.nar
+Compression: none
+FileHash: sha256:1bqb96xf64cflnd4w42d3rgy03ididnp1mxdvxlpfkng6ypv43pp
+FileSize: 3536
+NarHash: sha256:1bqb96xf64cflnd4w42d3rgy03ididnp1mxdvxlpfkng6ypv43pp
+NarSize: 3536
+References: 1hgksnymsd8vpih31cdqb70bi1d59acp-source.drv dlndvx0aywrawpwrw9c1fil91jn8p8kz-xcode-project-check-hook.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh p3zl5ikknwpx2kkfd7as38ch5hiix4jv-bootstrap-tools.drv r5vn3hvq58asq660qqxlshxvck6cvlki-ninja-1.13.2.drv rlx1api3brqd38xakyig1lmrpbriacwc-meson-1.10.2.drv s046piarfqid5ry32kfdi2a7hrnjz5vi-meson.build.in shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh si5xi5adcpz9wkvcisix1g24s2b9ciiz-bootstrap-stage1-stdenv-darwin.drv wfdk4ah617y70vy0l4w87y65f4rqn19d-copyfile-deps-private-headers.drv
+CA: text:sha256:0i3rbq866slshy8cwd3a3m295ysfazqdsbw37px8dhhgcpyfc7pg

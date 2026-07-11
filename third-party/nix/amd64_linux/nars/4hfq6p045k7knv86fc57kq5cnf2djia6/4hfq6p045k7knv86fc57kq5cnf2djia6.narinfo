@@ -1,0 +1,9 @@
+StorePath: /nix/store/4hfq6p045k7knv86fc57kq5cnf2djia6-tinycc-musl-unstable-2025-12-03-libs.drv
+URL: nar/178qsjr9hm6jklz24n4szkwaisc81q96bv42cb7ywf8wzbsv1vl5.nar
+Compression: none
+FileHash: sha256:178qsjr9hm6jklz24n4szkwaisc81q96bv42cb7ywf8wzbsv1vl5
+FileSize: 1704
+NarHash: sha256:178qsjr9hm6jklz24n4szkwaisc81q96bv42cb7ywf8wzbsv1vl5
+NarSize: 1704
+References: 54jdq8vp944qn49b18harrbjw34dlxcp-bash-2.05b.drv 9hvp9axa7zm732xi5jvg8pckvfk6ixcj-bash-builder.sh d9hngw468h7b7fpcyx284kqwdgcn3gzy-bootstrap-coreutils-5.0.drv p3x8835w2rwiyy79ydrjmnz7kq5nsdia-tinycc-musl-unstable-2025-12-03.drv wjmzjx1jzp5h8pmrcjvbs3hc8d5g8y4v-musl-1.2.6.drv yjp7zwabw9xcm6g42736mbhlvcddw410-mescc-tools-extra-1.9.1.drv
+CA: text:sha256:1qhc5s6jylwp6li010ikhy3h44c9bw86fskxnv0n6ha0r9w8zahf

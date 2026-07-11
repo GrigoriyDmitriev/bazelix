@@ -1,0 +1,9 @@
+StorePath: /nix/store/lypyhrdqir7lhwhsvrr1cp85ywh3dhas-pkg-config-wrapper.sh
+URL: nar/00bdfjqbx1p1ymxp21yrf50d40mpric3bvlfcm3sph83dgvqss8j.nar
+Compression: none
+FileHash: sha256:00bdfjqbx1p1ymxp21yrf50d40mpric3bvlfcm3sph83dgvqss8j
+FileSize: 656
+NarHash: sha256:00bdfjqbx1p1ymxp21yrf50d40mpric3bvlfcm3sph83dgvqss8j
+NarSize: 656
+References: 
+CA: fixed:r:sha256:00bdfjqbx1p1ymxp21yrf50d40mpric3bvlfcm3sph83dgvqss8j

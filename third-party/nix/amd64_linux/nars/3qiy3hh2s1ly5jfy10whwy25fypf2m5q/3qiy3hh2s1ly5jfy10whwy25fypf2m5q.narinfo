@@ -1,0 +1,9 @@
+StorePath: /nix/store/3qiy3hh2s1ly5jfy10whwy25fypf2m5q-gperf-3.3.drv
+URL: nar/1qg1r627j3w5yjm72h3vbl2ajzw3pyk0ky5vzvr11zkrfv04hf0r.nar
+Compression: none
+FileHash: sha256:1qg1r627j3w5yjm72h3vbl2ajzw3pyk0ky5vzvr11zkrfv04hf0r
+FileSize: 1752
+NarHash: sha256:1qg1r627j3w5yjm72h3vbl2ajzw3pyk0ky5vzvr11zkrfv04hf0r
+NarSize: 1752
+References: g7p7rs03xah2w00a142hzas9h4fkwpck-bash-5.3p9.drv l0x59a9gpwqh6rxxx2sxbl5nd72r4bc8-stdenv-linux.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh ypcjz2zjpxpkrlzila45ghabxf8g4r6v-gperf-3.3.tar.gz.drv
+CA: text:sha256:134d9m8ljkxn7irnpkkk5dc7ybrv61f55h6scd8cdghbk5yf0bf8

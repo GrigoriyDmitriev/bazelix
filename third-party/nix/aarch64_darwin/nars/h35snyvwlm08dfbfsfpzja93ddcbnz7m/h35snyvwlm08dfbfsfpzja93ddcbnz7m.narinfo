@@ -1,0 +1,9 @@
+StorePath: /nix/store/h35snyvwlm08dfbfsfpzja93ddcbnz7m-0001-darwin-compatibility.patch
+URL: nar/0znxy3hlxxizx2nw80j1829jxxnahgllv9lywcrciil61r43a8iw.nar
+Compression: none
+FileHash: sha256:0znxy3hlxxizx2nw80j1829jxxnahgllv9lywcrciil61r43a8iw
+FileSize: 5368
+NarHash: sha256:0znxy3hlxxizx2nw80j1829jxxnahgllv9lywcrciil61r43a8iw
+NarSize: 5368
+References: 
+CA: fixed:r:sha256:0znxy3hlxxizx2nw80j1829jxxnahgllv9lywcrciil61r43a8iw

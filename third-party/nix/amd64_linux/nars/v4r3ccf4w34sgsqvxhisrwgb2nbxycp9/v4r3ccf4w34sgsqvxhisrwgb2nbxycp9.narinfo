@@ -1,0 +1,9 @@
+StorePath: /nix/store/v4r3ccf4w34sgsqvxhisrwgb2nbxycp9-perl5.42.0-Test-Fatal-0.017.drv
+URL: nar/0vvynv2hrjac31xxqf5vkzkn6siiy39bjsx0hgbxanrdznwh3lig.nar
+Compression: none
+FileHash: sha256:0vvynv2hrjac31xxqf5vkzkn6siiy39bjsx0hgbxanrdznwh3lig
+FileSize: 2464
+NarHash: sha256:0vvynv2hrjac31xxqf5vkzkn6siiy39bjsx0hgbxanrdznwh3lig
+NarSize: 2464
+References: 119w10l5ic8izi6igxqpq0wdmccs9mbc-builder.sh 4yd1qh0kfi7zc5a2zvi3s2v47vq174lm-perl-5.42.0.drv 9m9sn56car2l050kinkn25pxv1dkn95q-perl5.42.0-Try-Tiny-0.31.drv g7p7rs03xah2w00a142hzas9h4fkwpck-bash-5.3p9.drv l0x59a9gpwqh6rxxx2sxbl5nd72r4bc8-stdenv-linux.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh y2sp8nanl802g5i0sw9i32qhpqv4s5m9-Test-Fatal-0.017.tar.gz.drv
+CA: text:sha256:1c7lf4d1pimxa0w3047ai8fvi1n0ilapf73vvl9pkda0ryc2dh2r

@@ -1,0 +1,9 @@
+StorePath: /nix/store/8ijrrxc1xxi3drxznpn7h195zkwpnp3g-setjmp.drv
+URL: nar/0p26valqask77f3rlm0lcvcgaygkq7yrkbi7rnjgrgfbwzcldkr4.nar
+Compression: none
+FileHash: sha256:0p26valqask77f3rlm0lcvcgaygkq7yrkbi7rnjgrgfbwzcldkr4
+FileSize: 1072
+NarHash: sha256:0p26valqask77f3rlm0lcvcgaygkq7yrkbi7rnjgrgfbwzcldkr4
+NarSize: 1072
+References: 93hi8ypxk1ihc51l17y9k4bsiybr8y27-setjmp-builder.drv pz3m6g7iabylyazm40p363y8795vybf9-mescc-tools-1.9.1.drv yjp7zwabw9xcm6g42736mbhlvcddw410-mescc-tools-extra-1.9.1.drv zlsfxdxsnzp1nzzw113avl2v0s5mgjpr-kaem-1.9.1.drv
+CA: text:sha256:1dpb6w8kqk82bafhwj17aqxw5q2g8rwn4aj2s7n87igjrkyxcksm

@@ -1,0 +1,9 @@
+StorePath: /nix/store/gi4k3pj06rc4b78l2ld3czi2qgd6zbby-sigemptyset.drv
+URL: nar/0cn5fvgwv34nx4minq9my54phqbkm747q1zi2ilaw5h57bqivppm.nar
+Compression: none
+FileHash: sha256:0cn5fvgwv34nx4minq9my54phqbkm747q1zi2ilaw5h57bqivppm
+FileSize: 1096
+NarHash: sha256:0cn5fvgwv34nx4minq9my54phqbkm747q1zi2ilaw5h57bqivppm
+NarSize: 1096
+References: pz3m6g7iabylyazm40p363y8795vybf9-mescc-tools-1.9.1.drv qsz7cv59yzz5a9yqxbaridbr2nax5ms2-sigemptyset-builder.drv yjp7zwabw9xcm6g42736mbhlvcddw410-mescc-tools-extra-1.9.1.drv zlsfxdxsnzp1nzzw113avl2v0s5mgjpr-kaem-1.9.1.drv
+CA: text:sha256:0l92w4iw6fa65wdqjckvgsgh18044kcxjyvg1z3pl5cjrm20qp38

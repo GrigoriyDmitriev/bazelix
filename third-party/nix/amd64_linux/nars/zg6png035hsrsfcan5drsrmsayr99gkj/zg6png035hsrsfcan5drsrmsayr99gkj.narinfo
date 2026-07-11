@@ -1,0 +1,9 @@
+StorePath: /nix/store/zg6png035hsrsfcan5drsrmsayr99gkj-bzip2-1.0.8.drv
+URL: nar/1pj843zayjb0maly3xw45ppk5sc3gqnmy72xzg60jmz39arfp9k3.nar
+Compression: none
+FileHash: sha256:1pj843zayjb0maly3xw45ppk5sc3gqnmy72xzg60jmz39arfp9k3
+FileSize: 3080
+NarHash: sha256:1pj843zayjb0maly3xw45ppk5sc3gqnmy72xzg60jmz39arfp9k3
+NarSize: 3080
+References: 2lblyyyyr9sppy6c94n4k13w2lagswwl-bootstrap-stage4-stdenv-linux.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh lpw1q2ska8qrwyc4fnwfb0iliklcygrv-bzip2-1.0.6.2-autoconfiscated.patch mhrxc5w6drwi4m5ykbdrayz7869i9mx9-bzip2-1.0.8.tar.gz.drv nqc5mrlpxwilh5k20z55x2y4scah8gz0-autoreconf-hook.drv shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh xv9nsfdcadbj9965lkwf4b2cqyv2j4hp-CVE-2026-42250.patch z1a6zj82v13glfvrfnhjkpic03y4kppc-bash-static-5.3.drv
+CA: text:sha256:1pv50xnswfch8dp03n5r2ifnrg6vw8d7bbswdzd5kdb3z0i03nbb

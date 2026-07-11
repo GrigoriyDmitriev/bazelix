@@ -1,0 +1,9 @@
+StorePath: /nix/store/iq642rhbgxj1a32xymvm8hycga5c72da-bison-3.8.2.drv
+URL: nar/1qv0rk7716rhy3xypfbnk5mh5bj5n22m8yksv6m30q9mgq1m7y2p.nar
+Compression: none
+FileHash: sha256:1qv0rk7716rhy3xypfbnk5mh5bj5n22m8yksv6m30q9mgq1m7y2p
+FileSize: 2400
+NarHash: sha256:1qv0rk7716rhy3xypfbnk5mh5bj5n22m8yksv6m30q9mgq1m7y2p
+NarSize: 2400
+References: 3kam4wf8ngmrjy7a0jldadg3m1lhgwdj-bison-3.8.2.tar.gz.drv 3vjmwgj5c8bsd50x001l5i5j3p62vpbi-perl-5.42.0.drv 87sqj49g66k5yi1sf51mih5hf61cfb2q-bash-5.3p9.drv bmyff3kcpqibmwmfph5a1lh815728yx3-gnum4-1.4.21.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh vm3i040rkmzzpxfl3b4p5gzqvc1ng5zb-stdenv-darwin.drv
+CA: text:sha256:0j37sbhl5ffcn79yv9dllc9fg7g221idn6angvdkqlr22khkwhrs

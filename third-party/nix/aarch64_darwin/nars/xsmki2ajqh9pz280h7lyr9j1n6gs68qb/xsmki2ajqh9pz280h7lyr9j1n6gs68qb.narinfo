@@ -1,0 +1,9 @@
+StorePath: /nix/store/xsmki2ajqh9pz280h7lyr9j1n6gs68qb-setup-hook.sh
+URL: nar/1rjb97v7sb3bg9bp7g4sz313avzdpvi5i77pd967y8darnalrwcn.nar
+Compression: none
+FileHash: sha256:1rjb97v7sb3bg9bp7g4sz313avzdpvi5i77pd967y8darnalrwcn
+FileSize: 3336
+NarHash: sha256:1rjb97v7sb3bg9bp7g4sz313avzdpvi5i77pd967y8darnalrwcn
+NarSize: 3336
+References: 
+CA: fixed:r:sha256:1rjb97v7sb3bg9bp7g4sz313avzdpvi5i77pd967y8darnalrwcn

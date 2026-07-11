@@ -1,0 +1,9 @@
+StorePath: /nix/store/8m50wmfynw0fv04i9f461gazvkladlwi-IO-Compress-2.220.tar.gz.drv
+URL: nar/04fcnn1rxjqi5l1yjimzl1bdm0cqm58gay7dz1db78b0rv6jp94p.nar
+Compression: none
+FileHash: sha256:04fcnn1rxjqi5l1yjimzl1bdm0cqm58gay7dz1db78b0rv6jp94p
+FileSize: 3936
+NarHash: sha256:04fcnn1rxjqi5l1yjimzl1bdm0cqm58gay7dz1db78b0rv6jp94p
+NarSize: 3936
+References: 2x42nh03jl983ym83xq1g0zx2aqyan0a-curl-8.20.0.drv 42irwap5c3jg2cr8gdycr91slhdw1rvi-mirrors-list.drv 87sqj49g66k5yi1sf51mih5hf61cfb2q-bash-5.3p9.drv hwnbm0fr95vv6fz8mzp78nhyjjdfqv8v-stdenv-darwin.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh vvlgjnnch92k53af32iwim3d7jdxai3y-builder.sh
+CA: text:sha256:1884p44514kvczbpf4gnvw0zbbgri2mm8pchzi03634k5nwng1yi

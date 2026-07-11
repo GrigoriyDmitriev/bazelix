@@ -1,0 +1,9 @@
+StorePath: /nix/store/zlsfxdxsnzp1nzzw113avl2v0s5mgjpr-kaem-1.9.1.drv
+URL: nar/1gdkjkrzlixjm3ps50r634xqgwdqjm94vl7g17grmz96m4cqdcvr.nar
+Compression: none
+FileHash: sha256:1gdkjkrzlixjm3ps50r634xqgwdqjm94vl7g17grmz96m4cqdcvr
+FileSize: 1008
+NarHash: sha256:1gdkjkrzlixjm3ps50r634xqgwdqjm94vl7g17grmz96m4cqdcvr
+NarSize: 1008
+References: mls5sqcps3yi6iwbn5bbyr1pymsk8cyy-kaem-unwrapped-1.9.1.drv sc7r0g8x9qhyr5y4yhm9x2h3ayajs94w-kaem-wrapper.kaem yjp7zwabw9xcm6g42736mbhlvcddw410-mescc-tools-extra-1.9.1.drv
+CA: text:sha256:13a0x45sl7zaqggh6nlh5qckmbzra6bv96zxwlgk8pwq2i1flyci

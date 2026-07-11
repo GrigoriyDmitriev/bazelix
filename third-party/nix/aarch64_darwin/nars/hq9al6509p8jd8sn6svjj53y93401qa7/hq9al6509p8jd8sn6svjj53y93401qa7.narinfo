@@ -1,0 +1,9 @@
+StorePath: /nix/store/hq9al6509p8jd8sn6svjj53y93401qa7-libuv-1.52.1.drv
+URL: nar/02w5qkh7z2k0b71pqapxiji5y84jpw5625qsmimd861z502ag52s.nar
+Compression: none
+FileHash: sha256:02w5qkh7z2k0b71pqapxiji5y84jpw5625qsmimd861z502ag52s
+FileSize: 4464
+NarHash: sha256:02w5qkh7z2k0b71pqapxiji5y84jpw5625qsmimd861z502ag52s
+NarSize: 4464
+References: 63wq5c9s7h61fs0w2r8r0pd69anbfw0z-automake-1.18.1.drv 87sqj49g66k5yi1sf51mih5hf61cfb2q-bash-5.3p9.drv fpq291mhdjmwrvccsilcfm0p34666m2y-source.drv gjmj5s1ly1dab71fswbwlrnkbnyv7i3j-libutil-73.drv hgfmcqfq0jmdf5vwmjg1l9qgdhbyiyms-pkg-config-wrapper-0.29.2.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh mykf9gs1bg9k2y0745gymwvnymsbwfil-autoconf-2.73.drv shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh vm3i040rkmzzpxfl3b4p5gzqvc1ng5zb-stdenv-darwin.drv ysyf5bl39fhczkdwpjzgw7rmi2qvcvbm-libtool-2.5.4.drv
+CA: text:sha256:0rllwcis4bgc73v2jh3nc55w21r7r9gfnplla1rwmcal5nj40rn1

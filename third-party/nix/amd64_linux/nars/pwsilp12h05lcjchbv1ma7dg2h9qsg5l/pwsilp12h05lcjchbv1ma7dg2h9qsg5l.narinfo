@@ -1,0 +1,9 @@
+StorePath: /nix/store/pwsilp12h05lcjchbv1ma7dg2h9qsg5l-python3.13-bootstrap-tomli-2.4.0.drv
+URL: nar/0bavzvwybn4zgnvlf5g85zif68bf428z0cc6spdfs9167f9zjyan.nar
+Compression: none
+FileHash: sha256:0bavzvwybn4zgnvlf5g85zif68bf428z0cc6spdfs9167f9zjyan
+FileSize: 2744
+NarHash: sha256:0bavzvwybn4zgnvlf5g85zif68bf428z0cc6spdfs9167f9zjyan
+NarSize: 2744
+References: 426mziy0yn9wijy39xhacyajjnbqdngr-make-shell-wrapper-hook.drv d8rrzn9gg475brqyfpdaa3w76gzwmvx4-python3-3.13.13.drv g7p7rs03xah2w00a142hzas9h4fkwpck-bash-5.3p9.drv kdgdsf1c3knsqmyb1vvz1cywkja176lx-python3.13-bootstrap-installer-1.0.0.drv l0x59a9gpwqh6rxxx2sxbl5nd72r4bc8-stdenv-linux.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh lca1vqwwnnw9gzkyz860pgcf0mgbxmwn-python3.13-bootstrap-flit-core-3.12.0.drv n18lmx626q881d7w41shp6gb2p4kqq7s-source.drv shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh
+CA: text:sha256:02f29hfxzf785b3lfhknbshy7n6cv4k9pspwpmhmb75lxff2kblb

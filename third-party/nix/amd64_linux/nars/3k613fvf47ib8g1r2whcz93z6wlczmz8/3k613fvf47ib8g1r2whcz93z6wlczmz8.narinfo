@@ -1,0 +1,9 @@
+StorePath: /nix/store/3k613fvf47ib8g1r2whcz93z6wlczmz8-__getdirentries-builder.drv
+URL: nar/04a7qdr56gdnhynp78fwns1gy85y36y59lwa7i492whjbznxhh06.nar
+Compression: none
+FileHash: sha256:04a7qdr56gdnhynp78fwns1gy85y36y59lwa7i492whjbznxhh06
+FileSize: 1560
+NarHash: sha256:04a7qdr56gdnhynp78fwns1gy85y36y59lwa7i492whjbznxhh06
+NarSize: 1560
+References: h6pi2cyw7j5liy0fbzq8i1ippcqwdjd3-mes-src-0.27.1.drv m48r7nsm8wgjy69jg442vc7jjdfmcnl7-write-text-file.kaem yjp7zwabw9xcm6g42736mbhlvcddw410-mescc-tools-extra-1.9.1.drv zlsfxdxsnzp1nzzw113avl2v0s5mgjpr-kaem-1.9.1.drv
+CA: text:sha256:0ppdfbjszjyvdg45qxkf4q5cg4waz6hiacxkw7w0dmzgy9k2f7n8

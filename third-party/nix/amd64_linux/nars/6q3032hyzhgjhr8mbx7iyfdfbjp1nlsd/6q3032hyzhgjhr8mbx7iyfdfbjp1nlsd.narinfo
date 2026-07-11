@@ -1,0 +1,9 @@
+StorePath: /nix/store/6q3032hyzhgjhr8mbx7iyfdfbjp1nlsd-perl5.42.0-Encode-Locale-1.05.drv
+URL: nar/1w2x912cggidjkwj2l7bfwg5q68wbnwrjl91h75n819h223i40hd.nar
+Compression: none
+FileHash: sha256:1w2x912cggidjkwj2l7bfwg5q68wbnwrjl91h75n819h223i40hd
+FileSize: 2328
+NarHash: sha256:1w2x912cggidjkwj2l7bfwg5q68wbnwrjl91h75n819h223i40hd
+NarSize: 2328
+References: 119w10l5ic8izi6igxqpq0wdmccs9mbc-builder.sh 4yd1qh0kfi7zc5a2zvi3s2v47vq174lm-perl-5.42.0.drv g7p7rs03xah2w00a142hzas9h4fkwpck-bash-5.3p9.drv l0x59a9gpwqh6rxxx2sxbl5nd72r4bc8-stdenv-linux.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh ncc1snmlg4vl1xlv6wy8a2wm9r9miqai-Encode-Locale-1.05.tar.gz.drv
+CA: text:sha256:08gv6yr0pvqzhn5zsjny4dy9xvr4kwmw93kabgmw1vfilgs7xkgw

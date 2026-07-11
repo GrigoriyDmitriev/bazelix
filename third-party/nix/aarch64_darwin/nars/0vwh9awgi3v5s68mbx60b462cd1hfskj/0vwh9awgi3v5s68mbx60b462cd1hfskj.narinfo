@@ -1,0 +1,9 @@
+StorePath: /nix/store/0vwh9awgi3v5s68mbx60b462cd1hfskj-libxslt-1.1.45.tar.xz.drv
+URL: nar/1fiymcxz7lm2xbwq6g10lj16kpfa96ycr29a21r2bq965aril5qx.nar
+Compression: none
+FileHash: sha256:1fiymcxz7lm2xbwq6g10lj16kpfa96ycr29a21r2bq965aril5qx
+FileSize: 3928
+NarHash: sha256:1fiymcxz7lm2xbwq6g10lj16kpfa96ycr29a21r2bq965aril5qx
+NarSize: 3928
+References: 2x42nh03jl983ym83xq1g0zx2aqyan0a-curl-8.20.0.drv 42irwap5c3jg2cr8gdycr91slhdw1rvi-mirrors-list.drv 87sqj49g66k5yi1sf51mih5hf61cfb2q-bash-5.3p9.drv hwnbm0fr95vv6fz8mzp78nhyjjdfqv8v-stdenv-darwin.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh vvlgjnnch92k53af32iwim3d7jdxai3y-builder.sh
+CA: text:sha256:0nnw8ccsb8av7kdzzmnrg6lwhzlpp264ld69s8bqpjv61jfxw221

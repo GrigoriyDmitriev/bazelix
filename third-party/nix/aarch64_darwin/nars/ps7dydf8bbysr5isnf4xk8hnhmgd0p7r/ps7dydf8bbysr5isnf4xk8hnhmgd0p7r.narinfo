@@ -1,0 +1,9 @@
+StorePath: /nix/store/ps7dydf8bbysr5isnf4xk8hnhmgd0p7r-python3.13-pytest-asyncio-1.3.0.drv
+URL: nar/082lqixzaqrw7wa8msg4zh95ypsz35kfr1clm1f7jljff3b3j5jy.nar
+Compression: none
+FileHash: sha256:082lqixzaqrw7wa8msg4zh95ypsz35kfr1clm1f7jljff3b3j5jy
+FileSize: 5000
+NarHash: sha256:082lqixzaqrw7wa8msg4zh95ypsz35kfr1clm1f7jljff3b3j5jy
+NarSize: 5000
+References: 26z8pzry96y9c1vk7xyic0h1padg60y4-ensure-newer-sources-hook.drv 2nrs7vazp8dnr6fnm878y5ssr6gcndmz-python-output-dist-hook.drv 5jk9rf6jdj3psbfmjrznzsrzj6xlw6x3-wrap-python-hook.drv 6aif08higmfx2a7j3vl7x569dzy1dzd2-python3.13-pytest-9.0.3.drv 7i48lzh0732m2cz0pidikfkmvxa69vv2-python-runtime-deps-check-hook.sh.drv 7x22kzkgnl343i6nmsin3rdibkfqix5y-source.drv 87sqj49g66k5yi1sf51mih5hf61cfb2q-bash-5.3p9.drv 9yq212m15lyqpzqa5g2wzk1x3bi8v0r2-python-catch-conflicts-hook.drv bdf5f0j4w38cs6c784aw0valj2bvy7nz-pypa-build-hook.sh.drv ffz1bwjdzglryqx0pn3jngal4bz66xfh-python3-3.13.13.drv jb19gvqdpbij0p1swzpzvkdypx5s1wk7-python-imports-check-hook.sh.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh r5zz47ybw4c285iwibb24ll4ycggns7p-python-relax-deps-hook.drv shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh vm3i040rkmzzpxfl3b4p5gzqvc1ng5zb-stdenv-darwin.drv wmx260j1fnsx6i642sl8yjjpry3rxahp-pypa-install-hook.drv wr4nyd2177014p3l9hssjm27vl30apzn-python-remove-tests-dir-hook.drv y9i1967wgrb91ibmrjqji5l5z807kzlc-python-namespaces-hook.sh.drv yia52hgzi01w89wdiy26qswbhkccizjv-python-remove-bin-bytecode-hook.drv zb6p05dwblv53z3zga5mh17jg9w8l60d-python3.13-setuptools-scm-9.2.2.drv
+CA: text:sha256:1zjbr9klx4v99hi8qj5qn8rffwr96ycsqi6fwb1arr4ngbj8fikv

@@ -1,0 +1,9 @@
+StorePath: /nix/store/m9m4rkvrspf7qqn5sjk21gsmcapbgzm3-Compress-Raw-Bzip2-2.218.tar.gz.drv
+URL: nar/0czq5ncsnwlzr6ydibj28bb6vm6r490mv8kdvllm4x80cpzi2ak6.nar
+Compression: none
+FileHash: sha256:0czq5ncsnwlzr6ydibj28bb6vm6r490mv8kdvllm4x80cpzi2ak6
+FileSize: 3944
+NarHash: sha256:0czq5ncsnwlzr6ydibj28bb6vm6r490mv8kdvllm4x80cpzi2ak6
+NarSize: 3944
+References: 3xn2i4kbc424wjrjk1mw23fbp6zc3im6-mirrors-list.drv 5iyybv91b30k2hjsfjkiq76837lqk1jx-bootstrap-stage0-stdenv-darwin.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh p3zl5ikknwpx2kkfd7as38ch5hiix4jv-bootstrap-tools.drv vvlgjnnch92k53af32iwim3d7jdxai3y-builder.sh
+CA: text:sha256:16h9jhs6gpg9bm1474d3l7yh7d2yrwsxwirbrv1dldah7bhssinj

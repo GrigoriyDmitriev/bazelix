@@ -1,0 +1,9 @@
+StorePath: /nix/store/lcrbbmp03lbkv96p3ysk4rjmlm5lmvi2-nghttp2-1.69.0.drv
+URL: nar/16g1jahsprrz59rv7fibxim1jzp3dc0dv05xdrc0fz4yjaf75iy0.nar
+Compression: none
+FileHash: sha256:16g1jahsprrz59rv7fibxim1jzp3dc0dv05xdrc0fz4yjaf75iy0
+FileSize: 2984
+NarHash: sha256:16g1jahsprrz59rv7fibxim1jzp3dc0dv05xdrc0fz4yjaf75iy0
+NarSize: 2984
+References: 4nbzy5dsqh3h9ywrz6nnb6nsh93mbrii-pkg-config-wrapper-0.29.2.drv 6jai8m30v6l7p0rf7n0n1733f1flp75d-nghttp2-1.69.0.tar.bz2.drv 87sqj49g66k5yi1sf51mih5hf61cfb2q-bash-5.3p9.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh vm3i040rkmzzpxfl3b4p5gzqvc1ng5zb-stdenv-darwin.drv
+CA: text:sha256:1h8pj40i22cdql8vj8x4fs2a257q0y7fn66g7k1d4d3f967imjra

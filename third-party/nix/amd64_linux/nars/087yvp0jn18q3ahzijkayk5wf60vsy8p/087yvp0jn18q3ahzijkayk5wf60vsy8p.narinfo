@@ -1,0 +1,9 @@
+StorePath: /nix/store/087yvp0jn18q3ahzijkayk5wf60vsy8p-perl5.42.0-XML-Parser-2.46.drv
+URL: nar/0nb5drjn2sfbk7g9yhg8n0f9pgpggd714ryyq4hyzwlcx6vys8r3.nar
+Compression: none
+FileHash: sha256:0nb5drjn2sfbk7g9yhg8n0f9pgpggd714ryyq4hyzwlcx6vys8r3
+FileSize: 2904
+NarHash: sha256:0nb5drjn2sfbk7g9yhg8n0f9pgpggd714ryyq4hyzwlcx6vys8r3
+NarSize: 2904
+References: 119w10l5ic8izi6igxqpq0wdmccs9mbc-builder.sh 392fxzvczc6zpypmzqgxp1mdj77bxrax-XML-Parser-2.46.tar.gz.drv 4yd1qh0kfi7zc5a2zvi3s2v47vq174lm-perl-5.42.0.drv g7p7rs03xah2w00a142hzas9h4fkwpck-bash-5.3p9.drv l0x59a9gpwqh6rxxx2sxbl5nd72r4bc8-stdenv-linux.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh qhmvfms1yjagdi8981n1chpxx88xhg9y-xml-parser-0001-HACK-Assumes-Expat-paths-are-good.patch sbb87ha1a2bv5b9km7wd4xskdg20s9yk-perl5.42.0-libwww-perl-6.72.drv yp25hck0a9y0971gzrxivlpzbcqhzbaq-expat-2.8.1.drv
+CA: text:sha256:1i1ki8bj5klbgmc27rq8zrjhg0fir30n4ha8fvnxj1zwmlnfp11f

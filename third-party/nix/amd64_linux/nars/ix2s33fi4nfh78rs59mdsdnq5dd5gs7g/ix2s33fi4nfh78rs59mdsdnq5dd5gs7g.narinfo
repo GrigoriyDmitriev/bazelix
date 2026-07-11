@@ -1,0 +1,9 @@
+StorePath: /nix/store/ix2s33fi4nfh78rs59mdsdnq5dd5gs7g-tinycc-boot3-chain-unstable-2024-07-07.drv
+URL: nar/0wrzp0q0i5q91l99wsfp9312ijs4ackl0jfs1a0dib87glgbl301.nar
+Compression: none
+FileHash: sha256:0wrzp0q0i5q91l99wsfp9312ijs4ackl0jfs1a0dib87glgbl301
+FileSize: 1232
+NarHash: sha256:0wrzp0q0i5q91l99wsfp9312ijs4ackl0jfs1a0dib87glgbl301
+NarSize: 1232
+References: d6dkk85sixrainacqixn91kap9z3z5n1-tinycc-boot3-chain-unstable-2024-07-07-builder.drv pz3m6g7iabylyazm40p363y8795vybf9-mescc-tools-1.9.1.drv yjp7zwabw9xcm6g42736mbhlvcddw410-mescc-tools-extra-1.9.1.drv zlsfxdxsnzp1nzzw113avl2v0s5mgjpr-kaem-1.9.1.drv
+CA: text:sha256:1x6d8mhkm1j1d5b8yjkakmz7iwmcfd29r0335gckj26j4cwrnisa

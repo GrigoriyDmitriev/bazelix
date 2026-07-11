@@ -1,0 +1,9 @@
+StorePath: /nix/store/l9j90v4nlsfd1zgmxhz6y4f4nrjnnlr0-gnupatch-2.5.9-builder.drv
+URL: nar/00lfc9hr0ikfdm9j5f0p2k9b0p8bswf5ihln3h75wnbx0s98s1wm.nar
+Compression: none
+FileHash: sha256:00lfc9hr0ikfdm9j5f0p2k9b0p8bswf5ihln3h75wnbx0s98s1wm
+FileSize: 2480
+NarHash: sha256:00lfc9hr0ikfdm9j5f0p2k9b0p8bswf5ihln3h75wnbx0s98s1wm
+NarSize: 2480
+References: 7bq69blihkvvqq5np4liiszw674bcqqj-tinycc-mes-libs-unstable-2025-12-03.drv m2khnp0iw665w7zjkyvil62v5wjlbl8i-patch-2.5.9.tar.gz.drv m48r7nsm8wgjy69jg442vc7jjdfmcnl7-write-text-file.kaem yjp7zwabw9xcm6g42736mbhlvcddw410-mescc-tools-extra-1.9.1.drv zlsfxdxsnzp1nzzw113avl2v0s5mgjpr-kaem-1.9.1.drv
+CA: text:sha256:0lgl0x2vm2qh69nawasqvv80bsnh4rzcwqahnbhsscxm773s0rvb

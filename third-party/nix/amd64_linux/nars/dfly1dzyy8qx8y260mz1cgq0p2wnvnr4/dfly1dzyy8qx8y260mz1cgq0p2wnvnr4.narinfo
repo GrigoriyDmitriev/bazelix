@@ -1,0 +1,9 @@
+StorePath: /nix/store/dfly1dzyy8qx8y260mz1cgq0p2wnvnr4-tolower-builder.drv
+URL: nar/1ckwwl4psj4vl7abrpa5l4fqy963kpshnj0jymbxgw0hwv54697v.nar
+Compression: none
+FileHash: sha256:1ckwwl4psj4vl7abrpa5l4fqy963kpshnj0jymbxgw0hwv54697v
+FileSize: 1520
+NarHash: sha256:1ckwwl4psj4vl7abrpa5l4fqy963kpshnj0jymbxgw0hwv54697v
+NarSize: 1520
+References: h6pi2cyw7j5liy0fbzq8i1ippcqwdjd3-mes-src-0.27.1.drv m48r7nsm8wgjy69jg442vc7jjdfmcnl7-write-text-file.kaem yjp7zwabw9xcm6g42736mbhlvcddw410-mescc-tools-extra-1.9.1.drv zlsfxdxsnzp1nzzw113avl2v0s5mgjpr-kaem-1.9.1.drv
+CA: text:sha256:0xp3qsaqi1d36cz052yfxmfrk4r7v8a9sdg4b1gr2wzgfgrms0nq

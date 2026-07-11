@@ -1,0 +1,9 @@
+StorePath: /nix/store/bkllg3nvs9krj4lvxirs7321ckmf6a0l-display.drv
+URL: nar/0aqn82sd45r6lkxnkrxkx2q6knzygagq9nz4g2k6bhmfjp1aakzn.nar
+Compression: none
+FileHash: sha256:0aqn82sd45r6lkxnkrxkx2q6knzygagq9nz4g2k6bhmfjp1aakzn
+FileSize: 1080
+NarHash: sha256:0aqn82sd45r6lkxnkrxkx2q6knzygagq9nz4g2k6bhmfjp1aakzn
+NarSize: 1080
+References: 8rw2jmn1zm1ygz0zzs4b82mxbgfczbw9-display-builder.drv pz3m6g7iabylyazm40p363y8795vybf9-mescc-tools-1.9.1.drv yjp7zwabw9xcm6g42736mbhlvcddw410-mescc-tools-extra-1.9.1.drv zlsfxdxsnzp1nzzw113avl2v0s5mgjpr-kaem-1.9.1.drv
+CA: text:sha256:1n5jwllmja01hlwvpgw4bhc3x47zx7ri7i81hnwzf502mkh5w25g

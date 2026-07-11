@@ -1,0 +1,9 @@
+StorePath: /nix/store/z3yhbva4qfxfks64isljgxyxv8qpg9bi-bmake-20260313.drv
+URL: nar/01gndx5j8fldz4inbpffd7a9gx9730049gp940r8mkb205i9420w.nar
+Compression: none
+FileHash: sha256:01gndx5j8fldz4inbpffd7a9gx9730049gp940r8mkb205i9420w
+FileSize: 3592
+NarHash: sha256:01gndx5j8fldz4inbpffd7a9gx9730049gp940r8mkb205i9420w
+NarSize: 3592
+References: 207bwzp5xxsvf8sn7nq16lfr5b575k6y-003-fix-unexport-env-test.diff 2a2xk5nkz3k4yp4pqf4va7krvb18mrlh-tzdata-2026b.drv alh93qg7789azxzvx75jx6xcf335ljv3-002-dont-test-while-installing.diff gk7qjprki60zilg93m7zbcyg387wvwls-getopt-1.1.6.drv hkpx8wg71v04vh94ili514ggignhaxgh-bmake-20260313.tar.gz.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh p3zl5ikknwpx2kkfd7as38ch5hiix4jv-bootstrap-tools.drv qmaaibbcds3bccz8b959mz9f579mrxcp-004-unconditional-ksh-test.diff shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh si5xi5adcpz9wkvcisix1g24s2b9ciiz-bootstrap-stage1-stdenv-darwin.drv xsmki2ajqh9pz280h7lyr9j1n6gs68qb-setup-hook.sh zr3y7kal25cx4184sllf8md554n7kbr7-bc-1.08.2.drv
+CA: text:sha256:1s41rcmmsgsvakv7wzqnpkb5kykgy3rx0za4p225108yg1n6jxpg

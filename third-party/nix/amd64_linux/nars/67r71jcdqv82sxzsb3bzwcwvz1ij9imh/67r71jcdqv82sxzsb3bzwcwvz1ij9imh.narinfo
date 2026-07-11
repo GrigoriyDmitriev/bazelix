@@ -1,0 +1,9 @@
+StorePath: /nix/store/67r71jcdqv82sxzsb3bzwcwvz1ij9imh-binutils-2.46.drv
+URL: nar/1j3sjm4gcjfl3ndn2yihzd9cbsxzzim7r2z8cb12csb7ynj8ix5q.nar
+Compression: none
+FileHash: sha256:1j3sjm4gcjfl3ndn2yihzd9cbsxzzim7r2z8cb12csb7ynj8ix5q
+FileSize: 5656
+NarHash: sha256:1j3sjm4gcjfl3ndn2yihzd9cbsxzzim7r2z8cb12csb7ynj8ix5q
+NarSize: 5656
+References: 0df8rz15sp4ai6md99q5qy9lf0srji5z-0001-Revert-libtool.m4-fix-nm-BSD-flag-detection.patch 2lblyyyyr9sppy6c94n4k13w2lagswwl-bootstrap-stage4-stdenv-linux.drv 92yhjpd6g9n92dxn52xv2f29h55g6n4z-zlib-1.3.2.drv 9ca645c8sncnhqbnyv978j1f9ibafhq5-gettext-1.0.drv awl9cirmdhg3la4fgcd9hs1fdn7ifqr0-0001-libtool.m4-update-macos-version-detection-block.patch awx8fr4p5rf8ln7516qgvy4kb4glc2l4-perl-5.42.0.drv d6jzf3bhlvbcm08m0d0fvqv1xw8s2vq7-windres-locate-gcc.patch kq3b79cb2a8qa1r94ga0hj1b7gp1h88i-bootstrap-stage4-gcc-wrapper-15.2.0.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh pa83jbilxjpv5d4f62l3as4wg2fri7r7-always-search-rpath.patch rf3kjgy7pbvymp55hxw28dg5g937lmcv-plugins-no-BINDIR.patch shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh sqbhaaayam0xw3a3164ks1vvbrdhl9vq-deterministic.patch vr93scipsw4jv37apjfhxy5nspn09y8i-binutils-with-gold-2.46.tar.bz2.drv xp71jcsjk1jzpa9xdy6hrasn3w306rfp-bison-3.8.2.drv xrw086zw3xqsvy9injgil8n2qdkvkpff-0001-Revert-libtool.m4-fix-the-NM-nm-over-here-B-option-w.patch xsknmwfnbkh1m643isys7f61z93k5rp0-avr-size.patch z1a6zj82v13glfvrfnhjkpic03y4kppc-bash-static-5.3.drv
+CA: text:sha256:1n13kzda6a1y2ji7l94lgbzvnr3qmg81c20l8zic94y5kck1wrjw

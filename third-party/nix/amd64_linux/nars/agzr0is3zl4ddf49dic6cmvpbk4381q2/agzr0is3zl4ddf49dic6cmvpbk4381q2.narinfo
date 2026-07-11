@@ -1,0 +1,9 @@
+StorePath: /nix/store/agzr0is3zl4ddf49dic6cmvpbk4381q2-python-setup-hook.sh.drv
+URL: nar/0yd3ywqcy87p988j8samz82y6f6z8lac5q35vjxpbddbc1f12znj.nar
+Compression: none
+FileHash: sha256:0yd3ywqcy87p988j8samz82y6f6z8lac5q35vjxpbddbc1f12znj
+FileSize: 1816
+NarHash: sha256:0yd3ywqcy87p988j8samz82y6f6z8lac5q35vjxpbddbc1f12znj
+NarSize: 1816
+References: js9rxpv5slavi0zmyz3wd1n67b443vn4-bootstrap-stage4-stdenv-linux.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh rvrg1qka4fysyb9kkxhq14948ijwrw63-setup-hook.sh.drv shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh z1a6zj82v13glfvrfnhjkpic03y4kppc-bash-static-5.3.drv
+CA: text:sha256:0niiwz2rmpkm95rq3sfxsyvl8km98fagjfp0zmr51qdza38mcnl6

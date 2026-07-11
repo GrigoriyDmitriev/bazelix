@@ -1,0 +1,9 @@
+StorePath: /nix/store/rsqi300j2kbyaa17wj2h6ngmjkg4rsd8-cups-headers-2.4.19.drv
+URL: nar/1cdky632r61ppq8qznljv1i2r8sj1akjijc2vxcsa3fbbnpjcn78.nar
+Compression: none
+FileHash: sha256:1cdky632r61ppq8qznljv1i2r8sj1akjijc2vxcsa3fbbnpjcn78
+FileSize: 2296
+NarHash: sha256:1cdky632r61ppq8qznljv1i2r8sj1akjijc2vxcsa3fbbnpjcn78
+NarSize: 2296
+References: 4j4l1gkzxsw1m4p014frf42bbzmza8zs-bash-5.3p9.drv j5ld85qblan1v300z8lhnfqim0f8wm6j-bootstrap-stage2-stdenv-darwin.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh wjvsk7n17qirhniajargl2spsdbg1fha-cups-2.4.19-source.tar.gz.drv wlqrp6s1adp7vjq67aiwpr5r92zx3i0j-libresolv-93.drv
+CA: text:sha256:03rmb14ckbs5hzyggl0hv44njjl88ff4ijljmajajvqm100gcgc5

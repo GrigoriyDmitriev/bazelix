@@ -1,0 +1,9 @@
+StorePath: /nix/store/zhwaq1pghk6gqbjlcjgw3crf8ggrazay-M1-macro-0-footer.M1-1.9.1.drv
+URL: nar/05jjd4wjvyqwwhmfm12dz5xh84fj53q88axhnjbjxms95887v644.nar
+Compression: none
+FileHash: sha256:05jjd4wjvyqwwhmfm12dz5xh84fj53q88axhnjbjxms95887v644
+FileSize: 888
+NarHash: sha256:05jjd4wjvyqwwhmfm12dz5xh84fj53q88axhnjbjxms95887v644
+NarSize: 888
+References: d9q3m3dkpm5f2yidcnf39bxqy3xniw6q-M1-macro-0.M1-1.9.1.drv xsn3z4sqkn6ac7mlq35b62qs31mlnhbw-blood-elf-0-1.9.1.drv
+CA: text:sha256:04qbgb90gvwia8bvl1riip0j9ik5k1843p3pjf9rppnsckrm5fcr

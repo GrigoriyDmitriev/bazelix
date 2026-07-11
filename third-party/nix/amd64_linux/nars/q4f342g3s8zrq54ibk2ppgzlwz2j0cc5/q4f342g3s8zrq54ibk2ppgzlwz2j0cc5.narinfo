@@ -1,0 +1,9 @@
+StorePath: /nix/store/q4f342g3s8zrq54ibk2ppgzlwz2j0cc5-termios.patch
+URL: nar/054zx84rbr1npm79qz8shprsqx4mvhds98j6nrb626skg7i9i4gn.nar
+Compression: none
+FileHash: sha256:054zx84rbr1npm79qz8shprsqx4mvhds98j6nrb626skg7i9i4gn
+FileSize: 3384
+NarHash: sha256:054zx84rbr1npm79qz8shprsqx4mvhds98j6nrb626skg7i9i4gn
+NarSize: 3384
+References: 
+CA: fixed:r:sha256:054zx84rbr1npm79qz8shprsqx4mvhds98j6nrb626skg7i9i4gn

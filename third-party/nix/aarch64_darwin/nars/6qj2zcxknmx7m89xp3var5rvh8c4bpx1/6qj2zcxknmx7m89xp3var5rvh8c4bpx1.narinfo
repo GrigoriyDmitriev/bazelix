@@ -1,0 +1,9 @@
+StorePath: /nix/store/6qj2zcxknmx7m89xp3var5rvh8c4bpx1-coreutils-9.11.drv
+URL: nar/1c6kh452s53a2f1av4x6sn4mpfybbwhkcv5jxh435g30scf6drsk.nar
+Compression: none
+FileHash: sha256:1c6kh452s53a2f1av4x6sn4mpfybbwhkcv5jxh435g30scf6drsk
+FileSize: 6168
+NarHash: sha256:1c6kh452s53a2f1av4x6sn4mpfybbwhkcv5jxh435g30scf6drsk
+NarSize: 6168
+References: 2gijc5602j0akn8s3934w2vrwki9aigj-gmp-with-cxx-6.3.0.drv 87sqj49g66k5yi1sf51mih5hf61cfb2q-bash-5.3p9.drv gyrjlpz3fad67kh9f5lf37q7wf8hcap7-xz-5.8.3.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh lahdr6z387ssb9pvjixvdzf8866b549l-perl-5.42.0.drv pqq69pzawwyqr814rmjylg01fim0xigz-coreutils-9.11.tar.xz.drv shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh xaqwai6nng02nic1jkcfsakjx9xdrnj1-bootstrap-stage3-stdenv-darwin.drv
+CA: text:sha256:0393q8sksp72yzbgkx13l4rqnsw6dfxqdwaphpq8flps1mfgmklf

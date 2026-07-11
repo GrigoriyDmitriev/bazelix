@@ -1,0 +1,9 @@
+StorePath: /nix/store/7byvrfyi1f00i8jxsc1q8z997j9r10y5-attr-2.5.2.tar.gz.drv
+URL: nar/0xxbqnfj7mbalm40f862dlzzscafqq9sfamfsn0j6vmfj6k2lgn9.nar
+Compression: none
+FileHash: sha256:0xxbqnfj7mbalm40f862dlzzscafqq9sfamfsn0j6vmfj6k2lgn9
+FileSize: 872
+NarHash: sha256:0xxbqnfj7mbalm40f862dlzzscafqq9sfamfsn0j6vmfj6k2lgn9
+NarSize: 872
+References: 
+CA: text:sha256:0daiaz3jz6z86d6kkxv2xi9689yg8h0dcsz6zcgxg3ahkxkbzhqn

@@ -1,0 +1,9 @@
+StorePath: /nix/store/6vf6b238jhhc823w4gw569pbsrm02ryl-binutils-get-version-2.46.0.drv
+URL: nar/1a1cfwxmbkxmn8y8dc3kfw6prkkv8wl2r645gcbgqcwx7dir0z9r.nar
+Compression: none
+FileHash: sha256:1a1cfwxmbkxmn8y8dc3kfw6prkkv8wl2r645gcbgqcwx7dir0z9r
+FileSize: 1248
+NarHash: sha256:1a1cfwxmbkxmn8y8dc3kfw6prkkv8wl2r645gcbgqcwx7dir0z9r
+NarSize: 1248
+References: 70acbfgbz5cxsx4sqzcnj8qaqhb4i9ay-bash-builder.sh jm8c5a9ysfm3fckryllnl6pd3nm1hd17-bootstrap-coreutils-musl-9.10.drv s2g0la1392ys0bp34d0m38kmlzwi30v1-binutils-2.46.0.drv v8jl1cziqai2qqgn0axr9cv3masm5nb5-bash-5.3.drv
+CA: text:sha256:1mh8bcbxvqsdngbwh3p6yscmcrqm1gp27sv2hm8dhys70m3wq89q

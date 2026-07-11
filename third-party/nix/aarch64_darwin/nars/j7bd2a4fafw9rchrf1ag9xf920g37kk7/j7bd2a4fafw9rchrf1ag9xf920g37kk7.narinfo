@@ -1,0 +1,9 @@
+StorePath: /nix/store/j7bd2a4fafw9rchrf1ag9xf920g37kk7-link-libiconv.patch
+URL: nar/01c435k6q8lh9s3ch45zrq9k1f05x1dac43d71w2303aypgydc4k.nar
+Compression: none
+FileHash: sha256:01c435k6q8lh9s3ch45zrq9k1f05x1dac43d71w2303aypgydc4k
+FileSize: 912
+NarHash: sha256:01c435k6q8lh9s3ch45zrq9k1f05x1dac43d71w2303aypgydc4k
+NarSize: 912
+References: 
+CA: fixed:r:sha256:01c435k6q8lh9s3ch45zrq9k1f05x1dac43d71w2303aypgydc4k

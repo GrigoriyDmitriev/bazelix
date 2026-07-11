@@ -1,0 +1,9 @@
+StorePath: /nix/store/iazm4p22h3avakj9qay7wm08jksmmr5f-cyrus-sasl-2.1.28.drv
+URL: nar/0wgw7c31yizrmpj3v3v64g3ad2xq2akj4i77fm26dcw2k8zwipdi.nar
+Compression: none
+FileHash: sha256:0wgw7c31yizrmpj3v3v64g3ad2xq2akj4i77fm26dcw2k8zwipdi
+FileSize: 4912
+NarHash: sha256:0wgw7c31yizrmpj3v3v64g3ad2xq2akj4i77fm26dcw2k8zwipdi
+NarSize: 4912
+References: 0ij4ar3vll21vgqqa70jw2g62k7i06bc-cyrus-sasl-2.1.28-gcc15.patch.drv 1251pqqm160rg644497gpay9rpayljis-prune-libtool-files.drv 25rlxjsg6ili9a23rysq0prkq111sq7n-clang-wrapper-21.1.8.drv 4cs2xpz2bw1z5irmzcrymc0jidcpp1hd-cyrus-sasl-ac-try-run-fix.patch 6q0k34f6kdwnl158fdb6c9rvkq024g58-db-5.3.28.drv 87sqj49g66k5yi1sf51mih5hf61cfb2q-bash-5.3p9.drv 9nck30zg0dni9apxf0k8xz77j4naz6y8-gettext-1.0.drv axqa2kndjp6zyidp7sy9sm9k490rkai6-fix-darwin-dylib-names-hook.drv bnmsh866s3mg80jsqj8i3glqh1lanwk6-krb5-1.22.2.drv ckgmfkp3gng2j0g55mn8qy6pvqgqcjxl-cb549ef71c5bb646fe583697ebdcaba93267a237...dfaa62392e7caecc6ecf0097b4d73738ec4fc0a8.patch.drv hv2vcmspya5jkdjbvrlkkpr9h6s1igjv-openssl-3.6.2.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh l7ia2snyifb6c2fjpd7c9gc00glhkz47-libxcrypt-4.5.2.drv rgsc2v8p6y8r7y182wqnrz03n1ph5pp3-openpam-20230627.drv shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh vm3i040rkmzzpxfl3b4p5gzqvc1ng5zb-stdenv-darwin.drv w6rpayb0lc5pbl79wavdqspvhyr14vy9-autoreconf-hook.drv y1j6ai7129wkxhdx52sjwyq4g97ld6ls-cyrus-sasl-2.1.28.tar.gz.drv
+CA: text:sha256:14nmgb71rsf58maymma0lp9mas2rajfv1s47pbk8qp0m3zihi8gg

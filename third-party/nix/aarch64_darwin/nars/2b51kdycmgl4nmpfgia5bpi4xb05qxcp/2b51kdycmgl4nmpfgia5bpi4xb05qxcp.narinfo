@@ -1,0 +1,9 @@
+StorePath: /nix/store/2b51kdycmgl4nmpfgia5bpi4xb05qxcp-zlib-1.3.2.tar.gz.drv
+URL: nar/193kcgz2sqcyqpp6qkzp5qism2nz1skdq7xcga9xxs450dmhir3v.nar
+Compression: none
+FileHash: sha256:193kcgz2sqcyqpp6qkzp5qism2nz1skdq7xcga9xxs450dmhir3v
+FileSize: 3960
+NarHash: sha256:193kcgz2sqcyqpp6qkzp5qism2nz1skdq7xcga9xxs450dmhir3v
+NarSize: 3960
+References: 3xn2i4kbc424wjrjk1mw23fbp6zc3im6-mirrors-list.drv 5iyybv91b30k2hjsfjkiq76837lqk1jx-bootstrap-stage0-stdenv-darwin.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh p3zl5ikknwpx2kkfd7as38ch5hiix4jv-bootstrap-tools.drv vvlgjnnch92k53af32iwim3d7jdxai3y-builder.sh
+CA: text:sha256:02dyy8fa6sg4d4vkdqnzj663cd9g0kpg8ilb84xl1lbzkawn8q9k

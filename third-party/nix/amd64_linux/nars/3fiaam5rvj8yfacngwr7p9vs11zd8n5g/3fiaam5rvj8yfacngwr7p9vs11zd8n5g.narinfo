@@ -1,0 +1,9 @@
+StorePath: /nix/store/3fiaam5rvj8yfacngwr7p9vs11zd8n5g-Compress-Raw-Zlib-2.222.tar.gz.drv
+URL: nar/1xsyc180xzx4pj03992y29y44x8vrbr9xljddmbl6xx67mfnzzzk.nar
+Compression: none
+FileHash: sha256:1xsyc180xzx4pj03992y29y44x8vrbr9xljddmbl6xx67mfnzzzk
+FileSize: 928
+NarHash: sha256:1xsyc180xzx4pj03992y29y44x8vrbr9xljddmbl6xx67mfnzzzk
+NarSize: 928
+References: 
+CA: text:sha256:0bpciyp6vpcb47vw1fidhdvwyq565fplc9dn9494blb1dad1m10h

@@ -1,0 +1,9 @@
+StorePath: /nix/store/hz1jpka22vqpf31sfxbvack5p3isr1zf-libffi-3.5.2.drv
+URL: nar/0xax7zbnq5aa8s36h3sm16wi50918qvwn76w7p9hbr7gx1cpqdnx.nar
+Compression: none
+FileHash: sha256:0xax7zbnq5aa8s36h3sm16wi50918qvwn76w7p9hbr7gx1cpqdnx
+FileSize: 2840
+NarHash: sha256:0xax7zbnq5aa8s36h3sm16wi50918qvwn76w7p9hbr7gx1cpqdnx
+NarSize: 2840
+References: 8dsrka2c5kz5ziz9cq94ybzrvhjw5rdq-freebsd-tsan-pthread.patch bi3xx6iw8bviygi5a3ld4vjrbikd9a2g-libffi-3.5.2.tar.gz.drv g7p7rs03xah2w00a142hzas9h4fkwpck-bash-5.3p9.drv hccly369z9m5w2qryma88hild0ic1kka-dejagnu-1.6.3.drv l0x59a9gpwqh6rxxx2sxbl5nd72r4bc8-stdenv-linux.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh
+CA: text:sha256:100fk8z7kv08gqkmkgbml0mnqnyj42fx0jk4bprd5959k0ggwwpa

@@ -1,0 +1,9 @@
+StorePath: /nix/store/pj475p4a7p2hzb49xslzyrbzmnwvjp4c-cc_arch-0.hex2-1.9.1.drv
+URL: nar/080x2fxqhd2xj113l0xsfiimza3n901s4pwz8cfpi5dgdnsr264p.nar
+Compression: none
+FileHash: sha256:080x2fxqhd2xj113l0xsfiimza3n901s4pwz8cfpi5dgdnsr264p
+FileSize: 832
+NarHash: sha256:080x2fxqhd2xj113l0xsfiimza3n901s4pwz8cfpi5dgdnsr264p
+NarSize: 832
+References: 2kbbzfsz1hzd21yj0h989s3z40cgrp58-stage0-posix-1.9.1-source.drv z4xincpdf0q9ikjbma0s5sf5jrl3s187-M0-1.9.1.drv
+CA: text:sha256:1ic7jq9kf3vqx10sj69dfidajlh956gzkp0295xh6dk6jqgpgjc9

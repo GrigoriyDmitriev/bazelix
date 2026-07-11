@@ -1,0 +1,9 @@
+StorePath: /nix/store/bcn5bwgvw9bqz4d86qp8qwx8apbgv3zq-python3.13-setuptools-80.10.1.drv
+URL: nar/1wd47xl94jj3w6p9wmdf26sf5nsjk5g8jpgpwn4l98crrmjgg2nk.nar
+Compression: none
+FileHash: sha256:1wd47xl94jj3w6p9wmdf26sf5nsjk5g8jpgpwn4l98crrmjgg2nk
+FileSize: 4472
+NarHash: sha256:1wd47xl94jj3w6p9wmdf26sf5nsjk5g8jpgpwn4l98crrmjgg2nk
+NarSize: 4472
+References: 3v3xiyd81sqak1z3qz29i7gvk3bq6qi2-reproducible-wheel.patch 40ygg7zkrlif24c8v5jx51kpyznalhhz-python-imports-check-hook.sh.drv 8nn8ibwzy32rbyp0wqxg4jrvaz74vrpf-python-namespaces-hook.sh.drv azr2csc2lxzfr6ddiviqxrb0cxb62dyi-python-output-dist-hook.drv b4y37lavqnv8js40zfk9gv4bsa4cfzdh-pypa-install-hook.drv c647gzvy5cknginkf3djvsqbzy55zhq1-ensure-newer-sources-hook.drv clyzzmkw7wz4l97z1v5sxv24bci6fmb8-python-runtime-deps-check-hook.sh.drv cplz0mmjrkjz6lgh6y77mm9xidvld4ag-source.drv d8jmx4aqpkdc5np9s50nhn3hg9p6lcxz-pypa-build-hook.sh.drv fp8n7qdg00rhrm31ag2ip9jazcqh6fgr-wrap-python-hook.drv ic7dszmqzx5bik10qlrkhbnypl1dhdp8-python-remove-bin-bytecode-hook.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh p3zl5ikknwpx2kkfd7as38ch5hiix4jv-bootstrap-tools.drv qb7zamihb7ywsbk8cfqznqvj02057rbf-python3-3.13.13.drv shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh si5xi5adcpz9wkvcisix1g24s2b9ciiz-bootstrap-stage1-stdenv-darwin.drv sqn3kzc9dwirkz17pvwrwflki2bhpyfj-python-remove-tests-dir-hook.drv
+CA: text:sha256:0q961j77xykfswxh97b9hjsc34gad7mrzvz6h9bym0nv99ib1sj4

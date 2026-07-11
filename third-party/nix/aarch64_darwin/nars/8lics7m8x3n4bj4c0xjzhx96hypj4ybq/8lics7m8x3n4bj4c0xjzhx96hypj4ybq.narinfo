@@ -1,0 +1,9 @@
+StorePath: /nix/store/8lics7m8x3n4bj4c0xjzhx96hypj4ybq-nixpkgs-cmake-prefix-path.patch
+URL: nar/1k40l8xjcpjgdajj5gl3dg62mw2c0ggi66jlnj4rs5pz058qklz0.nar
+Compression: none
+FileHash: sha256:1k40l8xjcpjgdajj5gl3dg62mw2c0ggi66jlnj4rs5pz058qklz0
+FileSize: 1344
+NarHash: sha256:1k40l8xjcpjgdajj5gl3dg62mw2c0ggi66jlnj4rs5pz058qklz0
+NarSize: 1344
+References: 
+CA: fixed:r:sha256:1k40l8xjcpjgdajj5gl3dg62mw2c0ggi66jlnj4rs5pz058qklz0

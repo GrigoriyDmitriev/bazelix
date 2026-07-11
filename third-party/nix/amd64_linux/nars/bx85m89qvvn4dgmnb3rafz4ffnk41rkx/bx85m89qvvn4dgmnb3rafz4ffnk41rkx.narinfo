@@ -1,0 +1,9 @@
+StorePath: /nix/store/bx85m89qvvn4dgmnb3rafz4ffnk41rkx-kill.drv
+URL: nar/0f1lmcyzszmgjgzqxhmyiphy9lzbczqd2qif8gjmaqldvg1yq9g3.nar
+Compression: none
+FileHash: sha256:0f1lmcyzszmgjgzqxhmyiphy9lzbczqd2qif8gjmaqldvg1yq9g3
+FileSize: 1064
+NarHash: sha256:0f1lmcyzszmgjgzqxhmyiphy9lzbczqd2qif8gjmaqldvg1yq9g3
+NarSize: 1064
+References: 9d2q1bl9997dm8502k6cxg5r8r85pmdh-kill-builder.drv pz3m6g7iabylyazm40p363y8795vybf9-mescc-tools-1.9.1.drv yjp7zwabw9xcm6g42736mbhlvcddw410-mescc-tools-extra-1.9.1.drv zlsfxdxsnzp1nzzw113avl2v0s5mgjpr-kaem-1.9.1.drv
+CA: text:sha256:1q4wiyv5wxlgk1p5akybaql89am5br5h7yy76mprkk4rfpzcvwm0

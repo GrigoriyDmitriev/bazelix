@@ -1,0 +1,9 @@
+StorePath: /nix/store/sxi2lz19ry6v718w3yym08ycpypvnf32-fix-no-home-directory-crash.patch
+URL: nar/1kpx873hkviw216wqc9gcfqzsgq2a6gjnifyrw6ql7369f0a7j70.nar
+Compression: none
+FileHash: sha256:1kpx873hkviw216wqc9gcfqzsgq2a6gjnifyrw6ql7369f0a7j70
+FileSize: 1288
+NarHash: sha256:1kpx873hkviw216wqc9gcfqzsgq2a6gjnifyrw6ql7369f0a7j70
+NarSize: 1288
+References: 
+CA: fixed:r:sha256:1kpx873hkviw216wqc9gcfqzsgq2a6gjnifyrw6ql7369f0a7j70

@@ -1,0 +1,9 @@
+StorePath: /nix/store/7fsmyydkmaza3z37m84xdcg1r7dz0rmy-fprintf-builder.drv
+URL: nar/1qvk6l9q638glca8x9hv708l6mjq14j2wxn6wyvgf4dxwngan8gx.nar
+Compression: none
+FileHash: sha256:1qvk6l9q638glca8x9hv708l6mjq14j2wxn6wyvgf4dxwngan8gx
+FileSize: 1520
+NarHash: sha256:1qvk6l9q638glca8x9hv708l6mjq14j2wxn6wyvgf4dxwngan8gx
+NarSize: 1520
+References: h6pi2cyw7j5liy0fbzq8i1ippcqwdjd3-mes-src-0.27.1.drv m48r7nsm8wgjy69jg442vc7jjdfmcnl7-write-text-file.kaem yjp7zwabw9xcm6g42736mbhlvcddw410-mescc-tools-extra-1.9.1.drv zlsfxdxsnzp1nzzw113avl2v0s5mgjpr-kaem-1.9.1.drv
+CA: text:sha256:06p1df8ybzywwn3wn2w5xfzpw4m5l8a69sgm9sdv718pa0sk3f2i

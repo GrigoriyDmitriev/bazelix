@@ -1,0 +1,9 @@
+StorePath: /nix/store/br38n06v4i618krk7hc03g1vyndghhni-make-binary-wrapper.sh
+URL: nar/0syynyvj3r53gslxigm2bp4crymhrmklh720gyww2sibij6avwv5.nar
+Compression: none
+FileHash: sha256:0syynyvj3r53gslxigm2bp4crymhrmklh720gyww2sibij6avwv5
+FileSize: 17768
+NarHash: sha256:0syynyvj3r53gslxigm2bp4crymhrmklh720gyww2sibij6avwv5
+NarSize: 17768
+References: 
+CA: fixed:r:sha256:0syynyvj3r53gslxigm2bp4crymhrmklh720gyww2sibij6avwv5

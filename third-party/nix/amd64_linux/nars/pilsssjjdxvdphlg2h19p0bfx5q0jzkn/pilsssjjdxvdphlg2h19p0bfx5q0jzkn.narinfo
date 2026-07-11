@@ -1,0 +1,9 @@
+StorePath: /nix/store/pilsssjjdxvdphlg2h19p0bfx5q0jzkn-strip.sh
+URL: nar/0kiyc58wjgr6mr3jj9vjkqi6cfrdhz5yhxiqxwhn284s02niqjpy.nar
+Compression: none
+FileHash: sha256:0kiyc58wjgr6mr3jj9vjkqi6cfrdhz5yhxiqxwhn284s02niqjpy
+FileSize: 4616
+NarHash: sha256:0kiyc58wjgr6mr3jj9vjkqi6cfrdhz5yhxiqxwhn284s02niqjpy
+NarSize: 4616
+References: 
+CA: fixed:r:sha256:0kiyc58wjgr6mr3jj9vjkqi6cfrdhz5yhxiqxwhn284s02niqjpy

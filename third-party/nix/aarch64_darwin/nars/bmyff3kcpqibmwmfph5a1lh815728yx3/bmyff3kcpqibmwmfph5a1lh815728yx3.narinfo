@@ -1,0 +1,9 @@
+StorePath: /nix/store/bmyff3kcpqibmwmfph5a1lh815728yx3-gnum4-1.4.21.drv
+URL: nar/1zvx623k5wdgsn5237zswa5f7s8bl8w2kagnzc66hy42c9ks7s85.nar
+Compression: none
+FileHash: sha256:1zvx623k5wdgsn5237zswa5f7s8bl8w2kagnzc66hy42c9ks7s85
+FileSize: 2408
+NarHash: sha256:1zvx623k5wdgsn5237zswa5f7s8bl8w2kagnzc66hy42c9ks7s85
+NarSize: 2408
+References: 7m73pb16mfjcixhfrk45d2ilraff0lfj-m4-1.4.21.tar.bz2.drv 87sqj49g66k5yi1sf51mih5hf61cfb2q-bash-5.3p9.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh vm3i040rkmzzpxfl3b4p5gzqvc1ng5zb-stdenv-darwin.drv
+CA: text:sha256:10g3cvyrxa48j3pxr35xsbhv1b0qfl7h6xnrjbg6xbbbs1z4cix8

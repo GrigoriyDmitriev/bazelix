@@ -1,0 +1,9 @@
+StorePath: /nix/store/42gnk9cpzhi6r7w71x6myff06d4fspq7-mailcap-2.1.54.tar.xz.drv
+URL: nar/16a4nydxlxv6086mljzaiv4s1mjhwxwnmd5r1wxbs0s3fz9wkm6d.nar
+Compression: none
+FileHash: sha256:16a4nydxlxv6086mljzaiv4s1mjhwxwnmd5r1wxbs0s3fz9wkm6d
+FileSize: 3624
+NarHash: sha256:16a4nydxlxv6086mljzaiv4s1mjhwxwnmd5r1wxbs0s3fz9wkm6d
+NarSize: 3624
+References: bxlz3hzl8k02rnxpgml6krqkrnpird91-stdenv-linux.drv dmlz8q7zbs07dsmk8b5h55y8j1wjlap4-mirrors-list.drv g7p7rs03xah2w00a142hzas9h4fkwpck-bash-5.3p9.drv gsp9c4c01sf6zqhv5qmrxwa2ch3v6rw4-curl-8.20.0.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh vvlgjnnch92k53af32iwim3d7jdxai3y-builder.sh
+CA: text:sha256:0pid8fcpigigs138wv5ydxii3l0kal20v9li1bpnha7jfswzr5cn

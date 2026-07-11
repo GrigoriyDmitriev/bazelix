@@ -1,0 +1,9 @@
+StorePath: /nix/store/5hzqc9frk0lc4kk0v46m75h1cwy466j5-007-freebsd-pkgconfig-path.patch
+URL: nar/1vr0n70h63zlsyaba4dkv471v3yr69gjqsdaqvnjhh64cmnfh7zs.nar
+Compression: none
+FileHash: sha256:1vr0n70h63zlsyaba4dkv471v3yr69gjqsdaqvnjhh64cmnfh7zs
+FileSize: 1104
+NarHash: sha256:1vr0n70h63zlsyaba4dkv471v3yr69gjqsdaqvnjhh64cmnfh7zs
+NarSize: 1104
+References: 
+CA: fixed:r:sha256:1vr0n70h63zlsyaba4dkv471v3yr69gjqsdaqvnjhh64cmnfh7zs

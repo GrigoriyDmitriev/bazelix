@@ -1,0 +1,9 @@
+StorePath: /nix/store/54jdq8vp944qn49b18harrbjw34dlxcp-bash-2.05b.drv
+URL: nar/0hr39ygcbj7way7v683g43r5s21xkb43krm2fj0qdn8qfz8h45ic.nar
+Compression: none
+FileHash: sha256:0hr39ygcbj7way7v683g43r5s21xkb43krm2fj0qdn8qfz8h45ic
+FileSize: 1728
+NarHash: sha256:0hr39ygcbj7way7v683g43r5s21xkb43krm2fj0qdn8qfz8h45ic
+NarSize: 1728
+References: 1vgxf29abq71i0mh3m5839my4664jfmh-tinycc-mes-unstable-2025-12-03.drv b0faqgmz5282qmis5v2m13b7bsc0y9jg-gnumake-4.4.1.drv d9hngw468h7b7fpcyx284kqwdgcn3gzy-bootstrap-coreutils-5.0.drv mgl0nby6f64kzvgc236801pf7jvyv21x-bash-2.05b-builder.drv pz3m6g7iabylyazm40p363y8795vybf9-mescc-tools-1.9.1.drv yjp7zwabw9xcm6g42736mbhlvcddw410-mescc-tools-extra-1.9.1.drv zlsfxdxsnzp1nzzw113avl2v0s5mgjpr-kaem-1.9.1.drv zmvpmmh7i1qba20c97v4cl6yi7zqpv3a-gnupatch-2.5.9.drv
+CA: text:sha256:10pnjrqfyyn2z8kzrnkzays2cypsi5hdhh1jy6zafa7q6dzcx46l

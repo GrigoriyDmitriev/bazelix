@@ -1,0 +1,9 @@
+StorePath: /nix/store/dhkwk75n73r7622d36chy0j0pr8ak7vd-findutils-static-get-version-4.10.0.drv
+URL: nar/1d98v89cmslfiiry47wq0617nwzvfh33fynhkwjfhamd7jsfj1lp.nar
+Compression: none
+FileHash: sha256:1d98v89cmslfiiry47wq0617nwzvfh33fynhkwjfhamd7jsfj1lp
+FileSize: 1288
+NarHash: sha256:1d98v89cmslfiiry47wq0617nwzvfh33fynhkwjfhamd7jsfj1lp
+NarSize: 1288
+References: 70acbfgbz5cxsx4sqzcnj8qaqhb4i9ay-bash-builder.sh 7kfxq96dxafy46537pbpr586f1zbqxvz-findutils-static-4.10.0.drv jm8c5a9ysfm3fckryllnl6pd3nm1hd17-bootstrap-coreutils-musl-9.10.drv v8jl1cziqai2qqgn0axr9cv3masm5nb5-bash-5.3.drv
+CA: text:sha256:0k6p03684rfrnacvaww9ffpdcrja9w9dg73qn0rg6ljynqyj8ng3

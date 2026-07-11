@@ -1,0 +1,9 @@
+StorePath: /nix/store/96cbfymn788ssbhmay4sy7h268qg81fl-gnu-install-dirs.patch
+URL: nar/0v9pmlb5i8akcn1xrh8kwv21fmfv329w1v770ykfy1bii3akdxkc.nar
+Compression: none
+FileHash: sha256:0v9pmlb5i8akcn1xrh8kwv21fmfv329w1v770ykfy1bii3akdxkc
+FileSize: 3320
+NarHash: sha256:0v9pmlb5i8akcn1xrh8kwv21fmfv329w1v770ykfy1bii3akdxkc
+NarSize: 3320
+References: 
+CA: fixed:r:sha256:0v9pmlb5i8akcn1xrh8kwv21fmfv329w1v770ykfy1bii3akdxkc

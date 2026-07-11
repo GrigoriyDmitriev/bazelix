@@ -1,0 +1,9 @@
+StorePath: /nix/store/wr4nyd2177014p3l9hssjm27vl30apzn-python-remove-tests-dir-hook.drv
+URL: nar/0lm3n88ca5iwaq8f27al34shl323y4dz2rd81pr22wrl6qdzd6w2.nar
+Compression: none
+FileHash: sha256:0lm3n88ca5iwaq8f27al34shl323y4dz2rd81pr22wrl6qdzd6w2
+FileSize: 2392
+NarHash: sha256:0lm3n88ca5iwaq8f27al34shl323y4dz2rd81pr22wrl6qdzd6w2
+NarSize: 2392
+References: 87sqj49g66k5yi1sf51mih5hf61cfb2q-bash-5.3p9.drv 9ckkiyf1q5shd87k2v73j8lpmc5krsxz-python-remove-tests-dir-hook.sh hwnbm0fr95vv6fz8mzp78nhyjjdfqv8v-stdenv-darwin.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh
+CA: text:sha256:1im47zb3wqjnj0rrarpz8ss2znnss7yf7gajd42grckymd3bs05d

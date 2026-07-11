@@ -1,0 +1,9 @@
+StorePath: /nix/store/yqc8i3sjpnr4h8pxi9a3090s5fxjj4af-fix-build-time-run-tcl.patch.drv
+URL: nar/0v79vb6944vbgfn80pb86y49kknmw2ipr03rgmam6803p87bmpjh.nar
+Compression: none
+FileHash: sha256:0v79vb6944vbgfn80pb86y49kknmw2ipr03rgmam6803p87bmpjh
+FileSize: 2504
+NarHash: sha256:0v79vb6944vbgfn80pb86y49kknmw2ipr03rgmam6803p87bmpjh
+NarSize: 2504
+References: 29ai0rjkdznw4g0yvqdh58fls3p9fxyv-fix-build-time-run-tcl.patch bxlz3hzl8k02rnxpgml6krqkrnpird91-stdenv-linux.drv g7p7rs03xah2w00a142hzas9h4fkwpck-bash-5.3p9.drv kxv8mmwhbv272d4iw0x74fnsvk530shm-tcl-8.6.16.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh
+CA: text:sha256:185djiqfmbsycy5q145ws0g4wk66dmsgpc3j5407k7gqzrdbkcaw

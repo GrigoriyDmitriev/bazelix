@@ -1,0 +1,9 @@
+StorePath: /nix/store/sv664h9bg5xkpnqa3ia7mw7fsdwp8isa-gcc-simple-program-15.2.0.drv
+URL: nar/1gv5xqkd4aacz79rrgqrfwchq09gh4vfzghqx04a1x9m250y6ppk.nar
+Compression: none
+FileHash: sha256:1gv5xqkd4aacz79rrgqrfwchq09gh4vfzghqx04a1x9m250y6ppk
+FileSize: 1496
+NarHash: sha256:1gv5xqkd4aacz79rrgqrfwchq09gh4vfzghqx04a1x9m250y6ppk
+NarSize: 1496
+References: 70acbfgbz5cxsx4sqzcnj8qaqhb4i9ay-bash-builder.sh jm8c5a9ysfm3fckryllnl6pd3nm1hd17-bootstrap-coreutils-musl-9.10.drv r6l6qkdqrxlx9zn9mmiq6pxb7ym90l2y-gcc-15.2.0.drv s2g0la1392ys0bp34d0m38kmlzwi30v1-binutils-2.46.0.drv v8jl1cziqai2qqgn0axr9cv3masm5nb5-bash-5.3.drv
+CA: text:sha256:0gcp6qgkah1501skaccyibdz8a6hlkcq1k6djc1psqnpdxk0ffa9

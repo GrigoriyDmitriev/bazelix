@@ -1,0 +1,9 @@
+StorePath: /nix/store/dil04c0w3283n4znmp7whpm4dcd4iyz1-RAND_egd.libressl.patch
+URL: nar/1fi2b75cyxml0xk4d3bp13v4qc74g60fpfai78lxqsmyxgll2pdj.nar
+Compression: none
+FileHash: sha256:1fi2b75cyxml0xk4d3bp13v4qc74g60fpfai78lxqsmyxgll2pdj
+FileSize: 456
+NarHash: sha256:1fi2b75cyxml0xk4d3bp13v4qc74g60fpfai78lxqsmyxgll2pdj
+NarSize: 456
+References: 
+CA: fixed:r:sha256:1fi2b75cyxml0xk4d3bp13v4qc74g60fpfai78lxqsmyxgll2pdj

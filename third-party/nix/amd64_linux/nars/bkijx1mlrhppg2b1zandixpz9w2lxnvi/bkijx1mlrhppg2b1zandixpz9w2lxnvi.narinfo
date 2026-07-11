@@ -1,0 +1,9 @@
+StorePath: /nix/store/bkijx1mlrhppg2b1zandixpz9w2lxnvi-m4-1.4.21.tar.bz2.drv
+URL: nar/09v95iw8wd6h7y15fjws5nfq72ap4r78x270rz4cjh3b3zvsdg33.nar
+Compression: none
+FileHash: sha256:09v95iw8wd6h7y15fjws5nfq72ap4r78x270rz4cjh3b3zvsdg33
+FileSize: 824
+NarHash: sha256:09v95iw8wd6h7y15fjws5nfq72ap4r78x270rz4cjh3b3zvsdg33
+NarSize: 824
+References: 
+CA: text:sha256:1i0cdrqwaqllzx5p38s8zh4lsdbs6gnszbb1iqr5di35784fsmal

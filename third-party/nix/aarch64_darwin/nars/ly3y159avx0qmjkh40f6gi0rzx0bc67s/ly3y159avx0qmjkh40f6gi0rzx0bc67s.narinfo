@@ -1,0 +1,9 @@
+StorePath: /nix/store/ly3y159avx0qmjkh40f6gi0rzx0bc67s-llvm-21.1.8.drv
+URL: nar/01f81mna75pqh61xypzskh64niyd44xgi49knzbygjqwbm2di28c.nar
+Compression: none
+FileHash: sha256:01f81mna75pqh61xypzskh64niyd44xgi49knzbygjqwbm2di28c
+FileSize: 8080
+NarHash: sha256:01f81mna75pqh61xypzskh64niyd44xgi49knzbygjqwbm2di28c
+NarSize: 8080
+References: 27gg27bbq8si08hgk6rcsdhrlkr8sr8j-DarwinTools-1.drv 4j4l1gkzxsw1m4p014frf42bbzmza8zs-bash-5.3p9.drv 76sx0dmiwq3a7cw34ih8vcnmisi6209m-llvm-tblgen-21.1.8.drv 79k5nxbzf7z6swz2p51q8xp9qda11dwi-llvm-src-21.1.8.drv 8lr6ldlf6hv4qgaaiwsqrnlihvnadynd-cmake-minimal-4.1.2.drv 9bkwgkh1i229bwqi0f1sqkiif9rlnrcc-zlib-1.3.2.drv 9lyaw8sd85zlaijfkvpy5lhvqzmqcfa7-libbfd-plugin-api-header.drv cvqzr3i3m5b3xgni0bv8iby7b6m5lm0n-gnu-install-dirs.patch gr73nf6sca9nyzl88x58y3qxrav04yhd-polly-lit-cfg-add-libs-to-dylib-path.patch i2i4732d94p0xxndrv991w54gqvhxlhf-libxml2-2.15.3.drv ix1a4fvjiw5dzpbs3l38zyfwb71c4d9l-bootstrap-stage-xclang-stdenv-darwin.drv j65nh82r90vipid8smi7wgdqbzch7vkz-ncurses-6.6.drv jh2pda7psaasq85b2rrigmkjdbl8d0a1-llvm-lit-cfg-add-libs-to-dylib-path.patch jqg6d73zcfi5qz70qvnr4raxr336mb1c-lit-shell-script-runner-set-dyld-library-path.patch l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh n2iajpbj02yn11j24jhbyzrb045i0wba-gnu-install-dirs-polly.patch qb7zamihb7ywsbk8cfqznqvj02057rbf-python3-3.13.13.drv r5vn3hvq58asq660qqxlshxvck6cvlki-ninja-1.13.2.drv riagh7wa14mbp84lzmjgv311im2plaf3-update-autotools-gnu-config-scripts-hook.drv shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh wazcr0iz0f0bygbdqkvjfbl3z09zv3y0-libffi-40.drv
+CA: text:sha256:175zlfggshx1w45n1k8fay5akjxxhp1fxg0q91f42myq14pbigg0

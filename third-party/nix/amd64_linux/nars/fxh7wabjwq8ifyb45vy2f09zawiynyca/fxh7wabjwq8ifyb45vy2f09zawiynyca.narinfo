@@ -1,0 +1,9 @@
+StorePath: /nix/store/fxh7wabjwq8ifyb45vy2f09zawiynyca-ultoa.drv
+URL: nar/0dd3fxvjgrz27v455yvnvflqwkfh48nqsh505ql7ssnva6wqvsly.nar
+Compression: none
+FileHash: sha256:0dd3fxvjgrz27v455yvnvflqwkfh48nqsh505ql7ssnva6wqvsly
+FileSize: 1072
+NarHash: sha256:0dd3fxvjgrz27v455yvnvflqwkfh48nqsh505ql7ssnva6wqvsly
+NarSize: 1072
+References: pvhb5byc5ya3z3692i00lcsr7rc6d6yj-ultoa-builder.drv pz3m6g7iabylyazm40p363y8795vybf9-mescc-tools-1.9.1.drv yjp7zwabw9xcm6g42736mbhlvcddw410-mescc-tools-extra-1.9.1.drv zlsfxdxsnzp1nzzw113avl2v0s5mgjpr-kaem-1.9.1.drv
+CA: text:sha256:1f4v90qsi2mlx3pn2iwcxfsgbar3lckzpkj6aszkbqjc2bg52dj3

@@ -1,0 +1,9 @@
+StorePath: /nix/store/52m5687xb0sxg1dmw82mg9mlqc8yyp8d-wait4.drv
+URL: nar/0a6ngczpnh3sjii5z5lcq7wygca9ghwxdk9q2npxcjk822giqqlm.nar
+Compression: none
+FileHash: sha256:0a6ngczpnh3sjii5z5lcq7wygca9ghwxdk9q2npxcjk822giqqlm
+FileSize: 1072
+NarHash: sha256:0a6ngczpnh3sjii5z5lcq7wygca9ghwxdk9q2npxcjk822giqqlm
+NarSize: 1072
+References: 90ghkblwz1x58v2bf4j2d2qk7p5ln594-wait4-builder.drv pz3m6g7iabylyazm40p363y8795vybf9-mescc-tools-1.9.1.drv yjp7zwabw9xcm6g42736mbhlvcddw410-mescc-tools-extra-1.9.1.drv zlsfxdxsnzp1nzzw113avl2v0s5mgjpr-kaem-1.9.1.drv
+CA: text:sha256:1njk4r2p20xr1q6m2idlldh2dn9qhbrm7hp19kmin6i9v5c705wk

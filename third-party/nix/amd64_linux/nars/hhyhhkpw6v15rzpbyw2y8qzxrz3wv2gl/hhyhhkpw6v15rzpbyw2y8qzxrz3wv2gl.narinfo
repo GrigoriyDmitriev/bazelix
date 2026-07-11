@@ -1,0 +1,9 @@
+StorePath: /nix/store/hhyhhkpw6v15rzpbyw2y8qzxrz3wv2gl-bootstrap-stage0-glibc-minimal-bootstrap.drv
+URL: nar/0qlf5laj8dzkl1w12jn1by6d14dcxrbrzm57qg6whw2axxbn291a.nar
+Compression: none
+FileHash: sha256:0qlf5laj8dzkl1w12jn1by6d14dcxrbrzm57qg6whw2axxbn291a
+FileSize: 2016
+NarHash: sha256:0qlf5laj8dzkl1w12jn1by6d14dcxrbrzm57qg6whw2axxbn291a
+NarSize: 2016
+References: 91rcw4mwf0qzfajadx3zg5j4cmzqh9nm-glibc-2.42.drv 9j5mh6n8bwswbwm4ys9nlw6irfzgv4lc-bootstrap-stage0-stdenv-linux.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh z1a6zj82v13glfvrfnhjkpic03y4kppc-bash-static-5.3.drv
+CA: text:sha256:07kjg0ixsjyw0zz14pq3mc9jjb4rbx8kyqcvh4k6jp44fn1fsd6x

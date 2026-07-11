@@ -1,0 +1,9 @@
+StorePath: /nix/store/ggi0yb4v4v08pm2nim0hd7ccw0d1i9ip-python-runtime-deps-check-hook.sh
+URL: nar/1g6c1s04ybmg7v7810d3ddixdyq2pjdi7mh0wb04p2kihcmncsay.nar
+Compression: none
+FileHash: sha256:1g6c1s04ybmg7v7810d3ddixdyq2pjdi7mh0wb04p2kihcmncsay
+FileSize: 696
+NarHash: sha256:1g6c1s04ybmg7v7810d3ddixdyq2pjdi7mh0wb04p2kihcmncsay
+NarSize: 696
+References: 
+CA: fixed:r:sha256:1g6c1s04ybmg7v7810d3ddixdyq2pjdi7mh0wb04p2kihcmncsay

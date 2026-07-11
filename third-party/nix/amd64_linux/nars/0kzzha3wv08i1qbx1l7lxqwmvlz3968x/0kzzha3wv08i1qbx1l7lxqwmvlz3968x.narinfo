@@ -1,0 +1,9 @@
+StorePath: /nix/store/0kzzha3wv08i1qbx1l7lxqwmvlz3968x-pypa-install-hook.sh
+URL: nar/0s1h61klm6nhsg83s5h4krcy6w92cp7j7vg3x6v2pqxxr0d3li8v.nar
+Compression: none
+FileHash: sha256:0s1h61klm6nhsg83s5h4krcy6w92cp7j7vg3x6v2pqxxr0d3li8v
+FileSize: 768
+NarHash: sha256:0s1h61klm6nhsg83s5h4krcy6w92cp7j7vg3x6v2pqxxr0d3li8v
+NarSize: 768
+References: 
+CA: fixed:r:sha256:0s1h61klm6nhsg83s5h4krcy6w92cp7j7vg3x6v2pqxxr0d3li8v

@@ -1,0 +1,9 @@
+StorePath: /nix/store/w8j58126hf9qsl0m4blj2dqrkykm7mi8-auto-patchelf.sh
+URL: nar/0z3msryi7rb0c0ivjfs2hff8k9q0sbsgqw3rs94h9k4y92mfhr3j.nar
+Compression: none
+FileHash: sha256:0z3msryi7rb0c0ivjfs2hff8k9q0sbsgqw3rs94h9k4y92mfhr3j
+FileSize: 3888
+NarHash: sha256:0z3msryi7rb0c0ivjfs2hff8k9q0sbsgqw3rs94h9k4y92mfhr3j
+NarSize: 3888
+References: 
+CA: fixed:r:sha256:0z3msryi7rb0c0ivjfs2hff8k9q0sbsgqw3rs94h9k4y92mfhr3j

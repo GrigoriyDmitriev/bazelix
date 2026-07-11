@@ -1,0 +1,9 @@
+StorePath: /nix/store/l6a6rj0gy31gp6k7k80qzn4ni0yvyzgh-gnumake-musl-4.4.1.drv
+URL: nar/0v8p6y34f6z9ccd2iqm1lp8ld6fh7x5x931cy42iyfk9ipdy049w.nar
+Compression: none
+FileHash: sha256:0v8p6y34f6z9ccd2iqm1lp8ld6fh7x5x931cy42iyfk9ipdy049w
+FileSize: 3400
+NarHash: sha256:0v8p6y34f6z9ccd2iqm1lp8ld6fh7x5x931cy42iyfk9ipdy049w
+NarSize: 3400
+References: 2k52bklbjhhq47dn35gm833vlh06fgfn-0001-No-impure-bin-sh.patch 3vbridlri44i5lnczbcxqlwgzbxk3pg5-gawk-mes-3.0.6.drv 4hfq6p045k7knv86fc57kq5cnf2djia6-tinycc-musl-unstable-2025-12-03-libs.drv 54jdq8vp944qn49b18harrbjw34dlxcp-bash-2.05b.drv 6cc64ayl3fd2nc28ffw47cqsqi2bg1sn-0002-remove-impure-dirs.patch 9hvp9axa7zm732xi5jvg8pckvfk6ixcj-bash-builder.sh b0faqgmz5282qmis5v2m13b7bsc0y9jg-gnumake-4.4.1.drv bv4a5fw05q4ysq24wy0z06bd5jysq1p2-gzip-1.2.4.drv d9hngw468h7b7fpcyx284kqwdgcn3gzy-bootstrap-coreutils-5.0.drv fw6qa513xbkv6cmywc5bmnl42vn3is7a-make-4.4.1.tar.gz.drv j1aiw0pfh51nyay8zavyx3adq86xdnkl-tinycc-musl-unstable-2025-12-03-compiler.drv pshx4r5vypzz5cjy5ikscgjyzhv2s99x-gnutar-1.12.drv sb1sw1wqkaswx04a9pds57ms69gfi2ya-gnugrep-2.4.drv xlhf3ibq6r6qy2myin330ay7qscfzi1g-gnused-4.2.drv yjp7zwabw9xcm6g42736mbhlvcddw410-mescc-tools-extra-1.9.1.drv zmvpmmh7i1qba20c97v4cl6yi7zqpv3a-gnupatch-2.5.9.drv
+CA: text:sha256:1x4pk1l3gnj87p3ivjpna9q7vbsikqgbcv45sm72l3il84spx0q5

@@ -1,0 +1,9 @@
+StorePath: /nix/store/g2r1gl4ddyamsv8zvq1v1bnq7qw4j90b-0002-PR-725-inliniac-Revert-previous-and-always-set-offse.patch
+URL: nar/1rf6cgnkbr90494sand6bv4v75la2nk3ivzz2p4n90k697ch132p.nar
+Compression: none
+FileHash: sha256:1rf6cgnkbr90494sand6bv4v75la2nk3ivzz2p4n90k697ch132p
+FileSize: 800
+NarHash: sha256:1rf6cgnkbr90494sand6bv4v75la2nk3ivzz2p4n90k697ch132p
+NarSize: 800
+References: 
+CA: fixed:r:sha256:1rf6cgnkbr90494sand6bv4v75la2nk3ivzz2p4n90k697ch132p

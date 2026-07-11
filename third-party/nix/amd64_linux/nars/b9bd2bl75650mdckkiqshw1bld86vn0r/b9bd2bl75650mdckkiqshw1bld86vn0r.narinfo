@@ -1,0 +1,9 @@
+StorePath: /nix/store/b9bd2bl75650mdckkiqshw1bld86vn0r-heirloom-070715.tar.bz2.drv
+URL: nar/0ww5sr69h5rn8vmbkvbx768sr6rpw28wbp51xzwifpma4vdvyy42.nar
+Compression: none
+FileHash: sha256:0ww5sr69h5rn8vmbkvbx768sr6rpw28wbp51xzwifpma4vdvyy42
+FileSize: 920
+NarHash: sha256:0ww5sr69h5rn8vmbkvbx768sr6rpw28wbp51xzwifpma4vdvyy42
+NarSize: 920
+References: 
+CA: text:sha256:18arx2hfsna33mv4ma0pzrqzq19j74gp36f51x27yykcvrwwnf19

@@ -1,0 +1,9 @@
+StorePath: /nix/store/kwg4ph6vmmr2h12phzgpivhd4bg53d78-meson-1.10.2.drv
+URL: nar/1av4pn6b4ss9mwb2950f7h26rk1v8gwlxazlc5md6mh0wxjw8yjd.nar
+Compression: none
+FileHash: sha256:1av4pn6b4ss9mwb2950f7h26rk1v8gwlxazlc5md6mh0wxjw8yjd
+FileSize: 6656
+NarHash: sha256:1av4pn6b4ss9mwb2950f7h26rk1v8gwlxazlc5md6mh0wxjw8yjd
+NarSize: 6656
+References: 26z8pzry96y9c1vk7xyic0h1padg60y4-ensure-newer-sources-hook.drv 2nrs7vazp8dnr6fnm878y5ssr6gcndmz-python-output-dist-hook.drv 2vi9lm4cq6imp6zllif41msk81d1sdpz-setup-hook.sh 5hzqc9frk0lc4kk0v46m75h1cwy466j5-007-freebsd-pkgconfig-path.patch 5jk9rf6jdj3psbfmjrznzsrzj6xlw6x3-wrap-python-hook.drv 5y9npfmzh5p28jlbgjsabkh3mn97vlsc-004-gir-fallback-path.patch 6qj2zcxknmx7m89xp3var5rvh8c4bpx1-coreutils-9.11.drv 71vi2f2zqx45wjrfj9q23fi32a72zk0f-005-boost-Do-not-add-system-paths-on-nix.patch 87sqj49g66k5yi1sf51mih5hf61cfb2q-bash-5.3p9.drv 9yq212m15lyqpzqa5g2wzk1x3bi8v0r2-python-catch-conflicts-hook.drv b6z05xcsjzqmc7lw8i7zq3mv6k926ym6-install-shell-files.drv clw5a2da9maifwc0lxq7i6hyl59kjpw0-003-more-env-vars.patch ffz1bwjdzglryqx0pn3jngal4bz66xfh-python3-3.13.13.drv jb19gvqdpbij0p1swzpzvkdypx5s1wk7-python-imports-check-hook.sh.drv jr3ivp9a90ysqsii3f35h80jpsjdbd1j-000-nixpkgs-cmake-prefix-path.patch l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh lp46b4n777b5mcisj2rp4kcgvhpyxqza-setuptools-build-hook.drv m94h8v6dkqjyazglivjfsk5rwnv3x3cx-001-fix-rpath.patch.drv shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh vm3i040rkmzzpxfl3b4p5gzqvc1ng5zb-stdenv-darwin.drv wmx260j1fnsx6i642sl8yjjpry3rxahp-pypa-install-hook.drv wr4nyd2177014p3l9hssjm27vl30apzn-python-remove-tests-dir-hook.drv xn7sbm29b0ri3ky8sl3ilc43ad989m5v-002-clear-old-rpath.patch y9i1967wgrb91ibmrjqji5l5z807kzlc-python-namespaces-hook.sh.drv yia52hgzi01w89wdiy26qswbhkccizjv-python-remove-bin-bytecode-hook.drv zppq88xyr1ky45q1l76mnqnf0zy710xj-source.drv
+CA: text:sha256:10mna6fmynxxy2y8pl2a1cm2fyrr4zc4b9ywcs532y2782gkw8ma

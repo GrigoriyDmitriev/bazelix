@@ -1,0 +1,9 @@
+StorePath: /nix/store/bzibpdf6p20idx4fydg3ykcfgs1i0657-gmp-6.3.0.tar.bz2.drv
+URL: nar/0gsff2szx4zkzr7l0r9rcw805w4x3gvd9ilg9n5qchvn29ayn8g7.nar
+Compression: none
+FileHash: sha256:0gsff2szx4zkzr7l0r9rcw805w4x3gvd9ilg9n5qchvn29ayn8g7
+FileSize: 3928
+NarHash: sha256:0gsff2szx4zkzr7l0r9rcw805w4x3gvd9ilg9n5qchvn29ayn8g7
+NarSize: 3928
+References: 3xn2i4kbc424wjrjk1mw23fbp6zc3im6-mirrors-list.drv 5iyybv91b30k2hjsfjkiq76837lqk1jx-bootstrap-stage0-stdenv-darwin.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh p3zl5ikknwpx2kkfd7as38ch5hiix4jv-bootstrap-tools.drv vvlgjnnch92k53af32iwim3d7jdxai3y-builder.sh
+CA: text:sha256:0ffas6lyw76ga8rhg2zy6mh10dak65djb73drs6p78vq1xky87qv

@@ -1,0 +1,9 @@
+StorePath: /nix/store/l7ia2snyifb6c2fjpd7c9gc00glhkz47-libxcrypt-4.5.2.drv
+URL: nar/04mjr971jmfappcjw8kg0pmdb4ir8qi5h4sgkdrq4lc59vp5f18a.nar
+Compression: none
+FileHash: sha256:04mjr971jmfappcjw8kg0pmdb4ir8qi5h4sgkdrq4lc59vp5f18a
+FileSize: 2672
+NarHash: sha256:04mjr971jmfappcjw8kg0pmdb4ir8qi5h4sgkdrq4lc59vp5f18a
+NarSize: 2672
+References: 87sqj49g66k5yi1sf51mih5hf61cfb2q-bash-5.3p9.drv c9wqj29c0ywhx6s9pbm00khjskhrskns-fix-symver-on-non-elf.patch fznw20jcmb477mxd9cffpwz5wrm0nh33-perl-5.42.0.drv kz3gg82q92dkvyzzy991znqvyzmlgys7-libxcrypt-4.5.2.tar.xz.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh vm3i040rkmzzpxfl3b4p5gzqvc1ng5zb-stdenv-darwin.drv
+CA: text:sha256:1ax32czh4z9mxarsgg5nwdw03vhdl9bjskp6s1gzshn55d444g6h

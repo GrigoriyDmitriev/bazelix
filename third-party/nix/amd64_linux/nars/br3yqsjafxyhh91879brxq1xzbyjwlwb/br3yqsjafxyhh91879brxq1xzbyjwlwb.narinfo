@@ -1,0 +1,9 @@
+StorePath: /nix/store/br3yqsjafxyhh91879brxq1xzbyjwlwb-ls-strcmp.patch.drv
+URL: nar/1m12yj8vf2jbf2v79ypx6v7n2hdga0ikkj1sxwdzkhgxh8xcszn6.nar
+Compression: none
+FileHash: sha256:1m12yj8vf2jbf2v79ypx6v7n2hdga0ikkj1sxwdzkhgxh8xcszn6
+FileSize: 1000
+NarHash: sha256:1m12yj8vf2jbf2v79ypx6v7n2hdga0ikkj1sxwdzkhgxh8xcszn6
+NarSize: 1000
+References: 
+CA: text:sha256:0klqm9jq789b257kvkzblzprbcd51x7kv18pbhvj62gvz63561bq

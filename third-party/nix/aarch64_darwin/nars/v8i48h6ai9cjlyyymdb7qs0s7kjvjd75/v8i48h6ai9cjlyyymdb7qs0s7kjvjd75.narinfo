@@ -1,0 +1,9 @@
+StorePath: /nix/store/v8i48h6ai9cjlyyymdb7qs0s7kjvjd75-CoreSymbolication-0-unstable-2018-06-17.drv
+URL: nar/045vqmgr0x3jhhq753xa3fcy60lqnm9qr5pyx4xy2jyyc33wd4aj.nar
+Compression: none
+FileHash: sha256:045vqmgr0x3jhhq753xa3fcy60lqnm9qr5pyx4xy2jyyc33wd4aj
+FileSize: 2504
+NarHash: sha256:045vqmgr0x3jhhq753xa3fcy60lqnm9qr5pyx4xy2jyyc33wd4aj
+NarSize: 2504
+References: 6inzcvqj75cdmg64sm6rhr50vr4k1krm-0001-Add-function-definitions-needed-to-build-zlog-in-sys.patch 87sqj49g66k5yi1sf51mih5hf61cfb2q-bash-5.3p9.drv 9hbsgjnnfa9rk5x6ak2wksnic2j80hk2-source.drv aqj6kry6y3m0a1y1rzg972sfw5cn3pz6-bootstrap-stage3-stdenv-darwin.drv d1hxn7dyd0zkzns9dndi1zaxnislcj7p-0002-Add-CF_EXPORT-To-const-symbols.patch l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh
+CA: text:sha256:0bvq972nvbpccbprnavnlcvbwk407imq34cl5y9xz3y5vgjcwp2b

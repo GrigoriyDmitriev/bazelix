@@ -1,0 +1,9 @@
+StorePath: /nix/store/jnlwvbyf1mvpy5kimxs8wcnfprl6yfdc-0001-Specify-MIGCC-for-use-with-substitute.patch.drv
+URL: nar/1bbvdzwx90dcwjflindy0kn647hqdv1j8n7wksk9r6g18c28mbpf.nar
+Compression: none
+FileHash: sha256:1bbvdzwx90dcwjflindy0kn647hqdv1j8n7wksk9r6g18c28mbpf
+FileSize: 2888
+NarHash: sha256:1bbvdzwx90dcwjflindy0kn647hqdv1j8n7wksk9r6g18c28mbpf
+NarSize: 2888
+References: 25rlxjsg6ili9a23rysq0prkq111sq7n-clang-wrapper-21.1.8.drv 87sqj49g66k5yi1sf51mih5hf61cfb2q-bash-5.3p9.drv hwnbm0fr95vv6fz8mzp78nhyjjdfqv8v-stdenv-darwin.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh sh0p9nzhlw9nvlbv6d0m9awy222wvcsb-0001-Specify-MIGCC-for-use-with-substitute.patch shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh
+CA: text:sha256:15m1wl2s6ilsxjc1cmf2jmbaysn6zhshpq6k35qk0584g2g4zfaw

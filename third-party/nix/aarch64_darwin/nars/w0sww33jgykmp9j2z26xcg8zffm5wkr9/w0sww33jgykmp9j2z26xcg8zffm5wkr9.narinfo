@@ -1,0 +1,9 @@
+StorePath: /nix/store/w0sww33jgykmp9j2z26xcg8zffm5wkr9-0001-Support-setting-an-upper-bound-on-versions.patch
+URL: nar/1vll60l1dgw3nr9mk3vqdxra4wsbnpf295yizc6wbwmaqnlflbs2.nar
+Compression: none
+FileHash: sha256:1vll60l1dgw3nr9mk3vqdxra4wsbnpf295yizc6wbwmaqnlflbs2
+FileSize: 14112
+NarHash: sha256:1vll60l1dgw3nr9mk3vqdxra4wsbnpf295yizc6wbwmaqnlflbs2
+NarSize: 14112
+References: 
+CA: fixed:r:sha256:1vll60l1dgw3nr9mk3vqdxra4wsbnpf295yizc6wbwmaqnlflbs2

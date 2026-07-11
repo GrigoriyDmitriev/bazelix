@@ -1,0 +1,9 @@
+StorePath: /nix/store/a5c6xhw0v2z1yn20c58n2nw5adjiqy40-build-chmod.kaem
+URL: nar/163azjgmqf55w46kzflrhjxx1x4w3fr5lm3yvnngba2vjv9g7w92.nar
+Compression: none
+FileHash: sha256:163azjgmqf55w46kzflrhjxx1x4w3fr5lm3yvnngba2vjv9g7w92
+FileSize: 1024
+NarHash: sha256:163azjgmqf55w46kzflrhjxx1x4w3fr5lm3yvnngba2vjv9g7w92
+NarSize: 1024
+References: 
+CA: text:sha256:090lpw6lxlvmn2krq8fj8nrrgl1qy2891lvpmga6cvbna80m90la

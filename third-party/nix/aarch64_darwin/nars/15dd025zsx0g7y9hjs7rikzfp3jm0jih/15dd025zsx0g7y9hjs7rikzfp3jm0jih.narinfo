@@ -1,0 +1,9 @@
+StorePath: /nix/store/15dd025zsx0g7y9hjs7rikzfp3jm0jih-libtool-2.5.4.drv
+URL: nar/0ap3kglhz5lg443rdn07ivy8xzc3ll36lzrm7xjap0gi478dz92j.nar
+Compression: none
+FileHash: sha256:0ap3kglhz5lg443rdn07ivy8xzc3ll36lzrm7xjap0gi478dz92j
+FileSize: 3240
+NarHash: sha256:0ap3kglhz5lg443rdn07ivy8xzc3ll36lzrm7xjap0gi478dz92j
+NarSize: 3240
+References: 4j4l1gkzxsw1m4p014frf42bbzmza8zs-bash-5.3p9.drv krar3y1mn21jn5ffmvh6gfx6774ay4wr-file-5.47.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh p3zl5ikknwpx2kkfd7as38ch5hiix4jv-bootstrap-tools.drv rmzqag2z1khmp2d37fs383xra38k85qc-update-autotools-gnu-config-scripts-hook.drv shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh si5xi5adcpz9wkvcisix1g24s2b9ciiz-bootstrap-stage1-stdenv-darwin.drv vjyhpajik5f9zx68n756l8z2267kkji8-gnum4-1.4.21.drv zghn9h6j935asgjv2ryk0jhib4k8k3wp-libtool-2.5.4.tar.gz.drv
+CA: text:sha256:0nmk13v3nhm7ynacab00f29iyf6nk3wggz4lwv0dka9r49y72qg0

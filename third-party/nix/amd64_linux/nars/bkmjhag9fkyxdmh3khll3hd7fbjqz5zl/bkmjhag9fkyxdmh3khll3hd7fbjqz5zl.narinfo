@@ -1,0 +1,9 @@
+StorePath: /nix/store/bkmjhag9fkyxdmh3khll3hd7fbjqz5zl-nyacc-1.09.1.tar.gz.drv
+URL: nar/10bspndcxb63fd3w6q7xdak9k0ml388v23qpl7z9r4m22khs5vkn.nar
+Compression: none
+FileHash: sha256:10bspndcxb63fd3w6q7xdak9k0ml388v23qpl7z9r4m22khs5vkn
+FileSize: 880
+NarHash: sha256:10bspndcxb63fd3w6q7xdak9k0ml388v23qpl7z9r4m22khs5vkn
+NarSize: 880
+References: 
+CA: text:sha256:0zna2qifiv46icr3d51ih0n7wwmm9m16jg4fwsgm6d7i3fwpb2b4

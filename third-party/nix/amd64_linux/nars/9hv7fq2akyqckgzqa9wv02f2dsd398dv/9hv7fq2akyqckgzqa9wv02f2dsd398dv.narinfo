@@ -1,0 +1,9 @@
+StorePath: /nix/store/9hv7fq2akyqckgzqa9wv02f2dsd398dv-utime.patch
+URL: nar/1m78hgssj2wg15qj1bifj99467nrdcr0bzh8gidxx923892vnccz.nar
+Compression: none
+FileHash: sha256:1m78hgssj2wg15qj1bifj99467nrdcr0bzh8gidxx923892vnccz
+FileSize: 2360
+NarHash: sha256:1m78hgssj2wg15qj1bifj99467nrdcr0bzh8gidxx923892vnccz
+NarSize: 2360
+References: 
+CA: fixed:r:sha256:1m78hgssj2wg15qj1bifj99467nrdcr0bzh8gidxx923892vnccz

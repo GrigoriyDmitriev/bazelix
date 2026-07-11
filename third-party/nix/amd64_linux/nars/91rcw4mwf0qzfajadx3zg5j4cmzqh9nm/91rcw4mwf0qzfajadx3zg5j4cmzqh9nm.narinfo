@@ -1,0 +1,9 @@
+StorePath: /nix/store/91rcw4mwf0qzfajadx3zg5j4cmzqh9nm-glibc-2.42.drv
+URL: nar/0nj35ylbbbk097pmfs9y2a0zj2hkh2idkcb3q15gw3iychwlza1s.nar
+Compression: none
+FileHash: sha256:0nj35ylbbbk097pmfs9y2a0zj2hkh2idkcb3q15gw3iychwlza1s
+FileSize: 3768
+NarHash: sha256:0nj35ylbbbk097pmfs9y2a0zj2hkh2idkcb3q15gw3iychwlza1s
+NarSize: 3768
+References: 2hcix19ddnc0gssj508dfr9yzw29mkvf-linux-headers-6.5.6.drv 3zhi7fn92ym1ds0n3yybmjyjvksypi39-xz-5.8.3.drv 41kp7bkyk4g0lk2xq45hiqn268nbmx8a-gawk-5.3.2.drv 6b0xnqkbv7qnbbbc7zhqwahygjf7mc2i-findutils-4.10.0.drv 70acbfgbz5cxsx4sqzcnj8qaqhb4i9ay-bash-builder.sh 9gwpvw0ssr7xmfzvy97c6f493fhc2f7r-diffutils-3.8.drv h545qb92mx5i9q4amb44d2phh9by0zrq-gcc-15.2.0.drv hxagi71byf79kd6630nkzzslsmmjir34-gnutar-1.35.drv jm8c5a9ysfm3fckryllnl6pd3nm1hd17-bootstrap-coreutils-musl-9.10.drv k9kvp567r0m4ixkdanr0sxg8fyw1bhm9-bison-3.8.2.drv l6a6rj0gy31gp6k7k80qzn4ni0yvyzgh-gnumake-musl-4.4.1.drv m4pkby9pv0nwasab4jrr4l2z9qghmqjg-glibc-2.42.tar.xz.drv ra09d7l6r1ld4jk1xbl9rmii31g753bb-gnugrep-static-3.12.drv s2g0la1392ys0bp34d0m38kmlzwi30v1-binutils-2.46.0.drv v8jl1cziqai2qqgn0axr9cv3masm5nb5-bash-5.3.drv xlhf3ibq6r6qy2myin330ay7qscfzi1g-gnused-4.2.drv yakk49j0k9yrnfskv63r6iz8qb0qymh2-python-3.14.4.drv
+CA: text:sha256:0022vqvjr5d86ixvncny85skj5kr15x5ibb9q0qc1ig3w4hy6hnm

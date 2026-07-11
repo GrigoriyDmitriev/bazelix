@@ -1,0 +1,9 @@
+StorePath: /nix/store/p30fckwbymg431mqzcfixvd08p6v5h4k-chdir.drv
+URL: nar/0r2h5147vvbv07riq7ys1g382g2j2zhh38w16bv6icakqm9wrxn9.nar
+Compression: none
+FileHash: sha256:0r2h5147vvbv07riq7ys1g382g2j2zhh38w16bv6icakqm9wrxn9
+FileSize: 1072
+NarHash: sha256:0r2h5147vvbv07riq7ys1g382g2j2zhh38w16bv6icakqm9wrxn9
+NarSize: 1072
+References: d4p16n5n0kx7hss8kqa8dmrlf8zxf356-chdir-builder.drv pz3m6g7iabylyazm40p363y8795vybf9-mescc-tools-1.9.1.drv yjp7zwabw9xcm6g42736mbhlvcddw410-mescc-tools-extra-1.9.1.drv zlsfxdxsnzp1nzzw113avl2v0s5mgjpr-kaem-1.9.1.drv
+CA: text:sha256:0k7jpsh4x1rkykcl7dmrm0ywa8vw35mcya3r46kw7spkla9bczkn

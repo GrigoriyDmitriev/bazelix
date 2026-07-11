@@ -1,0 +1,9 @@
+StorePath: /nix/store/d9q3m3dkpm5f2yidcnf39bxqy3xniw6q-M1-macro-0.M1-1.9.1.drv
+URL: nar/0hmmddfikvw7411zzwwpvnr0vzqwwricxg277kc76ciphhbr8qr7.nar
+Compression: none
+FileHash: sha256:0hmmddfikvw7411zzwwpvnr0vzqwwricxg277kc76ciphhbr8qr7
+FileSize: 1208
+NarHash: sha256:0hmmddfikvw7411zzwwpvnr0vzqwwricxg277kc76ciphhbr8qr7
+NarSize: 1208
+References: 2kbbzfsz1hzd21yj0h989s3z40cgrp58-stage0-posix-1.9.1-source.drv 46c2vwwb9lcd8976mmwaqiy2glsh8a6s-M2-1.9.1.drv
+CA: text:sha256:0iqnh2f7p5qpj0vs4856rjka3vkyjyz120sn348hiyws818hvkmp

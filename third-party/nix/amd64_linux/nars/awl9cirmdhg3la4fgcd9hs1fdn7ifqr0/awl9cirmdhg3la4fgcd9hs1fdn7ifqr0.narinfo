@@ -1,0 +1,9 @@
+StorePath: /nix/store/awl9cirmdhg3la4fgcd9hs1fdn7ifqr0-0001-libtool.m4-update-macos-version-detection-block.patch
+URL: nar/1mhy2l2ligvxxp2i5r6m8as21syzm2h5bbs1iyd71advhvbsdwd4.nar
+Compression: none
+FileHash: sha256:1mhy2l2ligvxxp2i5r6m8as21syzm2h5bbs1iyd71advhvbsdwd4
+FileSize: 760
+NarHash: sha256:1mhy2l2ligvxxp2i5r6m8as21syzm2h5bbs1iyd71advhvbsdwd4
+NarSize: 760
+References: 
+CA: fixed:r:sha256:1mhy2l2ligvxxp2i5r6m8as21syzm2h5bbs1iyd71advhvbsdwd4

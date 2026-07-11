@@ -1,0 +1,9 @@
+StorePath: /nix/store/590abfavn0h1lnbb0kjx67ymjvmnmh0y-pkg-config-wrapper-0.29.2.drv
+URL: nar/122424i1nsvvwh39aqsliyqymh599ff4bzhhmca5ikgxhdwv3rig.nar
+Compression: none
+FileHash: sha256:122424i1nsvvwh39aqsliyqymh599ff4bzhhmca5ikgxhdwv3rig
+FileSize: 4320
+NarHash: sha256:122424i1nsvvwh39aqsliyqymh599ff4bzhhmca5ikgxhdwv3rig
+NarSize: 4320
+References: 9593f4a53pqv2z024b77bxs4cacjxs1r-add-flags.sh.drv g5h6892g6gg8d5pqmgj0xp5n4h6s33vx-pkgs-config-setup-hook.drv js9rxpv5slavi0zmyz3wd1n67b443vn4-bootstrap-stage4-stdenv-linux.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh lypyhrdqir7lhwhsvrr1cp85ywh3dhas-pkg-config-wrapper.sh mgkmnx9nd3xsnxxknpz3iqic2afpfkjr-pkg-config-0.29.2.drv mvs8rlvs4c16mg4g051hxygi1z622hmx-pkg-config-role-hook.drv shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh w1wns6my3skj5in79jc6af26z9j1fmih-utils.bash.drv z1a6zj82v13glfvrfnhjkpic03y4kppc-bash-static-5.3.drv
+CA: text:sha256:1ngcrp2py320skxrpzwzgpkmv3d1s4r1c54lswahiyv4z775clr2

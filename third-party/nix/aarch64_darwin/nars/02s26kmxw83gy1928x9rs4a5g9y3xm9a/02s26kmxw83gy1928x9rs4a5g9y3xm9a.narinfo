@@ -1,0 +1,9 @@
+StorePath: /nix/store/02s26kmxw83gy1928x9rs4a5g9y3xm9a-python3-3.13.13-env.drv
+URL: nar/028rc49q1ndqk2sq5ggxwzq5z6cs86flzj732w799jmx41p4pq3a.nar
+Compression: none
+FileHash: sha256:028rc49q1ndqk2sq5ggxwzq5z6cs86flzj732w799jmx41p4pq3a
+FileSize: 4792
+NarHash: sha256:028rc49q1ndqk2sq5ggxwzq5z6cs86flzj732w799jmx41p4pq3a
+NarSize: 4792
+References: 468q114j801xirkm0r9hiz1n9ipbhlkk-make-binary-wrapper-hook.drv 75aa2xzi3qz5schpl8ipl5fndm7s0ivd-python3.13-psutil-7.2.2.drv 7pklannin3b2frkshrlrl4k4xm43xhzc-bootstrap-stage1-stdenv-darwin.drv asm3b2rf0clwwjknl2f1am72c9di0bi4-builder.pl.drv bf922sh32sw2354d2r3rpgfxagqxsvcc-bin.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh lahdr6z387ssb9pvjixvdzf8866b549l-perl-5.42.0.drv p3zl5ikknwpx2kkfd7as38ch5hiix4jv-bootstrap-tools.drv qb7zamihb7ywsbk8cfqznqvj02057rbf-python3-3.13.13.drv shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh
+CA: text:sha256:19f2219l1ww0571dwihb75947n881lqykzlm22hipb9ybn671mpm

@@ -1,0 +1,9 @@
+StorePath: /nix/store/p3zl5ikknwpx2kkfd7as38ch5hiix4jv-bootstrap-tools.drv
+URL: nar/11x5cwyq6jjwli8y9cki6wyn5zn5yixk0p66ws8gk63fwlblxw0n.nar
+Compression: none
+FileHash: sha256:11x5cwyq6jjwli8y9cki6wyn5zn5yixk0p66ws8gk63fwlblxw0n
+FileSize: 1000
+NarHash: sha256:11x5cwyq6jjwli8y9cki6wyn5zn5yixk0p66ws8gk63fwlblxw0n
+NarSize: 1000
+References: 26q4hp11s3rbgj9xnk1xhv7b56xzlhan-bootstrap-tools.tar.xz.drv 9h2zrgk01w9ycn5q67i99z850lsfnjjx-unpack.drv
+CA: text:sha256:1lp2ijp3b2fs35v942m53ijabid4fgclb5g1jkgznaj0i5j36kwg

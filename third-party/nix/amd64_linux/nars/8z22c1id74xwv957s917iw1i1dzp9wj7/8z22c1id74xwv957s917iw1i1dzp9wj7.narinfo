@@ -1,0 +1,9 @@
+StorePath: /nix/store/8z22c1id74xwv957s917iw1i1dzp9wj7-python3.13-python-dateutil-2.9.0.post0.drv
+URL: nar/146s208fnq5phj71v35j5z11smrqisvxp68r60hb9x97cvi1y9ym.nar
+Compression: none
+FileHash: sha256:146s208fnq5phj71v35j5z11smrqisvxp68r60hb9x97cvi1y9ym
+FileSize: 4592
+NarHash: sha256:146s208fnq5phj71v35j5z11smrqisvxp68r60hb9x97cvi1y9ym
+NarSize: 4592
+References: 0h02qzq4lz14ndrmsqjk3zsp7y91qz6k-python-runtime-deps-check-hook.sh.drv 2375z3llh9bpbafn8g4r0ybjv598w7zh-pypa-install-hook.drv 4zjk3qi5z1s9kjl82qj7ziaxmfyxqfzn-python3.13-setuptools-scm-9.2.2.drv 7mivz25pyddkbcb0wzpnikm4a6w73yl1-pypa-build-hook.sh.drv d8rrzn9gg475brqyfpdaa3w76gzwmvx4-python3-3.13.13.drv d9n0h2q64p96wg3f203am55vaw3yx8f8-wrap-python-hook.drv g7p7rs03xah2w00a142hzas9h4fkwpck-bash-5.3p9.drv ghfr6flwidifga47jrmmmam0r9pgcvbf-python3.13-six-1.17.0.drv javm8r6vd4rkxy2nbgxfkxxgxaxqk6aa-python-imports-check-hook.sh.drv kxi4v51hb5ymfrjrbraqs8nyf8pjdadf-python-namespaces-hook.sh.drv l0x59a9gpwqh6rxxx2sxbl5nd72r4bc8-stdenv-linux.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh m0cyinjvr4dxpx4w228893mba5wm4jj8-python-remove-tests-dir-hook.drv m11g0w0jy3n5rszcwclijpjsrw2pacif-ensure-newer-sources-hook.drv n5aqqzcl4km723p3smy26grjifg9a5av-python-output-dist-hook.drv pr2mqih6salsjcr39w6lm57hfqr0dlrd-python-catch-conflicts-hook.drv q642ipsvlvx66ahzky9drklq5hbylkxb-python-remove-bin-bytecode-hook.drv shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh wkbchlwing12v4jy6gniw6x38p0zfknx-python-dateutil-2.9.0.post0.tar.gz.drv
+CA: text:sha256:1169ncwvi8f27kj7g2i4fwqaf8nlrb89zw8mi784qx1fbfyqzvhw

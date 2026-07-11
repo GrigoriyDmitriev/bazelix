@@ -1,0 +1,9 @@
+StorePath: /nix/store/85clx3b0xkdf58jn161iy80y5223ilbi-compress-man-pages.sh
+URL: nar/026w3i4nzkjvbcaq5qjy9xih514zk57kd59i69vmd72avnd6lfbf.nar
+Compression: none
+FileHash: sha256:026w3i4nzkjvbcaq5qjy9xih514zk57kd59i69vmd72avnd6lfbf
+FileSize: 1032
+NarHash: sha256:026w3i4nzkjvbcaq5qjy9xih514zk57kd59i69vmd72avnd6lfbf
+NarSize: 1032
+References: 
+CA: fixed:r:sha256:026w3i4nzkjvbcaq5qjy9xih514zk57kd59i69vmd72avnd6lfbf

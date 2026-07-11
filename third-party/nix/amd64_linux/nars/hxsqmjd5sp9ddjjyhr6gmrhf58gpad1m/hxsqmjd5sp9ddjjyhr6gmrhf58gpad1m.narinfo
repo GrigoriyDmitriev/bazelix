@@ -1,0 +1,9 @@
+StorePath: /nix/store/hxsqmjd5sp9ddjjyhr6gmrhf58gpad1m-fdputc-builder.drv
+URL: nar/0kx2fp9z7xwdg1c8z4xb3flwjrwvw7i77j0bwbr68wvcfy5j4bd0.nar
+Compression: none
+FileHash: sha256:0kx2fp9z7xwdg1c8z4xb3flwjrwvw7i77j0bwbr68wvcfy5j4bd0
+FileSize: 1520
+NarHash: sha256:0kx2fp9z7xwdg1c8z4xb3flwjrwvw7i77j0bwbr68wvcfy5j4bd0
+NarSize: 1520
+References: h6pi2cyw7j5liy0fbzq8i1ippcqwdjd3-mes-src-0.27.1.drv m48r7nsm8wgjy69jg442vc7jjdfmcnl7-write-text-file.kaem yjp7zwabw9xcm6g42736mbhlvcddw410-mescc-tools-extra-1.9.1.drv zlsfxdxsnzp1nzzw113avl2v0s5mgjpr-kaem-1.9.1.drv
+CA: text:sha256:09q81xk825ib25ww1hkjl1fx0wf3cvzg4avs8xy477zlm8bmxcmr

@@ -1,0 +1,9 @@
+StorePath: /nix/store/y3lgm711bp2dlrfqwpb0haiph0hkbg01-mksignames-flush.patch
+URL: nar/06rkdmm79mqbg064k7647360hrfq24czi9fcg824k6nhb6fz563b.nar
+Compression: none
+FileHash: sha256:06rkdmm79mqbg064k7647360hrfq24czi9fcg824k6nhb6fz563b
+FileSize: 336
+NarHash: sha256:06rkdmm79mqbg064k7647360hrfq24czi9fcg824k6nhb6fz563b
+NarSize: 336
+References: 
+CA: fixed:r:sha256:06rkdmm79mqbg064k7647360hrfq24czi9fcg824k6nhb6fz563b

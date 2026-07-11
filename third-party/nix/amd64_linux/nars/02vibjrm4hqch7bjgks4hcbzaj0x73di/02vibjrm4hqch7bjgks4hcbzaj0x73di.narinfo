@@ -1,0 +1,9 @@
+StorePath: /nix/store/02vibjrm4hqch7bjgks4hcbzaj0x73di-0004-path-util.h-add-placeholder-for-DEFAULT_PATH_NORMAL.patch
+URL: nar/1d2px2l1g96flacwss9gcrlx0022zbxns4gs069gh982agyaxmv4.nar
+Compression: none
+FileHash: sha256:1d2px2l1g96flacwss9gcrlx0022zbxns4gs069gh982agyaxmv4
+FileSize: 1432
+NarHash: sha256:1d2px2l1g96flacwss9gcrlx0022zbxns4gs069gh982agyaxmv4
+NarSize: 1432
+References: 
+CA: fixed:r:sha256:1d2px2l1g96flacwss9gcrlx0022zbxns4gs069gh982agyaxmv4

@@ -1,0 +1,9 @@
+StorePath: /nix/store/fc9f5c6w5f8ap0gra21l3q7hvcgr9wnr-globals.drv
+URL: nar/1p62qzjq15r36k4lav30yqc9rn1mfg5an74gihcxf4s7yglac8y0.nar
+Compression: none
+FileHash: sha256:1p62qzjq15r36k4lav30yqc9rn1mfg5an74gihcxf4s7yglac8y0
+FileSize: 1080
+NarHash: sha256:1p62qzjq15r36k4lav30yqc9rn1mfg5an74gihcxf4s7yglac8y0
+NarSize: 1080
+References: pz3m6g7iabylyazm40p363y8795vybf9-mescc-tools-1.9.1.drv s0xhkwp277nc4pb46k2s70npdnyc54s7-globals-builder.drv yjp7zwabw9xcm6g42736mbhlvcddw410-mescc-tools-extra-1.9.1.drv zlsfxdxsnzp1nzzw113avl2v0s5mgjpr-kaem-1.9.1.drv
+CA: text:sha256:1frz652irg2i8ksfpiww3qwfmjhy8czczdvqc78mhf1ga8hnlqm9

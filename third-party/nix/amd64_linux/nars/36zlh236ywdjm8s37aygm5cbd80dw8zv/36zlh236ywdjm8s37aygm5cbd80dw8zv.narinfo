@@ -1,0 +1,9 @@
+StorePath: /nix/store/36zlh236ywdjm8s37aygm5cbd80dw8zv-zlib-ng-2.3.3.drv
+URL: nar/1hvhw22b02qzca51d9aczi33ynl9zk08bmaghpb6xxjv5pjsbfv4.nar
+Compression: none
+FileHash: sha256:1hvhw22b02qzca51d9aczi33ynl9zk08bmaghpb6xxjv5pjsbfv4
+FileSize: 2264
+NarHash: sha256:1hvhw22b02qzca51d9aczi33ynl9zk08bmaghpb6xxjv5pjsbfv4
+NarSize: 2264
+References: 4nywpim8pz5kdz3lkra7ak14mbw7ycny-gtest-1.17.0.drv 7mq8skw5qdwpypgy5jcci2qxvhmslnvm-pkg-config-wrapper-0.29.2.drv azkh1vgzm7bqj895yp6picg366r3l30x-source.drv g7p7rs03xah2w00a142hzas9h4fkwpck-bash-5.3p9.drv l0x59a9gpwqh6rxxx2sxbl5nd72r4bc8-stdenv-linux.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh qlng2bizcrhxzdzpxl7ccsmn9i1gw247-cmake-4.1.2.drv shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh
+CA: text:sha256:14dpnk8bm4n8v2gm8dn63h7q6y3dkwwqrh4xf228pfgp538dp4rz

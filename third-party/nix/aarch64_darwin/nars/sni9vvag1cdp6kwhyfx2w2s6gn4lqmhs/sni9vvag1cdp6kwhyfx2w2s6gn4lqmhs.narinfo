@@ -1,0 +1,9 @@
+StorePath: /nix/store/sni9vvag1cdp6kwhyfx2w2s6gn4lqmhs-libsbuf-14.1.0.drv
+URL: nar/1kpwz5d05v15f30fzd3d8y55kf8kcah4zqrkvp55n9s8dbhc4pnz.nar
+Compression: none
+FileHash: sha256:1kpwz5d05v15f30fzd3d8y55kf8kcah4zqrkvp55n9s8dbhc4pnz
+FileSize: 3624
+NarHash: sha256:1kpwz5d05v15f30fzd3d8y55kf8kcah4zqrkvp55n9s8dbhc4pnz
+NarSize: 3624
+References: 4j4l1gkzxsw1m4p014frf42bbzmza8zs-bash-5.3p9.drv 79m0jh37ajirz4r1xy8h13g6y8d4nm7d-meson.build.in bq7ynf9hykw1n57hgclryfjzcz7hxa4d-usbuf.h.drv h35snyvwlm08dfbfsfpzja93ddcbnz7m-0001-darwin-compatibility.patch hw6v3qs0dsg8jd1ac8dlycs0cfk6pih7-subr_sbuf.c.drv j106vl526g5hrk5zq8axi8hi48v7famy-sbuf.9.drv j5ld85qblan1v300z8lhnfqim0f8wm6j-bootstrap-stage2-stdenv-darwin.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh pivr0nybfwhqbq8az3wiyqcllsr6wmk8-subr_prf.c.drv r5vn3hvq58asq660qqxlshxvck6cvlki-ninja-1.13.2.drv rlx1api3brqd38xakyig1lmrpbriacwc-meson-1.10.2.drv shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh
+CA: text:sha256:02k2432zdddwyfn89cp69isjim5x84rrhd39jds4n402cbz3qhkd

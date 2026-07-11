@@ -1,0 +1,9 @@
+StorePath: /nix/store/71nyals4hficsk0xbbwsi3ckvchjc2c6-gawk-5.4.0.tar.xz.drv
+URL: nar/16339x2y7c5sjmafaks1zi2j8zif1krxq1g14g9phmlwrv2q43pw.nar
+Compression: none
+FileHash: sha256:16339x2y7c5sjmafaks1zi2j8zif1krxq1g14g9phmlwrv2q43pw
+FileSize: 832
+NarHash: sha256:16339x2y7c5sjmafaks1zi2j8zif1krxq1g14g9phmlwrv2q43pw
+NarSize: 832
+References: 
+CA: text:sha256:1r6r8217fyc9fa3f9dk815bkvqd4hp7f426g4l1gvwrngnmhrx4w

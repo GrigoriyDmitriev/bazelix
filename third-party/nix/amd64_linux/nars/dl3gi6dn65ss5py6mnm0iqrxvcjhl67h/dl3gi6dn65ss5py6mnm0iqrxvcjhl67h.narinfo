@@ -1,0 +1,9 @@
+StorePath: /nix/store/dl3gi6dn65ss5py6mnm0iqrxvcjhl67h-toupper-builder.drv
+URL: nar/041w3mxgg6s2ir01vxi1kn5ycm1673mab7300h9a3a4vi1iv1q6z.nar
+Compression: none
+FileHash: sha256:041w3mxgg6s2ir01vxi1kn5ycm1673mab7300h9a3a4vi1iv1q6z
+FileSize: 1520
+NarHash: sha256:041w3mxgg6s2ir01vxi1kn5ycm1673mab7300h9a3a4vi1iv1q6z
+NarSize: 1520
+References: h6pi2cyw7j5liy0fbzq8i1ippcqwdjd3-mes-src-0.27.1.drv m48r7nsm8wgjy69jg442vc7jjdfmcnl7-write-text-file.kaem yjp7zwabw9xcm6g42736mbhlvcddw410-mescc-tools-extra-1.9.1.drv zlsfxdxsnzp1nzzw113avl2v0s5mgjpr-kaem-1.9.1.drv
+CA: text:sha256:1jikaki51fs2wq64hxnwywg68g12kmnfvl6jry1ixz3lwhhg2qwg

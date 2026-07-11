@@ -1,0 +1,9 @@
+StorePath: /nix/store/0v7w62jca8nw6w31zs4y2805jj670f6p-no-arch_only-8.2.patch
+URL: nar/00dwf7fdfxi5327yk3m1960m3nnjhrxjdfxhrwayjjh1x55jca4h.nar
+Compression: none
+FileHash: sha256:00dwf7fdfxi5327yk3m1960m3nnjhrxjdfxhrwayjjh1x55jca4h
+FileSize: 592
+NarHash: sha256:00dwf7fdfxi5327yk3m1960m3nnjhrxjdfxhrwayjjh1x55jca4h
+NarSize: 592
+References: 
+CA: fixed:r:sha256:00dwf7fdfxi5327yk3m1960m3nnjhrxjdfxhrwayjjh1x55jca4h

@@ -1,0 +1,9 @@
+StorePath: /nix/store/aghfz07k84v9lkach1pw290ff3wz5aa8-docbook-xsl-nons-1.79.2.drv
+URL: nar/0ajjrnac2rznfpdhm0rpxnpzsp0vk7vr9wfvx2838hvav3h7i0sz.nar
+Compression: none
+FileHash: sha256:0ajjrnac2rznfpdhm0rpxnpzsp0vk7vr9wfvx2838hvav3h7i0sz
+FileSize: 3072
+NarHash: sha256:0ajjrnac2rznfpdhm0rpxnpzsp0vk7vr9wfvx2838hvav3h7i0sz
+NarSize: 3072
+References: 55bd0n9wfhkd49dz0gp4kijmfyqljq32-07631601e6602bc49b8eac3aab9d2b35968d3e7a.patch.drv 87sqj49g66k5yi1sf51mih5hf61cfb2q-bash-5.3p9.drv f02fw13knj1rd6q721fhzv4lx1z5dixa-catalog-legacy-uris.patch.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh lwyzlsspqbyzx76lqavhprrm0cna7ifh-find-xml-catalogs-hook.drv shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh vlflv81f37xvcxjgj04fmf4gkcliq7sm-docbook-style-xsl-non-recursive-string-subst.patch.drv vm3i040rkmzzpxfl3b4p5gzqvc1ng5zb-stdenv-darwin.drv vn6jiwiwyi5hlrim98ang584grv6fl2m-docbook-xsl-nons-1.79.2.tar.bz2.drv
+CA: text:sha256:122p6lm98q7hyj8zmppmfpyabd9mc904gkngcyqkhjis1v75hg7d

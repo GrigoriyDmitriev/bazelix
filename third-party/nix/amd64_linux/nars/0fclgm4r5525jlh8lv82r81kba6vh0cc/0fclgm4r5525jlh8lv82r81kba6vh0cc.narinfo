@@ -1,0 +1,9 @@
+StorePath: /nix/store/0fclgm4r5525jlh8lv82r81kba6vh0cc-ln-boot-unstable-2023-05-22.drv
+URL: nar/0rw66iz56f81a79n5zkbc89wp6jsplqvcb8js6mbkgg5s0ynyxby.nar
+Compression: none
+FileHash: sha256:0rw66iz56f81a79n5zkbc89wp6jsplqvcb8js6mbkgg5s0ynyxby
+FileSize: 1232
+NarHash: sha256:0rw66iz56f81a79n5zkbc89wp6jsplqvcb8js6mbkgg5s0ynyxby
+NarSize: 1232
+References: m8i4xrdxpk18vi054wvs4j890g8mx728-ln-boot-unstable-2023-05-22-builder.drv pz3m6g7iabylyazm40p363y8795vybf9-mescc-tools-1.9.1.drv yjp7zwabw9xcm6g42736mbhlvcddw410-mescc-tools-extra-1.9.1.drv zlsfxdxsnzp1nzzw113avl2v0s5mgjpr-kaem-1.9.1.drv
+CA: text:sha256:04jvwwzxr4p12ngxrczfn200s3lh3ipi10ilm7n15cl6r3cs9rc5

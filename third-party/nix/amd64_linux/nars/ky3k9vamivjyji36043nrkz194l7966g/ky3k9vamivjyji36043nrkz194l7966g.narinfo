@@ -1,0 +1,9 @@
+StorePath: /nix/store/ky3k9vamivjyji36043nrkz194l7966g-CVE-2017-10140-cwd-db_config.patch
+URL: nar/1df7vjyxvrmhf5cf2kpygi9qbqpn8x91kihniq7k612d3bmd7ip7.nar
+Compression: none
+FileHash: sha256:1df7vjyxvrmhf5cf2kpygi9qbqpn8x91kihniq7k612d3bmd7ip7
+FileSize: 504
+NarHash: sha256:1df7vjyxvrmhf5cf2kpygi9qbqpn8x91kihniq7k612d3bmd7ip7
+NarSize: 504
+References: 
+CA: fixed:r:sha256:1df7vjyxvrmhf5cf2kpygi9qbqpn8x91kihniq7k612d3bmd7ip7

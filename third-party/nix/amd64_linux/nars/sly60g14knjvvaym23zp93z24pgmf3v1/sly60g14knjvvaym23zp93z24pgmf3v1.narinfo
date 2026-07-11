@@ -1,0 +1,9 @@
+StorePath: /nix/store/sly60g14knjvvaym23zp93z24pgmf3v1-perl5.42.0-Class-Inspector-1.36.drv
+URL: nar/1c21c2ll9xypgqyl7qgb90havv2mrdj4ivkzzj97mdx5b1g2f14w.nar
+Compression: none
+FileHash: sha256:1c21c2ll9xypgqyl7qgb90havv2mrdj4ivkzzj97mdx5b1g2f14w
+FileSize: 2344
+NarHash: sha256:1c21c2ll9xypgqyl7qgb90havv2mrdj4ivkzzj97mdx5b1g2f14w
+NarSize: 2344
+References: 119w10l5ic8izi6igxqpq0wdmccs9mbc-builder.sh 4yd1qh0kfi7zc5a2zvi3s2v47vq174lm-perl-5.42.0.drv 52fk435rghv2fhqbqqpcfp5xmba4jn6j-Class-Inspector-1.36.tar.gz.drv g7p7rs03xah2w00a142hzas9h4fkwpck-bash-5.3p9.drv l0x59a9gpwqh6rxxx2sxbl5nd72r4bc8-stdenv-linux.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh
+CA: text:sha256:0mah387dkgcn36yw8zk3qkszqzv36z2qf3y6w6dqfh9pwzcrqspl

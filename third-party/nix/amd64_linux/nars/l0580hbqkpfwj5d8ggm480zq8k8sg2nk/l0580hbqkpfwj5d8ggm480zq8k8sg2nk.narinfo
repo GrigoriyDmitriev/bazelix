@@ -1,0 +1,9 @@
+StorePath: /nix/store/l0580hbqkpfwj5d8ggm480zq8k8sg2nk-localtime-builder.drv
+URL: nar/01zrnagc518nkzipnirzjbk9cv475c4dl1z4v5rlczs0d0j0hpav.nar
+Compression: none
+FileHash: sha256:01zrnagc518nkzipnirzjbk9cv475c4dl1z4v5rlczs0d0j0hpav
+FileSize: 1528
+NarHash: sha256:01zrnagc518nkzipnirzjbk9cv475c4dl1z4v5rlczs0d0j0hpav
+NarSize: 1528
+References: h6pi2cyw7j5liy0fbzq8i1ippcqwdjd3-mes-src-0.27.1.drv m48r7nsm8wgjy69jg442vc7jjdfmcnl7-write-text-file.kaem yjp7zwabw9xcm6g42736mbhlvcddw410-mescc-tools-extra-1.9.1.drv zlsfxdxsnzp1nzzw113avl2v0s5mgjpr-kaem-1.9.1.drv
+CA: text:sha256:1vhvr06f69m7gr0krmrvjwzjpab7xiyd6mz5whfglmksw4d54p72

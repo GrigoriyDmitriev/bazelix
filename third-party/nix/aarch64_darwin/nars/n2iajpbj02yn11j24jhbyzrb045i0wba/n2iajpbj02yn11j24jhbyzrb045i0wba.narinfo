@@ -1,0 +1,9 @@
+StorePath: /nix/store/n2iajpbj02yn11j24jhbyzrb045i0wba-gnu-install-dirs-polly.patch
+URL: nar/04k6rh3ykzp8i65pb791bgy74gdx61qxzy1ljbs46w50p8b0wa9m.nar
+Compression: none
+FileHash: sha256:04k6rh3ykzp8i65pb791bgy74gdx61qxzy1ljbs46w50p8b0wa9m
+FileSize: 696
+NarHash: sha256:04k6rh3ykzp8i65pb791bgy74gdx61qxzy1ljbs46w50p8b0wa9m
+NarSize: 696
+References: 
+CA: fixed:r:sha256:04k6rh3ykzp8i65pb791bgy74gdx61qxzy1ljbs46w50p8b0wa9m

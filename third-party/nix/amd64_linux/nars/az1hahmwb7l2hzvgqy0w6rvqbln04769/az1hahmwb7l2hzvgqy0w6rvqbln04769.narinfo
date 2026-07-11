@@ -1,0 +1,9 @@
+StorePath: /nix/store/az1hahmwb7l2hzvgqy0w6rvqbln04769-xz-get-version-5.8.3.drv
+URL: nar/0imwcw1gqbwpf15arsl6zds7dgjnpd0r3hqy88rsnznhdz4x4sy2.nar
+Compression: none
+FileHash: sha256:0imwcw1gqbwpf15arsl6zds7dgjnpd0r3hqy88rsnznhdz4x4sy2
+FileSize: 1368
+NarHash: sha256:0imwcw1gqbwpf15arsl6zds7dgjnpd0r3hqy88rsnznhdz4x4sy2
+NarSize: 1368
+References: 3zhi7fn92ym1ds0n3yybmjyjvksypi39-xz-5.8.3.drv 54jdq8vp944qn49b18harrbjw34dlxcp-bash-2.05b.drv 9hvp9axa7zm732xi5jvg8pckvfk6ixcj-bash-builder.sh d9hngw468h7b7fpcyx284kqwdgcn3gzy-bootstrap-coreutils-5.0.drv yjp7zwabw9xcm6g42736mbhlvcddw410-mescc-tools-extra-1.9.1.drv
+CA: text:sha256:1d7mw41v1r1xlnm1d5ss4shmjhz0sqm3x679rxzqfxl4y5nci2pg

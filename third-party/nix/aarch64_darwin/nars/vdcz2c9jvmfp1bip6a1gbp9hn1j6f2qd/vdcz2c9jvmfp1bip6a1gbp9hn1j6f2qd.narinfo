@@ -1,0 +1,9 @@
+StorePath: /nix/store/vdcz2c9jvmfp1bip6a1gbp9hn1j6f2qd-adv_cmds-237.drv
+URL: nar/16399m0xfzjsnqnq6g8nnwdf4cj2ww26jjpm4blb13h7idwvbsfg.nar
+Compression: none
+FileHash: sha256:16399m0xfzjsnqnq6g8nnwdf4cj2ww26jjpm4blb13h7idwvbsfg
+FileSize: 5056
+NarHash: sha256:16399m0xfzjsnqnq6g8nnwdf4cj2ww26jjpm4blb13h7idwvbsfg
+NarSize: 5056
+References: 9qdlzzs9zrqqnw1yqsy0vx2i78zvvmy9-flex-2.6.4.drv dlndvx0aywrawpwrw9c1fil91jn8p8kz-xcode-project-check-hook.drv galbnd999g7xrwhgfkahbvm3l31r7mb0-libxo-1.7.5.drv j65nh82r90vipid8smi7wgdqbzch7vkz-ncurses-6.6.drv kwibv3va0b70dyq6j41cpbrvh64fv2b2-meson.build.in l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh mgn8vidfm9scl57g9dl0gq84m8lfa5zw-bison-3.8.2.drv mhq2akmsax4zhpi8776wasjki4mfqxb1-pkgconf-wrapper-2.5.1.drv p3zl5ikknwpx2kkfd7as38ch5hiix4jv-bootstrap-tools.drv r5vn3hvq58asq660qqxlshxvck6cvlki-ninja-1.13.2.drv rlx1api3brqd38xakyig1lmrpbriacwc-meson-1.10.2.drv rvs923fgngza1840a7yq7a669pva20zm-adv_cmds-deps-private-headers.drv shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh si5xi5adcpz9wkvcisix1g24s2b9ciiz-bootstrap-stage1-stdenv-darwin.drv y138hjc4591g1ysdmsw4lcb1012y4qqz-6bed8737a34dbb54782a18f47dccf933a9967a12.patch?full_index=1.drv ykv7wvsv7k40a94zxczdh56rdfjbja5x-source.drv
+CA: text:sha256:0nzwa3c9125icvsbar21gxw5nq28x025r22114qx818b2ds83wyi

@@ -1,0 +1,9 @@
+StorePath: /nix/store/p4fp7zzgbjxxylw2p2750rqzdpzq124r-config.guess-948ae97.drv
+URL: nar/16ncfr3dkqsrn15gw18xbkk01a03v40dccrq52lgr4a9cl7pghv0.nar
+Compression: none
+FileHash: sha256:16ncfr3dkqsrn15gw18xbkk01a03v40dccrq52lgr4a9cl7pghv0
+FileSize: 3952
+NarHash: sha256:16ncfr3dkqsrn15gw18xbkk01a03v40dccrq52lgr4a9cl7pghv0
+NarSize: 3952
+References: 3xn2i4kbc424wjrjk1mw23fbp6zc3im6-mirrors-list.drv 5iyybv91b30k2hjsfjkiq76837lqk1jx-bootstrap-stage0-stdenv-darwin.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh p3zl5ikknwpx2kkfd7as38ch5hiix4jv-bootstrap-tools.drv vvlgjnnch92k53af32iwim3d7jdxai3y-builder.sh
+CA: text:sha256:0xa7g2fp5hyn5kiyfhak35dg57q2jn99kccx7fi189f7smb1kg88

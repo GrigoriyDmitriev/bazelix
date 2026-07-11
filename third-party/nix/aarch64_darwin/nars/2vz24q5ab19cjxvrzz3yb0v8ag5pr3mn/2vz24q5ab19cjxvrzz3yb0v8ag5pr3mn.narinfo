@@ -1,0 +1,9 @@
+StorePath: /nix/store/2vz24q5ab19cjxvrzz3yb0v8ag5pr3mn-libev-4.33.tar.gz.drv
+URL: nar/1b72xppv2cff4qnl28v4pjgig4srllpnhrk111apv5k1m915zym9.nar
+Compression: none
+FileHash: sha256:1b72xppv2cff4qnl28v4pjgig4srllpnhrk111apv5k1m915zym9
+FileSize: 3952
+NarHash: sha256:1b72xppv2cff4qnl28v4pjgig4srllpnhrk111apv5k1m915zym9
+NarSize: 3952
+References: 2x42nh03jl983ym83xq1g0zx2aqyan0a-curl-8.20.0.drv 42irwap5c3jg2cr8gdycr91slhdw1rvi-mirrors-list.drv 87sqj49g66k5yi1sf51mih5hf61cfb2q-bash-5.3p9.drv hwnbm0fr95vv6fz8mzp78nhyjjdfqv8v-stdenv-darwin.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh vvlgjnnch92k53af32iwim3d7jdxai3y-builder.sh
+CA: text:sha256:00n703yyjr9x4yzq224skvmamr70mjkcilx62qb6w1lqn1ivxjmy

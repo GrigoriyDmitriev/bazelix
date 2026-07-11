@@ -1,0 +1,9 @@
+StorePath: /nix/store/w3pm1ypv02i8skmnv1h1iagpqf3r75ll-CVE-2021-4217.patch
+URL: nar/0dvraw5im6b589bpmy0sgq67yfc00mjzva4yg3y1qjyhya13fh1g.nar
+Compression: none
+FileHash: sha256:0dvraw5im6b589bpmy0sgq67yfc00mjzva4yg3y1qjyhya13fh1g
+FileSize: 1920
+NarHash: sha256:0dvraw5im6b589bpmy0sgq67yfc00mjzva4yg3y1qjyhya13fh1g
+NarSize: 1920
+References: 
+CA: fixed:r:sha256:0dvraw5im6b589bpmy0sgq67yfc00mjzva4yg3y1qjyhya13fh1g

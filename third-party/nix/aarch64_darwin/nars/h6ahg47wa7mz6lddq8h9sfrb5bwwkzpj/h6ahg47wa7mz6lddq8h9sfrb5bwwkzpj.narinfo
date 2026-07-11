@@ -1,0 +1,9 @@
+StorePath: /nix/store/h6ahg47wa7mz6lddq8h9sfrb5bwwkzpj-AvailabilityVersions-155.drv
+URL: nar/1rv1m1nac4by7wn1qw9yr676cv80w7m5z57vr1g6cda5ai09gij3.nar
+Compression: none
+FileHash: sha256:1rv1m1nac4by7wn1qw9yr676cv80w7m5z57vr1g6cda5ai09gij3
+FileSize: 5632
+NarHash: sha256:1rv1m1nac4by7wn1qw9yr676cv80w7m5z57vr1g6cda5ai09gij3
+NarSize: 5632
+References: 4j4l1gkzxsw1m4p014frf42bbzmza8zs-bash-5.3p9.drv 87sqj49g66k5yi1sf51mih5hf61cfb2q-bash-5.3p9.drv d3ijwqhm6ihwp4a9q5km7zjwzk2frhm4-source.drv j5ld85qblan1v300z8lhnfqim0f8wm6j-bootstrap-stage2-stdenv-darwin.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh lw27fz8py2ssy1zgfa9hpvh82nnvzpbd-source.drv mjnnxvmamy5b78yr4jgkas03wk6qbapp-gnused-4.9.drv qb7zamihb7ywsbk8cfqznqvj02057rbf-python3-3.13.13.drv shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh w0sww33jgykmp9j2z26xcg8zffm5wkr9-0001-Support-setting-an-upper-bound-on-versions.patch zrwlkrpqqcq76xh568922zw8g7y89m8f-unifdef-2.12.drv
+CA: text:sha256:0snd9nfhinsa55dqsj4zz9fgx3hc3yhc5b7z781ilp28adq5x7ig

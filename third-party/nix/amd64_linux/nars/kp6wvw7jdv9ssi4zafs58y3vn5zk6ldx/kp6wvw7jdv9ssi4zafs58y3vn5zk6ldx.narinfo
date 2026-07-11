@@ -1,0 +1,9 @@
+StorePath: /nix/store/kp6wvw7jdv9ssi4zafs58y3vn5zk6ldx-strrchr.drv
+URL: nar/0jwk7cx57v31cdh62abc5dg030asfn6r9v5d7v6xcap2y48bygdd.nar
+Compression: none
+FileHash: sha256:0jwk7cx57v31cdh62abc5dg030asfn6r9v5d7v6xcap2y48bygdd
+FileSize: 1080
+NarHash: sha256:0jwk7cx57v31cdh62abc5dg030asfn6r9v5d7v6xcap2y48bygdd
+NarSize: 1080
+References: ig962i9my0fqk3cw7wzzrx3kmdq72571-strrchr-builder.drv pz3m6g7iabylyazm40p363y8795vybf9-mescc-tools-1.9.1.drv yjp7zwabw9xcm6g42736mbhlvcddw410-mescc-tools-extra-1.9.1.drv zlsfxdxsnzp1nzzw113avl2v0s5mgjpr-kaem-1.9.1.drv
+CA: text:sha256:18vjrb02dw6a7rql9280yxad3s1ngg2lz099migg5kzxixaijvk4

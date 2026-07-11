@@ -1,0 +1,9 @@
+StorePath: /nix/store/0wj4x9yyqzmpks4ghvy8csnkga8j7cps-curl-8.20.0.tar.xz.drv
+URL: nar/174h4g72wi0jr230dv3c376fxirz1ac5iia3kwl0z9320b2fz014.nar
+Compression: none
+FileHash: sha256:174h4g72wi0jr230dv3c376fxirz1ac5iia3kwl0z9320b2fz014
+FileSize: 832
+NarHash: sha256:174h4g72wi0jr230dv3c376fxirz1ac5iia3kwl0z9320b2fz014
+NarSize: 832
+References: 
+CA: text:sha256:0wxrmd9hmh0kvkmabzr22yk3nn8d80v2ans4rrl18c40b96aj5d0

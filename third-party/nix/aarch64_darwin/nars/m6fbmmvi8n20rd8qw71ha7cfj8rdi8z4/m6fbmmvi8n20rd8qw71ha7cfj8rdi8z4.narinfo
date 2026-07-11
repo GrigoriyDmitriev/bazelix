@@ -1,0 +1,9 @@
+StorePath: /nix/store/m6fbmmvi8n20rd8qw71ha7cfj8rdi8z4-CVE-2019-13232-2.patch.drv
+URL: nar/0fvdhzqbhw1hy7lssb8xshwsj96k08ifqz55rgb1nw3sqcj9mxrk.nar
+Compression: none
+FileHash: sha256:0fvdhzqbhw1hy7lssb8xshwsj96k08ifqz55rgb1nw3sqcj9mxrk
+FileSize: 4000
+NarHash: sha256:0fvdhzqbhw1hy7lssb8xshwsj96k08ifqz55rgb1nw3sqcj9mxrk
+NarSize: 4000
+References: 2x42nh03jl983ym83xq1g0zx2aqyan0a-curl-8.20.0.drv 42irwap5c3jg2cr8gdycr91slhdw1rvi-mirrors-list.drv 87sqj49g66k5yi1sf51mih5hf61cfb2q-bash-5.3p9.drv hwnbm0fr95vv6fz8mzp78nhyjjdfqv8v-stdenv-darwin.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh vvlgjnnch92k53af32iwim3d7jdxai3y-builder.sh
+CA: text:sha256:12sbv38sgzz4akmfr78cm3a5ch2lbg2v5nmj3s9q0420yff5xg14

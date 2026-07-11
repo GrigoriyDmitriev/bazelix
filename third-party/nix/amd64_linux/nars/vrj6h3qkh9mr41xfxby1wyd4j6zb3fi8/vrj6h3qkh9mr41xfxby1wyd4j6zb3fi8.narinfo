@@ -1,0 +1,9 @@
+StorePath: /nix/store/vrj6h3qkh9mr41xfxby1wyd4j6zb3fi8-w3m-0.5.6.drv
+URL: nar/0ihqxdv9ksadm45vci76hc3f60ri2f9819n462cmqf3fnz947z7h.nar
+Compression: none
+FileHash: sha256:0ihqxdv9ksadm45vci76hc3f60ri2f9819n462cmqf3fnz947z7h
+FileSize: 4040
+NarHash: sha256:0ihqxdv9ksadm45vci76hc3f60ri2f9819n462cmqf3fnz947z7h
+NarSize: 4040
+References: 4yd1qh0kfi7zc5a2zvi3s2v47vq174lm-perl-5.42.0.drv 7mq8skw5qdwpypgy5jcci2qxvhmslnvm-pkg-config-wrapper-0.29.2.drv 92yhjpd6g9n92dxn52xv2f29h55g6n4z-zlib-1.3.2.drv a49q8z43jaifd524crv4c2vigikn4xix-https.patch dil04c0w3283n4znmp7whpm4dcd4iyz1-RAND_egd.libressl.patch g7p7rs03xah2w00a142hzas9h4fkwpck-bash-5.3p9.drv gljp0fihf08535wnn4brds16pb074zkr-ncurses-6.6.drv l0x59a9gpwqh6rxxx2sxbl5nd72r4bc8-stdenv-linux.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh lzmh114j4j8q5xlbh4z20sfk148j0spy-man-db-2.13.1.drv mcyrxxqd7kbhs9v8cjksg8hs8lq20zi1-boehm-gc-8.2.12.drv sgppq7c6yjbjvwd02gmdnvjdldyvgf93-update-autotools-gnu-config-scripts-hook.drv shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh siijj43syp206hcmiczixh602mrnd3ik-openssl-3.6.2.drv vlyzhn7cj2w0ckcdvfaaim5i7rrsflp5-gettext-1.0.drv wq8wjzbkxpvym13fg7nnrscf4bxhh393-source.drv
+CA: text:sha256:0bzf1ijsr4ppiicbrfaaqf4cpls6yz4rmfn05rjjmdnd14gmywlw

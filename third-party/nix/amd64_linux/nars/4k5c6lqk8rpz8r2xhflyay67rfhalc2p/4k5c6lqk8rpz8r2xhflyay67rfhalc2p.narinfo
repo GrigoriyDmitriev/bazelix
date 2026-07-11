@@ -1,0 +1,9 @@
+StorePath: /nix/store/4k5c6lqk8rpz8r2xhflyay67rfhalc2p-ensure-newer-sources-hook.sh.drv
+URL: nar/1y8j5bj7h4l6jc5m6y9kyhq8lli7561c5bylp9w51nafd7f1m5id.nar
+Compression: none
+FileHash: sha256:1y8j5bj7h4l6jc5m6y9kyhq8lli7561c5bylp9w51nafd7f1m5id
+FileSize: 2440
+NarHash: sha256:1y8j5bj7h4l6jc5m6y9kyhq8lli7561c5bylp9w51nafd7f1m5id
+NarSize: 2440
+References: bxlz3hzl8k02rnxpgml6krqkrnpird91-stdenv-linux.drv g7p7rs03xah2w00a142hzas9h4fkwpck-bash-5.3p9.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh m1n6hnajwhnv5qm4mwh2b2briv8vrkb3-findutils-4.10.0.drv shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh
+CA: text:sha256:04h8xdkpjdjpdc9s7aflwkaksq3qjb678i13vncx8mz7vamjq0ki

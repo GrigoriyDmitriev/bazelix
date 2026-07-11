@@ -1,0 +1,9 @@
+StorePath: /nix/store/387n5gn04pv4cjjlrxxh4plc6c60ifl6-hex2_linker-2.hex2-1.9.1.drv
+URL: nar/129712ym8mng3xpk4l1i6mdb2a9k7jki7icf7vl0j46w7jl67i2j.nar
+Compression: none
+FileHash: sha256:129712ym8mng3xpk4l1i6mdb2a9k7jki7icf7vl0j46w7jl67i2j
+FileSize: 1344
+NarHash: sha256:129712ym8mng3xpk4l1i6mdb2a9k7jki7icf7vl0j46w7jl67i2j
+NarSize: 1344
+References: 2kbbzfsz1hzd21yj0h989s3z40cgrp58-stage0-posix-1.9.1-source.drv 83kd55avbcj2wx0gc643yhph72ahdacn-hex2_linker-2-footer.M1-1.9.1.drv j4wjiwwh98lysm3nj7gidv06ch0zns2p-hex2_linker-2.M1-1.9.1.drv zf7smly23scq1jpgwy8lbv6vksd5si6b-M1-1.9.1.drv
+CA: text:sha256:09vl89aigb1khmjn3wrbjzzjppf8gcr39izzv301j02v012lxmvv

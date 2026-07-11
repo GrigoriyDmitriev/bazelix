@@ -1,0 +1,9 @@
+StorePath: /nix/store/0rw1qmkghff7lf6lm75c6i0pi7jrm2jm-export-variable.patch
+URL: nar/02d6mkssbjw37wpymqvv3sv1h8q0p6xqzz9s4rciv5mh4h46nv7k.nar
+Compression: none
+FileHash: sha256:02d6mkssbjw37wpymqvv3sv1h8q0p6xqzz9s4rciv5mh4h46nv7k
+FileSize: 1032
+NarHash: sha256:02d6mkssbjw37wpymqvv3sv1h8q0p6xqzz9s4rciv5mh4h46nv7k
+NarSize: 1032
+References: 
+CA: fixed:r:sha256:02d6mkssbjw37wpymqvv3sv1h8q0p6xqzz9s4rciv5mh4h46nv7k

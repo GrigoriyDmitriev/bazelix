@@ -1,0 +1,9 @@
+StorePath: /nix/store/mvc9z61iknh764c0kyc75sxb2jbd30ig-lua-5.2.4.drv
+URL: nar/1vknyzmwf18p6d4prd9is86cpfsrxf6p2nwxw0j1hi3w7kmwm7pv.nar
+Compression: none
+FileHash: sha256:1vknyzmwf18p6d4prd9is86cpfsrxf6p2nwxw0j1hi3w7kmwm7pv
+FileSize: 4704
+NarHash: sha256:1vknyzmwf18p6d4prd9is86cpfsrxf6p2nwxw0j1hi3w7kmwm7pv
+NarSize: 4704
+References: 1faj8aj9m8cpa88m1ncf4x99anj9a29d-utils.sh.drv 468q114j801xirkm0r9hiz1n9ipbhlkk-make-binary-wrapper-hook.drv invqxjaaxm7l6war9l8s35578ladq9rc-5.2.darwin.patch j346a4d74fbx0giz5wpr0x3ba40l3kxs-lua-5.2.4.tar.gz.drv kzhs0iqzhs4iscivr27rbgz3hc27zyfc-lua-setup-hook l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh p3zl5ikknwpx2kkfd7as38ch5hiix4jv-bootstrap-tools.drv p87ki1g93i9f1v6ksdz69kprvx6zzgdl-CVE-2022-28805.patch shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh si5xi5adcpz9wkvcisix1g24s2b9ciiz-bootstrap-stage1-stdenv-darwin.drv vrs3q8gbj2adsqnfgzapb3nv60z11nq5-readline-8.3p3.drv
+CA: text:sha256:1n8r16dcg2l8kajvrc6w8cq6116rhi975gkgllwsmd4rpla6gl4f

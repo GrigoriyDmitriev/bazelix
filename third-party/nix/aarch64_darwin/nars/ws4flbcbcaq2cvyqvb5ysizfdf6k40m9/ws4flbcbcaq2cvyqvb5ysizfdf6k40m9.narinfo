@@ -1,0 +1,9 @@
+StorePath: /nix/store/ws4flbcbcaq2cvyqvb5ysizfdf6k40m9-0019-Deduplicate-RPATH-entries.patch
+URL: nar/0702nlv9arqn3fan3qwddfdgw1kc2wwhcdpq6lv37sh753h88ah7.nar
+Compression: none
+FileHash: sha256:0702nlv9arqn3fan3qwddfdgw1kc2wwhcdpq6lv37sh753h88ah7
+FileSize: 2184
+NarHash: sha256:0702nlv9arqn3fan3qwddfdgw1kc2wwhcdpq6lv37sh753h88ah7
+NarSize: 2184
+References: 
+CA: fixed:r:sha256:0702nlv9arqn3fan3qwddfdgw1kc2wwhcdpq6lv37sh753h88ah7

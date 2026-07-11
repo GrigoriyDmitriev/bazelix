@@ -1,0 +1,9 @@
+StorePath: /nix/store/vz4pk0rkwrhkb7pwlsv4dgwhf9q95nvm-perl5.42.0-HTTP-Negotiate-6.01.drv
+URL: nar/0wdbsllwp6c06n8xay44lwmvxvs51ng1fys2wnbdb5l3bz785hxl.nar
+Compression: none
+FileHash: sha256:0wdbsllwp6c06n8xay44lwmvxvs51ng1fys2wnbdb5l3bz785hxl
+FileSize: 2496
+NarHash: sha256:0wdbsllwp6c06n8xay44lwmvxvs51ng1fys2wnbdb5l3bz785hxl
+NarSize: 2496
+References: 119w10l5ic8izi6igxqpq0wdmccs9mbc-builder.sh 4yd1qh0kfi7zc5a2zvi3s2v47vq174lm-perl-5.42.0.drv bqqzk79lb8k9pf8rj6q3nr0jq96qcbn5-HTTP-Negotiate-6.01.tar.gz.drv g7p7rs03xah2w00a142hzas9h4fkwpck-bash-5.3p9.drv kz2sllm5q23bc5wb7k919lmasb9kgk61-perl5.42.0-HTTP-Message-6.45.drv l0x59a9gpwqh6rxxx2sxbl5nd72r4bc8-stdenv-linux.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh
+CA: text:sha256:1d9xbj1v8dc3iimn57lbbda10asjz6a73rv4as9hymq9y4465fgy

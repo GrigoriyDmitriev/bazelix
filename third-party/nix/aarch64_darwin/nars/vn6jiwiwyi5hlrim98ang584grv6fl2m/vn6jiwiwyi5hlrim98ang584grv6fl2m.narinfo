@@ -1,0 +1,9 @@
+StorePath: /nix/store/vn6jiwiwyi5hlrim98ang584grv6fl2m-docbook-xsl-nons-1.79.2.tar.bz2.drv
+URL: nar/0cdrav494q6zprq00grxg78g0jzza5iigvr35cd6cqkw5hn43m77.nar
+Compression: none
+FileHash: sha256:0cdrav494q6zprq00grxg78g0jzza5iigvr35cd6cqkw5hn43m77
+FileSize: 4056
+NarHash: sha256:0cdrav494q6zprq00grxg78g0jzza5iigvr35cd6cqkw5hn43m77
+NarSize: 4056
+References: 2x42nh03jl983ym83xq1g0zx2aqyan0a-curl-8.20.0.drv 42irwap5c3jg2cr8gdycr91slhdw1rvi-mirrors-list.drv 87sqj49g66k5yi1sf51mih5hf61cfb2q-bash-5.3p9.drv hwnbm0fr95vv6fz8mzp78nhyjjdfqv8v-stdenv-darwin.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh vvlgjnnch92k53af32iwim3d7jdxai3y-builder.sh
+CA: text:sha256:09g6m4bivm0n4kbbawg2x78sd2mnyi36fjcqxzmpl0b9ha5a8nl6

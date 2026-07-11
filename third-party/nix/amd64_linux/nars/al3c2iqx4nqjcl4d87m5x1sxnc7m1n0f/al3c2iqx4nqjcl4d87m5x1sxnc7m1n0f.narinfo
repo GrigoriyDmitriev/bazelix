@@ -1,0 +1,9 @@
+StorePath: /nix/store/al3c2iqx4nqjcl4d87m5x1sxnc7m1n0f-assert_msg-builder.drv
+URL: nar/08c3d01gqwp9b5wjni20syy34fwnyargxk1jnp66sf72m4cn72wa.nar
+Compression: none
+FileHash: sha256:08c3d01gqwp9b5wjni20syy34fwnyargxk1jnp66sf72m4cn72wa
+FileSize: 1536
+NarHash: sha256:08c3d01gqwp9b5wjni20syy34fwnyargxk1jnp66sf72m4cn72wa
+NarSize: 1536
+References: h6pi2cyw7j5liy0fbzq8i1ippcqwdjd3-mes-src-0.27.1.drv m48r7nsm8wgjy69jg442vc7jjdfmcnl7-write-text-file.kaem yjp7zwabw9xcm6g42736mbhlvcddw410-mescc-tools-extra-1.9.1.drv zlsfxdxsnzp1nzzw113avl2v0s5mgjpr-kaem-1.9.1.drv
+CA: text:sha256:06f74ynasyii6ward4gc9p0gvrn4b6ylcy2xrml5k0lwc3sl9bz6

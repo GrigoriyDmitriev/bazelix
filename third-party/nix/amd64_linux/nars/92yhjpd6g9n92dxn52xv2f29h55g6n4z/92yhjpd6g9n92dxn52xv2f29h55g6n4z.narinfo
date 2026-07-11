@@ -1,0 +1,9 @@
+StorePath: /nix/store/92yhjpd6g9n92dxn52xv2f29h55g6n4z-zlib-1.3.2.drv
+URL: nar/0f7xckpg4v02jf2s8x1ckjavgl54j3x72i30nn6fxlpwq2hzcn3s.nar
+Compression: none
+FileHash: sha256:0f7xckpg4v02jf2s8x1ckjavgl54j3x72i30nn6fxlpwq2hzcn3s
+FileSize: 3112
+NarHash: sha256:0f7xckpg4v02jf2s8x1ckjavgl54j3x72i30nn6fxlpwq2hzcn3s
+NarSize: 3112
+References: 0rw1qmkghff7lf6lm75c6i0pi7jrm2jm-export-variable.patch 5m2qv2cz76172lkh0xccbih0ad9f4b5y-bootstrap-stage3-stdenv-linux.drv akag406i2x9yrv04yz1ydq9hnh63pkks-zlib-1.3.2.tar.gz.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh z1a6zj82v13glfvrfnhjkpic03y4kppc-bash-static-5.3.drv
+CA: text:sha256:036phg23sc3hkm84wp6n99v4mbf6f17ydkmlpb44bq6mip9ya4q5

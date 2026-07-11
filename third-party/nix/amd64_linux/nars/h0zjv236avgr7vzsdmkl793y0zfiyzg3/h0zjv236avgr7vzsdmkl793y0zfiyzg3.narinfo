@@ -1,0 +1,9 @@
+StorePath: /nix/store/h0zjv236avgr7vzsdmkl793y0zfiyzg3-keyutils-1.6.3.drv
+URL: nar/1zf7s3bkaa46a93qdxqaag0x9d6nx1ih2wj0cdfx87id13g3xlhy.nar
+Compression: none
+FileHash: sha256:1zf7s3bkaa46a93qdxqaag0x9d6nx1ih2wj0cdfx87id13g3xlhy
+FileSize: 3304
+NarHash: sha256:1zf7s3bkaa46a93qdxqaag0x9d6nx1ih2wj0cdfx87id13g3xlhy
+NarSize: 3304
+References: 88a62ypvi5xpa3m8znhrl6l7jc307i8r-conf-symlink.patch dhjhlihqj08f3fs1cvsja0fims0dqnlw-raw.drv g7p7rs03xah2w00a142hzas9h4fkwpck-bash-5.3p9.drv l0x59a9gpwqh6rxxx2sxbl5nd72r4bc8-stdenv-linux.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh lkkzb8ybhp5jjgvb04b13n68i51lxwd9-keyutils-1.6.3.tar.gz.drv p3prlmdjdwlry48i4nmwkxp6qxdi28lm-pkg-config-static.patch shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh z0sjg5c7g1iqb4x5vyiqcm5n68mb5x5p-0001-Remove-unused-function-after_eq.patch
+CA: text:sha256:0gb606jslv1hrrq0x1y9lggl448n30zrpkx3gbg81aynq6d96aqx

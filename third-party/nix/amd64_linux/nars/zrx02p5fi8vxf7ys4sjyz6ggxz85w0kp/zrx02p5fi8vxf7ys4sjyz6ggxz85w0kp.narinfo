@@ -1,0 +1,9 @@
+StorePath: /nix/store/zrx02p5fi8vxf7ys4sjyz6ggxz85w0kp-isatty.drv
+URL: nar/1qrmzq9zsbrgw788bglfpck1g5h9mafprxi1rb2qksgjh127cx43.nar
+Compression: none
+FileHash: sha256:1qrmzq9zsbrgw788bglfpck1g5h9mafprxi1rb2qksgjh127cx43
+FileSize: 1072
+NarHash: sha256:1qrmzq9zsbrgw788bglfpck1g5h9mafprxi1rb2qksgjh127cx43
+NarSize: 1072
+References: pz3m6g7iabylyazm40p363y8795vybf9-mescc-tools-1.9.1.drv srsdkcf2f392mxfk2c9w5a0q2dz26jja-isatty-builder.drv yjp7zwabw9xcm6g42736mbhlvcddw410-mescc-tools-extra-1.9.1.drv zlsfxdxsnzp1nzzw113avl2v0s5mgjpr-kaem-1.9.1.drv
+CA: text:sha256:158jasbdvxzqkygs0jh049q1rylmyai6inw7km22igha70riz60b

@@ -1,0 +1,9 @@
+StorePath: /nix/store/x7isn5xzci8bhqqfghmgkq30172fic8w-help2man-1.49.3.drv
+URL: nar/0y6ya6vl2p1ql080rqw0ypqmdwf1lrcip0id2h60icxlfvyjpwp9.nar
+Compression: none
+FileHash: sha256:0y6ya6vl2p1ql080rqw0ypqmdwf1lrcip0id2h60icxlfvyjpwp9
+FileSize: 2920
+NarHash: sha256:0y6ya6vl2p1ql080rqw0ypqmdwf1lrcip0id2h60icxlfvyjpwp9
+NarSize: 2920
+References: 3vjmwgj5c8bsd50x001l5i5j3p62vpbi-perl-5.42.0.drv 7r80g06cx8p8ivn4k9i1021fan9m9mij-perl5.42.0-gettext-1.07.drv 87sqj49g66k5yi1sf51mih5hf61cfb2q-bash-5.3p9.drv 9nck30zg0dni9apxf0k8xz77j4naz6y8-gettext-1.0.drv cqirchgghfxwbbwm96nizwrayarmbc2w-help2man-1.49.3.tar.xz.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh vm3i040rkmzzpxfl3b4p5gzqvc1ng5zb-stdenv-darwin.drv
+CA: text:sha256:1z1m429q7dyxyrj906r68kbzs9nisqq7bblqmy4a47kql7i6wd34

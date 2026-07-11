@@ -1,0 +1,9 @@
+StorePath: /nix/store/rqgmw52fabrzjpprj4l248kfbcds6frf-intltool-0.51.0.drv
+URL: nar/0rchf75rgi4d5jshcqirc77xhpmim05nv12nnpywwni77gykjlf7.nar
+Compression: none
+FileHash: sha256:0rchf75rgi4d5jshcqirc77xhpmim05nv12nnpywwni77gykjlf7
+FileSize: 2376
+NarHash: sha256:0rchf75rgi4d5jshcqirc77xhpmim05nv12nnpywwni77gykjlf7
+NarSize: 2376
+References: 087yvp0jn18q3ahzijkayk5wf60vsy8p-perl5.42.0-XML-Parser-2.46.drv 4yd1qh0kfi7zc5a2zvi3s2v47vq174lm-perl-5.42.0.drv g7p7rs03xah2w00a142hzas9h4fkwpck-bash-5.3p9.drv k3fdwpa9vh2bdf651ax06dg0sdmwabc5-perl5.26-regex-fixes.patch.drv l0x59a9gpwqh6rxxx2sxbl5nd72r4bc8-stdenv-linux.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh q3lr0rk33w1g4wjdy8y4pn2n0vkhv09f-intltool-0.51.0.tar.gz.drv shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh vlyzhn7cj2w0ckcdvfaaim5i7rrsflp5-gettext-1.0.drv
+CA: text:sha256:02qd774a4kcwa1ch4py6v8dwjfgi43pi0j7am9ywhlmdq9s8xd3m

@@ -1,0 +1,9 @@
+StorePath: /nix/store/l6yb9bz146w392zy8d2ss4dbrg4yd35k-0003-add-rootprefix-to-lookup-dir-paths.patch
+URL: nar/0qf6kng29kclbphglvb1ydgjdigrn6ljz7i40wfp472x467qb968.nar
+Compression: none
+FileHash: sha256:0qf6kng29kclbphglvb1ydgjdigrn6ljz7i40wfp472x467qb968
+FileSize: 1480
+NarHash: sha256:0qf6kng29kclbphglvb1ydgjdigrn6ljz7i40wfp472x467qb968
+NarSize: 1480
+References: 
+CA: fixed:r:sha256:0qf6kng29kclbphglvb1ydgjdigrn6ljz7i40wfp472x467qb968

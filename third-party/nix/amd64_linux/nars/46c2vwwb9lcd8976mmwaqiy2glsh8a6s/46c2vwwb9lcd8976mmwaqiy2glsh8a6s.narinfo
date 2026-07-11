@@ -1,0 +1,9 @@
+StorePath: /nix/store/46c2vwwb9lcd8976mmwaqiy2glsh8a6s-M2-1.9.1.drv
+URL: nar/1jd026s8aq88i3lcp5l1hw6kz9h338icz5l5yr73bs61jch33bc4.nar
+Compression: none
+FileHash: sha256:1jd026s8aq88i3lcp5l1hw6kz9h338icz5l5yr73bs61jch33bc4
+FileSize: 760
+NarHash: sha256:1jd026s8aq88i3lcp5l1hw6kz9h338icz5l5yr73bs61jch33bc4
+NarSize: 760
+References: 9mj2rqzivmn0skmx8kgy0qsrm8n2ph0z-M2-0-0.hex2-1.9.1.drv rxpmjxrz1xnr2pkamsa59afl929cj57k-hex2-1.9.1.drv
+CA: text:sha256:1m2nx1dx8vhm0mwqwc6r6pkrlfygipzrkjg8f5gldwm4yn36nk42

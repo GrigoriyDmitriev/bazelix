@@ -1,0 +1,9 @@
+StorePath: /nix/store/jiqacpdwjllsm8vl83aa5y0gykms068q-0005-Use-std-atomics-and-std-mutex-for-portability.patch
+URL: nar/1gv8bvsfqh60smi48yv9i6yxnw7ajccjmx5nwp0mhpankdr8c6y5.nar
+Compression: none
+FileHash: sha256:1gv8bvsfqh60smi48yv9i6yxnw7ajccjmx5nwp0mhpankdr8c6y5
+FileSize: 7280
+NarHash: sha256:1gv8bvsfqh60smi48yv9i6yxnw7ajccjmx5nwp0mhpankdr8c6y5
+NarSize: 7280
+References: 
+CA: fixed:r:sha256:1gv8bvsfqh60smi48yv9i6yxnw7ajccjmx5nwp0mhpankdr8c6y5

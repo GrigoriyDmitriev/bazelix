@@ -1,0 +1,9 @@
+StorePath: /nix/store/wa6xxcihyrcglxac311wc59lxsfssh9x-common.mk.drv
+URL: nar/1v504psh3wc97di7wshsps75gaap25f4y44j1xk6qm7v4sdd8k04.nar
+Compression: none
+FileHash: sha256:1v504psh3wc97di7wshsps75gaap25f4y44j1xk6qm7v4sdd8k04
+FileSize: 952
+NarHash: sha256:1v504psh3wc97di7wshsps75gaap25f4y44j1xk6qm7v4sdd8k04
+NarSize: 952
+References: 
+CA: text:sha256:17vklj1s49k9ziss8sl9p33fkm1z923m3gxx6vs051lm8fz0qlhq

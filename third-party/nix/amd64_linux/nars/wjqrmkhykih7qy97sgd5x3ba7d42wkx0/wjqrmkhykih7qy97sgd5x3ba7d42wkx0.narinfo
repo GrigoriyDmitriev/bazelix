@@ -1,0 +1,9 @@
+StorePath: /nix/store/wjqrmkhykih7qy97sgd5x3ba7d42wkx0-fwrite-builder.drv
+URL: nar/1sbrp00jb4r6n825nw4pkw7gh6bh7bw03npzr5wv8a0r5q1wl67j.nar
+Compression: none
+FileHash: sha256:1sbrp00jb4r6n825nw4pkw7gh6bh7bw03npzr5wv8a0r5q1wl67j
+FileSize: 1520
+NarHash: sha256:1sbrp00jb4r6n825nw4pkw7gh6bh7bw03npzr5wv8a0r5q1wl67j
+NarSize: 1520
+References: h6pi2cyw7j5liy0fbzq8i1ippcqwdjd3-mes-src-0.27.1.drv m48r7nsm8wgjy69jg442vc7jjdfmcnl7-write-text-file.kaem yjp7zwabw9xcm6g42736mbhlvcddw410-mescc-tools-extra-1.9.1.drv zlsfxdxsnzp1nzzw113avl2v0s5mgjpr-kaem-1.9.1.drv
+CA: text:sha256:146vc8hkmj04bvyf8i751xdfq5ay38m1rs91zsw5f5d2n17imb81

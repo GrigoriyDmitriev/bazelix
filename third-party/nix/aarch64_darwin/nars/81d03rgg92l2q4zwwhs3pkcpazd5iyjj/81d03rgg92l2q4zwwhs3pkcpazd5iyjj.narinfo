@@ -1,0 +1,9 @@
+StorePath: /nix/store/81d03rgg92l2q4zwwhs3pkcpazd5iyjj-kyua-0.13-unstable-2024-01-22.drv
+URL: nar/1paqn9wzg67wnv0r5w5lq4g0qwbzrjs0vidvh2arv3p3v08qm9c6.nar
+Compression: none
+FileHash: sha256:1paqn9wzg67wnv0r5w5lq4g0qwbzrjs0vidvh2arv3p3v08qm9c6
+FileSize: 3528
+NarHash: sha256:1paqn9wzg67wnv0r5w5lq4g0qwbzrjs0vidvh2arv3p3v08qm9c6
+NarSize: 3528
+References: 03hvw6lkwjka6cr1zr60p2lvjzyz3n2a-kyua-check-hook.sh l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh mhq2akmsax4zhpi8776wasjki4mfqxb1-pkgconf-wrapper-2.5.1.drv p3zl5ikknwpx2kkfd7as38ch5hiix4jv-bootstrap-tools.drv pl8p6d220nqc4ynw23rciqpimcy5nv3d-atf-0.23.drv qdkvn258sin1dgs3w2by5i1gk7g7dwk2-sqlite-3.51.2.drv shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh si5xi5adcpz9wkvcisix1g24s2b9ciiz-bootstrap-stage1-stdenv-darwin.drv vvxdkrimzdj0z0j7kja1qvbs69yg5rj8-source.drv wxv3844414miz46la5pfymx2wwdv2i7v-autoreconf-hook.drv yxr6j3lcs9rhak9rw11fh1zbh1k39cja-lutok-0.4.drv
+CA: text:sha256:0ani1gk4vxg07xgbnva08vlpa6jnkwy2fig4dgjdr7smqcrw5a60

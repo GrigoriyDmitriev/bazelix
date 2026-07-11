@@ -1,0 +1,9 @@
+StorePath: /nix/store/81gwh57vnrm6qpw3gxmdmrjsp26dxi7p-find-xml-catalogs.sh
+URL: nar/0ywq4m2bfm3901rd3d4i8mdsbw8iqyd676kqa198zxfc1hr123rj.nar
+Compression: none
+FileHash: sha256:0ywq4m2bfm3901rd3d4i8mdsbw8iqyd676kqa198zxfc1hr123rj
+FileSize: 816
+NarHash: sha256:0ywq4m2bfm3901rd3d4i8mdsbw8iqyd676kqa198zxfc1hr123rj
+NarSize: 816
+References: 
+CA: fixed:r:sha256:0ywq4m2bfm3901rd3d4i8mdsbw8iqyd676kqa198zxfc1hr123rj

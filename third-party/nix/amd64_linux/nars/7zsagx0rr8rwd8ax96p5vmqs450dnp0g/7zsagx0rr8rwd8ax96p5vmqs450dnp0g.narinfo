@@ -1,0 +1,9 @@
+StorePath: /nix/store/7zsagx0rr8rwd8ax96p5vmqs450dnp0g-bluez-headers-5.86.drv
+URL: nar/1vvm5zvjvdkyyi7pg4wjk5l49zhdgcwx5zz3ag586fa46sj1mpz3.nar
+Compression: none
+FileHash: sha256:1vvm5zvjvdkyyi7pg4wjk5l49zhdgcwx5zz3ag586fa46sj1mpz3
+FileSize: 1784
+NarHash: sha256:1vvm5zvjvdkyyi7pg4wjk5l49zhdgcwx5zz3ag586fa46sj1mpz3
+NarSize: 1784
+References: 9zf599d45n6n0iy1bxpg8lpr7sbx7mki-bluez-5.86.tar.xz.drv g7p7rs03xah2w00a142hzas9h4fkwpck-bash-5.3p9.drv l0x59a9gpwqh6rxxx2sxbl5nd72r4bc8-stdenv-linux.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh
+CA: text:sha256:0r15qzfpzrn5xjs156bq8yrk3wxhi5m35bqhfg3cf3yn3cam00m3

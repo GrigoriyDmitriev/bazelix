@@ -1,0 +1,9 @@
+StorePath: /nix/store/34a2brxq8jd08vpzv8ikpddh4pxnni5j-bash-5.3p9.drv
+URL: nar/1sanmd6jmp20qvcv1bcl7qv7a5a3f0q4g4g6705ac9b9g5966bdc.nar
+Compression: none
+FileHash: sha256:1sanmd6jmp20qvcv1bcl7qv7a5a3f0q4g4g6705ac9b9g5966bdc
+FileSize: 5224
+NarHash: sha256:1sanmd6jmp20qvcv1bcl7qv7a5a3f0q4g4g6705ac9b9g5966bdc
+NarSize: 5224
+References: 5m6vm7vkilsgas517yf8f321k5r3g1m3-bash53-003.drv avf6vbj4jmpnn5cdsjyj2693samnvqsa-bash53-001.drv avmqlilnsjmv8lg7442mjb21qx981d2j-bash53-007.drv b6a85082gdkx5whvpmj99kk3cip9jzp3-bootstrap-stage2-gcc-wrapper-15.2.0.drv b9gyq67lyxzyl1wqc6p2kfqmv54f65i9-bootstrap-stage2-stdenv-linux.drv g9s79m6kc2ndsi9z469pmxq5b9nhv78c-update-autotools-gnu-config-scripts-hook.drv gz9irkx06fl1lavrwxkghxnmlm4h5fgh-bash53-008.drv ii3jsqp9rrwv0g21lwbvb94ddg8c5m7n-bash53-002.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh lw7n1gm9yimbrnr00h6l6pb4c9hkb6dc-bash53-009.drv m1gq6x7srswfl66arij6spxqnrp7sdcl-bash53-006.drv n9w1dvf9k6617mqdqj9vr74ajzpq2b3a-bash53-004.drv r989dk196nl9frhnfsa1lb7knhbyjxw6-separate-debug-info.sh sf7cx6m8hjb2f8m0fhq0d2lwndq61xbg-bash53-005.drv shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh xp71jcsjk1jzpa9xdy6hrasn3w306rfp-bison-3.8.2.drv y84saga4qsmk7xrprd0qv8rgdqjk67g1-bash-5.3.tar.gz.drv yq0lz1byj4v2rym2ng23a3nj4n6pvqdj-pgrp-pipe-5.patch z1a6zj82v13glfvrfnhjkpic03y4kppc-bash-static-5.3.drv
+CA: text:sha256:00053bq9jqcvkk25xyv0mn9db0mnvykwk6mlx8dllc7w8afs5aay

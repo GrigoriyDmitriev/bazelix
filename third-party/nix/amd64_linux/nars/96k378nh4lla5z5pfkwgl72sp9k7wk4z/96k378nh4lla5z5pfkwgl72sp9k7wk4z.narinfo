@@ -1,0 +1,9 @@
+StorePath: /nix/store/96k378nh4lla5z5pfkwgl72sp9k7wk4z-libcap-ng-0.9.3.drv
+URL: nar/19hjqkxdq74l0fvh75rqgyabmfxxxg7lkxamiydxl9f031zsj1ak.nar
+Compression: none
+FileHash: sha256:19hjqkxdq74l0fvh75rqgyabmfxxxg7lkxamiydxl9f031zsj1ak
+FileSize: 2648
+NarHash: sha256:19hjqkxdq74l0fvh75rqgyabmfxxxg7lkxamiydxl9f031zsj1ak
+NarSize: 2648
+References: 7mq8skw5qdwpypgy5jcci2qxvhmslnvm-pkg-config-wrapper-0.29.2.drv g7p7rs03xah2w00a142hzas9h4fkwpck-bash-5.3p9.drv jsmjmnb4ry9yysx3snavw80rq968a7d5-autoreconf-hook.drv l0x59a9gpwqh6rxxx2sxbl5nd72r4bc8-stdenv-linux.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh m863gs1sjw2m83xbp6083srmahn7hsp2-source.drv shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh w21cbhiilhcrf1wkbhqj9rcyql2v041z-swig-4.4.1.drv
+CA: text:sha256:1vqilxpz0jajpi9cis9q02fablryz8k19w9yc6ww3k146487sbsh

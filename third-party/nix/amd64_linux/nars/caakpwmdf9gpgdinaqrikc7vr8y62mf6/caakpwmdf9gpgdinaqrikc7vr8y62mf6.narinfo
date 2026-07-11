@@ -1,0 +1,9 @@
+StorePath: /nix/store/caakpwmdf9gpgdinaqrikc7vr8y62mf6-static-link.patch
+URL: nar/00hh1j33vy1sn0c0sh7sp6kal0aihxqc55lbbadqh34pichn8xh4.nar
+Compression: none
+FileHash: sha256:00hh1j33vy1sn0c0sh7sp6kal0aihxqc55lbbadqh34pichn8xh4
+FileSize: 424
+NarHash: sha256:00hh1j33vy1sn0c0sh7sp6kal0aihxqc55lbbadqh34pichn8xh4
+NarSize: 424
+References: 
+CA: fixed:r:sha256:00hh1j33vy1sn0c0sh7sp6kal0aihxqc55lbbadqh34pichn8xh4

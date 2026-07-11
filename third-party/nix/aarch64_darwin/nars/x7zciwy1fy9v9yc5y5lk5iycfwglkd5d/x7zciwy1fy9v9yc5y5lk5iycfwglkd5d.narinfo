@@ -1,0 +1,9 @@
+StorePath: /nix/store/x7zciwy1fy9v9yc5y5lk5iycfwglkd5d-add-flags.sh
+URL: nar/0y36xry0gh6wh6gvkk8kvb4xh5a4g2v572rkqw65i1w1h74f2n0d.nar
+Compression: none
+FileHash: sha256:0y36xry0gh6wh6gvkk8kvb4xh5a4g2v572rkqw65i1w1h74f2n0d
+FileSize: 3656
+NarHash: sha256:0y36xry0gh6wh6gvkk8kvb4xh5a4g2v572rkqw65i1w1h74f2n0d
+NarSize: 3656
+References: 
+CA: fixed:r:sha256:0y36xry0gh6wh6gvkk8kvb4xh5a4g2v572rkqw65i1w1h74f2n0d

@@ -1,0 +1,9 @@
+StorePath: /nix/store/v2zs8r8i5pa89a9qlb979v22jy6s3yj8-clang-at-least-16-LLVMgold-path.patch.drv
+URL: nar/1nsqzwj8zx206fgs7bw9m23g2wpxvfpakz54lry25990426kzrnb.nar
+Compression: none
+FileHash: sha256:1nsqzwj8zx206fgs7bw9m23g2wpxvfpakz54lry25990426kzrnb
+FileSize: 2856
+NarHash: sha256:1nsqzwj8zx206fgs7bw9m23g2wpxvfpakz54lry25990426kzrnb
+NarSize: 2856
+References: 87sqj49g66k5yi1sf51mih5hf61cfb2q-bash-5.3p9.drv aqj6kry6y3m0a1y1rzg972sfw5cn3pz6-bootstrap-stage3-stdenv-darwin.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh qibwgql63779mj8q70zhggjp0qcil8yn-clang-at-least-16-LLVMgold-path.patch rsvjjb8346nrls29jm0pgy82b8nqdkkm-llvm-21.1.8.drv shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh
+CA: text:sha256:1xmligqj0k1kn8dmmmnylrx94h8hlvah91ad45bn4yrc1l96s1d1

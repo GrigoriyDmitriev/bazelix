@@ -1,0 +1,9 @@
+StorePath: /nix/store/bbbyy52mymn1ghzh8kf3h0yxsgddj26d-ungetc.drv
+URL: nar/0yy5rd9pnkdwh8bkxfih0vgryxgvrl3d4w1j17hmc82h9pfrd0dl.nar
+Compression: none
+FileHash: sha256:0yy5rd9pnkdwh8bkxfih0vgryxgvrl3d4w1j17hmc82h9pfrd0dl
+FileSize: 1072
+NarHash: sha256:0yy5rd9pnkdwh8bkxfih0vgryxgvrl3d4w1j17hmc82h9pfrd0dl
+NarSize: 1072
+References: pz3m6g7iabylyazm40p363y8795vybf9-mescc-tools-1.9.1.drv yjp7zwabw9xcm6g42736mbhlvcddw410-mescc-tools-extra-1.9.1.drv ywwjm8pb0vv9dnz5mcqybzmznjz0ix79-ungetc-builder.drv zlsfxdxsnzp1nzzw113avl2v0s5mgjpr-kaem-1.9.1.drv
+CA: text:sha256:1bpi8bidqvr8axx08gmzd5vaq7brdba294glqwa80ckvdpazxqa3

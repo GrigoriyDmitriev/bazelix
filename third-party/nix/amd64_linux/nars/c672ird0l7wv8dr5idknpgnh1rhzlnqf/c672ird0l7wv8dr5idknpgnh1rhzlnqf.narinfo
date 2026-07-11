@@ -1,0 +1,9 @@
+StorePath: /nix/store/c672ird0l7wv8dr5idknpgnh1rhzlnqf-coreutils-5.0.tar.gz.drv
+URL: nar/0qbsnknh2w0vbngyww2yijq4swzm9dg6xwy5kb47kqhmh18qji1v.nar
+Compression: none
+FileHash: sha256:0qbsnknh2w0vbngyww2yijq4swzm9dg6xwy5kb47kqhmh18qji1v
+FileSize: 864
+NarHash: sha256:0qbsnknh2w0vbngyww2yijq4swzm9dg6xwy5kb47kqhmh18qji1v
+NarSize: 864
+References: 
+CA: text:sha256:1vfbimnwrzn6y7kask1fg8jihm04sbpzyf3j4arb1dxkslrfk4nc

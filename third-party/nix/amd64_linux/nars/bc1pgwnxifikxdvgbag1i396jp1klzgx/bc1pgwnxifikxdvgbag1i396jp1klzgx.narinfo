@@ -1,0 +1,9 @@
+StorePath: /nix/store/bc1pgwnxifikxdvgbag1i396jp1klzgx-ntoab-builder.drv
+URL: nar/17pg91akhdhhkmdkrycwv33zjhqrn707bc6rnaipnxb4sshn7h3z.nar
+Compression: none
+FileHash: sha256:17pg91akhdhhkmdkrycwv33zjhqrn707bc6rnaipnxb4sshn7h3z
+FileSize: 1512
+NarHash: sha256:17pg91akhdhhkmdkrycwv33zjhqrn707bc6rnaipnxb4sshn7h3z
+NarSize: 1512
+References: h6pi2cyw7j5liy0fbzq8i1ippcqwdjd3-mes-src-0.27.1.drv m48r7nsm8wgjy69jg442vc7jjdfmcnl7-write-text-file.kaem yjp7zwabw9xcm6g42736mbhlvcddw410-mescc-tools-extra-1.9.1.drv zlsfxdxsnzp1nzzw113avl2v0s5mgjpr-kaem-1.9.1.drv
+CA: text:sha256:1cpxan22fcjvwf3y5vscv3dsqqc888pgqca57xlm3j0mxf19y3zc

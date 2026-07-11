@@ -1,0 +1,9 @@
+StorePath: /nix/store/q1kmlcjpv6jiwpidc8qlq34nbisid4ix-tcl-requires-check-hook.sh
+URL: nar/1828axm6rnsh6vidrszqqy5cmf09b4wf091wjyshm8rja1k81ccq.nar
+Compression: none
+FileHash: sha256:1828axm6rnsh6vidrszqqy5cmf09b4wf091wjyshm8rja1k81ccq
+FileSize: 1624
+NarHash: sha256:1828axm6rnsh6vidrszqqy5cmf09b4wf091wjyshm8rja1k81ccq
+NarSize: 1624
+References: 
+CA: fixed:r:sha256:1828axm6rnsh6vidrszqqy5cmf09b4wf091wjyshm8rja1k81ccq

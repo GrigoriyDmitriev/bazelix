@@ -1,0 +1,9 @@
+StorePath: /nix/store/vcfm0p4v8xv3vccbjkn881bclhdkdli9-gettext-1.0.tar.gz.drv
+URL: nar/0lxibvqaqdwfs2dy5qqbqgy4mpr8l02c3lwsy74kdi3sj5rbjjim.nar
+Compression: none
+FileHash: sha256:0lxibvqaqdwfs2dy5qqbqgy4mpr8l02c3lwsy74kdi3sj5rbjjim
+FileSize: 3880
+NarHash: sha256:0lxibvqaqdwfs2dy5qqbqgy4mpr8l02c3lwsy74kdi3sj5rbjjim
+NarSize: 3880
+References: 3xn2i4kbc424wjrjk1mw23fbp6zc3im6-mirrors-list.drv 5iyybv91b30k2hjsfjkiq76837lqk1jx-bootstrap-stage0-stdenv-darwin.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh p3zl5ikknwpx2kkfd7as38ch5hiix4jv-bootstrap-tools.drv vvlgjnnch92k53af32iwim3d7jdxai3y-builder.sh
+CA: text:sha256:1zqjhh2p1418pvf9p410q0gpnggmbs88rk2wdi581npkxp7wmq7x

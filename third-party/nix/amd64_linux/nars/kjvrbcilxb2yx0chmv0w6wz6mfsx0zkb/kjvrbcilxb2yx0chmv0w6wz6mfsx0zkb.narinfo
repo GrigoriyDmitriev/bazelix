@@ -1,0 +1,9 @@
+StorePath: /nix/store/kjvrbcilxb2yx0chmv0w6wz6mfsx0zkb-perl5.42.0-Test-Requires-0.11.drv
+URL: nar/1dj5cv491ljycxc5famhrfnpj90a4m0p4d9ij8pr3jydjfv0r42f.nar
+Compression: none
+FileHash: sha256:1dj5cv491ljycxc5famhrfnpj90a4m0p4d9ij8pr3jydjfv0r42f
+FileSize: 2328
+NarHash: sha256:1dj5cv491ljycxc5famhrfnpj90a4m0p4d9ij8pr3jydjfv0r42f
+NarSize: 2328
+References: 119w10l5ic8izi6igxqpq0wdmccs9mbc-builder.sh 4yd1qh0kfi7zc5a2zvi3s2v47vq174lm-perl-5.42.0.drv 5ajczf1bipa4lqvxyk1prg981gvndy61-Test-Requires-0.11.tar.gz.drv g7p7rs03xah2w00a142hzas9h4fkwpck-bash-5.3p9.drv l0x59a9gpwqh6rxxx2sxbl5nd72r4bc8-stdenv-linux.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh
+CA: text:sha256:1wnai35i9njgib9w09xgqdgizhhr5l8mq8i2b7j2iyyydcf5kjzd

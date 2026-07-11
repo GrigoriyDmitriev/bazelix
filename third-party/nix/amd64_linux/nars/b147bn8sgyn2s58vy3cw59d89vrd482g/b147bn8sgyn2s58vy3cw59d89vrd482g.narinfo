@@ -1,0 +1,9 @@
+StorePath: /nix/store/b147bn8sgyn2s58vy3cw59d89vrd482g-mbstate.patch.drv
+URL: nar/091v0nj9ha0mcdsmkjfpx3ck5x78sshch7dyi2hr328fq07m81ih.nar
+Compression: none
+FileHash: sha256:091v0nj9ha0mcdsmkjfpx3ck5x78sshch7dyi2hr328fq07m81ih
+FileSize: 984
+NarHash: sha256:091v0nj9ha0mcdsmkjfpx3ck5x78sshch7dyi2hr328fq07m81ih
+NarSize: 984
+References: 
+CA: text:sha256:06jd62d6znsa9xr1c4r2gi2a22lcaqbb8mv6g7nhb3ncbc1ycv1c

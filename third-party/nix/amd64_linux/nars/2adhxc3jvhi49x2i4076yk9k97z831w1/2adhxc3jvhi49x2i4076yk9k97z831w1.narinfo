@@ -1,0 +1,9 @@
+StorePath: /nix/store/2adhxc3jvhi49x2i4076yk9k97z831w1-free.drv
+URL: nar/1lv3rm835h92232xcs9cmr4nyb0xvdsbqmcz7w72119b0037fm72.nar
+Compression: none
+FileHash: sha256:1lv3rm835h92232xcs9cmr4nyb0xvdsbqmcz7w72119b0037fm72
+FileSize: 1064
+NarHash: sha256:1lv3rm835h92232xcs9cmr4nyb0xvdsbqmcz7w72119b0037fm72
+NarSize: 1064
+References: mj28d302q2w5hixap96y39dq8b1la411-free-builder.drv pz3m6g7iabylyazm40p363y8795vybf9-mescc-tools-1.9.1.drv yjp7zwabw9xcm6g42736mbhlvcddw410-mescc-tools-extra-1.9.1.drv zlsfxdxsnzp1nzzw113avl2v0s5mgjpr-kaem-1.9.1.drv
+CA: text:sha256:0awkrxl68hnrhrrhjaa025pshrmf66afz1l2wmpffdj0zsmr6fn1

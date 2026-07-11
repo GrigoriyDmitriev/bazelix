@@ -1,0 +1,9 @@
+StorePath: /nix/store/8cg5flvlb30la9y72cxynvrpkambgkxk-perl5.42.0-Test-Warnings-0.032.drv
+URL: nar/0spjm509d3hgs8r0wzl9ldk6a3ral51i9dcszgxvnql2x95j3pjf.nar
+Compression: none
+FileHash: sha256:0spjm509d3hgs8r0wzl9ldk6a3ral51i9dcszgxvnql2x95j3pjf
+FileSize: 2656
+NarHash: sha256:0spjm509d3hgs8r0wzl9ldk6a3ral51i9dcszgxvnql2x95j3pjf
+NarSize: 2656
+References: 119w10l5ic8izi6igxqpq0wdmccs9mbc-builder.sh 4yd1qh0kfi7zc5a2zvi3s2v47vq174lm-perl-5.42.0.drv bfv3bdh9hq14gs1rjh8n52v43wccwr5b-perl5.42.0-CPAN-Meta-Check-0.018.drv g7p7rs03xah2w00a142hzas9h4fkwpck-bash-5.3p9.drv jjprgi4bnp3qzwjp4x3zjxd16ajflcf5-perl5.42.0-PadWalker-2.5.drv kigiy3abiqkbrsyk2vdc86ndz4v5kwh9-Test-Warnings-0.032.tar.gz.drv l0x59a9gpwqh6rxxx2sxbl5nd72r4bc8-stdenv-linux.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh
+CA: text:sha256:0x9fpn955qd8l4awcnya02mwg74mjx7hcd56x8n8rbw445il5hji

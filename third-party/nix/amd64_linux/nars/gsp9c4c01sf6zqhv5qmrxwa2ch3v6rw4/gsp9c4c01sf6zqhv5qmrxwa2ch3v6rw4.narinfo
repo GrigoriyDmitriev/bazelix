@@ -1,0 +1,9 @@
+StorePath: /nix/store/gsp9c4c01sf6zqhv5qmrxwa2ch3v6rw4-curl-8.20.0.drv
+URL: nar/14pyzwkhgwhdc7bh6fblxn4bvpxbzii0d44bkg3j5lly6jx947af.nar
+Compression: none
+FileHash: sha256:14pyzwkhgwhdc7bh6fblxn4bvpxbzii0d44bkg3j5lly6jx947af
+FileSize: 5232
+NarHash: sha256:14pyzwkhgwhdc7bh6fblxn4bvpxbzii0d44bkg3j5lly6jx947af
+NarSize: 5232
+References: 0c6qppj55m3c4m2gcg36sfgr08iyj91i-fix-wakeup-consumption.patch 0wj4x9yyqzmpks4ghvy8csnkga8j7cps-curl-8.20.0.tar.xz.drv 6rpqkvlgkq37pj7x933rrb6pgy5w319k-nghttp2-1.69.0.drv 77s1v75kfqa76vlk22aczhajafd85a2c-pkg-config-wrapper-0.29.2.drv 7qp2b88ykhrrlhx6iyb602air4vgafqa-krb5-1.22.2.drv 8pf3wji6hg6mh5pfch4g5qai0brcxkii-openssl-3.6.2.drv 92yhjpd6g9n92dxn52xv2f29h55g6n4z-zlib-1.3.2.drv g7p7rs03xah2w00a142hzas9h4fkwpck-bash-5.3p9.drv kgfr6qdn4ihrmpwdzhy30gnih48jd05i-perl-5.42.0.drv l0x59a9gpwqh6rxxx2sxbl5nd72r4bc8-stdenv-linux.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh r989dk196nl9frhnfsa1lb7knhbyjxw6-separate-debug-info.sh shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh vpdhcvacirvn053yh420xwh13rj67a23-libssh2-1.11.1.drv
+CA: text:sha256:0p2nj8hidsqafxgayqvyps6j4ksad5hh5r19m9qrfhfbb6vax9k1

@@ -1,0 +1,9 @@
+StorePath: /nix/store/268p0jcm6cm8y48mzwfm47ylrz61ldg5-vector.drv
+URL: nar/0aaiyfm9l9czwdgfb0mfjj9p4fsyg16w0z9xmrxnbmamc58rgys9.nar
+Compression: none
+FileHash: sha256:0aaiyfm9l9czwdgfb0mfjj9p4fsyg16w0z9xmrxnbmamc58rgys9
+FileSize: 1072
+NarHash: sha256:0aaiyfm9l9czwdgfb0mfjj9p4fsyg16w0z9xmrxnbmamc58rgys9
+NarSize: 1072
+References: 7nq167q7zsw74gprqg48hzxzbcb3z42p-vector-builder.drv pz3m6g7iabylyazm40p363y8795vybf9-mescc-tools-1.9.1.drv yjp7zwabw9xcm6g42736mbhlvcddw410-mescc-tools-extra-1.9.1.drv zlsfxdxsnzp1nzzw113avl2v0s5mgjpr-kaem-1.9.1.drv
+CA: text:sha256:1gwq4dppmhc0il84ymznmf1yyrl68q72mqk37r1psfsr1ln30yzx

@@ -1,0 +1,9 @@
+StorePath: /nix/store/hb0qizyzafw50kk7yc1fw5l1jmwvab9p-unifdef-fix-build-with-gcc15.patch
+URL: nar/1zrm52v03x88b6ncxbii8xd1ihmk31hw0h360md9dm3mam0lg6jq.nar
+Compression: none
+FileHash: sha256:1zrm52v03x88b6ncxbii8xd1ihmk31hw0h360md9dm3mam0lg6jq
+FileSize: 2040
+NarHash: sha256:1zrm52v03x88b6ncxbii8xd1ihmk31hw0h360md9dm3mam0lg6jq
+NarSize: 2040
+References: 
+CA: fixed:r:sha256:1zrm52v03x88b6ncxbii8xd1ihmk31hw0h360md9dm3mam0lg6jq

@@ -1,0 +1,9 @@
+StorePath: /nix/store/v17h3bbz3iw2xvlk4501nwbyalplrfgg-gtk-doc-1.35.1.drv
+URL: nar/182vvmyn38ldyglwhxakbv3b3qf5j1y0iky3vmyvm5qzvy6vm3lq.nar
+Compression: none
+FileHash: sha256:182vvmyn38ldyglwhxakbv3b3qf5j1y0iky3vmyvm5qzvy6vm3lq
+FileSize: 5432
+NarHash: sha256:182vvmyn38ldyglwhxakbv3b3qf5j1y0iky3vmyvm5qzvy6vm3lq
+NarSize: 5432
+References: 04rbk6kagk363immkag37klfnhkkfgdi-python3.13-pygments-2.20.0.drv 26z8pzry96y9c1vk7xyic0h1padg60y4-ensure-newer-sources-hook.drv 59h75001a3qznnqjbxadn0isbxc4ipxq-libxslt-1.1.45.drv 5jk9rf6jdj3psbfmjrznzsrzj6xlw6x3-wrap-python-hook.drv 6l8rwirmw3bj157bc439187x3j899fyz-meson-1.10.2.drv 73nz3l4qpa8mjmdw39nynfhkbmdf1s5a-respect-xml-catalog-files-var.patch 812kkpidsm3zrxxnk8mk6zxlf6naj4a7-docbook-xml-4.3.drv 87sqj49g66k5yi1sf51mih5hf61cfb2q-bash-5.3p9.drv 9nck30zg0dni9apxf0k8xz77j4naz6y8-gettext-1.0.drv 9yq212m15lyqpzqa5g2wzk1x3bi8v0r2-python-catch-conflicts-hook.drv aghfz07k84v9lkach1pw290ff3wz5aa8-docbook-xsl-nons-1.79.2.drv azmhy5dczy9vyy6549cys9923k6ylkqf-source.drv f1q2j0k9id7bn0arv62r6n158my40pfn-ninja-1.13.2.drv ffz1bwjdzglryqx0pn3jngal4bz66xfh-python3-3.13.13.drv hgfmcqfq0jmdf5vwmjg1l9qgdhbyiyms-pkg-config-wrapper-0.29.2.drv jb19gvqdpbij0p1swzpzvkdypx5s1wk7-python-imports-check-hook.sh.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh vm3i040rkmzzpxfl3b4p5gzqvc1ng5zb-stdenv-darwin.drv wr4nyd2177014p3l9hssjm27vl30apzn-python-remove-tests-dir-hook.drv y9i1967wgrb91ibmrjqji5l5z807kzlc-python-namespaces-hook.sh.drv yia52hgzi01w89wdiy26qswbhkccizjv-python-remove-bin-bytecode-hook.drv ylh689waf9dnq6ycr2g7c84svhc6597h-python3.13-lxml-6.0.2.drv
+CA: text:sha256:1ikhhklibi2wd6pzhdfrilydzh3809pk95ncsbzqfj2hx489mq30

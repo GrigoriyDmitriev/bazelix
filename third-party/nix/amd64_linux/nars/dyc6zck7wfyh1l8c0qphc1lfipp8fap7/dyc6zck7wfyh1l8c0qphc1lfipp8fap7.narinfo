@@ -1,0 +1,9 @@
+StorePath: /nix/store/dyc6zck7wfyh1l8c0qphc1lfipp8fap7-bash-interactive-5.3p9.drv
+URL: nar/0f4vf5sk1lva1y96gw1px6ml0c1m68lm9hva8zbq2byw9yagy14v.nar
+Compression: none
+FileHash: sha256:0f4vf5sk1lva1y96gw1px6ml0c1m68lm9hva8zbq2byw9yagy14v
+FileSize: 5496
+NarHash: sha256:0f4vf5sk1lva1y96gw1px6ml0c1m68lm9hva8zbq2byw9yagy14v
+NarSize: 5496
+References: 0fh3c8qplv8m3aik7rgf84wix1vj25vd-bash53-006.drv 1aagj2yk4bb0v8d8gbr2nqhzxbz6pbhm-bash53-005.drv 4mn1w9fkx88pf2sz63kz2ljyrl169zbs-bash53-003.drv 5pmagjqbcssvzmr64frwsad580bph872-bash53-002.drv bmwhgbaq6jk87imr4nsldixk9ccc1vl4-gcc-wrapper-15.2.0.drv bxszim345wy6rvs9b9h6p91b0k3jhi7s-bash53-009.drv g7p7rs03xah2w00a142hzas9h4fkwpck-bash-5.3p9.drv l0x59a9gpwqh6rxxx2sxbl5nd72r4bc8-stdenv-linux.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh m0y266dli2zd4rakrgz4hig2pc883h22-readline-8.3p3.drv m204c5sjbbmswhvdv8lpx91m68sh0yl9-bash53-008.drv mlabf5fa9g99d0jy832xna9nmgbnmb2k-bash53-007.drv nknz8ri8dklpxl4gflr6sln7z6djfvz4-bison-3.8.2.drv q0qbhkszbw4wmrqc6yrdn1p0nniwrsim-bash-5.3.tar.gz.drv qihvdg8al0bzhnw99vgj9y14vyrmf089-bash53-001.drv r989dk196nl9frhnfsa1lb7knhbyjxw6-separate-debug-info.sh rn4mgvxqm1d1hv6laq3kkajmz2gsnqkp-bash53-004.drv sgppq7c6yjbjvwd02gmdnvjdldyvgf93-update-autotools-gnu-config-scripts-hook.drv shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh yq0lz1byj4v2rym2ng23a3nj4n6pvqdj-pgrp-pipe-5.patch
+CA: text:sha256:1d59l2q8n6mdibgqyawg44b2ngii279m7c3204k8vpgwqr0r55s8

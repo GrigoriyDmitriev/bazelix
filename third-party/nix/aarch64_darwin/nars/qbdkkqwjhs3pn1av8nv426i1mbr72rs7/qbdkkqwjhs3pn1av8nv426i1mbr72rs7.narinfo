@@ -1,0 +1,9 @@
+StorePath: /nix/store/qbdkkqwjhs3pn1av8nv426i1mbr72rs7-0017-Fix-dyldinfo-build.patch
+URL: nar/1nl3z623kv9mgklk3y7ivj9ba1x5xaniqkcy68a5fqqdslrdj2nv.nar
+Compression: none
+FileHash: sha256:1nl3z623kv9mgklk3y7ivj9ba1x5xaniqkcy68a5fqqdslrdj2nv
+FileSize: 1560
+NarHash: sha256:1nl3z623kv9mgklk3y7ivj9ba1x5xaniqkcy68a5fqqdslrdj2nv
+NarSize: 1560
+References: 
+CA: fixed:r:sha256:1nl3z623kv9mgklk3y7ivj9ba1x5xaniqkcy68a5fqqdslrdj2nv

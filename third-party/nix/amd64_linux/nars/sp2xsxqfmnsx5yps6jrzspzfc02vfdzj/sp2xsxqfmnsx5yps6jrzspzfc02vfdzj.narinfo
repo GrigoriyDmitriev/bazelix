@@ -1,0 +1,9 @@
+StorePath: /nix/store/sp2xsxqfmnsx5yps6jrzspzfc02vfdzj-c-ares-1.34.6.drv
+URL: nar/0n1wx6cmc85s7s0y4likh0nlplj2ql7zc707fl49k5pwyqm516n6.nar
+Compression: none
+FileHash: sha256:0n1wx6cmc85s7s0y4likh0nlplj2ql7zc707fl49k5pwyqm516n6
+FileSize: 2256
+NarHash: sha256:0n1wx6cmc85s7s0y4likh0nlplj2ql7zc707fl49k5pwyqm516n6
+NarSize: 2256
+References: b05bdacrd7clc3k8fbi6gg4dk9i5x7f5-c-ares-1.34.6.tar.gz.drv g7p7rs03xah2w00a142hzas9h4fkwpck-bash-5.3p9.drv l0x59a9gpwqh6rxxx2sxbl5nd72r4bc8-stdenv-linux.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh sgppq7c6yjbjvwd02gmdnvjdldyvgf93-update-autotools-gnu-config-scripts-hook.drv shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh
+CA: text:sha256:11qlx3zfl6cmn4jrz788n1d6ps1bf9nbni0idsw7kdnhng7vb2d0

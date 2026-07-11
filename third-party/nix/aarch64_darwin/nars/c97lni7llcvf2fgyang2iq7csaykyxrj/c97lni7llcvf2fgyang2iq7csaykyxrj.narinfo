@@ -1,0 +1,9 @@
+StorePath: /nix/store/c97lni7llcvf2fgyang2iq7csaykyxrj-0001-PR-745-streamout-Don-t-flush-when-trying-to-set-nega.patch
+URL: nar/1ri1j94mibidqlrddblj26m3620i8gr76y162p4yfg9rks1q07bq.nar
+Compression: none
+FileHash: sha256:1ri1j94mibidqlrddblj26m3620i8gr76y162p4yfg9rks1q07bq
+FileSize: 1728
+NarHash: sha256:1ri1j94mibidqlrddblj26m3620i8gr76y162p4yfg9rks1q07bq
+NarSize: 1728
+References: 
+CA: fixed:r:sha256:1ri1j94mibidqlrddblj26m3620i8gr76y162p4yfg9rks1q07bq

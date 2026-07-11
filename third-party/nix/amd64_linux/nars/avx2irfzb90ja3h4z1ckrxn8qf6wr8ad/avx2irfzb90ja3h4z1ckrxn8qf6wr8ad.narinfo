@@ -1,0 +1,9 @@
+StorePath: /nix/store/avx2irfzb90ja3h4z1ckrxn8qf6wr8ad-gnulib-20241001.drv
+URL: nar/0p1w4lm3v9x6fayrapvjafnws1r58majqnxf7zdr5iqhpz1ma0kn.nar
+Compression: none
+FileHash: sha256:0p1w4lm3v9x6fayrapvjafnws1r58majqnxf7zdr5iqhpz1ma0kn
+FileSize: 2296
+NarHash: sha256:0p1w4lm3v9x6fayrapvjafnws1r58majqnxf7zdr5iqhpz1ma0kn
+NarSize: 2296
+References: 4yd1qh0kfi7zc5a2zvi3s2v47vq174lm-perl-5.42.0.drv d8rrzn9gg475brqyfpdaa3w76gzwmvx4-python3-3.13.13.drv g7p7rs03xah2w00a142hzas9h4fkwpck-bash-5.3p9.drv kdgvvp9gwwhwwzy1msahai0jshml7ay0-gnulib-0a01f67.drv l0x59a9gpwqh6rxxx2sxbl5nd72r4bc8-stdenv-linux.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh
+CA: text:sha256:062sjdlljawwr8gqm9hk737hvfh13mvjlrf5aj0lqrx4n61c2kd4

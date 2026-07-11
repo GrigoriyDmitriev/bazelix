@@ -1,0 +1,9 @@
+StorePath: /nix/store/0q1fkyw9jc9fafyswh9gkv48wph52yzy-isl-0.24.tar.bz2.drv
+URL: nar/16lahpribng36idhpxfqaaavsvs0n0x9crkqnn1wjjhnigvimn9l.nar
+Compression: none
+FileHash: sha256:16lahpribng36idhpxfqaaavsvs0n0x9crkqnn1wjjhnigvimn9l
+FileSize: 848
+NarHash: sha256:16lahpribng36idhpxfqaaavsvs0n0x9crkqnn1wjjhnigvimn9l
+NarSize: 848
+References: 
+CA: text:sha256:0x3x0i9cgxymkwyb9s6lwfihaa69zdldkbyi0j8z8dw0ng6msg1r

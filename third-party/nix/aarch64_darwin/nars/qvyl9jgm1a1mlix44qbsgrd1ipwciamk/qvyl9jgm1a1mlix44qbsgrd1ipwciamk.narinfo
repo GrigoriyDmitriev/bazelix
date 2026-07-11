@@ -1,0 +1,9 @@
+StorePath: /nix/store/qvyl9jgm1a1mlix44qbsgrd1ipwciamk-X86-support-extension.patch
+URL: nar/0y09ayg2lmpgj0bp7j3w13y5s79sxc5k8flw8yk3m7lzjsdi9za9.nar
+Compression: none
+FileHash: sha256:0y09ayg2lmpgj0bp7j3w13y5s79sxc5k8flw8yk3m7lzjsdi9za9
+FileSize: 800
+NarHash: sha256:0y09ayg2lmpgj0bp7j3w13y5s79sxc5k8flw8yk3m7lzjsdi9za9
+NarSize: 800
+References: 
+CA: fixed:r:sha256:0y09ayg2lmpgj0bp7j3w13y5s79sxc5k8flw8yk3m7lzjsdi9za9

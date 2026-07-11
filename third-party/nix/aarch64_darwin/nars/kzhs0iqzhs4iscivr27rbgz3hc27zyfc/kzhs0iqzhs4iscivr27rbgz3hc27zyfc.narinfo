@@ -1,0 +1,9 @@
+StorePath: /nix/store/kzhs0iqzhs4iscivr27rbgz3hc27zyfc-lua-setup-hook
+URL: nar/100wjccnj1wc135k6iiw967b8zhylsr6aizcdkqv5zj2c4zc33yn.nar
+Compression: none
+FileHash: sha256:100wjccnj1wc135k6iiw967b8zhylsr6aizcdkqv5zj2c4zc33yn
+FileSize: 184
+NarHash: sha256:100wjccnj1wc135k6iiw967b8zhylsr6aizcdkqv5zj2c4zc33yn
+NarSize: 184
+References: 
+CA: text:sha256:1922nwjwgrikj5pm75x2im9yrdf6gr0yjqwida54kdbvaqpr4y03

@@ -1,0 +1,9 @@
+StorePath: /nix/store/r989dk196nl9frhnfsa1lb7knhbyjxw6-separate-debug-info.sh
+URL: nar/0s4qbnc7af9kp965s0wcc84l3l7zilsvl0wrj8irbdlw38ds46kw.nar
+Compression: none
+FileHash: sha256:0s4qbnc7af9kp965s0wcc84l3l7zilsvl0wrj8irbdlw38ds46kw
+FileSize: 5192
+NarHash: sha256:0s4qbnc7af9kp965s0wcc84l3l7zilsvl0wrj8irbdlw38ds46kw
+NarSize: 5192
+References: 
+CA: fixed:r:sha256:0s4qbnc7af9kp965s0wcc84l3l7zilsvl0wrj8irbdlw38ds46kw

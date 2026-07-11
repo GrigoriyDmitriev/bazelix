@@ -1,0 +1,9 @@
+StorePath: /nix/store/46s1ihj1l58kgdwy02vwvwam0z5vx1ar-getc.drv
+URL: nar/110vw1avg8w6riz97x5dk5kw1v95cgcvwy6r66hrbq093kv5fayr.nar
+Compression: none
+FileHash: sha256:110vw1avg8w6riz97x5dk5kw1v95cgcvwy6r66hrbq093kv5fayr
+FileSize: 1064
+NarHash: sha256:110vw1avg8w6riz97x5dk5kw1v95cgcvwy6r66hrbq093kv5fayr
+NarSize: 1064
+References: n55h30m46ndihq18phz5n0cr6ii0jzmb-getc-builder.drv pz3m6g7iabylyazm40p363y8795vybf9-mescc-tools-1.9.1.drv yjp7zwabw9xcm6g42736mbhlvcddw410-mescc-tools-extra-1.9.1.drv zlsfxdxsnzp1nzzw113avl2v0s5mgjpr-kaem-1.9.1.drv
+CA: text:sha256:0q6k47x4q7q14v5gnhpyrcmdd98kp9fw6wqypi44jx0asipj9rwq

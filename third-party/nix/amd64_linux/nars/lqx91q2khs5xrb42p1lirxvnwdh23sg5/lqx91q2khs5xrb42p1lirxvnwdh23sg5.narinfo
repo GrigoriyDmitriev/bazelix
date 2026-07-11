@@ -1,0 +1,9 @@
+StorePath: /nix/store/lqx91q2khs5xrb42p1lirxvnwdh23sg5-memmem.drv
+URL: nar/1i61kg9wwqvs0sybpq7fx5p0q9p0h1ahfcfl2skfh0ydl0am1w78.nar
+Compression: none
+FileHash: sha256:1i61kg9wwqvs0sybpq7fx5p0q9p0h1ahfcfl2skfh0ydl0am1w78
+FileSize: 1072
+NarHash: sha256:1i61kg9wwqvs0sybpq7fx5p0q9p0h1ahfcfl2skfh0ydl0am1w78
+NarSize: 1072
+References: 7syw1g6xr2zqzv38cpfq043pz9n8qffy-memmem-builder.drv pz3m6g7iabylyazm40p363y8795vybf9-mescc-tools-1.9.1.drv yjp7zwabw9xcm6g42736mbhlvcddw410-mescc-tools-extra-1.9.1.drv zlsfxdxsnzp1nzzw113avl2v0s5mgjpr-kaem-1.9.1.drv
+CA: text:sha256:0z4f4ds4cd615rs24qsspbp5wwpd0z5w3h629qk484v3x1fjyg64

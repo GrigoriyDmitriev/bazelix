@@ -1,0 +1,9 @@
+StorePath: /nix/store/5lxs1gv8az7wrg7ds6jd41bmjqm0pqq7-perl5.42.0-HTML-Parser-3.81.drv
+URL: nar/1ikjsf7yxkyh38my07l5z2b3a3r0a9sclw18p97am9lkfkk8l8r9.nar
+Compression: none
+FileHash: sha256:1ikjsf7yxkyh38my07l5z2b3a3r0a9sclw18p97am9lkfkk8l8r9
+FileSize: 2632
+NarHash: sha256:1ikjsf7yxkyh38my07l5z2b3a3r0a9sclw18p97am9lkfkk8l8r9
+NarSize: 2632
+References: 119w10l5ic8izi6igxqpq0wdmccs9mbc-builder.sh 4yd1qh0kfi7zc5a2zvi3s2v47vq174lm-perl-5.42.0.drv g7p7rs03xah2w00a142hzas9h4fkwpck-bash-5.3p9.drv ifjpgxi99sbwk85ri2vd6ynzy4iarprc-HTML-Parser-3.81.tar.gz.drv kz2sllm5q23bc5wb7k919lmasb9kgk61-perl5.42.0-HTTP-Message-6.45.drv l0x59a9gpwqh6rxxx2sxbl5nd72r4bc8-stdenv-linux.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh nqvb67wzhckaabk4p4cgg88wf4ndxaaf-perl5.42.0-HTML-Tagset-3.20.drv
+CA: text:sha256:0a9cpbfld69c9gz1bx2madbh32w4a45qa973ijkqvypqhzg16jv5

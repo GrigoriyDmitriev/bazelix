@@ -1,0 +1,9 @@
+StorePath: /nix/store/1lqhs5i9dhlmk0xr458pzn0gh2alnjlv-clang-21.1.8.drv
+URL: nar/1xaip49k83zrvbribjsxq2i0bllbclgv8vyn8fq4lv52gv9kcqwc.nar
+Compression: none
+FileHash: sha256:1xaip49k83zrvbribjsxq2i0bllbclgv8vyn8fq4lv52gv9kcqwc
+FileSize: 5576
+NarHash: sha256:1xaip49k83zrvbribjsxq2i0bllbclgv8vyn8fq4lv52gv9kcqwc
+NarSize: 5576
+References: 4qh1l55wx654v0ls51dg1wdi5xy93w9b-purity.patch 87sqj49g66k5yi1sf51mih5hf61cfb2q-bash-5.3p9.drv 8lr6ldlf6hv4qgaaiwsqrnlihvnadynd-cmake-minimal-4.1.2.drv 96cbfymn788ssbhmay4sy7h268qg81fl-gnu-install-dirs.patch 9pna9ywrwl0qhm1r8gy9p2s3ikr08mgh-clang-src-21.1.8.drv csz6pb79ig0901195svb0d83m7j7sv9f-libxml2-2.15.3.drv i3rmqd0w8qv7jxdx6m4gcwai76p8cg75-llvm-tblgen-21.1.8.drv j14440xwmyvjplanl9wij2p933smwdmq-fix-darwin-dylib-names-hook.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh qb7zamihb7ywsbk8cfqznqvj02057rbf-python3-3.13.13.drv r5vn3hvq58asq660qqxlshxvck6cvlki-ninja-1.13.2.drv rsvjjb8346nrls29jm0pgy82b8nqdkkm-llvm-21.1.8.drv shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh v2zs8r8i5pa89a9qlb979v22jy6s3yj8-clang-at-least-16-LLVMgold-path.patch.drv xaqwai6nng02nic1jkcfsakjx9xdrnj1-bootstrap-stage3-stdenv-darwin.drv
+CA: text:sha256:18i4mxijji23zrgvfh510ic4sbg6cf1sz5gnwncm2lr6dv5vnbrw

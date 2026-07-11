@@ -1,0 +1,9 @@
+StorePath: /nix/store/ibqr7n0c1i9klzn5hmnkv6rqp46kx56z-apple-sdk-14.4.drv
+URL: nar/15ssjlw482r32ldjhc0x2sy3kqwjklgazk0bn9d5gqxlcl5bvzl7.nar
+Compression: none
+FileHash: sha256:15ssjlw482r32ldjhc0x2sy3kqwjklgazk0bn9d5gqxlcl5bvzl7
+FileSize: 17992
+NarHash: sha256:15ssjlw482r32ldjhc0x2sy3kqwjklgazk0bn9d5gqxlcl5bvzl7
+NarSize: 17992
+References: 2gnfyq2gh1bzll52mygsdvvbv7x9yw40-macOS-SDK-14.4.drv 50p7q3d1zv69spfad9br4s73y3cl19pj-cctools-binutils-darwin-1010.6.drv 5vjpp7p9gp86xqx62m2qnsbh3512i3j7-xcbuild-0.1.1-unstable-2019-11-20.drv 77r34qkzin35ssw7qmgpidz0qvrqhbr8-Info.plist 7pzpdmk3f88yp18kdlxi18s3fdjx6xix-jq-1.8.1.drv 87sqj49g66k5yi1sf51mih5hf61cfb2q-bash-5.3p9.drv aqj6kry6y3m0a1y1rzg972sfw5cn3pz6-bootstrap-stage3-stdenv-darwin.drv fl3nz747b15052mr32ngpbvwgz8110q1-cctools-1010.6.drv gjmj5s1ly1dab71fswbwlrnkbnyv7i3j-libutil-73.drv irkbdz86bxcbd2c206gqx4m1csj09g53-libiconv-113.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh njbyl7b42myksy2s6dr92ggh426qa5vp-ncurses-6.6.drv nvrgglmfrk518zr8srz9p21x60xk1vl1-sdk-hook.sh.drv rsvjjb8346nrls29jm0pgy82b8nqdkkm-llvm-21.1.8.drv shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh sni9vvag1cdp6kwhyfx2w2s6gn4lqmhs-libsbuf-14.1.0.drv v8i48h6ai9cjlyyymdb7qs0s7kjvjd75-CoreSymbolication-0-unstable-2018-06-17.drv v9034cqc4h5bm10z4vz3n1q2n55grv5y-role.bash w3zv5r77gah2v00m521k1lbcfcff259j-Architectures.xcspec wl8lzf0dqnzbbhn18llpq4yzpfvkvizi-ToolchainInfo.plist wlqrp6s1adp7vjq67aiwpr5r92zx3i0j-libresolv-93.drv wyi4kwckjn9h4mmif64cs72i4pd0xv0f-cups-headers-2.4.19.drv y4vv5fm874y0wbq5qpj6wzn7kbigrpp3-ProductTypes.xcspec zmjg2cgh3l8wh26wa2mfa9ynn6qlq370-PackageTypes.xcspec
+CA: text:sha256:19ygr2qv9f238fh7ah2yqxljh2m2hzgxr1bg9pxjyy85zil8ynmv

@@ -1,0 +1,9 @@
+StorePath: /nix/store/97vcl1k22s7s4zb1zalb44k0y2cnn6x1-pypa-build-hook.sh.drv
+URL: nar/0bdyx4pagjxvgr4sab3ki5m41f05qdqgrk8qc31z0zsywkmqffkj.nar
+Compression: none
+FileHash: sha256:0bdyx4pagjxvgr4sab3ki5m41f05qdqgrk8qc31z0zsywkmqffkj
+FileSize: 2496
+NarHash: sha256:0bdyx4pagjxvgr4sab3ki5m41f05qdqgrk8qc31z0zsywkmqffkj
+NarSize: 2496
+References: 47klc8xib0l9ma2qkklsx68db6l1n3w3-python3.13-bootstrap-build-1.4.4.drv 7pklannin3b2frkshrlrl4k4xm43xhzc-bootstrap-stage1-stdenv-darwin.drv f4bmyw30gijjmcdz66j724ll3cdzbah7-pypa-build-hook.sh l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh p3zl5ikknwpx2kkfd7as38ch5hiix4jv-bootstrap-tools.drv shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh
+CA: text:sha256:18zsfsmrkkaivdf10a1g446hi7kp4bllrb0v1zk1gr50g42w0c88

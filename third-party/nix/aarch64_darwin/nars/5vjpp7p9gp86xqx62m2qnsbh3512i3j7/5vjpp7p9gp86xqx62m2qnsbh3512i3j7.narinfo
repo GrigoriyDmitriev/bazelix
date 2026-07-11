@@ -1,0 +1,9 @@
+StorePath: /nix/store/5vjpp7p9gp86xqx62m2qnsbh3512i3j7-xcbuild-0.1.1-unstable-2019-11-20.drv
+URL: nar/038kv5c5zjszha30s6nv5ff1zy2h4fd0ydcw9g6hywk9k2p5y0f3.nar
+Compression: none
+FileHash: sha256:038kv5c5zjszha30s6nv5ff1zy2h4fd0ydcw9g6hywk9k2p5y0f3
+FileSize: 5712
+NarHash: sha256:038kv5c5zjszha30s6nv5ff1zy2h4fd0ydcw9g6hywk9k2p5y0f3
+NarSize: 5712
+References: 4j4l1gkzxsw1m4p014frf42bbzmza8zs-bash-5.3p9.drv 5xcvxhq9n738m37n3ikq4p4ld7hwvmvp-libpng-apng-1.6.58.drv 8lr6ldlf6hv4qgaaiwsqrnlihvnadynd-cmake-minimal-4.1.2.drv bd6qgq10q1a160zvzi006zz1s4cz2ry1-Suppress-unknown-key-warnings.patch cczqayv7dpriwbzx7ayscj0mh1jawab9-source.drv csz6pb79ig0901195svb0d83m7j7sv9f-libxml2-2.15.3.drv h5w1irii5ysndzw79svj87llmxhj0k7a-includes.patch j5ld85qblan1v300z8lhnfqim0f8wm6j-bootstrap-stage2-stdenv-darwin.drv jhk43cd53vh3ks1nzx4byravb51xm5zx-make-binary-wrapper-hook.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh lxx4zsnpxs21wxfjls7pp7lyc7k7xx72-source.drv m6vy5dw3cw56xz82p8angdj9z52b46m6-zlib-1.3.2.drv nkfrbj2dghgkss0rm2lmgjsv24k06dmq-source.drv nkkdyw3igr31xcdypzlz99idkzjk2c21-fix-interactive-apps.patch r5vn3hvq58asq660qqxlshxvck6cvlki-ninja-1.13.2.drv r823b8kgr3rlzcb5jg1mqnadqmr6izxs-Use-system-toolchain-for-usr-bin.patch shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh sxi2lz19ry6v718w3yym08ycpypvnf32-fix-no-home-directory-crash.patch
+CA: text:sha256:1fp5s6pfbxcr9kajssjrxx3qfgsszqngf40apx90lga63ybixikn

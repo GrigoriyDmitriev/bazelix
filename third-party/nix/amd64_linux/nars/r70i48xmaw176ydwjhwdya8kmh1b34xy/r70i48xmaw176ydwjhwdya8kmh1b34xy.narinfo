@@ -1,0 +1,9 @@
+StorePath: /nix/store/r70i48xmaw176ydwjhwdya8kmh1b34xy-abtol-builder.drv
+URL: nar/0s7044ni2iix1ngg72m8m7mvp9l0mj4fcvzd6gmprj6yx4zqmjlf.nar
+Compression: none
+FileHash: sha256:0s7044ni2iix1ngg72m8m7mvp9l0mj4fcvzd6gmprj6yx4zqmjlf
+FileSize: 1512
+NarHash: sha256:0s7044ni2iix1ngg72m8m7mvp9l0mj4fcvzd6gmprj6yx4zqmjlf
+NarSize: 1512
+References: h6pi2cyw7j5liy0fbzq8i1ippcqwdjd3-mes-src-0.27.1.drv m48r7nsm8wgjy69jg442vc7jjdfmcnl7-write-text-file.kaem yjp7zwabw9xcm6g42736mbhlvcddw410-mescc-tools-extra-1.9.1.drv zlsfxdxsnzp1nzzw113avl2v0s5mgjpr-kaem-1.9.1.drv
+CA: text:sha256:0v663cmq2q4c5zv5099d6lyx2dinw8mbw3hkc9pdk2jidybflpv6

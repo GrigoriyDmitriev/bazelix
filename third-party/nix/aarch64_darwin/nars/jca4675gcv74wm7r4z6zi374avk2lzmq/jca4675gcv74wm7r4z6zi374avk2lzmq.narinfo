@@ -1,0 +1,9 @@
+StorePath: /nix/store/jca4675gcv74wm7r4z6zi374avk2lzmq-flex-2.6.4.drv
+URL: nar/00b22054jhjdxl5pqi7790nlbaxavmpgg85prkjz9bdihj1sd5wj.nar
+Compression: none
+FileHash: sha256:00b22054jhjdxl5pqi7790nlbaxavmpgg85prkjz9bdihj1sd5wj
+FileSize: 3032
+NarHash: sha256:00b22054jhjdxl5pqi7790nlbaxavmpgg85prkjz9bdihj1sd5wj
+NarSize: 3032
+References: 25rlxjsg6ili9a23rysq0prkq111sq7n-clang-wrapper-21.1.8.drv 87sqj49g66k5yi1sf51mih5hf61cfb2q-bash-5.3p9.drv bmyff3kcpqibmwmfph5a1lh815728yx3-gnum4-1.4.21.drv hyd4qy0l7vry5fsml3clw2b19jl5rflw-flex-2.6.4.tar.gz.drv i0i0npbxbqlynpgrr8allcg8paza4g43-gcc-15.patch.drv iq642rhbgxj1a32xymvm8hycga5c72da-bison-3.8.2.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh vm3i040rkmzzpxfl3b4p5gzqvc1ng5zb-stdenv-darwin.drv w6rpayb0lc5pbl79wavdqspvhyr14vy9-autoreconf-hook.drv ww9i5nbkkgp4jm4xqj5k2klzh6jsyvq9-glibc-2.26.patch.drv x7isn5xzci8bhqqfghmgkq30172fic8w-help2man-1.49.3.drv
+CA: text:sha256:01zhy2pgasipxkb9h6kasddc0081zdw8y0p7c040z606dcryi7z6

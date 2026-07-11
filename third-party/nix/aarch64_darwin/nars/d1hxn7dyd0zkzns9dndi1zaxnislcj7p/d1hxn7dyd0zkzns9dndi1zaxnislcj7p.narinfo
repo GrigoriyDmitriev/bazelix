@@ -1,0 +1,9 @@
+StorePath: /nix/store/d1hxn7dyd0zkzns9dndi1zaxnislcj7p-0002-Add-CF_EXPORT-To-const-symbols.patch
+URL: nar/07v78icv518m7bl1vrcbrpgj0180ix3f2nssbj5gp480i9xzw454.nar
+Compression: none
+FileHash: sha256:07v78icv518m7bl1vrcbrpgj0180ix3f2nssbj5gp480i9xzw454
+FileSize: 1680
+NarHash: sha256:07v78icv518m7bl1vrcbrpgj0180ix3f2nssbj5gp480i9xzw454
+NarSize: 1680
+References: 
+CA: fixed:r:sha256:07v78icv518m7bl1vrcbrpgj0180ix3f2nssbj5gp480i9xzw454

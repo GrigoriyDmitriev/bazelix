@@ -1,0 +1,9 @@
+StorePath: /nix/store/w13mdyf1a5qb5r6inx7y1fpfqpscrccv-disable-programs.patch
+URL: nar/1p50vzd4w7s0pijaz8r0v74qcraq2qf969rzngjxy5xlbva4r050.nar
+Compression: none
+FileHash: sha256:1p50vzd4w7s0pijaz8r0v74qcraq2qf969rzngjxy5xlbva4r050
+FileSize: 1512
+NarHash: sha256:1p50vzd4w7s0pijaz8r0v74qcraq2qf969rzngjxy5xlbva4r050
+NarSize: 1512
+References: 
+CA: fixed:r:sha256:1p50vzd4w7s0pijaz8r0v74qcraq2qf969rzngjxy5xlbva4r050

@@ -1,0 +1,9 @@
+StorePath: /nix/store/4raaxh379jg81ib5zd0nqwfrxnmlw8y9-cross.patch
+URL: nar/0qvnwr6f3r8d06qfzdcbvhiyp9pyjw32yhjy7j5g4zh921jlx8vp.nar
+Compression: none
+FileHash: sha256:0qvnwr6f3r8d06qfzdcbvhiyp9pyjw32yhjy7j5g4zh921jlx8vp
+FileSize: 2096
+NarHash: sha256:0qvnwr6f3r8d06qfzdcbvhiyp9pyjw32yhjy7j5g4zh921jlx8vp
+NarSize: 2096
+References: 
+CA: fixed:r:sha256:0qvnwr6f3r8d06qfzdcbvhiyp9pyjw32yhjy7j5g4zh921jlx8vp

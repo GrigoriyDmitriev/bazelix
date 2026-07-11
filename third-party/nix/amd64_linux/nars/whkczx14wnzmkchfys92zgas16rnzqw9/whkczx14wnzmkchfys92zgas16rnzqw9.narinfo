@@ -1,0 +1,9 @@
+StorePath: /nix/store/whkczx14wnzmkchfys92zgas16rnzqw9-make-4.4.1.tar.gz.drv
+URL: nar/03nc06zr8sbwfjcdc276s33s7k27v955lhjf30zhry3wcdba6qks.nar
+Compression: none
+FileHash: sha256:03nc06zr8sbwfjcdc276s33s7k27v955lhjf30zhry3wcdba6qks
+FileSize: 840
+NarHash: sha256:03nc06zr8sbwfjcdc276s33s7k27v955lhjf30zhry3wcdba6qks
+NarSize: 840
+References: 
+CA: text:sha256:0jmn7ghdr2grs5j6pq6vlbr160kw9fw8bxkjn18pzqilrjxccz1q

@@ -1,0 +1,9 @@
+StorePath: /nix/store/w9d05hn042m0f4a3q2m3bwc1jg6nv25q-glibc-2.26.patch.drv
+URL: nar/0qn5f66p99divq7gjl90hzinvdzcdlf82191px1rv1igj3zw1qb1.nar
+Compression: none
+FileHash: sha256:0qn5f66p99divq7gjl90hzinvdzcdlf82191px1rv1igj3zw1qb1
+FileSize: 4040
+NarHash: sha256:0qn5f66p99divq7gjl90hzinvdzcdlf82191px1rv1igj3zw1qb1
+NarSize: 4040
+References: 3xn2i4kbc424wjrjk1mw23fbp6zc3im6-mirrors-list.drv 5iyybv91b30k2hjsfjkiq76837lqk1jx-bootstrap-stage0-stdenv-darwin.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh p3zl5ikknwpx2kkfd7as38ch5hiix4jv-bootstrap-tools.drv vvlgjnnch92k53af32iwim3d7jdxai3y-builder.sh
+CA: text:sha256:11c8ijk217fb8kkgd2ijx5ni3q9147r1dryjb35s95xgzqixyamm

@@ -1,0 +1,9 @@
+StorePath: /nix/store/p1pv3xh6x64mlmnjc3lyhw7baapljajg-0003-ax_switch_flags.m4-properly-quote-m4_fatal.patch
+URL: nar/0j7l76lmjcc169hmmvlrnzd9giv3mi6hf2h8n0ancc858xxqip67.nar
+Compression: none
+FileHash: sha256:0j7l76lmjcc169hmmvlrnzd9giv3mi6hf2h8n0ancc858xxqip67
+FileSize: 1048
+NarHash: sha256:0j7l76lmjcc169hmmvlrnzd9giv3mi6hf2h8n0ancc858xxqip67
+NarSize: 1048
+References: 
+CA: fixed:r:sha256:0j7l76lmjcc169hmmvlrnzd9giv3mi6hf2h8n0ancc858xxqip67

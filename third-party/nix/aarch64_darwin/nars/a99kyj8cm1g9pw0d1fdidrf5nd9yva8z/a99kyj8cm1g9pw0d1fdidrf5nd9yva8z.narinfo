@@ -1,0 +1,9 @@
+StorePath: /nix/store/a99kyj8cm1g9pw0d1fdidrf5nd9yva8z-0014-Fix-segfault-when-copying-xattr-buffers.patch
+URL: nar/1zrbkg5qg30p26zbbfw3a6qiimx1zynapscldi6vzzqa6wh4n4ww.nar
+Compression: none
+FileHash: sha256:1zrbkg5qg30p26zbbfw3a6qiimx1zynapscldi6vzzqa6wh4n4ww
+FileSize: 4136
+NarHash: sha256:1zrbkg5qg30p26zbbfw3a6qiimx1zynapscldi6vzzqa6wh4n4ww
+NarSize: 4136
+References: 
+CA: fixed:r:sha256:1zrbkg5qg30p26zbbfw3a6qiimx1zynapscldi6vzzqa6wh4n4ww

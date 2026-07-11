@@ -1,0 +1,9 @@
+StorePath: /nix/store/50p7q3d1zv69spfad9br4s73y3cl19pj-cctools-binutils-darwin-1010.6.drv
+URL: nar/02683liclvycavac54rzhs0drpyiayrfn9vfk9dg00pfkdxfkcin.nar
+Compression: none
+FileHash: sha256:02683liclvycavac54rzhs0drpyiayrfn9vfk9dg00pfkdxfkcin
+FileSize: 3968
+NarHash: sha256:02683liclvycavac54rzhs0drpyiayrfn9vfk9dg00pfkdxfkcin
+NarSize: 3968
+References: 1lqhs5i9dhlmk0xr458pzn0gh2alnjlv-clang-21.1.8.drv 87sqj49g66k5yi1sf51mih5hf61cfb2q-bash-5.3p9.drv 8dn8r6lhqw2n0qsvkxydad1pic96q2zd-make-shell-wrapper-hook.drv aqj6kry6y3m0a1y1rzg972sfw5cn3pz6-bootstrap-stage3-stdenv-darwin.drv fl3nz747b15052mr32ngpbvwgz8110q1-cctools-1010.6.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh rsvjjb8346nrls29jm0pgy82b8nqdkkm-llvm-21.1.8.drv shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh vly3a8zmdh2d663apxn746bajnid42iy-ld64-956.6.drv
+CA: text:sha256:0lz804gj4xcb4d4p047b8s1jrbd9maxi5lxvwpf68w4qm76fw5j7

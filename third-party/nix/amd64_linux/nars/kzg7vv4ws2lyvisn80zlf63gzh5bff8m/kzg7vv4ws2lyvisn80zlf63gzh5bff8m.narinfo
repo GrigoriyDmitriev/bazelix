@@ -1,0 +1,9 @@
+StorePath: /nix/store/kzg7vv4ws2lyvisn80zlf63gzh5bff8m-bison-get-version-3.8.2.drv
+URL: nar/0sz60ar4dpqrgzai0qddax85sm9x4a68m7bclc9z1hmxx2rwd39z.nar
+Compression: none
+FileHash: sha256:0sz60ar4dpqrgzai0qddax85sm9x4a68m7bclc9z1hmxx2rwd39z
+FileSize: 1232
+NarHash: sha256:0sz60ar4dpqrgzai0qddax85sm9x4a68m7bclc9z1hmxx2rwd39z
+NarSize: 1232
+References: 70acbfgbz5cxsx4sqzcnj8qaqhb4i9ay-bash-builder.sh jm8c5a9ysfm3fckryllnl6pd3nm1hd17-bootstrap-coreutils-musl-9.10.drv k9kvp567r0m4ixkdanr0sxg8fyw1bhm9-bison-3.8.2.drv v8jl1cziqai2qqgn0axr9cv3masm5nb5-bash-5.3.drv
+CA: text:sha256:04z6gh3gxw3vm0vpl39z8311xcbvbib2kivnw8hjqb736s75njaq

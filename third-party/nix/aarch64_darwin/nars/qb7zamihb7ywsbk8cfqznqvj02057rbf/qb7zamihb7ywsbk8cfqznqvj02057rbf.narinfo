@@ -1,0 +1,9 @@
+StorePath: /nix/store/qb7zamihb7ywsbk8cfqznqvj02057rbf-python3-3.13.13.drv
+URL: nar/1x5dz83c7dmsgrv4sg1z2cd47cxkk9cikji3qriy81c6j4gai25n.nar
+Compression: none
+FileHash: sha256:1x5dz83c7dmsgrv4sg1z2cd47cxkk9cikji3qriy81c6j4gai25n
+FileSize: 14096
+NarHash: sha256:1x5dz83c7dmsgrv4sg1z2cd47cxkk9cikji3qriy81c6j4gai25n
+NarSize: 14096
+References: 2a2xk5nkz3k4yp4pqf4va7krvb18mrlh-tzdata-2026b.drv 2lb1gwyp2hapapj2154bq2sjs336zc42-nuke-refs.drv 3h7qzn78x89v5hrzppma5r9rkds4gasz-mailcap-2.1.54.drv 4j4l1gkzxsw1m4p014frf42bbzmza8zs-bash-5.3p9.drv 73bwxvdmw63kgb1x27nqr7hh227nz04g-virtualenv-permissions.patch 9bkwgkh1i229bwqi0f1sqkiif9rlnrcc-zlib-1.3.2.drv capb5dzmzjxzdnkdrfqglllyw4rsr40w-python-setup-hook.sh.drv gx4pa1m75g8rrrggj7gi3bg38m4lg3q5-sitecustomize.py j65nh82r90vipid8smi7wgdqbzch7vkz-ncurses-6.6.drv jpb0zmky24yjmmli9hlwa9q45agq9a44-openssl-3.6.2.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh lpfs02z2i2hamz9f50p4bz6v0fs0600j-mimetypes.patch n76i1c59nhhd3m157yr08zv801lq4wly-mpdecimal-4.0.1.drv p3zl5ikknwpx2kkfd7as38ch5hiix4jv-bootstrap-tools.drv q2zif33rrhykzhz7dqjkp0hlrybp4m4q-gdbm-1.26.drv q366nkdqxc0szz6xgp3rv8q8614v7p2r-expat-2.8.1.drv qdkvn258sin1dgs3w2by5i1gk7g7dwk2-sqlite-3.51.2.drv rsg8hr62sd6d12sxrj9z3kp9blqrn0ac-bzip2-1.0.8.drv s5myj3ybdn7wrsfpydj48mm24vnvw6bc-no-ldconfig.patch s5rjl18dyg2igzzncwwpsvxf09zdicki-xz-5.8.3.drv shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh si5xi5adcpz9wkvcisix1g24s2b9ciiz-bootstrap-stage1-stdenv-darwin.drv vrs3q8gbj2adsqnfgzapb3nv60z11nq5-readline-8.3p3.drv wazcr0iz0f0bygbdqkvjfbl3z09zv3y0-libffi-40.drv yay063fz969pxxd84rnxflwz9fx4nb91-Python-3.13.13.tar.xz.drv
+CA: text:sha256:0a1q5bfwpgssfi2n04dsi5n51x4nlf6gcll6sah33649ghcpyqpc

@@ -1,0 +1,9 @@
+StorePath: /nix/store/dnl7k0izh4w3jpw09hf46snlfw114gih-0003-Fix-undefined-EXT2_ECOMPR_FL-for-e2fsprogs.patch
+URL: nar/092l0y6jwghpdkgb2lqjdqb0sjhjyp83mf2ckgqrk9m8b2pjpg7z.nar
+Compression: none
+FileHash: sha256:092l0y6jwghpdkgb2lqjdqb0sjhjyp83mf2ckgqrk9m8b2pjpg7z
+FileSize: 1384
+NarHash: sha256:092l0y6jwghpdkgb2lqjdqb0sjhjyp83mf2ckgqrk9m8b2pjpg7z
+NarSize: 1384
+References: 
+CA: fixed:r:sha256:092l0y6jwghpdkgb2lqjdqb0sjhjyp83mf2ckgqrk9m8b2pjpg7z

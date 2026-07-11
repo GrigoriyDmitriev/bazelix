@@ -1,0 +1,9 @@
+StorePath: /nix/store/0c6qppj55m3c4m2gcg36sfgr08iyj91i-fix-wakeup-consumption.patch
+URL: nar/0d3mqkrc0zrqi908rhwbd3kfq1p1pnig00s55apaphf044f8d79i.nar
+Compression: none
+FileHash: sha256:0d3mqkrc0zrqi908rhwbd3kfq1p1pnig00s55apaphf044f8d79i
+FileSize: 1216
+NarHash: sha256:0d3mqkrc0zrqi908rhwbd3kfq1p1pnig00s55apaphf044f8d79i
+NarSize: 1216
+References: 
+CA: fixed:r:sha256:0d3mqkrc0zrqi908rhwbd3kfq1p1pnig00s55apaphf044f8d79i

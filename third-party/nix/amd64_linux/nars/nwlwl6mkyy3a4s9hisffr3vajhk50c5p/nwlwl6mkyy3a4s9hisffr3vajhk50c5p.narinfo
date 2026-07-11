@@ -1,0 +1,9 @@
+StorePath: /nix/store/nwlwl6mkyy3a4s9hisffr3vajhk50c5p-posix.drv
+URL: nar/0wc8s1g4zbzj6i1y2n3yilzscvsd4fy9xim31ph17gv2fbi5h2ar.nar
+Compression: none
+FileHash: sha256:0wc8s1g4zbzj6i1y2n3yilzscvsd4fy9xim31ph17gv2fbi5h2ar
+FileSize: 1072
+NarHash: sha256:0wc8s1g4zbzj6i1y2n3yilzscvsd4fy9xim31ph17gv2fbi5h2ar
+NarSize: 1072
+References: 6brx5qj5qw0rj68wcz1xyxi0sdhv82n6-posix-builder.drv pz3m6g7iabylyazm40p363y8795vybf9-mescc-tools-1.9.1.drv yjp7zwabw9xcm6g42736mbhlvcddw410-mescc-tools-extra-1.9.1.drv zlsfxdxsnzp1nzzw113avl2v0s5mgjpr-kaem-1.9.1.drv
+CA: text:sha256:081cg01g55rsvkf5h57a1papjjyqwp01915fnzk3mp6fm2xx16fi

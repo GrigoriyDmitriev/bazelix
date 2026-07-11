@@ -1,0 +1,9 @@
+StorePath: /nix/store/mkwbpkxwzssdkc9c1rsx0s37kj951sz4-missing-defines.patch.drv
+URL: nar/119rrlilcwh95dqrm7c0ahr7na9j306pfgmry22n02n1hzbpzfm6.nar
+Compression: none
+FileHash: sha256:119rrlilcwh95dqrm7c0ahr7na9j306pfgmry22n02n1hzbpzfm6
+FileSize: 1024
+NarHash: sha256:119rrlilcwh95dqrm7c0ahr7na9j306pfgmry22n02n1hzbpzfm6
+NarSize: 1024
+References: 
+CA: text:sha256:11y9nzin1pnl19amr1ik8c8rxf5arnc5icc1j239h5p4d5g5mmif

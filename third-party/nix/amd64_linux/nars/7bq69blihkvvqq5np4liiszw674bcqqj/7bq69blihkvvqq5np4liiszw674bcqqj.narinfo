@@ -1,0 +1,9 @@
+StorePath: /nix/store/7bq69blihkvvqq5np4liiszw674bcqqj-tinycc-mes-libs-unstable-2025-12-03.drv
+URL: nar/0w0myy5zj9w4snvifhdxai92czsmcydb2vfvxyzx2fpacd8bcks7.nar
+Compression: none
+FileHash: sha256:0w0myy5zj9w4snvifhdxai92czsmcydb2vfvxyzx2fpacd8bcks7
+FileSize: 1216
+NarHash: sha256:0w0myy5zj9w4snvifhdxai92czsmcydb2vfvxyzx2fpacd8bcks7
+NarSize: 1216
+References: 8rlmsvgdhb7sqgc1ry2hazkk2da5y6hm-tinycc-mes-libs-unstable-2025-12-03-builder.drv pz3m6g7iabylyazm40p363y8795vybf9-mescc-tools-1.9.1.drv yjp7zwabw9xcm6g42736mbhlvcddw410-mescc-tools-extra-1.9.1.drv zlsfxdxsnzp1nzzw113avl2v0s5mgjpr-kaem-1.9.1.drv
+CA: text:sha256:15p9c5ng9maz3c6czlvcvlkybh72qr6zb1wkk1lar6aivrlzj67v

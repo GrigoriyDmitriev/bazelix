@@ -1,0 +1,9 @@
+StorePath: /nix/store/28incrmkqbjms8pb4i8qkplsisj49075-gawk-get-version-5.3.2.drv
+URL: nar/1h510b61ac27m3m9jisi7cg7bq47z7s5xflw4x5db2aw3h5ipjcl.nar
+Compression: none
+FileHash: sha256:1h510b61ac27m3m9jisi7cg7bq47z7s5xflw4x5db2aw3h5ipjcl
+FileSize: 1376
+NarHash: sha256:1h510b61ac27m3m9jisi7cg7bq47z7s5xflw4x5db2aw3h5ipjcl
+NarSize: 1376
+References: 41kp7bkyk4g0lk2xq45hiqn268nbmx8a-gawk-5.3.2.drv 54jdq8vp944qn49b18harrbjw34dlxcp-bash-2.05b.drv 9hvp9axa7zm732xi5jvg8pckvfk6ixcj-bash-builder.sh d9hngw468h7b7fpcyx284kqwdgcn3gzy-bootstrap-coreutils-5.0.drv yjp7zwabw9xcm6g42736mbhlvcddw410-mescc-tools-extra-1.9.1.drv
+CA: text:sha256:1983gw8j4c914nhb22n9azss8jl5adsn96cg23h2dagibgcwvb5n

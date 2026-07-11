@@ -1,0 +1,9 @@
+StorePath: /nix/store/3agcd666pkq8bizznsk490qz88m2ja0v-groff-1.24.1.drv
+URL: nar/05mbi9sc9bnb9q7cagwllajfwm2f190jlq5lwwaln9v258p1njm9.nar
+Compression: none
+FileHash: sha256:05mbi9sc9bnb9q7cagwllajfwm2f190jlq5lwwaln9v258p1njm9
+FileSize: 4880
+NarHash: sha256:05mbi9sc9bnb9q7cagwllajfwm2f190jlq5lwwaln9v258p1njm9
+NarSize: 4880
+References: 1diimhjq1fbjdxr50ap0iawp79mj9dvb-site.tmac 3b2wnpib0g3nrj7dxfrcs92m6ql0svyc-groff-1.24.1.tar.gz.drv 4yd1qh0kfi7zc5a2zvi3s2v47vq174lm-perl-5.42.0.drv 7mq8skw5qdwpypgy5jcci2qxvhmslnvm-pkg-config-wrapper-0.29.2.drv av6kr2l7nf0f12f3gg3gjs35y9np5r6r-0001-Revert-man-Fix-Savannah-65190.patch g7p7rs03xah2w00a142hzas9h4fkwpck-bash-5.3p9.drv jsmjmnb4ry9yysx3snavw80rq968a7d5-autoreconf-hook.drv kramxasx4qyc4ba8mpvfhcx6mk0xbj5l-texinfo-7.2.drv l0x59a9gpwqh6rxxx2sxbl5nd72r4bc8-stdenv-linux.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh
+CA: text:sha256:15mdn9cx3j41fywc8ajj4zxh4kwzbjvvdarx4lz8ilpg6v1v8hka

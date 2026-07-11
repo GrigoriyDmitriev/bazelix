@@ -1,0 +1,9 @@
+StorePath: /nix/store/4wl34cclbr0f19xnsfb2jfsr10xz28kj-heirloom-070715.drv
+URL: nar/0cx8x7fsbr4gmgg8qhvb8k956g6lypss21ysis5k833j5c0cfnw4.nar
+Compression: none
+FileHash: sha256:0cx8x7fsbr4gmgg8qhvb8k956g6lypss21ysis5k833j5c0cfnw4
+FileSize: 5496
+NarHash: sha256:0cx8x7fsbr4gmgg8qhvb8k956g6lypss21ysis5k833j5c0cfnw4
+NarSize: 5496
+References: 0vvf7m9s6ng3cspkxx46saffdyyvx2ff-langinfo.patch 1vgxf29abq71i0mh3m5839my4664jfmh-tinycc-mes-unstable-2025-12-03.drv 1x6yq984878wwl7xif86kj8z4i5fn6yv-heirloom-devtools-070527.drv 2l64cqpqcrb92x2f4lnl0k0gg0hv52a3-tcc-empty-ar.patch 4y1pjd5plswh5qmadjdyz04k0vync79i-meslibc-support.patch 4y82jy7zkqgql0f83iw5mxgir1fbj8dn-sysconf.patch 4ychsxk19vnw9q0dg80bwrswgs2a5780-proctab.patch 54jdq8vp944qn49b18harrbjw34dlxcp-bash-2.05b.drv 7bq69blihkvvqq5np4liiszw674bcqqj-tinycc-mes-libs-unstable-2025-12-03.drv 9hv7fq2akyqckgzqa9wv02f2dsd398dv-utime.patch 9hvp9axa7zm732xi5jvg8pckvfk6ixcj-bash-builder.sh b0faqgmz5282qmis5v2m13b7bsc0y9jg-gnumake-4.4.1.drv b9bd2bl75650mdckkiqshw1bld86vn0r-heirloom-070715.tar.bz2.drv d9hngw468h7b7fpcyx284kqwdgcn3gzy-bootstrap-coreutils-5.0.drv h390waw61rbnzpx9fbnyvvmjy2fgnyjv-stubs.h iygnfrzfx9bvqk4rdqjkvrv9kxqckmp3-musl.h nj51fd0zhgfbg6fwiv9lalcfyw63q3l2-strcoll.patch q4f342g3s8zrq54ibk2ppgzlwz2j0cc5-termios.patch rrnck32i2fypb4jrdn279bnnnqh2pymg-cp-no-socket.patch saadgl075fyc62568ydfb0hsz6qfmgfy-proctab.c vn1172nqc21cxaljl9i431s772kncxnf-vprintf.patch vzs1lypq3dicxrr91h4qkag9f2cqwxzj-dont-link-lm.patch w13mdyf1a5qb5r6inx7y1fpfqpscrccv-disable-programs.patch yjp7zwabw9xcm6g42736mbhlvcddw410-mescc-tools-extra-1.9.1.drv zmvpmmh7i1qba20c97v4cl6yi7zqpv3a-gnupatch-2.5.9.drv
+CA: text:sha256:1j8wn6i493ys7048h464pbrqr3878chc63pisan756rv1c7kivvi

@@ -1,0 +1,9 @@
+StorePath: /nix/store/iqppcir7yrxh3ajirzqd5krv64dd9vix-isdigit.drv
+URL: nar/11xxqna9rk2yja77927chq6g5hpg5pl8zh57bci90l2m90q4x8mb.nar
+Compression: none
+FileHash: sha256:11xxqna9rk2yja77927chq6g5hpg5pl8zh57bci90l2m90q4x8mb
+FileSize: 1080
+NarHash: sha256:11xxqna9rk2yja77927chq6g5hpg5pl8zh57bci90l2m90q4x8mb
+NarSize: 1080
+References: j7p42afk0zv32v4s14mpsmgmlnwlhgvw-isdigit-builder.drv pz3m6g7iabylyazm40p363y8795vybf9-mescc-tools-1.9.1.drv yjp7zwabw9xcm6g42736mbhlvcddw410-mescc-tools-extra-1.9.1.drv zlsfxdxsnzp1nzzw113avl2v0s5mgjpr-kaem-1.9.1.drv
+CA: text:sha256:1iy6xzbvmdvddnh263bhha9473k4wndsq1c40w0949kh1hn35qf1

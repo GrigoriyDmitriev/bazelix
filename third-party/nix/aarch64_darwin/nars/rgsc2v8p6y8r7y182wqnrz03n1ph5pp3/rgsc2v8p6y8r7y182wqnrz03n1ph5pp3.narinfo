@@ -1,0 +1,9 @@
+StorePath: /nix/store/rgsc2v8p6y8r7y182wqnrz03n1ph5pp3-openpam-20230627.drv
+URL: nar/17vhwl58izjaq9gfhkzrxx6khqln71lkib1ijpcbzzjwi5wnxy10.nar
+Compression: none
+FileHash: sha256:17vhwl58izjaq9gfhkzrxx6khqln71lkib1ijpcbzzjwi5wnxy10
+FileSize: 2352
+NarHash: sha256:17vhwl58izjaq9gfhkzrxx6khqln71lkib1ijpcbzzjwi5wnxy10
+NarSize: 2352
+References: 4j4l1gkzxsw1m4p014frf42bbzmza8zs-bash-5.3p9.drv dnqn2jc2995h60k89xcyfylybxkmph2i-bootstrap-stage2-stdenv-darwin.drv fw6ksd49hd0gbscbk9697w2192xxp1vl-autoreconf-hook.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh lpxgnpq0g6lbkjqnq31kzw4kap19zyin-openpam-20230627.tar.gz.drv mhq2akmsax4zhpi8776wasjki4mfqxb1-pkgconf-wrapper-2.5.1.drv shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh
+CA: text:sha256:15r6mmiw4pikwlcaib60gdanyhr5sp65mhfwldqqwf8ksisvn662

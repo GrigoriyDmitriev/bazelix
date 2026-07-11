@@ -1,0 +1,9 @@
+StorePath: /nix/store/51l592wh8xw0ycqxgf86kvkmgrp0fxrl-pkg-config-0.29.2.drv
+URL: nar/0wmib5rdkn23micbpma9pajx3p6anv7f4894228hxb9d2cks251l.nar
+Compression: none
+FileHash: sha256:0wmib5rdkn23micbpma9pajx3p6anv7f4894228hxb9d2cks251l
+FileSize: 2792
+NarHash: sha256:0wmib5rdkn23micbpma9pajx3p6anv7f4894228hxb9d2cks251l
+NarSize: 2792
+References: 6b29gjz7rj4mw0ch0vy2m6qrqipz2bbb-pkg-config-0.29.2.tar.gz.drv f4bvwqvj0y3z6blvh0knz71a8yq1c45p-requires-private.patch g7p7rs03xah2w00a142hzas9h4fkwpck-bash-5.3p9.drv jpznnnk3yi0v85f3fx1b0giqnyrfvsml-glibc-iconv-2.42.drv l0x59a9gpwqh6rxxx2sxbl5nd72r4bc8-stdenv-linux.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh n5kkahb82ykkcjwakgx2h6jbs7d9avji-gcc-15.patch shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh
+CA: text:sha256:09rm1mgpp3hrvin113svxzczs1491kpgbmnnh9mzmkqg06ps3wsy

@@ -1,0 +1,9 @@
+StorePath: /nix/store/q18w7p06zzbm5bm5i6z5ijqx2jh7yyqg-pytest-check-hook.drv
+URL: nar/1mbl55h09a31lrvs75aky5f6kl7mn3d91zrx4mjrv3hkxmph9q4n.nar
+Compression: none
+FileHash: sha256:1mbl55h09a31lrvs75aky5f6kl7mn3d91zrx4mjrv3hkxmph9q4n
+FileSize: 2592
+NarHash: sha256:1mbl55h09a31lrvs75aky5f6kl7mn3d91zrx4mjrv3hkxmph9q4n
+NarSize: 2592
+References: 207wrvwipcdi5ih534672v5a8zwvf0ba-pytest-check-hook.sh 6aif08higmfx2a7j3vl7x569dzy1dzd2-python3.13-pytest-9.0.3.drv 87sqj49g66k5yi1sf51mih5hf61cfb2q-bash-5.3p9.drv ffz1bwjdzglryqx0pn3jngal4bz66xfh-python3-3.13.13.drv hwnbm0fr95vv6fz8mzp78nhyjjdfqv8v-stdenv-darwin.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh
+CA: text:sha256:0djr4z89is65fmzv4jjks2522dsglx8kzl6qvbwb86hax01p5c32

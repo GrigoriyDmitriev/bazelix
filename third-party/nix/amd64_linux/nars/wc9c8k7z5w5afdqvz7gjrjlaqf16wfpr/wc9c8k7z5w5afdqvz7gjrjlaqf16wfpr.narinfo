@@ -1,0 +1,9 @@
+StorePath: /nix/store/wc9c8k7z5w5afdqvz7gjrjlaqf16wfpr-musl.patch
+URL: nar/0r1637rp8wxv9gqvwsxpbvqc4s33lv2fdcm2a2wbbjnxvq604r52.nar
+Compression: none
+FileHash: sha256:0r1637rp8wxv9gqvwsxpbvqc4s33lv2fdcm2a2wbbjnxvq604r52
+FileSize: 768
+NarHash: sha256:0r1637rp8wxv9gqvwsxpbvqc4s33lv2fdcm2a2wbbjnxvq604r52
+NarSize: 768
+References: 
+CA: fixed:r:sha256:0r1637rp8wxv9gqvwsxpbvqc4s33lv2fdcm2a2wbbjnxvq604r52

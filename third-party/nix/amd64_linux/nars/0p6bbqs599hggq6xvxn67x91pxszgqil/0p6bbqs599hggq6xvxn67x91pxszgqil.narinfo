@@ -1,0 +1,9 @@
+StorePath: /nix/store/0p6bbqs599hggq6xvxn67x91pxszgqil-bison-3.8.2.tar.xz.drv
+URL: nar/1k455vwhaw8srg37qsnb60dnjn7rgdhg2p2c36bv82rm7g9acrqv.nar
+Compression: none
+FileHash: sha256:1k455vwhaw8srg37qsnb60dnjn7rgdhg2p2c36bv82rm7g9acrqv
+FileSize: 840
+NarHash: sha256:1k455vwhaw8srg37qsnb60dnjn7rgdhg2p2c36bv82rm7g9acrqv
+NarSize: 840
+References: 
+CA: text:sha256:0vb98mqj689ncpx3hnsnk4gmdjs643rr4c2ia44f4j7p0rijs7zl

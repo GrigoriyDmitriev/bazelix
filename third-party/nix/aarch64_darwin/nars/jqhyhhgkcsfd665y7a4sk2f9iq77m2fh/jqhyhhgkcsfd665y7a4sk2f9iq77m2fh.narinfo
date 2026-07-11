@@ -1,0 +1,9 @@
+StorePath: /nix/store/jqhyhhgkcsfd665y7a4sk2f9iq77m2fh-0019-Prefer-OpenSSL-over-CommonCrypto-if-available.patch
+URL: nar/0x1rcrfnql3ccja4y3avzcskbdn5rvb5phdnmhbvpql246715iyp.nar
+Compression: none
+FileHash: sha256:0x1rcrfnql3ccja4y3avzcskbdn5rvb5phdnmhbvpql246715iyp
+FileSize: 4416
+NarHash: sha256:0x1rcrfnql3ccja4y3avzcskbdn5rvb5phdnmhbvpql246715iyp
+NarSize: 4416
+References: 
+CA: fixed:r:sha256:0x1rcrfnql3ccja4y3avzcskbdn5rvb5phdnmhbvpql246715iyp

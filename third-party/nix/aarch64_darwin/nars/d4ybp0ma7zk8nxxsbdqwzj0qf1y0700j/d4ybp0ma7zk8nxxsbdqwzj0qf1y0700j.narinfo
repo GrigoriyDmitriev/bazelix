@@ -1,0 +1,9 @@
+StorePath: /nix/store/d4ybp0ma7zk8nxxsbdqwzj0qf1y0700j-wrap.sh
+URL: nar/0xxwmhbm8xiafdzl6jpc5a7gjiyd4wqpvcxldzmqghhz9wq3crl1.nar
+Compression: none
+FileHash: sha256:0xxwmhbm8xiafdzl6jpc5a7gjiyd4wqpvcxldzmqghhz9wq3crl1
+FileSize: 5656
+NarHash: sha256:0xxwmhbm8xiafdzl6jpc5a7gjiyd4wqpvcxldzmqghhz9wq3crl1
+NarSize: 5656
+References: 
+CA: fixed:r:sha256:0xxwmhbm8xiafdzl6jpc5a7gjiyd4wqpvcxldzmqghhz9wq3crl1

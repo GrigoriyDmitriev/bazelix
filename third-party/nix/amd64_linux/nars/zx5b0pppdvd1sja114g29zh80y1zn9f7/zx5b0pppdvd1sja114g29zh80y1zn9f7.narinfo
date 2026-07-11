@@ -1,0 +1,9 @@
+StorePath: /nix/store/zx5b0pppdvd1sja114g29zh80y1zn9f7-file-5.47.tar.gz.drv
+URL: nar/1fgp1va3sinj3sznmwrhg8cbmqd7rpaih0wvrfs2fgndp9x5n2qs.nar
+Compression: none
+FileHash: sha256:1fgp1va3sinj3sznmwrhg8cbmqd7rpaih0wvrfs2fgndp9x5n2qs
+FileSize: 816
+NarHash: sha256:1fgp1va3sinj3sznmwrhg8cbmqd7rpaih0wvrfs2fgndp9x5n2qs
+NarSize: 816
+References: 
+CA: text:sha256:0hjaawsnjxq78hynl681qq5yivpxq99i4xwgc87ijrg31pwl8ld5

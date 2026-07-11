@@ -1,0 +1,9 @@
+StorePath: /nix/store/7m8s2d1m0h9ayvcm6ghf2fdf7i2dczxd-brotli-1.2.0.drv
+URL: nar/0jhfzn2q49gnyyqskzfx0hflbarlqqhy6a7n4y1hvxg5jw5phc2s.nar
+Compression: none
+FileHash: sha256:0jhfzn2q49gnyyqskzfx0hflbarlqqhy6a7n4y1hvxg5jw5phc2s
+FileSize: 2432
+NarHash: sha256:0jhfzn2q49gnyyqskzfx0hflbarlqqhy6a7n4y1hvxg5jw5phc2s
+NarSize: 2432
+References: 0qf446gi0i1y2adpx3lxdjz6vkcjq0yg-source.drv g7p7rs03xah2w00a142hzas9h4fkwpck-bash-5.3p9.drv k8lq269swh2l3q1hl2l2cbqks84iblzv-e230f474b87134e8c6c85b630084c612057f253e.patch.drv l0x59a9gpwqh6rxxx2sxbl5nd72r4bc8-stdenv-linux.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh qlng2bizcrhxzdzpxl7ccsmn9i1gw247-cmake-4.1.2.drv shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh
+CA: text:sha256:08q5p3qnjki2s6kjqisfspv34cj2gx54d1gafd5mfh9l2hcxgmi6

@@ -1,0 +1,9 @@
+StorePath: /nix/store/jd3xd0dsjc77pb03sil7758db20c7zin-HTML-Tagset-3.20.tar.gz.drv
+URL: nar/1zhjlz16q0wnjnm4d85478fszxww5szbvn87cva0bsbc0rmv5cj6.nar
+Compression: none
+FileHash: sha256:1zhjlz16q0wnjnm4d85478fszxww5szbvn87cva0bsbc0rmv5cj6
+FileSize: 3640
+NarHash: sha256:1zhjlz16q0wnjnm4d85478fszxww5szbvn87cva0bsbc0rmv5cj6
+NarSize: 3640
+References: bxlz3hzl8k02rnxpgml6krqkrnpird91-stdenv-linux.drv dmlz8q7zbs07dsmk8b5h55y8j1wjlap4-mirrors-list.drv g7p7rs03xah2w00a142hzas9h4fkwpck-bash-5.3p9.drv gsp9c4c01sf6zqhv5qmrxwa2ch3v6rw4-curl-8.20.0.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh vvlgjnnch92k53af32iwim3d7jdxai3y-builder.sh
+CA: text:sha256:0ips0dx9d1dry4mvjr2fknn59qlf36falzafrl6x0ckrrrph9p17

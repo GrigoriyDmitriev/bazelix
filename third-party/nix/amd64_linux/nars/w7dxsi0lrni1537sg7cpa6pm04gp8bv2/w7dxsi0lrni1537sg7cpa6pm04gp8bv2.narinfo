@@ -1,0 +1,9 @@
+StorePath: /nix/store/w7dxsi0lrni1537sg7cpa6pm04gp8bv2-which-2.23.drv
+URL: nar/1y497gsb74xmn2svwf7av0ci6gm08grciifm4fb65q8dp67bzfzn.nar
+Compression: none
+FileHash: sha256:1y497gsb74xmn2svwf7av0ci6gm08grciifm4fb65q8dp67bzfzn
+FileSize: 2176
+NarHash: sha256:1y497gsb74xmn2svwf7av0ci6gm08grciifm4fb65q8dp67bzfzn
+NarSize: 2176
+References: 5afgy98w2pzxl3zjlbd2f1nc2qw8fwq2-which-2.23.tar.gz.drv 7kaj69537nv722pgrifzyic4a3wpi7nf-gcc15.patch g7p7rs03xah2w00a142hzas9h4fkwpck-bash-5.3p9.drv l0x59a9gpwqh6rxxx2sxbl5nd72r4bc8-stdenv-linux.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh
+CA: text:sha256:07n1l09i42pxr9wg180cqn39zbf2jq4y2plnxgfkniavwp5xhfky

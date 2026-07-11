@@ -1,0 +1,9 @@
+StorePath: /nix/store/l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh
+URL: nar/1kalkrpili8kz1qr1w7xziaq0vjcwbm4ad8xsb5f43s6palf9mjy.nar
+Compression: none
+FileHash: sha256:1kalkrpili8kz1qr1w7xziaq0vjcwbm4ad8xsb5f43s6palf9mjy
+FileSize: 216
+NarHash: sha256:1kalkrpili8kz1qr1w7xziaq0vjcwbm4ad8xsb5f43s6palf9mjy
+NarSize: 216
+References: 
+CA: fixed:r:sha256:1kalkrpili8kz1qr1w7xziaq0vjcwbm4ad8xsb5f43s6palf9mjy

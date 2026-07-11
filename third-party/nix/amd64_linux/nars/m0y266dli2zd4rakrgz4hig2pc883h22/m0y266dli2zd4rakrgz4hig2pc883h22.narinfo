@@ -1,0 +1,9 @@
+StorePath: /nix/store/m0y266dli2zd4rakrgz4hig2pc883h22-readline-8.3p3.drv
+URL: nar/0wq7pzfknhx0cx93qpjrbl20mdivhg8svnaappcd0g5dr8ldfggv.nar
+Compression: none
+FileHash: sha256:0wq7pzfknhx0cx93qpjrbl20mdivhg8svnaappcd0g5dr8ldfggv
+FileSize: 3520
+NarHash: sha256:0wq7pzfknhx0cx93qpjrbl20mdivhg8svnaappcd0g5dr8ldfggv
+NarSize: 3520
+References: 0v7w62jca8nw6w31zs4y2805jj670f6p-no-arch_only-8.2.patch 23bv655a8h66vkd1c99agx3ar65qfwsi-readline83-002.drv 8g0vxscp2x4y1slq69jgim9d5x059w84-readline83-001.drv bw6aa38615ww5karcn8kslsf5hxgz412-link-against-ncurses.patch g7p7rs03xah2w00a142hzas9h4fkwpck-bash-5.3p9.drv gljp0fihf08535wnn4brds16pb074zkr-ncurses-6.6.drv ividvhz7ywx36rgk6g0sf8884bj610hz-readline-8.3.tar.gz.drv l0x59a9gpwqh6rxxx2sxbl5nd72r4bc8-stdenv-linux.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh s4giy8ihfhgqcll4i6lpr1x9hla8k6jy-readline83-003.drv sgppq7c6yjbjvwd02gmdnvjdldyvgf93-update-autotools-gnu-config-scripts-hook.drv shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh
+CA: text:sha256:0g5wn1vxcw0l97y0x94ar1b2kjmjrbkg9pj8mq1gkmy9iqnryhip

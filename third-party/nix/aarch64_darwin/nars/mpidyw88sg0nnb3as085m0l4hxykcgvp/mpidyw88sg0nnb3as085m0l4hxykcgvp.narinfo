@@ -1,0 +1,9 @@
+StorePath: /nix/store/mpidyw88sg0nnb3as085m0l4hxykcgvp-cmake-4.1.2.drv
+URL: nar/19l9csswjc3vnlw7qc588sb6sapgvcf399amdbsn2n2zqxmm80wh.nar
+Compression: none
+FileHash: sha256:19l9csswjc3vnlw7qc588sb6sapgvcf399amdbsn2n2zqxmm80wh
+FileSize: 6008
+NarHash: sha256:19l9csswjc3vnlw7qc588sb6sapgvcf399amdbsn2n2zqxmm80wh
+NarSize: 6008
+References: 25rlxjsg6ili9a23rysq0prkq111sq7n-clang-wrapper-21.1.8.drv 3q9ycwvncsjbjqynl1lnghy7c4xa6rh0-libarchive-3.8.7.drv 50p7q3d1zv69spfad9br4s73y3cl19pj-cctools-binutils-darwin-1010.6.drv 5mi90zb0h0syrnr4adskl81k1mgc0gpd-cmake-4.1.2.tar.gz.drv 6ng27834g0gyaabqchf4192kwlkjmqf5-setup-hook.sh 87sqj49g66k5yi1sf51mih5hf61cfb2q-bash-5.3p9.drv 8lics7m8x3n4bj4c0xjzhx96hypj4ybq-nixpkgs-cmake-prefix-path.patch ar1p4gcvlqf8dwbkfrcb01srbywinaj5-check-pc-files-hook.sh gyrjlpz3fad67kh9f5lf37q7wf8hcap7-xz-5.8.3.drv hgfmcqfq0jmdf5vwmjg1l9qgdhbyiyms-pkg-config-wrapper-0.29.2.drv hq9al6509p8jd8sn6svjj53y93401qa7-libuv-1.52.1.drv hv2vcmspya5jkdjbvrlkkpr9h6s1igjv-openssl-3.6.2.drv ini564gcldszdi2sl3sp8hlg9svj9hsg-rhash-1.4.6.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh m6vy5dw3cw56xz82p8angdj9z52b46m6-zlib-1.3.2.drv p7bac0ygg6wpicgvjh5nyndxsjxpp8q5-expat-2.8.1.drv rznww7vypgl2zmdvv6sck4nz7x99mzfj-remove-impure-search-paths.patch sby8yp3bdlqg1ynazj8hbz63w8y5k8n0-darwin-bsd-binary-paths.patch.drv shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh v1b0mmparp2n511kqwc6iw06ag8imhyc-bzip2-1.0.8.drv v588j279096g4q8lw0jq4ndafhaxmp3w-libSystem-B.drv vm3i040rkmzzpxfl3b4p5gzqvc1ng5zb-stdenv-darwin.drv w7aq6m42kd88631s5gbkj8bjzid5ag0b-add-nixpkgs-libc-paths.patch x4rc6l1hkkgqp9xibfc49vkl01sanywg-darwin-binary-paths.patch.drv y3aqpqvcnwb3ab3fz5a6dn89xk3wpmda-curl-8.20.0.drv
+CA: text:sha256:10bjva8ji6n2q7c6hsaj6cb2dsfc3j4sh7ixp86pq1pl4m1rbf5d

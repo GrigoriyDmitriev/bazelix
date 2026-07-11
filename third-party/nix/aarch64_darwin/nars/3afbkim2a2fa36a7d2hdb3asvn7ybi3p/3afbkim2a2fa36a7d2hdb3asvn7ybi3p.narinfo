@@ -1,0 +1,9 @@
+StorePath: /nix/store/3afbkim2a2fa36a7d2hdb3asvn7ybi3p-file-5.47.drv
+URL: nar/0v7llifb1hx657r6zmavfk3xh4m1w3fyabpz7g93ir3ph0rbpz9c.nar
+Compression: none
+FileHash: sha256:0v7llifb1hx657r6zmavfk3xh4m1w3fyabpz7g93ir3ph0rbpz9c
+FileSize: 3120
+NarHash: sha256:0v7llifb1hx657r6zmavfk3xh4m1w3fyabpz7g93ir3ph0rbpz9c
+NarSize: 3120
+References: 0xzfkdq7rn7ha5i75q287yi490z356c2-file-5.47.tar.gz.drv 4j4l1gkzxsw1m4p014frf42bbzmza8zs-bash-5.3p9.drv 9bkwgkh1i229bwqi0f1sqkiif9rlnrcc-zlib-1.3.2.drv c97lni7llcvf2fgyang2iq7csaykyxrj-0001-PR-745-streamout-Don-t-flush-when-trying-to-set-nega.patch g2r1gl4ddyamsv8zvq1v1bnq7qw4j90b-0002-PR-725-inliniac-Revert-previous-and-always-set-offse.patch ix1a4fvjiw5dzpbs3l38zyfwb71c4d9l-bootstrap-stage-xclang-stdenv-darwin.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh riagh7wa14mbp84lzmjgv311im2plaf3-update-autotools-gnu-config-scripts-hook.drv shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh
+CA: text:sha256:16w12nhr1r9gnyzmx1jml6rxppjrgdpp4i9m1d2rskmsk6m89qvc

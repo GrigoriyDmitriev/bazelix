@@ -1,0 +1,9 @@
+StorePath: /nix/store/b6z05xcsjzqmc7lw8i7zq3mv6k926ym6-install-shell-files.drv
+URL: nar/13lgbzc7pbhn0k3kbyv7lh7qrakj41x1sr25sbfilinb305ayah9.nar
+Compression: none
+FileHash: sha256:13lgbzc7pbhn0k3kbyv7lh7qrakj41x1sr25sbfilinb305ayah9
+FileSize: 2152
+NarHash: sha256:13lgbzc7pbhn0k3kbyv7lh7qrakj41x1sr25sbfilinb305ayah9
+NarSize: 2152
+References: 0yanklhkvs3ygb149mxayfvd8vwjqfra-setup-hook.sh 87sqj49g66k5yi1sf51mih5hf61cfb2q-bash-5.3p9.drv hwnbm0fr95vv6fz8mzp78nhyjjdfqv8v-stdenv-darwin.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh
+CA: text:sha256:1fv70xrjvv9vvm5dhqbzf5mkvz96r7qfc1rviwza0h57fd2w42bi

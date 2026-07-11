@@ -1,0 +1,9 @@
+StorePath: /nix/store/sv1z4x04x9khz94vfm1n7j9djgy60ghq-bash-get-version-5.3.drv
+URL: nar/1sdgms8afiba1m19pxzjkkja3a1ggl85qqfqj75hmsfmip5dbgxv.nar
+Compression: none
+FileHash: sha256:1sdgms8afiba1m19pxzjkkja3a1ggl85qqfqj75hmsfmip5dbgxv
+FileSize: 1368
+NarHash: sha256:1sdgms8afiba1m19pxzjkkja3a1ggl85qqfqj75hmsfmip5dbgxv
+NarSize: 1368
+References: 54jdq8vp944qn49b18harrbjw34dlxcp-bash-2.05b.drv 9hvp9axa7zm732xi5jvg8pckvfk6ixcj-bash-builder.sh d9hngw468h7b7fpcyx284kqwdgcn3gzy-bootstrap-coreutils-5.0.drv v8jl1cziqai2qqgn0axr9cv3masm5nb5-bash-5.3.drv yjp7zwabw9xcm6g42736mbhlvcddw410-mescc-tools-extra-1.9.1.drv
+CA: text:sha256:108cf2nwsw2sa26hci7rnisqxwdh6sqhn7qzpy2i44r6l2a1ffiq

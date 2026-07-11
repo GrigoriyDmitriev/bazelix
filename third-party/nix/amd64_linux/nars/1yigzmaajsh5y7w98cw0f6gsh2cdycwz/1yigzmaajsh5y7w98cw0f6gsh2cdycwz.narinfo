@@ -1,0 +1,9 @@
+StorePath: /nix/store/1yigzmaajsh5y7w98cw0f6gsh2cdycwz-auto-patchelf-0-unstable-2024-08-14.drv
+URL: nar/0sp6wp4lyi1xj8bz90r4lwm7slrix76mggbjprnzdxwh10r4m5hx.nar
+Compression: none
+FileHash: sha256:0sp6wp4lyi1xj8bz90r4lwm7slrix76mggbjprnzdxwh10r4m5hx
+FileSize: 2152
+NarHash: sha256:0sp6wp4lyi1xj8bz90r4lwm7slrix76mggbjprnzdxwh10r4m5hx
+NarSize: 2152
+References: 9vrzwy9pprd5gcl6kyrdn593cwfjj384-source g7p7rs03xah2w00a142hzas9h4fkwpck-bash-5.3p9.drv l0x59a9gpwqh6rxxx2sxbl5nd72r4bc8-stdenv-linux.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh z4wfsw60rrp7zw0aw06hbvl3qcx4kjph-python3-3.13.13-env.drv
+CA: text:sha256:1wb8zahjismmq90dnrfdgpb5gxa213qkdlq5rs7as5avcyzwzz6k

@@ -1,0 +1,9 @@
+StorePath: /nix/store/v1b0mmparp2n511kqwc6iw06ag8imhyc-bzip2-1.0.8.drv
+URL: nar/16z9qnqvlq9548c87k0586dbgv2v4vfy3sah71xvghxivz7y1kkl.nar
+Compression: none
+FileHash: sha256:16z9qnqvlq9548c87k0586dbgv2v4vfy3sah71xvghxivz7y1kkl
+FileSize: 3328
+NarHash: sha256:16z9qnqvlq9548c87k0586dbgv2v4vfy3sah71xvghxivz7y1kkl
+NarSize: 3328
+References: 30w2fk2lhibzs38pryngp9ldlzlgmja0-bzip2-1.0.8.tar.gz.drv 87sqj49g66k5yi1sf51mih5hf61cfb2q-bash-5.3p9.drv bwcab5xz4b53a5bkfx58dnnbpmz4nqal-autoreconf-hook.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh lpw1q2ska8qrwyc4fnwfb0iliklcygrv-bzip2-1.0.6.2-autoconfiscated.patch shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh xaqwai6nng02nic1jkcfsakjx9xdrnj1-bootstrap-stage3-stdenv-darwin.drv xv9nsfdcadbj9965lkwf4b2cqyv2j4hp-CVE-2026-42250.patch
+CA: text:sha256:03jr9rx6qhyqxdpv4s8m8mhwar58rmwv92f4x3424qaxz0bfzb10

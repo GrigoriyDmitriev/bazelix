@@ -1,0 +1,9 @@
+StorePath: /nix/store/kgfr6qdn4ihrmpwdzhy30gnih48jd05i-perl-5.42.0.drv
+URL: nar/1gbxhsx0g36zqnn49654j7r0353syzpvs9vmvnn3qrqjldarxk5p.nar
+Compression: none
+FileHash: sha256:1gbxhsx0g36zqnn49654j7r0353syzpvs9vmvnn3qrqjldarxk5p
+FileSize: 7416
+NarHash: sha256:1gbxhsx0g36zqnn49654j7r0353syzpvs9vmvnn3qrqjldarxk5p
+NarSize: 7416
+References: 3fiaam5rvj8yfacngwr7p9vs11zd8n5g-Compress-Raw-Zlib-2.222.tar.gz.drv 3ifi7476gv5ikllxbkzkchaisf5ds93y-CVE-2026-8376.patch 4y9kzg6h4wxyfpvw3ml99ia9cgn8p6n7-perl-5.42.0.tar.gz.drv 6dd4aj4q0n602yg42cqz46g76plb7wif-no-sys-dirs.patch 7zi2040j4zk02fj86pngxpw091rkr8ms-IO-Compress-2.220.tar.gz.drv 8ky82wqb2hrwww20kbq2v3vlwvn0bddi-glibc-2.42-67.drv 92yhjpd6g9n92dxn52xv2f29h55g6n4z-zlib-1.3.2.drv bmwhgbaq6jk87imr4nsldixk9ccc1vl4-gcc-wrapper-15.2.0.drv dm81j9qdcdr4c458pqbc9wvq9ymgzk4m-setup-hook.sh g7p7rs03xah2w00a142hzas9h4fkwpck-bash-5.3p9.drv jvv0c1bp9kv44a00g63wj21iq1vwvwag-libxcrypt-4.5.2.drv kbadg0bs1m129vqy9gjrihf30z1zy1rm-Compress-Raw-Bzip2-2.218.tar.gz.drv l0x59a9gpwqh6rxxx2sxbl5nd72r4bc8-stdenv-linux.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh m60kxbwzc815289i46idwnk79ss0bdqz-HTTP-Tiny-0.094.tar.gz.drv qlb1647jp7grq5fgp66fhk5qr9rzr1j6-gcc-15.2.0.drv shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh slcx8fdqr59dwcslw1iw9gvm9iswkrmy-Archive-Tar-3.12.tar.gz.drv
+CA: text:sha256:0442d2kyqph82rp8vig7yw9hywyf8sg91f712vvbhvjq2xhjcfr0

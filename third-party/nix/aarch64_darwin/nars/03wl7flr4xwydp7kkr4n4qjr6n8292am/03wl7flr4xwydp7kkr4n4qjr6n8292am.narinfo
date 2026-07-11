@@ -1,0 +1,9 @@
+StorePath: /nix/store/03wl7flr4xwydp7kkr4n4qjr6n8292am-libpsl-0.21.5.drv
+URL: nar/0yn6di4x7g1wq8yis83a43xxi7mrqx5rfx5ch3vh2br2w7g4m6cm.nar
+Compression: none
+FileHash: sha256:0yn6di4x7g1wq8yis83a43xxi7mrqx5rfx5ch3vh2br2w7g4m6cm
+FileSize: 4536
+NarHash: sha256:0yn6di4x7g1wq8yis83a43xxi7mrqx5rfx5ch3vh2br2w7g4m6cm
+NarSize: 4536
+References: 1ki3xhh7ivkfwpw5mbh166qlr2qwgy28-libpsl-0.21.5.tar.lz.drv 59h75001a3qznnqjbxadn0isbxc4ipxq-libxslt-1.1.45.drv 5pq4fy6cjph4a5l2qx6wi3fkwk7qa368-libidn2-2.3.8.drv 812kkpidsm3zrxxnk8mk6zxlf6naj4a7-docbook-xml-4.3.drv 87sqj49g66k5yi1sf51mih5hf61cfb2q-bash-5.3p9.drv a9y1q2v1d63lmmg9sy7lqhaa8svhpqi0-static.patch.drv aghfz07k84v9lkach1pw290ff3wz5aa8-docbook-xsl-nons-1.79.2.drv an54znygkjy6sxcpw1dsl5rxd85jmp1z-libunistring-1.4.2.drv ffz1bwjdzglryqx0pn3jngal4bz66xfh-python3-3.13.13.drv gbrjzdx919ps55b1j2c3wdlqw6rj7iwd-lzip-1.26.drv ghgrvzz9clhbf904lpqa6qij4vnyqd25-publicsuffix-list-0-unstable-2026-05-13.drv hgfmcqfq0jmdf5vwmjg1l9qgdhbyiyms-pkg-config-wrapper-0.29.2.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh v17h3bbz3iw2xvlk4501nwbyalplrfgg-gtk-doc-1.35.1.drv vm3i040rkmzzpxfl3b4p5gzqvc1ng5zb-stdenv-darwin.drv w6rpayb0lc5pbl79wavdqspvhyr14vy9-autoreconf-hook.drv
+CA: text:sha256:1mklndflwyi3lda207digzlpi482zi28cz41nq19961v6k7cvcai

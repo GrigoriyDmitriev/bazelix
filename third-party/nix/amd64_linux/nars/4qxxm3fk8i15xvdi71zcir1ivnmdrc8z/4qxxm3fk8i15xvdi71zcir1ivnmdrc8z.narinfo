@@ -1,0 +1,9 @@
+StorePath: /nix/store/4qxxm3fk8i15xvdi71zcir1ivnmdrc8z-fix-darwin-bsd-clang16.patch
+URL: nar/089a08q2yxwdk2ksjgaqmmhwmv4qz6hvpdhacj0l68mv8g5v01va.nar
+Compression: none
+FileHash: sha256:089a08q2yxwdk2ksjgaqmmhwmv4qz6hvpdhacj0l68mv8g5v01va
+FileSize: 1272
+NarHash: sha256:089a08q2yxwdk2ksjgaqmmhwmv4qz6hvpdhacj0l68mv8g5v01va
+NarSize: 1272
+References: 
+CA: fixed:r:sha256:089a08q2yxwdk2ksjgaqmmhwmv4qz6hvpdhacj0l68mv8g5v01va

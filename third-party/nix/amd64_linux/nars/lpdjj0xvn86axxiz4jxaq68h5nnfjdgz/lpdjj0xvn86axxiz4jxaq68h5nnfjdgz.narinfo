@@ -1,0 +1,9 @@
+StorePath: /nix/store/lpdjj0xvn86axxiz4jxaq68h5nnfjdgz-gnupatch-static-get-version-2.8.drv
+URL: nar/1nawp6hw9zchdrz6b05d4d3k6fmwl7ndara60v52pm630cyxxz34.nar
+Compression: none
+FileHash: sha256:1nawp6hw9zchdrz6b05d4d3k6fmwl7ndara60v52pm630cyxxz34
+FileSize: 1272
+NarHash: sha256:1nawp6hw9zchdrz6b05d4d3k6fmwl7ndara60v52pm630cyxxz34
+NarSize: 1272
+References: 70acbfgbz5cxsx4sqzcnj8qaqhb4i9ay-bash-builder.sh jm8c5a9ysfm3fckryllnl6pd3nm1hd17-bootstrap-coreutils-musl-9.10.drv pgnc438nsd0y87xi4fjwzyhc45i4n8v2-gnupatch-static-2.8.drv v8jl1cziqai2qqgn0axr9cv3masm5nb5-bash-5.3.drv
+CA: text:sha256:1qx91crlyqwah9mz8y3cqdijcsa04mw60v0k05cdx926kas917qh

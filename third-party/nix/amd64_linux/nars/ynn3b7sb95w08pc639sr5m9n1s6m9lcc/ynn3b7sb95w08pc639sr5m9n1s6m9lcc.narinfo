@@ -1,0 +1,9 @@
+StorePath: /nix/store/ynn3b7sb95w08pc639sr5m9n1s6m9lcc-_exit.drv
+URL: nar/134ihgj91qllrim8yyq01xxf8ynjsrimgr1dg633ccvi7ffifmjb.nar
+Compression: none
+FileHash: sha256:134ihgj91qllrim8yyq01xxf8ynjsrimgr1dg633ccvi7ffifmjb
+FileSize: 1072
+NarHash: sha256:134ihgj91qllrim8yyq01xxf8ynjsrimgr1dg633ccvi7ffifmjb
+NarSize: 1072
+References: pz3m6g7iabylyazm40p363y8795vybf9-mescc-tools-1.9.1.drv r7yy2b087clhd9zrdksjnsdygxg0dnh2-_exit-builder.drv yjp7zwabw9xcm6g42736mbhlvcddw410-mescc-tools-extra-1.9.1.drv zlsfxdxsnzp1nzzw113avl2v0s5mgjpr-kaem-1.9.1.drv
+CA: text:sha256:0d2bj596kz58dz50jgj2k0i5f91mpvp0b1v6qa26gqa2a15xay4b

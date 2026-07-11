@@ -1,0 +1,9 @@
+StorePath: /nix/store/b4q9xkpfd67mwkz99603ix02hcnv7xnc-xcode-project-check-hook.drv
+URL: nar/1ndm6sgs02pn78axs6il8hslzb50hkiqa66cdnf5zc7d435i500y.nar
+Compression: none
+FileHash: sha256:1ndm6sgs02pn78axs6il8hslzb50hkiqa66cdnf5zc7d435i500y
+FileSize: 2304
+NarHash: sha256:1ndm6sgs02pn78axs6il8hslzb50hkiqa66cdnf5zc7d435i500y
+NarSize: 2304
+References: 87sqj49g66k5yi1sf51mih5hf61cfb2q-bash-5.3p9.drv hv2vcmspya5jkdjbvrlkkpr9h6s1igjv-openssl-3.6.2.drv hwnbm0fr95vv6fz8mzp78nhyjjdfqv8v-stdenv-darwin.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh x4dkss3ik4dkacak2sdky6r52wri5pck-setup-hook.sh
+CA: text:sha256:1hr269ydic90fic5h3jlcm6s3brjwah8ka77wmammhspwbwl490g

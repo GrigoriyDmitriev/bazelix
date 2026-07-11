@@ -1,0 +1,9 @@
+StorePath: /nix/store/d6jzf3bhlvbcm08m0d0fvqv1xw8s2vq7-windres-locate-gcc.patch
+URL: nar/02xp31pj25ql1lssfp9rsch88hv7scglvdbz97n16z2ikyl9faxy.nar
+Compression: none
+FileHash: sha256:02xp31pj25ql1lssfp9rsch88hv7scglvdbz97n16z2ikyl9faxy
+FileSize: 768
+NarHash: sha256:02xp31pj25ql1lssfp9rsch88hv7scglvdbz97n16z2ikyl9faxy
+NarSize: 768
+References: 
+CA: fixed:r:sha256:02xp31pj25ql1lssfp9rsch88hv7scglvdbz97n16z2ikyl9faxy

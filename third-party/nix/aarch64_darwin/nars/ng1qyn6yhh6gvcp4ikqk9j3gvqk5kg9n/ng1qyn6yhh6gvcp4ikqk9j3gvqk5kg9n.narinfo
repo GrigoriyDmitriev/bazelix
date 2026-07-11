@@ -1,0 +1,9 @@
+StorePath: /nix/store/ng1qyn6yhh6gvcp4ikqk9j3gvqk5kg9n-darwin-binary-paths.patch
+URL: nar/1za4bcd3hgx21hl7anpx0w2w9lwkkxvv28ab7z16ayqrwmbmhz3f.nar
+Compression: none
+FileHash: sha256:1za4bcd3hgx21hl7anpx0w2w9lwkkxvv28ab7z16ayqrwmbmhz3f
+FileSize: 2280
+NarHash: sha256:1za4bcd3hgx21hl7anpx0w2w9lwkkxvv28ab7z16ayqrwmbmhz3f
+NarSize: 2280
+References: 
+CA: fixed:r:sha256:1za4bcd3hgx21hl7anpx0w2w9lwkkxvv28ab7z16ayqrwmbmhz3f

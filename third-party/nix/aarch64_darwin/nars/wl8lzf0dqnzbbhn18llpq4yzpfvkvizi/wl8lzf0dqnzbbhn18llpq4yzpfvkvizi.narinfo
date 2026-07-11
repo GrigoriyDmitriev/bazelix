@@ -1,0 +1,9 @@
+StorePath: /nix/store/wl8lzf0dqnzbbhn18llpq4yzpfvkvizi-ToolchainInfo.plist
+URL: nar/1xyl5946z6ns9lqqdnmiyb5pacxxgh4vjgljkf01bylabdrwqclg.nar
+Compression: none
+FileHash: sha256:1xyl5946z6ns9lqqdnmiyb5pacxxgh4vjgljkf01bylabdrwqclg
+FileSize: 392
+NarHash: sha256:1xyl5946z6ns9lqqdnmiyb5pacxxgh4vjgljkf01bylabdrwqclg
+NarSize: 392
+References: 
+CA: text:sha256:1jh4r27cqg05gpv56campi5242ir0hly0i63qvyaz5k2ighgynhn

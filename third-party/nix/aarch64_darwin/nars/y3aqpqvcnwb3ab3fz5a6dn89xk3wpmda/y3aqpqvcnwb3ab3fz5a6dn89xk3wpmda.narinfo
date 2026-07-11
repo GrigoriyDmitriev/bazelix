@@ -1,0 +1,9 @@
+StorePath: /nix/store/y3aqpqvcnwb3ab3fz5a6dn89xk3wpmda-curl-8.20.0.drv
+URL: nar/0iw4ax50lhw3kfkwrmvmf00j6d51q11jifiy0h4wmj1frzkafqq2.nar
+Compression: none
+FileHash: sha256:0iw4ax50lhw3kfkwrmvmf00j6d51q11jifiy0h4wmj1frzkafqq2
+FileSize: 5360
+NarHash: sha256:0iw4ax50lhw3kfkwrmvmf00j6d51q11jifiy0h4wmj1frzkafqq2
+NarSize: 5360
+References: 0c6qppj55m3c4m2gcg36sfgr08iyj91i-fix-wakeup-consumption.patch 1pkpsv1c2kb5dv2zr9q1x8xncma0rcj9-curl-8.20.0.tar.xz.drv 2ya20lcqizdngsg0x61d6fwv4c4h0pr6-nghttp2-1.69.0.drv 3vjmwgj5c8bsd50x001l5i5j3p62vpbi-perl-5.42.0.drv 87sqj49g66k5yi1sf51mih5hf61cfb2q-bash-5.3p9.drv bnmsh866s3mg80jsqj8i3glqh1lanwk6-krb5-1.22.2.drv hgfmcqfq0jmdf5vwmjg1l9qgdhbyiyms-pkg-config-wrapper-0.29.2.drv hv2vcmspya5jkdjbvrlkkpr9h6s1igjv-openssl-3.6.2.drv jh123xmwjdph94a28xpyd9451vinvryd-libssh2-1.11.1.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh m6vy5dw3cw56xz82p8angdj9z52b46m6-zlib-1.3.2.drv shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh vm3i040rkmzzpxfl3b4p5gzqvc1ng5zb-stdenv-darwin.drv
+CA: text:sha256:0mgwrx7qwxld9ip66ldjzdnqzf45kjq4q0j0690cnj20dbihm5w0

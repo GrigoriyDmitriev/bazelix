@@ -1,0 +1,9 @@
+StorePath: /nix/store/m2khnp0iw665w7zjkyvil62v5wjlbl8i-patch-2.5.9.tar.gz.drv
+URL: nar/0aiaqdjcim372sdn3i8b8an8678r23z117zb1iv932sx2fr9xdg9.nar
+Compression: none
+FileHash: sha256:0aiaqdjcim372sdn3i8b8an8678r23z117zb1iv932sx2fr9xdg9
+FileSize: 848
+NarHash: sha256:0aiaqdjcim372sdn3i8b8an8678r23z117zb1iv932sx2fr9xdg9
+NarSize: 848
+References: 
+CA: text:sha256:015cw8289fm0k53j3dmzm7w7ywy429q4ypcprlgzjblgkxygp3f4

@@ -1,0 +1,9 @@
+StorePath: /nix/store/5xr8gnqhk4s0ygg85hykglmi28v28l84-0003-Do-not-search-for-a-C-compiler-and-set-MAKE_CXX.patch
+URL: nar/1kgkfkj33diqi96n4czjg07a2354xkvcfyapg97y7mn50sxgy1h1.nar
+Compression: none
+FileHash: sha256:1kgkfkj33diqi96n4czjg07a2354xkvcfyapg97y7mn50sxgy1h1
+FileSize: 2720
+NarHash: sha256:1kgkfkj33diqi96n4czjg07a2354xkvcfyapg97y7mn50sxgy1h1
+NarSize: 2720
+References: 
+CA: fixed:r:sha256:1kgkfkj33diqi96n4czjg07a2354xkvcfyapg97y7mn50sxgy1h1

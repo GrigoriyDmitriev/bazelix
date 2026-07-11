@@ -1,0 +1,9 @@
+StorePath: /nix/store/zdbga6f8g5jysvhngmnjlwmj674bzds2-gettext-1.0.tar.gz.drv
+URL: nar/07pcfbyr0kny83qwd6g5zzvxy4qzvg4d134f5dz3jv70zylqpj6k.nar
+Compression: none
+FileHash: sha256:07pcfbyr0kny83qwd6g5zzvxy4qzvg4d134f5dz3jv70zylqpj6k
+FileSize: 840
+NarHash: sha256:07pcfbyr0kny83qwd6g5zzvxy4qzvg4d134f5dz3jv70zylqpj6k
+NarSize: 840
+References: 
+CA: text:sha256:1p6m7wj7hzpf9psnpqhi3pdm8mm4hn6jy9anaxn6fjmnhlbjv2r2

@@ -1,0 +1,9 @@
+StorePath: /nix/store/zn15kp0ivyafi24ap2g4745g8cs9faki-dup.drv
+URL: nar/10jlm9474zv9b4hgbwjxm53r7hrvywfrghpwb8njp9rr9zvgcmml.nar
+Compression: none
+FileHash: sha256:10jlm9474zv9b4hgbwjxm53r7hrvywfrghpwb8njp9rr9zvgcmml
+FileSize: 1056
+NarHash: sha256:10jlm9474zv9b4hgbwjxm53r7hrvywfrghpwb8njp9rr9zvgcmml
+NarSize: 1056
+References: kx5chwyxn47w0mg2qbpmxfqcajvdd9fn-dup-builder.drv pz3m6g7iabylyazm40p363y8795vybf9-mescc-tools-1.9.1.drv yjp7zwabw9xcm6g42736mbhlvcddw410-mescc-tools-extra-1.9.1.drv zlsfxdxsnzp1nzzw113avl2v0s5mgjpr-kaem-1.9.1.drv
+CA: text:sha256:1vh0xw5bf357kl2lh7zbcq7clrl868k065d56yama3yki1xy3nyx

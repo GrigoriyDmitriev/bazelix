@@ -1,0 +1,9 @@
+StorePath: /nix/store/lp2nnib5zm4vl8ydz81yns04vzyxw926-add-hardening.sh
+URL: nar/0m46k0vdgavh8sgn6735q3zygzr10pnyp5jk96my0ywyaibrg615.nar
+Compression: none
+FileHash: sha256:0m46k0vdgavh8sgn6735q3zygzr10pnyp5jk96my0ywyaibrg615
+FileSize: 7808
+NarHash: sha256:0m46k0vdgavh8sgn6735q3zygzr10pnyp5jk96my0ywyaibrg615
+NarSize: 7808
+References: 
+CA: fixed:r:sha256:0m46k0vdgavh8sgn6735q3zygzr10pnyp5jk96my0ywyaibrg615

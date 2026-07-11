@@ -1,0 +1,150 @@
+Bazel repo is already set up with MODULE.bazel and dependency on platforms
+flake.nix is already present in the nix directory
+
+This is a task for custom layer of bazel-nix integration.
+Were going to use the name bazelix.
+Targets used in Bazel are defined in nix/flake.nix file.
+Nix program then generates bazel targets
+
+
+
+Nix part:
+
+All flake-based commands should take path:nix (if called from root) argument so it doesnt copy the whole repo into the nix store
+
+
+1. bazelix-gen - A single file Go program without external deps compiled with nix go toolchain locally 
+that takes arguments for creation of bazel repo structure
+   arg1 = path to flake.nix
+   arg2 = attribute name (the result of bazelix.mkRepo application)
+   arg3 = output directory path, example "third-party/nix/"
+
+First it cleans the target output directory (arg1)
+
+bazelix-gen then calls 
+nix eval path:. #.repo (which is the result of bazelix.mkRepo application defined in flake.nix) with json output
+(Call it by path so it doesnt copy the whole repo since it's a git repo)
+
+What call to #.repo returns is written below.
+For each platform it returns paths to derivations 
+Now for each derivation:
+1. Take derivation path and call nix derivation show to get /nix/store paths for the results (if derivation has many results then make nix_blob for each of them), you'll need it for nix_blob targets
+2. Take derivation path and call nix copy --to ... derivation_path <- from that you're going to write many nix_nar targets and nix_nar_group targets
+
+if type == 'copy' then create nix_copy target that depends on corresponding nix_blob
+
+Then for each generated target like nix_blob or nix_copy creates aliases in top level (Example. //third-party/nix/BUILD file). If different platforms have the same alias
+then it means that the final alias should select target by host platform (should select by os and arch)
+
+For each .drv file for each platform it should create a structure like
+//third-party/nix/amd64_linux/nars/narinfo-hash/BUILD <- nix_nar target here
+//third-party/nix/amd64_linux/nars/narinfo-hash/narinfo-hash.narinfo
+//third-party/nix/amd64_linux/nars/narinfo-hash/nar-hash.nar
+
+//third-party/nix/amd64_linux/nars/BUILD <- all nix_nar_group targets
+
+//third-party/nix/amd64_linux/hash+name/BUILD <- nix_blob target for each nix_nar_group
+
+
+Two functions in bazelix attrset 
+1. bazelix.mkCopy
+bazelix.mkCopy accepts a derivation and alias name
+bazelix.mkCopy "openjdk21" pkgs.openjdk21
+And returns a map : { alias-name = "openjdk21"; derivation-ref = pkgs.openjdk21.drvPath; bazelix-type = "copy"; }
+
+2. bazelix.mkBlob
+bazelix.mkBlob accepts a derivation and alias name
+bazelix.mkBlob "openjdk25" pkgs.openjdk25
+And returns a map : { alias-name = "openjdk25"; derivation-ref = pkgs.openjdk25.drvPath; bazelix-type = "blob"; }
+
+
+2. bazelix.mkRepo takes an attrset
+{
+  platforms <- [ known platforms for which the generation of bazel repo will happen ] Example. [ "aarch64_darwin" "amd64_linux" ]
+  system2repo <- (system) -> [ mkCopy .., mkBlob .., mkCopy .. }
+}
+
+example:
+  repo = bazelix.mkRepo {
+    platforms = [ "aarch64_darwin" "amd64_linux"];
+    system2repo = system:
+      let pkgs = nixpkgs.legacypkgs.${system};
+      in [
+        (bazelix.mkCopy "openjdk21" pkgs.openjdk21)
+	(bazelix.mkBlob "openjdk25" pkgs.openjdk25)
+      ];
+   }
+
+Example returns: an attrset of such form after nix eval
+{
+  "aarch64_darwin" = [
+    {
+      alias-name = "openjdk21";
+      derivation-ref = "/nix/store/path-to-drv-file.drv";
+      bazelix-type = "copy";
+    }
+    {
+      alias-name = "openjdk25";
+      derivation-ref = "/nix/store/path-to-drv-file.drv";
+      bazelix-type = "blob";
+    }
+  ];
+  "amd64_linux" = [
+    ...
+  ]
+}
+
+
+Bazel part:
+
+Register nix binary as local_toolchain
+In all the rules use it through this toolchain
+
+Rules: 
+
+nix_nar(name = "hash", nar_info = .narinfo file, nar = .nar file)
+produces DefaultInfo, NixNarInfo
+
+nix_nar_group(name = "name+nar_group", nars = [ set of NixNarInfo ])
+produces DefaultInfo, NixNarGroupInfo
+This is a full nar closure required to recreate the nix store for nix blob
+
+
+nix_blob(name = "hash+name", nix_store_path = "/nix/store/store-path", nar_group = NixNarGroupInfo)
+produces DefaultInfo, RunInfo, NixBlobInfo
+
+The result of `build` is an .sh script that checks if store-path is present or reconstructs the /nix/store from nix_nar dependency
+RunInfo should just run this script
+The basic idea is that for downstream rules (right now only nix_copy) this produced script gets executed on start
+on the rule execution
+
+nix_copy(name = "hash+name", nix_blob = NixBlobInfo)
+1. executes nix_blob.store_rebuild
+2. Copies content of nix_blob.store_path into bazel-out
+3. prodives resulting filegroup
+
+Producers:
+NixNarInfo(
+  narinfo_file <- .narinfo file
+  nar_file <- .nar file
+)
+Basic idea is that set of these things should be enough to construct "nix copy --all --from file:///output_directory" command
+
+NixNarGroupInfo(
+  nar_dir <- directory that can be used for nix copy --from 
+)
+In final nar_dir .narinfo files should be in the root, and .nar files should be in nar directory
+
+NixBlobInfo(
+  store_path <- Path in the store for the blob
+  store_rebuild <- Generated script for rebuilding the store path is it's not present
+)
+Generated script:
+1. Check if store is present. If present do nothing
+2. Run nix copy --all --from command from direct NixNarGroupInfo dependency
+2. Instantiate required store path
+
+Testing:
+1. Generate repo in //third-party/nix with mkCopy "hello" pkgs.hello
+2. bazel build //third-party/nix/hello
+3. Check that it runs

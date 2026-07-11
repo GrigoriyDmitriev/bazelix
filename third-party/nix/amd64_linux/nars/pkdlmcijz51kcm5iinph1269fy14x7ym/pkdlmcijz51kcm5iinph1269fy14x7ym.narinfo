@@ -1,0 +1,9 @@
+StorePath: /nix/store/pkdlmcijz51kcm5iinph1269fy14x7ym-gnugrep-static-get-version-3.12.drv
+URL: nar/179733lfcvn700y39wbpf83ic9vwdxp69622vafq305fphnzhcab.nar
+Compression: none
+FileHash: sha256:179733lfcvn700y39wbpf83ic9vwdxp69622vafq305fphnzhcab
+FileSize: 1272
+NarHash: sha256:179733lfcvn700y39wbpf83ic9vwdxp69622vafq305fphnzhcab
+NarSize: 1272
+References: 70acbfgbz5cxsx4sqzcnj8qaqhb4i9ay-bash-builder.sh jm8c5a9ysfm3fckryllnl6pd3nm1hd17-bootstrap-coreutils-musl-9.10.drv ra09d7l6r1ld4jk1xbl9rmii31g753bb-gnugrep-static-3.12.drv v8jl1cziqai2qqgn0axr9cv3masm5nb5-bash-5.3.drv
+CA: text:sha256:10vnv3z2ylsibgd6rc49kyha8alzsyi3mppiy9s3yb1yb7g7c6bv

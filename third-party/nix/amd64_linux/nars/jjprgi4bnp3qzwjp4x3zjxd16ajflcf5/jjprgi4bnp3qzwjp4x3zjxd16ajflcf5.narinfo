@@ -1,0 +1,9 @@
+StorePath: /nix/store/jjprgi4bnp3qzwjp4x3zjxd16ajflcf5-perl5.42.0-PadWalker-2.5.drv
+URL: nar/181pi1wz2zzkka7k5amvqxzhb9n8k631wma37r8q5smsalvki3wf.nar
+Compression: none
+FileHash: sha256:181pi1wz2zzkka7k5amvqxzhb9n8k631wma37r8q5smsalvki3wf
+FileSize: 2288
+NarHash: sha256:181pi1wz2zzkka7k5amvqxzhb9n8k631wma37r8q5smsalvki3wf
+NarSize: 2288
+References: 119w10l5ic8izi6igxqpq0wdmccs9mbc-builder.sh 1n6d1dxjk5m8c8z5bl9p9dpcqz7pplqp-PadWalker-2.5.tar.gz.drv 4yd1qh0kfi7zc5a2zvi3s2v47vq174lm-perl-5.42.0.drv g7p7rs03xah2w00a142hzas9h4fkwpck-bash-5.3p9.drv l0x59a9gpwqh6rxxx2sxbl5nd72r4bc8-stdenv-linux.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh
+CA: text:sha256:0jddw5d1qlrlx1h5ds5d37z3zqsm1dy3wndmgjhnx81jl48j65y5

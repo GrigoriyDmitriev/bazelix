@@ -1,0 +1,9 @@
+StorePath: /nix/store/b0faqgmz5282qmis5v2m13b7bsc0y9jg-gnumake-4.4.1.drv
+URL: nar/13ccd8j2cns36zddld3fqpm8c7wnv8kwp3sq051hvjd5k5pv4cqp.nar
+Compression: none
+FileHash: sha256:13ccd8j2cns36zddld3fqpm8c7wnv8kwp3sq051hvjd5k5pv4cqp
+FileSize: 1480
+NarHash: sha256:13ccd8j2cns36zddld3fqpm8c7wnv8kwp3sq051hvjd5k5pv4cqp
+NarSize: 1480
+References: 200n6nl9ykx5d3lhbjpvxm9f3b81pb23-gnumake-4.4.1-builder.drv ikynbpdjj2lr2ivhzlmzv9gw05fa7ibn-tinycc-bootstrappable-unstable-2024-07-07.drv pz3m6g7iabylyazm40p363y8795vybf9-mescc-tools-1.9.1.drv yjp7zwabw9xcm6g42736mbhlvcddw410-mescc-tools-extra-1.9.1.drv zlsfxdxsnzp1nzzw113avl2v0s5mgjpr-kaem-1.9.1.drv zmvpmmh7i1qba20c97v4cl6yi7zqpv3a-gnupatch-2.5.9.drv
+CA: text:sha256:0scbv5nlpwnb0hhqjcsgpy4pm1ffrdi0pkdswjsj0b3l2ivrprb9

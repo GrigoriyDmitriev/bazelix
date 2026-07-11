@@ -1,0 +1,9 @@
+StorePath: /nix/store/2ya20lcqizdngsg0x61d6fwv4c4h0pr6-nghttp2-1.69.0.drv
+URL: nar/0fx17nc7kwqqvhmn7rxa67iywvr5gk0zyjkiz6py4gw0pvji1v9y.nar
+Compression: none
+FileHash: sha256:0fx17nc7kwqqvhmn7rxa67iywvr5gk0zyjkiz6py4gw0pvji1v9y
+FileSize: 3720
+NarHash: sha256:0fx17nc7kwqqvhmn7rxa67iywvr5gk0zyjkiz6py4gw0pvji1v9y
+NarSize: 3720
+References: 1w1f0r76yr6cav9j7q1i3r0h144jbv75-libev-4.33.drv 87sqj49g66k5yi1sf51mih5hf61cfb2q-bash-5.3p9.drv b6z05xcsjzqmc7lw8i7zq3mv6k926ym6-install-shell-files.drv gq70yv5qg4gn1cgzgf65d9z9j78kxjf4-nghttp2-1.69.0.tar.bz2.drv hgfmcqfq0jmdf5vwmjg1l9qgdhbyiyms-pkg-config-wrapper-0.29.2.drv hv2vcmspya5jkdjbvrlkkpr9h6s1igjv-openssl-3.6.2.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh m6vy5dw3cw56xz82p8angdj9z52b46m6-zlib-1.3.2.drv pvlil758025wj6rcj9ajv0sklyw0awap-c-ares-1.34.6.drv shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh vm3i040rkmzzpxfl3b4p5gzqvc1ng5zb-stdenv-darwin.drv
+CA: text:sha256:0g789897lyqcp5mqfw65qqg1jfmk8lwg9js7bqx5sv40wpzvy3jm

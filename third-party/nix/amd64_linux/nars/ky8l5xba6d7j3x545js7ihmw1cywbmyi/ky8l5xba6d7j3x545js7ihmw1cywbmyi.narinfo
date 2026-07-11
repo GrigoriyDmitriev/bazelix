@@ -1,0 +1,9 @@
+StorePath: /nix/store/ky8l5xba6d7j3x545js7ihmw1cywbmyi-Python-3.13.13.tar.xz.drv
+URL: nar/0n2ik0xml6iad95bizb2p6wl6wxkagpipdwfmnacmzf5zbjspy67.nar
+Compression: none
+FileHash: sha256:0n2ik0xml6iad95bizb2p6wl6wxkagpipdwfmnacmzf5zbjspy67
+FileSize: 872
+NarHash: sha256:0n2ik0xml6iad95bizb2p6wl6wxkagpipdwfmnacmzf5zbjspy67
+NarSize: 872
+References: 
+CA: text:sha256:0wvrlirvh2hkfx8bhp6kgfgs35qxn658sa1yxx67yaarz1lxijmb

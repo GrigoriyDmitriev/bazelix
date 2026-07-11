@@ -1,0 +1,9 @@
+StorePath: /nix/store/8sfk6bmgq5433x3408zikfk8w71ylm2g-0006-Support-target-prefixes-in-ranlib-detection.patch
+URL: nar/0rgkq3vcas0cygy0janwfgi0qb26ablnrjb2vs0sxggc73z5brr9.nar
+Compression: none
+FileHash: sha256:0rgkq3vcas0cygy0janwfgi0qb26ablnrjb2vs0sxggc73z5brr9
+FileSize: 952
+NarHash: sha256:0rgkq3vcas0cygy0janwfgi0qb26ablnrjb2vs0sxggc73z5brr9
+NarSize: 952
+References: 
+CA: fixed:r:sha256:0rgkq3vcas0cygy0janwfgi0qb26ablnrjb2vs0sxggc73z5brr9

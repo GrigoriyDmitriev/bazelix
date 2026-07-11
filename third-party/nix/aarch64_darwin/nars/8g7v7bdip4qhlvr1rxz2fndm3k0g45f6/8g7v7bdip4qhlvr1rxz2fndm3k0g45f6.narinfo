@@ -1,0 +1,9 @@
+StorePath: /nix/store/8g7v7bdip4qhlvr1rxz2fndm3k0g45f6-0007-Add-CrashReporterClient-header.patch
+URL: nar/0ml3rl39m6jd6vdid4w383z5mnrc1i180qb8laf53rr58vwm7774.nar
+Compression: none
+FileHash: sha256:0ml3rl39m6jd6vdid4w383z5mnrc1i180qb8laf53rr58vwm7774
+FileSize: 3656
+NarHash: sha256:0ml3rl39m6jd6vdid4w383z5mnrc1i180qb8laf53rr58vwm7774
+NarSize: 3656
+References: 
+CA: fixed:r:sha256:0ml3rl39m6jd6vdid4w383z5mnrc1i180qb8laf53rr58vwm7774

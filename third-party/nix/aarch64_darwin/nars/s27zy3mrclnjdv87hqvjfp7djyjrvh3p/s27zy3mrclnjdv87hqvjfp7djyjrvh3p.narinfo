@@ -1,0 +1,9 @@
+StorePath: /nix/store/s27zy3mrclnjdv87hqvjfp7djyjrvh3p-libffi-40.drv
+URL: nar/14g75gxib4k46qxyq1m195kz3vqm6v1wmkl3d8wyq6zrpf4g4cdg.nar
+Compression: none
+FileHash: sha256:14g75gxib4k46qxyq1m195kz3vqm6v1wmkl3d8wyq6zrpf4g4cdg
+FileSize: 4568
+NarHash: sha256:14g75gxib4k46qxyq1m195kz3vqm6v1wmkl3d8wyq6zrpf4g4cdg
+NarSize: 4568
+References: 87sqj49g66k5yi1sf51mih5hf61cfb2q-bash-5.3p9.drv bwcab5xz4b53a5bkfx58dnnbpmz4nqal-autoreconf-hook.drv cqjcv9q2znmycyp61wfwnyjhwrzi7gcl-automake-1.18.patch d3y2lzn2phl0436vbqr2n6dhn3fs9cxf-bootstrap-stage3-stdenv-darwin.drv i4dynbscy7lhyb3sbxhcnmndd69ki9gi-texinfo-7.2.drv i5l5j0dk17mxas7b3qdk6av9xrakf5f3-fix-tramponline-memory-leak.patch l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh m6ghffz6d888b492bw9pv2zl5yxy26cj-source.drv shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh
+CA: text:sha256:1qn7i3j0yndndkjgs9n9c9n55w3np8bbcs6knmrx3hh4wnrrdl0x

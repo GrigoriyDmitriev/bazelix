@@ -1,0 +1,9 @@
+StorePath: /nix/store/p93ssgf0b6f5bnzlsmb8zqfizhh9jfmr-xz-5.8.3.tar.gz.drv
+URL: nar/120f990rlwl182x68y0gw9gd9d0cnvc1r10jlf1i0157a7zmyqar.nar
+Compression: none
+FileHash: sha256:120f990rlwl182x68y0gw9gd9d0cnvc1r10jlf1i0157a7zmyqar
+FileSize: 808
+NarHash: sha256:120f990rlwl182x68y0gw9gd9d0cnvc1r10jlf1i0157a7zmyqar
+NarSize: 808
+References: 
+CA: text:sha256:1jj4dl74khgyx0rm4pm9fd1sliwwh01m2f8w9wwzkcmzkpzs53w1

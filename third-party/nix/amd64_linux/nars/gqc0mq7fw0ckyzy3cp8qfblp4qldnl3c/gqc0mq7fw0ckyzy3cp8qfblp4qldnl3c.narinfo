@@ -1,0 +1,9 @@
+StorePath: /nix/store/gqc0mq7fw0ckyzy3cp8qfblp4qldnl3c-lstat.drv
+URL: nar/0jsgiw0jmxjz1wa3krjzg1kr5mbsapk0j7jf30d2wzg0rcnf6ln5.nar
+Compression: none
+FileHash: sha256:0jsgiw0jmxjz1wa3krjzg1kr5mbsapk0j7jf30d2wzg0rcnf6ln5
+FileSize: 1072
+NarHash: sha256:0jsgiw0jmxjz1wa3krjzg1kr5mbsapk0j7jf30d2wzg0rcnf6ln5
+NarSize: 1072
+References: pz3m6g7iabylyazm40p363y8795vybf9-mescc-tools-1.9.1.drv wbq1wksxsc1gsgdkcan2h40l4x4gxx6w-lstat-builder.drv yjp7zwabw9xcm6g42736mbhlvcddw410-mescc-tools-extra-1.9.1.drv zlsfxdxsnzp1nzzw113avl2v0s5mgjpr-kaem-1.9.1.drv
+CA: text:sha256:06mn8zqcw4441a30gcbbk8dxs679xmg2r5bjqf0i1j2qj7s4wllh

@@ -1,0 +1,9 @@
+StorePath: /nix/store/8kvh3k82j18fi5abj6bmqahnrc5yp680-strtol.drv
+URL: nar/0vqilzg6993zhk09xcgvflcblxylsbhwn3g12lgnifx5bs51kz14.nar
+Compression: none
+FileHash: sha256:0vqilzg6993zhk09xcgvflcblxylsbhwn3g12lgnifx5bs51kz14
+FileSize: 1072
+NarHash: sha256:0vqilzg6993zhk09xcgvflcblxylsbhwn3g12lgnifx5bs51kz14
+NarSize: 1072
+References: pz3m6g7iabylyazm40p363y8795vybf9-mescc-tools-1.9.1.drv sl1ai37193yxd9cddpz7w6a55h0kyinq-strtol-builder.drv yjp7zwabw9xcm6g42736mbhlvcddw410-mescc-tools-extra-1.9.1.drv zlsfxdxsnzp1nzzw113avl2v0s5mgjpr-kaem-1.9.1.drv
+CA: text:sha256:07wl8xqw1by2ag4r48s9z8g0a1ck1848g8mxib8v1ankq34js4r1

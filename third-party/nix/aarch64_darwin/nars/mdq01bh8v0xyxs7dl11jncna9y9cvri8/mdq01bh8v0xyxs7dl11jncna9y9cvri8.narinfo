@@ -1,0 +1,9 @@
+StorePath: /nix/store/mdq01bh8v0xyxs7dl11jncna9y9cvri8-cctools-1010.6.drv
+URL: nar/1gi9qyj88cdi0js4qbjr4hci4dwssd1sgz2iknfzkyz6j6v3ss2a.nar
+Compression: none
+FileHash: sha256:1gi9qyj88cdi0js4qbjr4hci4dwssd1sgz2iknfzkyz6j6v3ss2a
+FileSize: 8008
+NarHash: sha256:1gi9qyj88cdi0js4qbjr4hci4dwssd1sgz2iknfzkyz6j6v3ss2a
+NarSize: 8008
+References: 1kv8pk17w9mfsdq9875ljrvgw633lmw9-xnu-src.drv 4j4l1gkzxsw1m4p014frf42bbzmza8zs-bash-5.3p9.drv 804g43b2zhp47v60n0883w53bawb13bk-ld64-956.6.drv 8sfk6bmgq5433x3408zikfk8w71ylm2g-0006-Support-target-prefixes-in-ranlib-detection.patch 9izh7wrwfvhz8yhy3252hi63hxbfzkwk-meson.build d98905jp3axprsgyyzacb5v932b19wni-meson.options f6mgh60587jnwg3mbgy79bzjj5zfg32z-0001-Fix-build-issues-with-misc-redo_prebinding.c.patch fqyx1yj7cjl3pn0nvplapnsrgd1av6vf-clang-21.1.8.drv gqcjy77drp28ra95a2d0xnq66nkhjnqf-0005-Find-ld64-in-the-store.patch h82l3gsf68s38y8ls49zlbs6gw1nylk9-0004-Use-nixpkgs-clang-with-the-assembler-driver.patch ix1a4fvjiw5dzpbs3l38zyfwb71c4d9l-bootstrap-stage-xclang-stdenv-darwin.drv jpb0zmky24yjmmli9hlwa9q45agq9a44-openssl-3.6.2.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh ly3y159avx0qmjkh40f6gi0rzx0bc67s-llvm-21.1.8.drv r5vn3hvq58asq660qqxlshxvck6cvlki-ninja-1.13.2.drv rlx1api3brqd38xakyig1lmrpbriacwc-meson-1.10.2.drv shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh vmwrxh3j1gpn27ni2vyklpwa2sn72v3s-source.drv ya8gsl1fs2yblqxk61wap25ny14yykh0-xar-minimal-501.drv ydc2aq6ykhwbj9vs0anp6si15f6l1skw-0002-Rely-on-libcd_is_blob_a_linker_signature.patch
+CA: text:sha256:06j4k1jirwdlhclbr0k08jn7dngwg4v24481yz2mj6fabakiy8qh

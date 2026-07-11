@@ -1,0 +1,9 @@
+StorePath: /nix/store/4rkc2pi140gx2a2kz9kxvhwq68lpf6ij-DarwinTools-1.drv
+URL: nar/05z79flgypj2v270drh56aln1mrb3as21ahzzi1z1zs563gnylq1.nar
+Compression: none
+FileHash: sha256:05z79flgypj2v270drh56aln1mrb3as21ahzzi1z1zs563gnylq1
+FileSize: 2248
+NarHash: sha256:05z79flgypj2v270drh56aln1mrb3as21ahzzi1z1zs563gnylq1
+NarSize: 2248
+References: 20h02nyn8y3ikbcz5m3nmbhih5h8p03y-sw_vers-CFPriv.patch 4hfc71yfi1nmdxfr8f7pdak84nmc8qys-DarwinTools-1.tar.gz.drv 87sqj49g66k5yi1sf51mih5hf61cfb2q-bash-5.3p9.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh xaqwai6nng02nic1jkcfsakjx9xdrnj1-bootstrap-stage3-stdenv-darwin.drv
+CA: text:sha256:15jrc8yprl2bbhisfmqm2pjffk7shi8ig7fnkdny2x8shvhzm76d

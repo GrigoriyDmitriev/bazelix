@@ -1,0 +1,9 @@
+StorePath: /nix/store/ic7dszmqzx5bik10qlrkhbnypl1dhdp8-python-remove-bin-bytecode-hook.drv
+URL: nar/0d6a8vfbbc5w8va7clqnvq413b4l1cp6ig8i89fv0ldzzqsj8352.nar
+Compression: none
+FileHash: sha256:0d6a8vfbbc5w8va7clqnvq413b4l1cp6ig8i89fv0ldzzqsj8352
+FileSize: 2288
+NarHash: sha256:0d6a8vfbbc5w8va7clqnvq413b4l1cp6ig8i89fv0ldzzqsj8352
+NarSize: 2288
+References: 7pklannin3b2frkshrlrl4k4xm43xhzc-bootstrap-stage1-stdenv-darwin.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh p3zl5ikknwpx2kkfd7as38ch5hiix4jv-bootstrap-tools.drv shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh vxdnn960ra9if78giw220xrpvqcwi5n4-python-remove-bin-bytecode-hook.sh
+CA: text:sha256:0y5gj2xgcap35b8snlkr9vcdz15pncl53iynn66a1sf6r5975ysx

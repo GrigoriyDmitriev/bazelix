@@ -1,0 +1,9 @@
+StorePath: /nix/store/alh93qg7789azxzvx75jx6xcf335ljv3-002-dont-test-while-installing.diff
+URL: nar/0w3nvphrqmlhzpq8zmn5vm6hk93inn0bldfapcslq9pz3j35kcxa.nar
+Compression: none
+FileHash: sha256:0w3nvphrqmlhzpq8zmn5vm6hk93inn0bldfapcslq9pz3j35kcxa
+FileSize: 672
+NarHash: sha256:0w3nvphrqmlhzpq8zmn5vm6hk93inn0bldfapcslq9pz3j35kcxa
+NarSize: 672
+References: 
+CA: fixed:r:sha256:0w3nvphrqmlhzpq8zmn5vm6hk93inn0bldfapcslq9pz3j35kcxa

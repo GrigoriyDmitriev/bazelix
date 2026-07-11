@@ -1,0 +1,9 @@
+StorePath: /nix/store/capb5dzmzjxzdnkdrfqglllyw4rsr40w-python-setup-hook.sh.drv
+URL: nar/1q76khan0s609v971acfagzw40q6rzxzbb6c98x4zjppmqr23xcr.nar
+Compression: none
+FileHash: sha256:1q76khan0s609v971acfagzw40q6rzxzbb6c98x4zjppmqr23xcr
+FileSize: 2080
+NarHash: sha256:1q76khan0s609v971acfagzw40q6rzxzbb6c98x4zjppmqr23xcr
+NarSize: 2080
+References: 7pklannin3b2frkshrlrl4k4xm43xhzc-bootstrap-stage1-stdenv-darwin.drv g7z7xm30xaklzz57snzxpv3v6f64p8s4-setup-hook.sh.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh p3zl5ikknwpx2kkfd7as38ch5hiix4jv-bootstrap-tools.drv shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh
+CA: text:sha256:0wp9x3zbfvva3f3r66kp06zz4351sk18dykv48cp7l2m3xsdi01n

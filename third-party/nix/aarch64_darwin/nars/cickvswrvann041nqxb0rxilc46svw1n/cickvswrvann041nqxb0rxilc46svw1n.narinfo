@@ -1,0 +1,9 @@
+StorePath: /nix/store/cickvswrvann041nqxb0rxilc46svw1n-prune-libtool-files.sh
+URL: nar/16y8hwyxqvcjpsgjzqm5qgbzrlrh2jijpzcz01vb28z8iwzvhc6h.nar
+Compression: none
+FileHash: sha256:16y8hwyxqvcjpsgjzqm5qgbzrlrh2jijpzcz01vb28z8iwzvhc6h
+FileSize: 1072
+NarHash: sha256:16y8hwyxqvcjpsgjzqm5qgbzrlrh2jijpzcz01vb28z8iwzvhc6h
+NarSize: 1072
+References: 
+CA: fixed:r:sha256:16y8hwyxqvcjpsgjzqm5qgbzrlrh2jijpzcz01vb28z8iwzvhc6h

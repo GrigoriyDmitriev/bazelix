@@ -1,0 +1,9 @@
+StorePath: /nix/store/wpap61z19ch5drvyg814sl5acik6cjgr-0002-Remove-impure-dirs.patch
+URL: nar/0rp3qvdhlsixhrp6r6wmiakhrgzbmxyqsflglnrd4102gq5j1xhq.nar
+Compression: none
+FileHash: sha256:0rp3qvdhlsixhrp6r6wmiakhrgzbmxyqsflglnrd4102gq5j1xhq
+FileSize: 1272
+NarHash: sha256:0rp3qvdhlsixhrp6r6wmiakhrgzbmxyqsflglnrd4102gq5j1xhq
+NarSize: 1272
+References: 
+CA: fixed:r:sha256:0rp3qvdhlsixhrp6r6wmiakhrgzbmxyqsflglnrd4102gq5j1xhq

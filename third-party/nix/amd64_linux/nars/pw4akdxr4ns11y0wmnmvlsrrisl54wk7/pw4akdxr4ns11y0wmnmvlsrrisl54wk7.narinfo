@@ -1,0 +1,9 @@
+StorePath: /nix/store/pw4akdxr4ns11y0wmnmvlsrrisl54wk7-version-check-hook.drv
+URL: nar/09xd955ilh88lnf6wf79m9yhy2vmi3dl78mr1vv0xkhb8w3qkaq1.nar
+Compression: none
+FileHash: sha256:09xd955ilh88lnf6wf79m9yhy2vmi3dl78mr1vv0xkhb8w3qkaq1
+FileSize: 2200
+NarHash: sha256:09xd955ilh88lnf6wf79m9yhy2vmi3dl78mr1vv0xkhb8w3qkaq1
+NarSize: 2200
+References: 6djbn4px1wssdh72j51bjg3xkqaix8dl-hook.sh js9rxpv5slavi0zmyz3wd1n67b443vn4-bootstrap-stage4-stdenv-linux.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh yzawmmja3azkam2gyf3b0z5a8aafja9m-coreutils-9.11.drv z1a6zj82v13glfvrfnhjkpic03y4kppc-bash-static-5.3.drv
+CA: text:sha256:0v5zdwxk987ihd94xfd9plpyk76d1x1wi9yr6c1jgf2w9vngfw5b

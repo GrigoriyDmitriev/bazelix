@@ -1,0 +1,9 @@
+StorePath: /nix/store/ppw8q27avhjirlrdcharilyf3lfih28f-hex2_linker-0-footer.M1-1.9.1.drv
+URL: nar/1zckn9fvvak7r6j9abilxjihimbcq8b8ry43570yxfajskr14dgd.nar
+Compression: none
+FileHash: sha256:1zckn9fvvak7r6j9abilxjihimbcq8b8ry43570yxfajskr14dgd
+FileSize: 904
+NarHash: sha256:1zckn9fvvak7r6j9abilxjihimbcq8b8ry43570yxfajskr14dgd
+NarSize: 904
+References: 9nh28gh5xv970hclrry924m5s9a7pc04-hex2_linker-0.M1-1.9.1.drv xsn3z4sqkn6ac7mlq35b62qs31mlnhbw-blood-elf-0-1.9.1.drv
+CA: text:sha256:197787h63h83inaq9k8vg2m1i0sl4rqi8rbrzn41xlrghr50cj2p

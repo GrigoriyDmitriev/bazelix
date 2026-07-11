@@ -1,0 +1,9 @@
+StorePath: /nix/store/8k5y1zg5cg3y2pjn9fh8l5ln28rq6gdy-aarch64-sve-rtx.patch
+URL: nar/1kg8kydh3smsw0qjpclqznyi7np7775kh76z9fq79aj3nlhdihkc.nar
+Compression: none
+FileHash: sha256:1kg8kydh3smsw0qjpclqznyi7np7775kh76z9fq79aj3nlhdihkc
+FileSize: 3472
+NarHash: sha256:1kg8kydh3smsw0qjpclqznyi7np7775kh76z9fq79aj3nlhdihkc
+NarSize: 3472
+References: 
+CA: fixed:r:sha256:1kg8kydh3smsw0qjpclqznyi7np7775kh76z9fq79aj3nlhdihkc

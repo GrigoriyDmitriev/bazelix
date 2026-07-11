@@ -1,0 +1,9 @@
+StorePath: /nix/store/q3px40945ahyqcfk1jd5i0ysarphz9dv-mpfr-4.2.2.tar.xz.drv
+URL: nar/01l4s3iclh3fz5sjgfbwm8xagp5gfl7k56w2glkwisblknms2mzx.nar
+Compression: none
+FileHash: sha256:01l4s3iclh3fz5sjgfbwm8xagp5gfl7k56w2glkwisblknms2mzx
+FileSize: 832
+NarHash: sha256:01l4s3iclh3fz5sjgfbwm8xagp5gfl7k56w2glkwisblknms2mzx
+NarSize: 832
+References: 
+CA: text:sha256:1lh09rf0nq98q7i7ws79qsqklxs5jqxwmwgcc90wajyrlhhrgw16

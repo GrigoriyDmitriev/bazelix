@@ -1,0 +1,9 @@
+StorePath: /nix/store/xprdd33cnqprwk19lxi57h907fz7xic2-git-sh-i18n.patch
+URL: nar/0hvpiihhq8ac5yvn6ym656vq9v02iyi9xr51jyfnvgzg0004i88c.nar
+Compression: none
+FileHash: sha256:0hvpiihhq8ac5yvn6ym656vq9v02iyi9xr51jyfnvgzg0004i88c
+FileSize: 848
+NarHash: sha256:0hvpiihhq8ac5yvn6ym656vq9v02iyi9xr51jyfnvgzg0004i88c
+NarSize: 848
+References: 
+CA: fixed:r:sha256:0hvpiihhq8ac5yvn6ym656vq9v02iyi9xr51jyfnvgzg0004i88c

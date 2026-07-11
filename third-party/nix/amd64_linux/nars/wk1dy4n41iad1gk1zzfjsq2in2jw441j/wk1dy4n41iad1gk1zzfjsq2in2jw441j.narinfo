@@ -1,0 +1,9 @@
+StorePath: /nix/store/wk1dy4n41iad1gk1zzfjsq2in2jw441j-variable.drv
+URL: nar/17jxnxm46z32irsj785s9dkhgcqanzvgdmkhdah1cycl8kb22574.nar
+Compression: none
+FileHash: sha256:17jxnxm46z32irsj785s9dkhgcqanzvgdmkhdah1cycl8kb22574
+FileSize: 1080
+NarHash: sha256:17jxnxm46z32irsj785s9dkhgcqanzvgdmkhdah1cycl8kb22574
+NarSize: 1080
+References: li5ls9fwpvck2n5hmbvg949a12kay86w-variable-builder.drv pz3m6g7iabylyazm40p363y8795vybf9-mescc-tools-1.9.1.drv yjp7zwabw9xcm6g42736mbhlvcddw410-mescc-tools-extra-1.9.1.drv zlsfxdxsnzp1nzzw113avl2v0s5mgjpr-kaem-1.9.1.drv
+CA: text:sha256:1hlgx1j6waalpjpi7pch7ddi81hc5n2syw0xk7rzvbshpyvmkv92

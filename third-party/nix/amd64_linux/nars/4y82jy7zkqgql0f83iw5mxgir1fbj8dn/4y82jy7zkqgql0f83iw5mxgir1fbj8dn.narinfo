@@ -1,0 +1,9 @@
+StorePath: /nix/store/4y82jy7zkqgql0f83iw5mxgir1fbj8dn-sysconf.patch
+URL: nar/1dzk837fljik2124hy1lj0ikx4gzb2axrvn0vps2blrwlmkkgl2p.nar
+Compression: none
+FileHash: sha256:1dzk837fljik2124hy1lj0ikx4gzb2axrvn0vps2blrwlmkkgl2p
+FileSize: 2208
+NarHash: sha256:1dzk837fljik2124hy1lj0ikx4gzb2axrvn0vps2blrwlmkkgl2p
+NarSize: 2208
+References: 
+CA: fixed:r:sha256:1dzk837fljik2124hy1lj0ikx4gzb2axrvn0vps2blrwlmkkgl2p

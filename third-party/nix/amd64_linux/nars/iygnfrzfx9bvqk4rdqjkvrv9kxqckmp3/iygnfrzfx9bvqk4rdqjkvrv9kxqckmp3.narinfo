@@ -1,0 +1,9 @@
+StorePath: /nix/store/iygnfrzfx9bvqk4rdqjkvrv9kxqckmp3-musl.h
+URL: nar/0cxw4kbcw5lijc50q3p3w5kq6awp774iw2r2rymwr8d21pa4gsm9.nar
+Compression: none
+FileHash: sha256:0cxw4kbcw5lijc50q3p3w5kq6awp774iw2r2rymwr8d21pa4gsm9
+FileSize: 2016
+NarHash: sha256:0cxw4kbcw5lijc50q3p3w5kq6awp774iw2r2rymwr8d21pa4gsm9
+NarSize: 2016
+References: 
+CA: fixed:r:sha256:0cxw4kbcw5lijc50q3p3w5kq6awp774iw2r2rymwr8d21pa4gsm9

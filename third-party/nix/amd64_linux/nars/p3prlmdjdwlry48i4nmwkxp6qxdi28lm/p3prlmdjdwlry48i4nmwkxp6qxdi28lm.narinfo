@@ -1,0 +1,9 @@
+StorePath: /nix/store/p3prlmdjdwlry48i4nmwkxp6qxdi28lm-pkg-config-static.patch
+URL: nar/1hfl7m9w3rxz0q1sq8qk04l9hn5ck69ic84bggslam67fg5xkmyk.nar
+Compression: none
+FileHash: sha256:1hfl7m9w3rxz0q1sq8qk04l9hn5ck69ic84bggslam67fg5xkmyk
+FileSize: 1000
+NarHash: sha256:1hfl7m9w3rxz0q1sq8qk04l9hn5ck69ic84bggslam67fg5xkmyk
+NarSize: 1000
+References: 
+CA: fixed:r:sha256:1hfl7m9w3rxz0q1sq8qk04l9hn5ck69ic84bggslam67fg5xkmyk

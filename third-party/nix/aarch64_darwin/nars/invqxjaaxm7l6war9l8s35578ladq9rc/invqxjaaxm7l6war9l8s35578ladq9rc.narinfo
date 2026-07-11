@@ -1,0 +1,9 @@
+StorePath: /nix/store/invqxjaaxm7l6war9l8s35578ladq9rc-5.2.darwin.patch
+URL: nar/1wljaw6ga6a9i3bwl01mb7jpxxa3cn2gcglrsfc9dcg0njxw690z.nar
+Compression: none
+FileHash: sha256:1wljaw6ga6a9i3bwl01mb7jpxxa3cn2gcglrsfc9dcg0njxw690z
+FileSize: 1880
+NarHash: sha256:1wljaw6ga6a9i3bwl01mb7jpxxa3cn2gcglrsfc9dcg0njxw690z
+NarSize: 1880
+References: 
+CA: fixed:r:sha256:1wljaw6ga6a9i3bwl01mb7jpxxa3cn2gcglrsfc9dcg0njxw690z

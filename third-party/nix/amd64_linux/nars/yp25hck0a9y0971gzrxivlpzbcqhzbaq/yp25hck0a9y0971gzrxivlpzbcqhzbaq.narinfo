@@ -1,0 +1,9 @@
+StorePath: /nix/store/yp25hck0a9y0971gzrxivlpzbcqhzbaq-expat-2.8.1.drv
+URL: nar/0g0isshah2hlz6br3112as6kzjpf1vc441an8k5igh5x0x187yar.nar
+Compression: none
+FileHash: sha256:0g0isshah2hlz6br3112as6kzjpf1vc441an8k5igh5x0x187yar
+FileSize: 2336
+NarHash: sha256:0g0isshah2hlz6br3112as6kzjpf1vc441an8k5igh5x0x187yar
+NarSize: 2336
+References: g7p7rs03xah2w00a142hzas9h4fkwpck-bash-5.3p9.drv j1bjkcyk3smhylbwyxj4n41rllb006mf-expat-2.8.1.tar.xz.drv l0x59a9gpwqh6rxxx2sxbl5nd72r4bc8-stdenv-linux.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh sgppq7c6yjbjvwd02gmdnvjdldyvgf93-update-autotools-gnu-config-scripts-hook.drv shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh
+CA: text:sha256:1xs8x3kz3wa8na0vcvpvxpf1sb3x4lg7c5ig0fqrpjwvckvkbmka

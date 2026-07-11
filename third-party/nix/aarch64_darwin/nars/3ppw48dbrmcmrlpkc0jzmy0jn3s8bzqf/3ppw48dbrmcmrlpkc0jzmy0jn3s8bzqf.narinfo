@@ -1,0 +1,9 @@
+StorePath: /nix/store/3ppw48dbrmcmrlpkc0jzmy0jn3s8bzqf-pkgconf-2.5.1.drv
+URL: nar/1y65adma6qp6a7xan00z13vrsimz9mllam4fxwpa8vb6qxpmylms.nar
+Compression: none
+FileHash: sha256:1y65adma6qp6a7xan00z13vrsimz9mllam4fxwpa8vb6qxpmylms
+FileSize: 3912
+NarHash: sha256:1y65adma6qp6a7xan00z13vrsimz9mllam4fxwpa8vb6qxpmylms
+NarSize: 3912
+References: 15dd025zsx0g7y9hjs7rikzfp3jm0jih-libtool-2.5.4.drv 7g9cz895z4zydfpxr87yki6hsb0i37dk-autoconf-2.73.drv 958r1v5lizpk159l425in3dxh5fsfww8-remove-references-to.drv d1x49ysj83qh0s1vgsp82x8ab2a1567j-automake-1.18.1.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh p3zl5ikknwpx2kkfd7as38ch5hiix4jv-bootstrap-tools.drv shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh si5xi5adcpz9wkvcisix1g24s2b9ciiz-bootstrap-stage1-stdenv-darwin.drv wxv3844414miz46la5pfymx2wwdv2i7v-autoreconf-hook.drv xs1rsibylw0icnpaghf017wvykrqgg9j-pkgconf-2.5.1.tar.gz.drv
+CA: text:sha256:18n1wmy4z3165pj33pj4f06x8scsq02hc3zb82c6ydi0z8w7ravm

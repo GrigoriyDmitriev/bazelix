@@ -1,0 +1,9 @@
+StorePath: /nix/store/mj28d302q2w5hixap96y39dq8b1la411-free-builder.drv
+URL: nar/00nhcw2afa5w54sq17kp0av9z4q509ynhdnamn19kvv1ymfysn22.nar
+Compression: none
+FileHash: sha256:00nhcw2afa5w54sq17kp0av9z4q509ynhdnamn19kvv1ymfysn22
+FileSize: 1512
+NarHash: sha256:00nhcw2afa5w54sq17kp0av9z4q509ynhdnamn19kvv1ymfysn22
+NarSize: 1512
+References: h6pi2cyw7j5liy0fbzq8i1ippcqwdjd3-mes-src-0.27.1.drv m48r7nsm8wgjy69jg442vc7jjdfmcnl7-write-text-file.kaem yjp7zwabw9xcm6g42736mbhlvcddw410-mescc-tools-extra-1.9.1.drv zlsfxdxsnzp1nzzw113avl2v0s5mgjpr-kaem-1.9.1.drv
+CA: text:sha256:020wnbzsvlrdmaalfni314mrnsgzs43f3xmsy0yfv6kacdrvzdm0

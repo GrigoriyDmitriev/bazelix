@@ -1,0 +1,9 @@
+StorePath: /nix/store/q4nlm3ha3cvjb6gi3x9q0jn4dpv1hmdc-texinfo-7.2.drv
+URL: nar/1cqfkjaw2y1ilngr84cqs76ayqp9m6v0d4kq99wmim97b296f175.nar
+Compression: none
+FileHash: sha256:1cqfkjaw2y1ilngr84cqs76ayqp9m6v0d4kq99wmim97b296f175
+FileSize: 2704
+NarHash: sha256:1cqfkjaw2y1ilngr84cqs76ayqp9m6v0d4kq99wmim97b296f175
+NarSize: 2704
+References: 5m2qv2cz76172lkh0xccbih0ad9f4b5y-bootstrap-stage3-stdenv-linux.drv 896vsnl7w7rhd17b65j8sp3g4kc0zh35-texinfo-7.2.tar.xz.drv awx8fr4p5rf8ln7516qgvy4kb4glc2l4-perl-5.42.0.drv jbb754n59pdl4a79gwfqm4324ivqbiwp-bash-5.3p9.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh nj0yl5bsjgmws5vn8h15lrl808vw645r-update-autotools-gnu-config-scripts-hook.drv shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh wij39is6hrkryf8dq8kx650ja2s5g3x9-bootstrap-stage3-gcc-wrapper-15.2.0.drv z1a6zj82v13glfvrfnhjkpic03y4kppc-bash-static-5.3.drv
+CA: text:sha256:1snlppb1b73ns0xcgh0wsbxfjspfxm1sy5xn11mpb2ahlzp3hqpz

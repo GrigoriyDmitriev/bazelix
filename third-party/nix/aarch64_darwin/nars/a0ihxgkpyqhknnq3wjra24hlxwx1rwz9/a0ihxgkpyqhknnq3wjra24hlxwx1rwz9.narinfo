@@ -1,0 +1,9 @@
+StorePath: /nix/store/a0ihxgkpyqhknnq3wjra24hlxwx1rwz9-0020-Remove-private-analytics-APIs.patch
+URL: nar/1vzgbxvq65ik8bax2iyra7mv0swsdlzf3qzykwcnvgczr7j4b2lm.nar
+Compression: none
+FileHash: sha256:1vzgbxvq65ik8bax2iyra7mv0swsdlzf3qzykwcnvgczr7j4b2lm
+FileSize: 1456
+NarHash: sha256:1vzgbxvq65ik8bax2iyra7mv0swsdlzf3qzykwcnvgczr7j4b2lm
+NarSize: 1456
+References: 
+CA: fixed:r:sha256:1vzgbxvq65ik8bax2iyra7mv0swsdlzf3qzykwcnvgczr7j4b2lm

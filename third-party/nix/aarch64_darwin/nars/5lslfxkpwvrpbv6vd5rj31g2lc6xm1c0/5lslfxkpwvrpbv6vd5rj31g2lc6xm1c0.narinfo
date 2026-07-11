@@ -1,0 +1,9 @@
+StorePath: /nix/store/5lslfxkpwvrpbv6vd5rj31g2lc6xm1c0-uname.drv
+URL: nar/09w8dvdyd7wfwzbig6kp8jmjbgb9fmirp5amg36xqapa8s86y1ym.nar
+Compression: none
+FileHash: sha256:09w8dvdyd7wfwzbig6kp8jmjbgb9fmirp5amg36xqapa8s86y1ym
+FileSize: 3144
+NarHash: sha256:09w8dvdyd7wfwzbig6kp8jmjbgb9fmirp5amg36xqapa8s86y1ym
+NarSize: 3144
+References: 3q9ql8z69p1mmhihn2gn1bi7qz2zg182-deterministic-uname.sh 6qj2zcxknmx7m89xp3var5rvh8c4bpx1-coreutils-9.11.drv 87sqj49g66k5yi1sf51mih5hf61cfb2q-bash-5.3p9.drv bfdv40gz0x4n9dj1kx1p1qd1mx0fkpxn-getopt-1.1.6.drv hwnbm0fr95vv6fz8mzp78nhyjjdfqv8v-stdenv-darwin.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh
+CA: text:sha256:0klqwyiqss5c8pfvkj08xlwy13kmwddlvxn073q880cshli8fslz

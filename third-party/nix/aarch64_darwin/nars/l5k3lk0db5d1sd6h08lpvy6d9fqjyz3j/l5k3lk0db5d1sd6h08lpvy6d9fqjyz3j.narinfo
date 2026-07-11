@@ -1,0 +1,9 @@
+StorePath: /nix/store/l5k3lk0db5d1sd6h08lpvy6d9fqjyz3j-cmake-minimal-4.1.2.drv
+URL: nar/0arik418yvpg9fmpxjh5v1px1rdw8w2q27zqz04k1ab734fydykj.nar
+Compression: none
+FileHash: sha256:0arik418yvpg9fmpxjh5v1px1rdw8w2q27zqz04k1ab734fydykj
+FileSize: 4824
+NarHash: sha256:0arik418yvpg9fmpxjh5v1px1rdw8w2q27zqz04k1ab734fydykj
+NarSize: 4824
+References: 25rlxjsg6ili9a23rysq0prkq111sq7n-clang-wrapper-21.1.8.drv 50p7q3d1zv69spfad9br4s73y3cl19pj-cctools-binutils-darwin-1010.6.drv 5mi90zb0h0syrnr4adskl81k1mgc0gpd-cmake-4.1.2.tar.gz.drv 6ng27834g0gyaabqchf4192kwlkjmqf5-setup-hook.sh 87sqj49g66k5yi1sf51mih5hf61cfb2q-bash-5.3p9.drv 8lics7m8x3n4bj4c0xjzhx96hypj4ybq-nixpkgs-cmake-prefix-path.patch ar1p4gcvlqf8dwbkfrcb01srbywinaj5-check-pc-files-hook.sh hgfmcqfq0jmdf5vwmjg1l9qgdhbyiyms-pkg-config-wrapper-0.29.2.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh rznww7vypgl2zmdvv6sck4nz7x99mzfj-remove-impure-search-paths.patch sby8yp3bdlqg1ynazj8hbz63w8y5k8n0-darwin-bsd-binary-paths.patch.drv shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh v588j279096g4q8lw0jq4ndafhaxmp3w-libSystem-B.drv vm3i040rkmzzpxfl3b4p5gzqvc1ng5zb-stdenv-darwin.drv w7aq6m42kd88631s5gbkj8bjzid5ag0b-add-nixpkgs-libc-paths.patch x4rc6l1hkkgqp9xibfc49vkl01sanywg-darwin-binary-paths.patch.drv
+CA: text:sha256:05661sz4rjabznh3s5lg07l8bx0g5bh3vwnrvsjm1ffq18ywsz6r

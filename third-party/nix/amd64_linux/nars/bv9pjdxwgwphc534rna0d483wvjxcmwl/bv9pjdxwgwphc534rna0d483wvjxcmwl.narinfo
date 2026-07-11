@@ -1,0 +1,9 @@
+StorePath: /nix/store/bv9pjdxwgwphc534rna0d483wvjxcmwl-heirloom-devtools-070527-builder.drv
+URL: nar/1h66627g4vk8nmnfhndjsj74yhfw734af9qcislmp7fhjxb50r44.nar
+Compression: none
+FileHash: sha256:1h66627g4vk8nmnfhndjsj74yhfw734af9qcislmp7fhjxb50r44
+FileSize: 2832
+NarHash: sha256:1h66627g4vk8nmnfhndjsj74yhfw734af9qcislmp7fhjxb50r44
+NarSize: 2832
+References: 0ibwnm5f9q4r7j2d6v3239wgk59yn0xx-heirloom-devtools-070527.tar.bz2.drv 6c9czp98fd8gahfd13lkqhpq30ygckqm-lex_remove_wchar.patch.drv 7bq69blihkvvqq5np4liiszw674bcqqj-tinycc-mes-libs-unstable-2025-12-03.drv m48r7nsm8wgjy69jg442vc7jjdfmcnl7-write-text-file.kaem m7qhh4k03ymh4myrj8nnanzgr2pcx5pp-yacc_remove_wchar.patch.drv yjp7zwabw9xcm6g42736mbhlvcddw410-mescc-tools-extra-1.9.1.drv zlsfxdxsnzp1nzzw113avl2v0s5mgjpr-kaem-1.9.1.drv
+CA: text:sha256:0w9249w2fa6146df1lla0672bd0zwkn2cni3dd7vk99pbiysvkaq

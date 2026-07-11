@@ -1,0 +1,9 @@
+StorePath: /nix/store/827wd86bx54ijslsnncg2vywdk2gq40d-fclose-builder.drv
+URL: nar/1pd287rqxj3gfhxhkmg699nvvks4iggcvk3i5cpqlx9hawazb6bb.nar
+Compression: none
+FileHash: sha256:1pd287rqxj3gfhxhkmg699nvvks4iggcvk3i5cpqlx9hawazb6bb
+FileSize: 1520
+NarHash: sha256:1pd287rqxj3gfhxhkmg699nvvks4iggcvk3i5cpqlx9hawazb6bb
+NarSize: 1520
+References: h6pi2cyw7j5liy0fbzq8i1ippcqwdjd3-mes-src-0.27.1.drv m48r7nsm8wgjy69jg442vc7jjdfmcnl7-write-text-file.kaem yjp7zwabw9xcm6g42736mbhlvcddw410-mescc-tools-extra-1.9.1.drv zlsfxdxsnzp1nzzw113avl2v0s5mgjpr-kaem-1.9.1.drv
+CA: text:sha256:1r7mgyvmr5vxnnp71nlng0lq82gklr6adpy72g8bkx39mdkin3pc

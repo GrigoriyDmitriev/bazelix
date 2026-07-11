@@ -1,0 +1,9 @@
+StorePath: /nix/store/k3fdwpa9vh2bdf651ax06dg0sdmwabc5-perl5.26-regex-fixes.patch.drv
+URL: nar/1bvqy7qzppfc41arwmxbm3yi7vg4qc60575zz6g4vsrv6ahywbld.nar
+Compression: none
+FileHash: sha256:1bvqy7qzppfc41arwmxbm3yi7vg4qc60575zz6g4vsrv6ahywbld
+FileSize: 5448
+NarHash: sha256:1bvqy7qzppfc41arwmxbm3yi7vg4qc60575zz6g4vsrv6ahywbld
+NarSize: 5448
+References: bxlz3hzl8k02rnxpgml6krqkrnpird91-stdenv-linux.drv dmlz8q7zbs07dsmk8b5h55y8j1wjlap4-mirrors-list.drv dp1mv8l3lh2kdih8q39kbc15vwcz0yn6-patchutils-0.3.3.drv g7p7rs03xah2w00a142hzas9h4fkwpck-bash-5.3p9.drv gsp9c4c01sf6zqhv5qmrxwa2ch3v6rw4-curl-8.20.0.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh vvlgjnnch92k53af32iwim3d7jdxai3y-builder.sh
+CA: text:sha256:08l6vqalrk7hqkn953nwrd25ja8dky5zm73wkfliypsg7vxsap6k

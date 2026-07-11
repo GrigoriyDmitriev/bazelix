@@ -1,0 +1,9 @@
+StorePath: /nix/store/dnqn2jc2995h60k89xcyfylybxkmph2i-bootstrap-stage2-stdenv-darwin.drv
+URL: nar/10aylp38cfrc3r0yz7l20953wgxnkccfc4drq5mq9f90gr011c1p.nar
+Compression: none
+FileHash: sha256:10aylp38cfrc3r0yz7l20953wgxnkccfc4drq5mq9f90gr011c1p
+FileSize: 4624
+NarHash: sha256:10aylp38cfrc3r0yz7l20953wgxnkccfc4drq5mq9f90gr011c1p
+NarSize: 4624
+References: 0y5xmdb7qfvimjwbq7ibg1xdgkgjwqng-no-broken-symlinks.sh 3afbkim2a2fa36a7d2hdb3asvn7ybi3p-file-5.47.drv 4j4l1gkzxsw1m4p014frf42bbzmza8zs-bash-5.3p9.drv 5cql0va4hfl9m468nv47lnbh2jsm3mny-apple-sdk-14.4.drv 5yzw0vhkyszf2d179m0qfkgxmp5wjjx4-move-docs.sh 85clx3b0xkdf58jn161iy80y5223ilbi-compress-man-pages.sh 9n4j0ql2pmxxfjharrlpphixxdpvd206-gnu-config-2024-01-01.drv cickvswrvann041nqxb0rxilc46svw1n-prune-libtool-files.sh cmzya9irvxzlkh7lfy6i82gbp0saxqj3-multiple-outputs.sh cnss4bmvsa7kjmghgksgcadrxsvkyla1-builder.sh cv1d7p48379km6a85h4zp6kr86brh32q-audit-tmpdir.sh fyaryjvghbkpfnsyw97hb3lyb37s1pd6-move-lib64.sh gazhr92bqzjblm0haihvgg1yps9acpdn-clang-wrapper-21.1.8.drv k8qhjc7y58hbs5aic8fykpjhsp4h4jjp-locale-118.drv kd4xwxjpjxi71jkm6ka0np72if9rm3y0-move-sbin.sh p3l1a5y7nllfyrjn2krlwgcc3z0cd3fq-make-symlinks-relative.sh p3zl5ikknwpx2kkfd7as38ch5hiix4jv-bootstrap-tools.drv pag6l61paj1dc9sv15l7bm5c17xn5kyk-move-systemd-user-units.sh pilsssjjdxvdphlg2h19p0bfx5q0jzkn-strip.sh riagh7wa14mbp84lzmjgv311im2plaf3-update-autotools-gnu-config-scripts-hook.drv rrz4afh2wdl5l76jnrvldiss27hiycs9-setup.sh x8c40nfigps493a07sdr2pm5s9j1cdc0-patch-shebangs.sh xyff06pkhki3qy1ls77w10s0v79c9il0-reproducible-builds.sh z7k98578dfzi6l3hsvbivzm7hfqlk0zc-set-source-date-epoch-to-latest.sh
+CA: text:sha256:0j8npkhd265b4d3zpkyri09c6lji6rg2g52ga8q0sqs1xids54c9

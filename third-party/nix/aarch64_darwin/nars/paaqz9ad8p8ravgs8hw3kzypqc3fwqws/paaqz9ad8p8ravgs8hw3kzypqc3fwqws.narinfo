@@ -1,0 +1,9 @@
+StorePath: /nix/store/paaqz9ad8p8ravgs8hw3kzypqc3fwqws-ld-wrapper.sh
+URL: nar/1qlc6jz9dzxcndky9spg2mkz1cwzixmlgf7bcarynynyvyvq5cpv.nar
+Compression: none
+FileHash: sha256:1qlc6jz9dzxcndky9spg2mkz1cwzixmlgf7bcarynynyvyvq5cpv
+FileSize: 9928
+NarHash: sha256:1qlc6jz9dzxcndky9spg2mkz1cwzixmlgf7bcarynynyvyvq5cpv
+NarSize: 9928
+References: 
+CA: fixed:r:sha256:1qlc6jz9dzxcndky9spg2mkz1cwzixmlgf7bcarynynyvyvq5cpv

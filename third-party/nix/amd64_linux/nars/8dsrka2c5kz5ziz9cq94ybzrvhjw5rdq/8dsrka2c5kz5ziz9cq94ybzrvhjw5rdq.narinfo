@@ -1,0 +1,9 @@
+StorePath: /nix/store/8dsrka2c5kz5ziz9cq94ybzrvhjw5rdq-freebsd-tsan-pthread.patch
+URL: nar/0yzv0ddbpz4l2xil5s2nnsah5nby8b1srsqfj4zi9zxpvqnamg61.nar
+Compression: none
+FileHash: sha256:0yzv0ddbpz4l2xil5s2nnsah5nby8b1srsqfj4zi9zxpvqnamg61
+FileSize: 936
+NarHash: sha256:0yzv0ddbpz4l2xil5s2nnsah5nby8b1srsqfj4zi9zxpvqnamg61
+NarSize: 936
+References: 
+CA: fixed:r:sha256:0yzv0ddbpz4l2xil5s2nnsah5nby8b1srsqfj4zi9zxpvqnamg61

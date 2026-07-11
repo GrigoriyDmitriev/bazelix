@@ -1,0 +1,9 @@
+StorePath: /nix/store/lw7n1gm9yimbrnr00h6l6pb4c9hkb6dc-bash53-009.drv
+URL: nar/0bv8qkhq1b1byfcgsx61xjwfkk2c2g49mq29d2r6s67zybqw0i9m.nar
+Compression: none
+FileHash: sha256:0bv8qkhq1b1byfcgsx61xjwfkk2c2g49mq29d2r6s67zybqw0i9m
+FileSize: 840
+NarHash: sha256:0bv8qkhq1b1byfcgsx61xjwfkk2c2g49mq29d2r6s67zybqw0i9m
+NarSize: 840
+References: 
+CA: text:sha256:0nwid29v6sfwdvhzlbpv04vxas0f253pzjal3jwqzsb50dxms1q2

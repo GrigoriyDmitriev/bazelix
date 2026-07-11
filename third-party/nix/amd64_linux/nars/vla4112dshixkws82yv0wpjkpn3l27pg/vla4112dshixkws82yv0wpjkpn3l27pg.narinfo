@@ -1,0 +1,9 @@
+StorePath: /nix/store/vla4112dshixkws82yv0wpjkpn3l27pg-perl5.42.0-Net-HTTP-6.23.drv
+URL: nar/1n129rmfvhd6xplpp9cgjl85616qd6v6mwf81nsgavcddch3vpmh.nar
+Compression: none
+FileHash: sha256:1n129rmfvhd6xplpp9cgjl85616qd6v6mwf81nsgavcddch3vpmh
+FileSize: 2432
+NarHash: sha256:1n129rmfvhd6xplpp9cgjl85616qd6v6mwf81nsgavcddch3vpmh
+NarSize: 2432
+References: 119w10l5ic8izi6igxqpq0wdmccs9mbc-builder.sh 4yd1qh0kfi7zc5a2zvi3s2v47vq174lm-perl-5.42.0.drv a680w7yc1nhyd72yjp58zi46mgf6qhad-perl5.42.0-URI-5.21.drv g7p7rs03xah2w00a142hzas9h4fkwpck-bash-5.3p9.drv l0x59a9gpwqh6rxxx2sxbl5nd72r4bc8-stdenv-linux.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh qrx5735dkkc38nh6nrfibzf1h5rrpqcf-Net-HTTP-6.23.tar.gz.drv
+CA: text:sha256:07yhhkrv1lppl3k25s3cj8h8c7z99q15y1948jriag26i632m4jr

@@ -1,0 +1,9 @@
+StorePath: /nix/store/6n31khdh5axal16074afb98p4839q786-substitute.sh
+URL: nar/09vqr31g4h1d5sdz5lg045zpsbzwgwmbc7j7s70nd251vx6316q2.nar
+Compression: none
+FileHash: sha256:09vqr31g4h1d5sdz5lg045zpsbzwgwmbc7j7s70nd251vx6316q2
+FileSize: 464
+NarHash: sha256:09vqr31g4h1d5sdz5lg045zpsbzwgwmbc7j7s70nd251vx6316q2
+NarSize: 464
+References: 
+CA: fixed:r:sha256:09vqr31g4h1d5sdz5lg045zpsbzwgwmbc7j7s70nd251vx6316q2

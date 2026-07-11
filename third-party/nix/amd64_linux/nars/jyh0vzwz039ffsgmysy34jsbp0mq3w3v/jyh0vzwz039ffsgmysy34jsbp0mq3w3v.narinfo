@@ -1,0 +1,9 @@
+StorePath: /nix/store/jyh0vzwz039ffsgmysy34jsbp0mq3w3v-remove.drv
+URL: nar/1kvynvk025klbi9lwcabkpav10i110606r1i8lix4bxk6j77s05v.nar
+Compression: none
+FileHash: sha256:1kvynvk025klbi9lwcabkpav10i110606r1i8lix4bxk6j77s05v
+FileSize: 1072
+NarHash: sha256:1kvynvk025klbi9lwcabkpav10i110606r1i8lix4bxk6j77s05v
+NarSize: 1072
+References: bmlz5dr8h49pdq0dn4xdxsw3r9z1wx1z-remove-builder.drv pz3m6g7iabylyazm40p363y8795vybf9-mescc-tools-1.9.1.drv yjp7zwabw9xcm6g42736mbhlvcddw410-mescc-tools-extra-1.9.1.drv zlsfxdxsnzp1nzzw113avl2v0s5mgjpr-kaem-1.9.1.drv
+CA: text:sha256:1r1vwz854hlz7yn11xdgpy6b6dcbajdx8v6znxncv378z26s3x2l

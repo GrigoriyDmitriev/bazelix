@@ -1,0 +1,9 @@
+StorePath: /nix/store/h82l3gsf68s38y8ls49zlbs6gw1nylk9-0004-Use-nixpkgs-clang-with-the-assembler-driver.patch
+URL: nar/1c2cxhz6z7ndjjxx15l944bq0nfzyscfsv298bh5rkbhsbd02if8.nar
+Compression: none
+FileHash: sha256:1c2cxhz6z7ndjjxx15l944bq0nfzyscfsv298bh5rkbhsbd02if8
+FileSize: 1784
+NarHash: sha256:1c2cxhz6z7ndjjxx15l944bq0nfzyscfsv298bh5rkbhsbd02if8
+NarSize: 1784
+References: 
+CA: fixed:r:sha256:1c2cxhz6z7ndjjxx15l944bq0nfzyscfsv298bh5rkbhsbd02if8

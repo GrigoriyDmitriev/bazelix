@@ -1,0 +1,9 @@
+StorePath: /nix/store/ax275rpcdyhncynghzfbz409pn1r9bjk-mes-m2-libs-0.27.1.drv
+URL: nar/0b39m4c6hanc9ihs9fx7z1wmp6qx61g121nkpl2nmx64jlybl7vz.nar
+Compression: none
+FileHash: sha256:0b39m4c6hanc9ihs9fx7z1wmp6qx61g121nkpl2nmx64jlybl7vz
+FileSize: 1168
+NarHash: sha256:0b39m4c6hanc9ihs9fx7z1wmp6qx61g121nkpl2nmx64jlybl7vz
+NarSize: 1168
+References: irpf44fixgjjcisk8ifmwqwbm49mlrlx-mes-m2-libs-0.27.1-builder.drv pz3m6g7iabylyazm40p363y8795vybf9-mescc-tools-1.9.1.drv yjp7zwabw9xcm6g42736mbhlvcddw410-mescc-tools-extra-1.9.1.drv zlsfxdxsnzp1nzzw113avl2v0s5mgjpr-kaem-1.9.1.drv
+CA: text:sha256:0mixlcnzk8abfxwm4vqlvdzzblm5i6s7l2hrmsd04wj0mdhs7rna

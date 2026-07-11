@@ -1,0 +1,9 @@
+StorePath: /nix/store/96rvfw5vlv1hwwm9sdxhdkkpjyym6p2x-update-autotools-gnu-config-scripts.sh
+URL: nar/1nwq22562781b7dw5b402qniqcv2qr5hg427azb3l99yf77f694b.nar
+Compression: none
+FileHash: sha256:1nwq22562781b7dw5b402qniqcv2qr5hg427azb3l99yf77f694b
+FileSize: 560
+NarHash: sha256:1nwq22562781b7dw5b402qniqcv2qr5hg427azb3l99yf77f694b
+NarSize: 560
+References: 
+CA: fixed:r:sha256:1nwq22562781b7dw5b402qniqcv2qr5hg427azb3l99yf77f694b

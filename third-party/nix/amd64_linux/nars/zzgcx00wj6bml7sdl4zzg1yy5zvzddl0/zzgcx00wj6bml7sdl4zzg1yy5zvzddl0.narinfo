@@ -1,0 +1,9 @@
+StorePath: /nix/store/zzgcx00wj6bml7sdl4zzg1yy5zvzddl0-mpc-1.3.1.tar.gz.drv
+URL: nar/1lf8ngpvbswllv8hnqwrpvm7sc9sm790kssplxcmdxni5jpjkc5j.nar
+Compression: none
+FileHash: sha256:1lf8ngpvbswllv8hnqwrpvm7sc9sm790kssplxcmdxni5jpjkc5j
+FileSize: 824
+NarHash: sha256:1lf8ngpvbswllv8hnqwrpvm7sc9sm790kssplxcmdxni5jpjkc5j
+NarSize: 824
+References: 
+CA: text:sha256:1vapdlywb4wzzliyywbkjnpf8mr8lqnn277kf48bppffsgbkm68p

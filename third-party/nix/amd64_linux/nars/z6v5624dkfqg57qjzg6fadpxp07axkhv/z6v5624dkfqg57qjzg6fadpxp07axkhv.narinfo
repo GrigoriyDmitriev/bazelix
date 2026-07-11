@@ -1,0 +1,9 @@
+StorePath: /nix/store/z6v5624dkfqg57qjzg6fadpxp07axkhv-libunistring-1.4.2.tar.gz.drv
+URL: nar/1kjbfy4ij66qm4h3ng5s9831qpha4w8a31z8fnhh3anfsiv64ykl.nar
+Compression: none
+FileHash: sha256:1kjbfy4ij66qm4h3ng5s9831qpha4w8a31z8fnhh3anfsiv64ykl
+FileSize: 888
+NarHash: sha256:1kjbfy4ij66qm4h3ng5s9831qpha4w8a31z8fnhh3anfsiv64ykl
+NarSize: 888
+References: 
+CA: text:sha256:1ljn083n3a840x93w2frrp3lglpnzzjvrb15gdpxv4bmckmq8yg1

@@ -1,0 +1,9 @@
+StorePath: /nix/store/3vbridlri44i5lnczbcxqlwgzbxk3pg5-gawk-mes-3.0.6.drv
+URL: nar/1sg7k0c90wixw3wszmwgfzsjz7y8jkjx6phnipdip5h4p36dnhcr.nar
+Compression: none
+FileHash: sha256:1sg7k0c90wixw3wszmwgfzsjz7y8jkjx6phnipdip5h4p36dnhcr
+FileSize: 2968
+NarHash: sha256:1sg7k0c90wixw3wszmwgfzsjz7y8jkjx6phnipdip5h4p36dnhcr
+NarSize: 2968
+References: 1vgxf29abq71i0mh3m5839my4664jfmh-tinycc-mes-unstable-2025-12-03.drv 54jdq8vp944qn49b18harrbjw34dlxcp-bash-2.05b.drv 5fs57gxp6iw4h8hbdn4g3cym0l452bzl-no-stamp.patch 7bq69blihkvvqq5np4liiszw674bcqqj-tinycc-mes-libs-unstable-2025-12-03.drv 9hvp9axa7zm732xi5jvg8pckvfk6ixcj-bash-builder.sh 9ms5jx08n6hdg7ji8fxln4lsfbzd92fa-gnused-mes-4.0.9.drv b0faqgmz5282qmis5v2m13b7bsc0y9jg-gnumake-4.4.1.drv d9hngw468h7b7fpcyx284kqwdgcn3gzy-bootstrap-coreutils-5.0.drv dvl148vwwn460fa0zq13z8wlyrd2fz8k-gawk-3.0.6.tar.gz.drv sb1sw1wqkaswx04a9pds57ms69gfi2ya-gnugrep-2.4.drv yjp7zwabw9xcm6g42736mbhlvcddw410-mescc-tools-extra-1.9.1.drv zmvpmmh7i1qba20c97v4cl6yi7zqpv3a-gnupatch-2.5.9.drv
+CA: text:sha256:0yn4wpcfw1ziw57dvr5nx1v9v4ck2hvqzm1vp8g8cn0wawvs6wnx

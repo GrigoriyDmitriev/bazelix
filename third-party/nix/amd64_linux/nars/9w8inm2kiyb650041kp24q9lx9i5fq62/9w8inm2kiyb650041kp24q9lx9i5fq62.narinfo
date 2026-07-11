@@ -1,0 +1,9 @@
+StorePath: /nix/store/9w8inm2kiyb650041kp24q9lx9i5fq62-python3-minimal-3.13.13.drv
+URL: nar/0ik53rpa789vf2fha3n3qasajk9mvr56fb31h9f2wp36w00wqgyl.nar
+Compression: none
+FileHash: sha256:0ik53rpa789vf2fha3n3qasajk9mvr56fb31h9f2wp36w00wqgyl
+FileSize: 9256
+NarHash: sha256:0ik53rpa789vf2fha3n3qasajk9mvr56fb31h9f2wp36w00wqgyl
+NarSize: 9256
+References: 34a2brxq8jd08vpzv8ikpddh4pxnni5j-bash-5.3p9.drv 73bwxvdmw63kgb1x27nqr7hh227nz04g-virtualenv-permissions.patch b9gyq67lyxzyl1wqc6p2kfqmv54f65i9-bootstrap-stage2-stdenv-linux.drv gpnbaf3km91p4518kzqxvdcjdwnwi89z-xgcc-15.2.0.drv hhyhhkpw6v15rzpbyw2y8qzxrz3wv2gl-bootstrap-stage0-glibc-minimal-bootstrap.drv ky8l5xba6d7j3x545js7ihmw1cywbmyi-Python-3.13.13.tar.xz.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh r989dk196nl9frhnfsa1lb7knhbyjxw6-separate-debug-info.sh s5myj3ybdn7wrsfpydj48mm24vnvw6bc-no-ldconfig.patch shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh vq5bcm0daiam2xn12mq03afqlnzj4qln-python-setup-hook.sh.drv wfrkjgd6mvj6j1wn44car932pd1p40yg-nuke-refs.drv z1a6zj82v13glfvrfnhjkpic03y4kppc-bash-static-5.3.drv
+CA: text:sha256:1jw2slcn0ya124w5zh7cqc3yr0wigym3bn26ijxff1p9jik20aj7

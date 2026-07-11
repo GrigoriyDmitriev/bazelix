@@ -1,0 +1,9 @@
+StorePath: /nix/store/sp7cjk6p7a8r8cvcczx78v63q5583b32-bzip2-get-version-1.0.8.drv
+URL: nar/1swgila174pil73ddamafkrlv829q07mimy3y6cyi6j2hmqwzcla.nar
+Compression: none
+FileHash: sha256:1swgila174pil73ddamafkrlv829q07mimy3y6cyi6j2hmqwzcla
+FileSize: 1224
+NarHash: sha256:1swgila174pil73ddamafkrlv829q07mimy3y6cyi6j2hmqwzcla
+NarSize: 1224
+References: 3298jfza8zv78425rrpr80xxcnnrbgr9-bzip2-1.0.8.drv 70acbfgbz5cxsx4sqzcnj8qaqhb4i9ay-bash-builder.sh jm8c5a9ysfm3fckryllnl6pd3nm1hd17-bootstrap-coreutils-musl-9.10.drv v8jl1cziqai2qqgn0axr9cv3masm5nb5-bash-5.3.drv
+CA: text:sha256:05fzm88g23p4gbaxw9l8w50zcl4xb87q211x8zqmmhp7acags6z3

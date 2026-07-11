@@ -1,0 +1,9 @@
+StorePath: /nix/store/krnzk3z85c0shx3jwz68v0pq2yjv9k2k-search-path.drv
+URL: nar/0pm45scv1dpnq54nlkbh0026l1crl4rynq6y0iq9y6k6byrqbyf0.nar
+Compression: none
+FileHash: sha256:0pm45scv1dpnq54nlkbh0026l1crl4rynq6y0iq9y6k6byrqbyf0
+FileSize: 1096
+NarHash: sha256:0pm45scv1dpnq54nlkbh0026l1crl4rynq6y0iq9y6k6byrqbyf0
+NarSize: 1096
+References: 04sblc2j6gvwqf9hnyfi2ky7lk5rlx4i-search-path-builder.drv pz3m6g7iabylyazm40p363y8795vybf9-mescc-tools-1.9.1.drv yjp7zwabw9xcm6g42736mbhlvcddw410-mescc-tools-extra-1.9.1.drv zlsfxdxsnzp1nzzw113avl2v0s5mgjpr-kaem-1.9.1.drv
+CA: text:sha256:19glfnvjjx6nc9nx0r8jljpn05whym9s9wddma1w62lyxv098vk8

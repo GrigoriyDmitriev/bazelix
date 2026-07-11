@@ -1,0 +1,9 @@
+StorePath: /nix/store/7i5zks40c5b2lip80g81nw2s7xp48a8r-cacert-extra-certificates-bundle.crt.drv
+URL: nar/1mmakqbd77n7mkpwwai6qw0gzrk1awjlxzcivpgfqrlrkqisi3y5.nar
+Compression: none
+FileHash: sha256:1mmakqbd77n7mkpwwai6qw0gzrk1awjlxzcivpgfqrlrkqisi3y5
+FileSize: 1952
+NarHash: sha256:1mmakqbd77n7mkpwwai6qw0gzrk1awjlxzcivpgfqrlrkqisi3y5
+NarSize: 1952
+References: bxlz3hzl8k02rnxpgml6krqkrnpird91-stdenv-linux.drv g7p7rs03xah2w00a142hzas9h4fkwpck-bash-5.3p9.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh
+CA: text:sha256:0nnf06apghir7zvawjxbk9nbvqdy503a5qfzv5p87h4bj28avx31

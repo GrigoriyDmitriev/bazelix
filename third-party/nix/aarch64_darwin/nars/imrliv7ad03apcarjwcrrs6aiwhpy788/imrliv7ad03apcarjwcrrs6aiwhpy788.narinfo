@@ -1,0 +1,9 @@
+StorePath: /nix/store/imrliv7ad03apcarjwcrrs6aiwhpy788-clang-wrapper-21.1.8.drv
+URL: nar/1dizh10hbgpl83w1swcf10c0aarnclqplz1r9igqyg47yg431zc7.nar
+Compression: none
+FileHash: sha256:1dizh10hbgpl83w1swcf10c0aarnclqplz1r9igqyg47yg431zc7
+FileSize: 10088
+NarHash: sha256:1dizh10hbgpl83w1swcf10c0aarnclqplz1r9igqyg47yg431zc7
+NarSize: 10088
+References: 08hpyai4r7a40c8cvfpss12z9swzbqiz-expand-response-params.drv 0dardlkmsznhi89jywhcz4yd3h1s5gh5-compiler-rt-21.1.8.drv 4j4l1gkzxsw1m4p014frf42bbzmza8zs-bash-5.3p9.drv 5cql0va4hfl9m468nv47lnbh2jsm3mny-apple-sdk-14.4.drv 6b9v7v02npab086yaba2j4yfqrph5mgp-utils.bash 6xizqkp4bnhydwc7ihyqi93171gbj5n4-darwin-sdk-setup.bash 825yx8d4nh6y3wbkns98wmfjb6f13hcw-libcxx-21.1.6+apple-sdk-26.4.drv 8pqv391q0k6spp3d6a617032cvxs0crg-gnugrep-3.12.drv 9n39bky3mhmsgfnpb0v5nci1sn8klnrb-cctools-binutils-darwin-wrapper-1010.6.drv c78qx5cmmbldx55vv38bl9nsnxq954y2-add-clang-cc-cflags-before.sh fqyx1yj7cjl3pn0nvplapnsrgd1av6vf-clang-21.1.8.drv hklwj38xvcaf4zbify884y5dk8d1vq43-cc-wrapper.sh i2fr1472kp4j2ff2lpx5bdwmrg55n78l-coreutils-9.11.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh lp2nnib5zm4vl8ydz81yns04vzyxw926-add-hardening.sh pcic6q72j85x36mww7a6y28sq3giq1lw-libSystem-B.drv shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh v9034cqc4h5bm10z4vz3n1q2n55grv5y-role.bash vfvc5imrg8sdsifm7yj35mwzsi3d6xzn-bootstrap-stage-xclang-stdenv-darwin.drv x7zciwy1fy9v9yc5y5lk5iycfwglkd5d-add-flags.sh znnnjr9ym1v5am6adg4x3pl0l6zx6xqk-setup-hook.sh
+CA: text:sha256:0lqgvmg62119klh9lvzvg08cvpcqmf8f45cn12fmxcs9bscskiyc

@@ -1,0 +1,9 @@
+StorePath: /nix/store/7iah903r5rbklqskx7may7qrrihgpc37-0006-Add-Meson-build-system.patch
+URL: nar/1nif0s5snvi7nsahsbkbcmil8snr13xsinf08v9izxfp259pzi15.nar
+Compression: none
+FileHash: sha256:1nif0s5snvi7nsahsbkbcmil8snr13xsinf08v9izxfp259pzi15
+FileSize: 8424
+NarHash: sha256:1nif0s5snvi7nsahsbkbcmil8snr13xsinf08v9izxfp259pzi15
+NarSize: 8424
+References: 
+CA: fixed:r:sha256:1nif0s5snvi7nsahsbkbcmil8snr13xsinf08v9izxfp259pzi15

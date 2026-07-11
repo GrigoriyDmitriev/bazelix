@@ -1,0 +1,9 @@
+StorePath: /nix/store/2bj79bj56nqc3l0x4j9578qkm193j3fp-getpid.drv
+URL: nar/0s2kqmyh9sbhd82g9kafh15ygb4rnrkqwff6p3v9v36y5sqn5lpq.nar
+Compression: none
+FileHash: sha256:0s2kqmyh9sbhd82g9kafh15ygb4rnrkqwff6p3v9v36y5sqn5lpq
+FileSize: 1072
+NarHash: sha256:0s2kqmyh9sbhd82g9kafh15ygb4rnrkqwff6p3v9v36y5sqn5lpq
+NarSize: 1072
+References: 9m9m75zvf97rz7f9cml70i1gz2i259d3-getpid-builder.drv pz3m6g7iabylyazm40p363y8795vybf9-mescc-tools-1.9.1.drv yjp7zwabw9xcm6g42736mbhlvcddw410-mescc-tools-extra-1.9.1.drv zlsfxdxsnzp1nzzw113avl2v0s5mgjpr-kaem-1.9.1.drv
+CA: text:sha256:0bjns4xq6x743n2g7qc27x1kb1bif3hdjy5qjcx32qc1p7s0rmyy

@@ -1,0 +1,9 @@
+StorePath: /nix/store/amci2iinssy84n0wp2m583jdbcwwpzbm-28-cve-2022-0529-and-cve-2022-0530.patch
+URL: nar/04haln1cx8pk17pgjp80dz3gfkc8kcszy2cr2iw8zazd1g8c3py9.nar
+Compression: none
+FileHash: sha256:04haln1cx8pk17pgjp80dz3gfkc8kcszy2cr2iw8zazd1g8c3py9
+FileSize: 6040
+NarHash: sha256:04haln1cx8pk17pgjp80dz3gfkc8kcszy2cr2iw8zazd1g8c3py9
+NarSize: 6040
+References: 
+CA: fixed:r:sha256:04haln1cx8pk17pgjp80dz3gfkc8kcszy2cr2iw8zazd1g8c3py9

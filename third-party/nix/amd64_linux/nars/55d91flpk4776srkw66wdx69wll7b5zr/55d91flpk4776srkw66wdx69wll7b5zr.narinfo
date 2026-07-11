@@ -1,0 +1,9 @@
+StorePath: /nix/store/55d91flpk4776srkw66wdx69wll7b5zr-libxcrypt-4.5.2.tar.xz.drv
+URL: nar/1qd8dr7dakbwn6k0mwv4y6ibrsb099is9ari2r857hhrx3f0rqn9.nar
+Compression: none
+FileHash: sha256:1qd8dr7dakbwn6k0mwv4y6ibrsb099is9ari2r857hhrx3f0rqn9
+FileSize: 920
+NarHash: sha256:1qd8dr7dakbwn6k0mwv4y6ibrsb099is9ari2r857hhrx3f0rqn9
+NarSize: 920
+References: 
+CA: text:sha256:1lp79by8l806bzzy99372ds04mmv0qa5f51w18nhp6qzhadfji6p

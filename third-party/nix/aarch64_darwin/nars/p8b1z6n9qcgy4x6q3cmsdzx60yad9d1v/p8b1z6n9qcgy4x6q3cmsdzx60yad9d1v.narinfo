@@ -1,0 +1,9 @@
+StorePath: /nix/store/p8b1z6n9qcgy4x6q3cmsdzx60yad9d1v-0001-Update-tests-for-Python-3-and-Nix-sandbox.patch
+URL: nar/0v4rwz77pkdngddb61j1scnzii2cpypqqkmyw597pfsk7gf3aqp5.nar
+Compression: none
+FileHash: sha256:0v4rwz77pkdngddb61j1scnzii2cpypqqkmyw597pfsk7gf3aqp5
+FileSize: 36296
+NarHash: sha256:0v4rwz77pkdngddb61j1scnzii2cpypqqkmyw597pfsk7gf3aqp5
+NarSize: 36296
+References: 
+CA: fixed:r:sha256:0v4rwz77pkdngddb61j1scnzii2cpypqqkmyw597pfsk7gf3aqp5

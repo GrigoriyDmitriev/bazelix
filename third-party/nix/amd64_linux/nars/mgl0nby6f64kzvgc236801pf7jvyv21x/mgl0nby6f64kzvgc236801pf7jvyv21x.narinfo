@@ -1,0 +1,9 @@
+StorePath: /nix/store/mgl0nby6f64kzvgc236801pf7jvyv21x-bash-2.05b-builder.drv
+URL: nar/0bivgmw1g0ywwfv296cj3n3s11715ww8zd9kjdlmmvyj87yv0qbp.nar
+Compression: none
+FileHash: sha256:0bivgmw1g0ywwfv296cj3n3s11715ww8zd9kjdlmmvyj87yv0qbp
+FileSize: 3032
+NarHash: sha256:0bivgmw1g0ywwfv296cj3n3s11715ww8zd9kjdlmmvyj87yv0qbp
+NarSize: 3032
+References: 2vknf2sz2fdbpqkpsph03x5qyp7pprzy-dev-tty.patch.drv 377arxf1jfpbv6shjl3iczj9v07v07h1-locale.patch.drv 3qg3iia0yapdaqy7wh3ysih94vi3ng0z-mes-libc.patch.drv 7bq69blihkvvqq5np4liiszw674bcqqj-tinycc-mes-libs-unstable-2025-12-03.drv 80i37dl6zigax7nh3w81ysgbjjs6j3gl-tinycc.patch.drv 8m1p5s3mfpbp48ihlp8bnp1ssqj6k409-main.mk.drv gfjavirn9zvghj3r86wbbpkhw9xpipzi-builtins.mk.drv m48r7nsm8wgjy69jg442vc7jjdfmcnl7-write-text-file.kaem mkwbpkxwzssdkc9c1rsx0s37kj951sz4-missing-defines.patch.drv rivkjf3vnb267xl9xpjwj8wyzis4y0hs-bash-2.05b.tar.gz.drv wa6xxcihyrcglxac311wc59lxsfssh9x-common.mk.drv yjp7zwabw9xcm6g42736mbhlvcddw410-mescc-tools-extra-1.9.1.drv zlsfxdxsnzp1nzzw113avl2v0s5mgjpr-kaem-1.9.1.drv
+CA: text:sha256:0l0shv6wyga8h9b9gs339f1s5aqi5pzr44yg4ipxvqysv7wgnnsi

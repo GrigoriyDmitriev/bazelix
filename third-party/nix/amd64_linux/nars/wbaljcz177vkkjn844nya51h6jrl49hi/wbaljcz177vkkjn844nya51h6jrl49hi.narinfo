@@ -1,0 +1,9 @@
+StorePath: /nix/store/wbaljcz177vkkjn844nya51h6jrl49hi-gcc-15.2.0.tar.xz.drv
+URL: nar/02khh7pxhkj15a7g9qm35r2y8cpkqf2n64pg2iy4xck8mnxzpysk.nar
+Compression: none
+FileHash: sha256:02khh7pxhkj15a7g9qm35r2y8cpkqf2n64pg2iy4xck8mnxzpysk
+FileSize: 848
+NarHash: sha256:02khh7pxhkj15a7g9qm35r2y8cpkqf2n64pg2iy4xck8mnxzpysk
+NarSize: 848
+References: 
+CA: text:sha256:1asvy3v08k59cpj9dba424qffzpdx22b03yc795fqm8ciiv3s4cz

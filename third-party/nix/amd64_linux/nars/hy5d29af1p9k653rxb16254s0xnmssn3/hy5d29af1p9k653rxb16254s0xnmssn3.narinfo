@@ -1,0 +1,9 @@
+StorePath: /nix/store/hy5d29af1p9k653rxb16254s0xnmssn3-putenv.drv
+URL: nar/1axxsxi95s222qw33kg33f7vr24d30yn83gnnvsqh79nyc5gv2as.nar
+Compression: none
+FileHash: sha256:1axxsxi95s222qw33kg33f7vr24d30yn83gnnvsqh79nyc5gv2as
+FileSize: 1072
+NarHash: sha256:1axxsxi95s222qw33kg33f7vr24d30yn83gnnvsqh79nyc5gv2as
+NarSize: 1072
+References: 3hlqgwk5mfjp5yb5kw4j1x6g8gjwhh0q-putenv-builder.drv pz3m6g7iabylyazm40p363y8795vybf9-mescc-tools-1.9.1.drv yjp7zwabw9xcm6g42736mbhlvcddw410-mescc-tools-extra-1.9.1.drv zlsfxdxsnzp1nzzw113avl2v0s5mgjpr-kaem-1.9.1.drv
+CA: text:sha256:1cb7s28190qn5g42rqriixnpqm55kzcrqfmvlmzn1lbqf8ff2sq0

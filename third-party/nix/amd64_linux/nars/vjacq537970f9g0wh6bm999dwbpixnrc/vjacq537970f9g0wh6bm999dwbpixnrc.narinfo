@@ -1,0 +1,9 @@
+StorePath: /nix/store/vjacq537970f9g0wh6bm999dwbpixnrc-gettimeofday.drv
+URL: nar/0napy958h6qbbn5rc5l4jm97p70zs2s5ad8hrkwy130d3psbzvbb.nar
+Compression: none
+FileHash: sha256:0napy958h6qbbn5rc5l4jm97p70zs2s5ad8hrkwy130d3psbzvbb
+FileSize: 1104
+NarHash: sha256:0napy958h6qbbn5rc5l4jm97p70zs2s5ad8hrkwy130d3psbzvbb
+NarSize: 1104
+References: 07lxsila1467h3qxm5pw69qcvbbhcvbr-gettimeofday-builder.drv pz3m6g7iabylyazm40p363y8795vybf9-mescc-tools-1.9.1.drv yjp7zwabw9xcm6g42736mbhlvcddw410-mescc-tools-extra-1.9.1.drv zlsfxdxsnzp1nzzw113avl2v0s5mgjpr-kaem-1.9.1.drv
+CA: text:sha256:1scqw2awd0rfl7hzj0kr81nmpkqqp6svpfi3wnnap4cz6rzv563p

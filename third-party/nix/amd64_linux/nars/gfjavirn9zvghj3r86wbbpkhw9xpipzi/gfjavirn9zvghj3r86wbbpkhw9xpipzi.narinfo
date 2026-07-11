@@ -1,0 +1,9 @@
+StorePath: /nix/store/gfjavirn9zvghj3r86wbbpkhw9xpipzi-builtins.mk.drv
+URL: nar/11gz7xv8qwjrr03y2689r5ysk0vjvvgylpls45zmm5d2pi0hdarp.nar
+Compression: none
+FileHash: sha256:11gz7xv8qwjrr03y2689r5ysk0vjvvgylpls45zmm5d2pi0hdarp
+FileSize: 960
+NarHash: sha256:11gz7xv8qwjrr03y2689r5ysk0vjvvgylpls45zmm5d2pi0hdarp
+NarSize: 960
+References: 
+CA: text:sha256:0a8vannqljb53ara8ycnycw0lq7nj1f6wjfdmpgkrfa210p34g7i

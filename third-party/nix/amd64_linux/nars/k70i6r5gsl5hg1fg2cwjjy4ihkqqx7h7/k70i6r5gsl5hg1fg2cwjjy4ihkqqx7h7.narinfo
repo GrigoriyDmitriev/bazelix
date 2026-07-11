@@ -1,0 +1,9 @@
+StorePath: /nix/store/k70i6r5gsl5hg1fg2cwjjy4ihkqqx7h7-nix-prefetch-git
+URL: nar/0qal9k8zjb4jr396ag7001qyvb95290m6k9zh2sg1q9di9ixizvj.nar
+Compression: none
+FileHash: sha256:0qal9k8zjb4jr396ag7001qyvb95290m6k9zh2sg1q9di9ixizvj
+FileSize: 19048
+NarHash: sha256:0qal9k8zjb4jr396ag7001qyvb95290m6k9zh2sg1q9di9ixizvj
+NarSize: 19048
+References: 
+CA: fixed:r:sha256:0qal9k8zjb4jr396ag7001qyvb95290m6k9zh2sg1q9di9ixizvj

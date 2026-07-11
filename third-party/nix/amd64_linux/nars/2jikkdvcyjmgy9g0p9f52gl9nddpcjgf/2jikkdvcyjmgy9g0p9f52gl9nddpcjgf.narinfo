@@ -1,0 +1,9 @@
+StorePath: /nix/store/2jikkdvcyjmgy9g0p9f52gl9nddpcjgf-cyrus-sasl-2.1.28.tar.gz.drv
+URL: nar/1pm9xsnr4m097ww9z9k9nz8gvhrjqrsm78iwzmg9r0nh83i3cmbs.nar
+Compression: none
+FileHash: sha256:1pm9xsnr4m097ww9z9k9nz8gvhrjqrsm78iwzmg9r0nh83i3cmbs
+FileSize: 3808
+NarHash: sha256:1pm9xsnr4m097ww9z9k9nz8gvhrjqrsm78iwzmg9r0nh83i3cmbs
+NarSize: 3808
+References: bxlz3hzl8k02rnxpgml6krqkrnpird91-stdenv-linux.drv dmlz8q7zbs07dsmk8b5h55y8j1wjlap4-mirrors-list.drv g7p7rs03xah2w00a142hzas9h4fkwpck-bash-5.3p9.drv gsp9c4c01sf6zqhv5qmrxwa2ch3v6rw4-curl-8.20.0.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh vvlgjnnch92k53af32iwim3d7jdxai3y-builder.sh
+CA: text:sha256:1d6v2sf2qk38kbvgf3q4kjjq7sffr4x9h9w02vk24ghv2z442ch6

@@ -1,0 +1,9 @@
+StorePath: /nix/store/sh0p9nzhlw9nvlbv6d0m9awy222wvcsb-0001-Specify-MIGCC-for-use-with-substitute.patch
+URL: nar/15ps73fay3kj52f602a4dv2dg4vlm24fq6mdlhhr0b8c2nk2f95y.nar
+Compression: none
+FileHash: sha256:15ps73fay3kj52f602a4dv2dg4vlm24fq6mdlhhr0b8c2nk2f95y
+FileSize: 376
+NarHash: sha256:15ps73fay3kj52f602a4dv2dg4vlm24fq6mdlhhr0b8c2nk2f95y
+NarSize: 376
+References: 
+CA: fixed:r:sha256:15ps73fay3kj52f602a4dv2dg4vlm24fq6mdlhhr0b8c2nk2f95y

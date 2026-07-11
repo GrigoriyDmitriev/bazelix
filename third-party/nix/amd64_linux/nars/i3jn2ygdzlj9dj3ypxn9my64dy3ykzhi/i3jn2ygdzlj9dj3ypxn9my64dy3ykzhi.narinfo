@@ -1,0 +1,9 @@
+StorePath: /nix/store/i3jn2ygdzlj9dj3ypxn9my64dy3ykzhi-setjmp_x86_64.c
+URL: nar/1s5xzpi9wijgqn83k6cg7g8k43glhva4y811qbg6091aaww7a2ra.nar
+Compression: none
+FileHash: sha256:1s5xzpi9wijgqn83k6cg7g8k43glhva4y811qbg6091aaww7a2ra
+FileSize: 1616
+NarHash: sha256:1s5xzpi9wijgqn83k6cg7g8k43glhva4y811qbg6091aaww7a2ra
+NarSize: 1616
+References: 
+CA: fixed:r:sha256:1s5xzpi9wijgqn83k6cg7g8k43glhva4y811qbg6091aaww7a2ra

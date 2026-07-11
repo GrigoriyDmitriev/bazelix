@@ -1,0 +1,9 @@
+StorePath: /nix/store/73bwxvdmw63kgb1x27nqr7hh227nz04g-virtualenv-permissions.patch
+URL: nar/0gfyj0yy3sx8yw7mjhmch5zv8zrdd0z7szn3m4a2hm66prwjgq5c.nar
+Compression: none
+FileHash: sha256:0gfyj0yy3sx8yw7mjhmch5zv8zrdd0z7szn3m4a2hm66prwjgq5c
+FileSize: 560
+NarHash: sha256:0gfyj0yy3sx8yw7mjhmch5zv8zrdd0z7szn3m4a2hm66prwjgq5c
+NarSize: 560
+References: 
+CA: fixed:r:sha256:0gfyj0yy3sx8yw7mjhmch5zv8zrdd0z7szn3m4a2hm66prwjgq5c

@@ -1,0 +1,9 @@
+StorePath: /nix/store/zr3y7kal25cx4184sllf8md554n7kbr7-bc-1.08.2.drv
+URL: nar/1imn80v7c8x8lfyadymscj57da12qxbplvw8xx8bjp0dqb55dpf1.nar
+Compression: none
+FileHash: sha256:1imn80v7c8x8lfyadymscj57da12qxbplvw8xx8bjp0dqb55dpf1
+FileSize: 3184
+NarHash: sha256:1imn80v7c8x8lfyadymscj57da12qxbplvw8xx8bjp0dqb55dpf1
+NarSize: 3184
+References: 9qdlzzs9zrqqnw1yqsy0vx2i78zvvmy9-flex-2.6.4.drv cvbnm50li5rsd1v8dnkszx0gr6xishh5-bootstrap-stage0-clang-wrapper-boot.drv fq480jdpkrrib66qm7gphc1z2dsl4yjd-bc-1.08.2.tar.lz.drv h1jir8hq4zbbfp432xvzz8nik5syhkhx-ed-1.22.5.drv i4dynbscy7lhyb3sbxhcnmndd69ki9gi-texinfo-7.2.drv j65nh82r90vipid8smi7wgdqbzch7vkz-ncurses-6.6.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh p3zl5ikknwpx2kkfd7as38ch5hiix4jv-bootstrap-tools.drv s7hlp2mv2ib0kbj6njd9rskcr3hc8v1q-lzip-1.26.drv shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh si5xi5adcpz9wkvcisix1g24s2b9ciiz-bootstrap-stage1-stdenv-darwin.drv vrs3q8gbj2adsqnfgzapb3nv60z11nq5-readline-8.3p3.drv wxv3844414miz46la5pfymx2wwdv2i7v-autoreconf-hook.drv
+CA: text:sha256:0iw71a5shrf5w8njifa7dnncnb182vryrs6k67h1lgq591pa0863

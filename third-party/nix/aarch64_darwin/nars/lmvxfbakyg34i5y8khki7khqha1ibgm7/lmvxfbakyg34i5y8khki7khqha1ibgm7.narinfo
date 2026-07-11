@@ -1,0 +1,9 @@
+StorePath: /nix/store/lmvxfbakyg34i5y8khki7khqha1ibgm7-bootstrap_cmds-138.drv
+URL: nar/0ai7vbdjz6w3wykhgvy7jvv43apc705qahgwfgdwkqqnyj2zxgk5.nar
+Compression: none
+FileHash: sha256:0ai7vbdjz6w3wykhgvy7jvv43apc705qahgwfgdwkqqnyj2zxgk5
+FileSize: 4776
+NarHash: sha256:0ai7vbdjz6w3wykhgvy7jvv43apc705qahgwfgdwkqqnyj2zxgk5
+NarSize: 4776
+References: 4k6z52b31qddpbpm0nn1hlz26ma7xr2c-stdenv-darwin.drv 5vjpp7p9gp86xqx62m2qnsbh3512i3j7-xcbuild-0.1.1-unstable-2019-11-20.drv 6gh1gq29k92x7z31vzxn1qpv1ni5pvxv-0002-Always-remove-working-directory.patch 6qj2zcxknmx7m89xp3var5rvh8c4bpx1-coreutils-9.11.drv 87sqj49g66k5yi1sf51mih5hf61cfb2q-bash-5.3p9.drv b4q9xkpfd67mwkz99603ix02hcnv7xnc-xcode-project-check-hook.drv csz1rzka6jlhrgbbh00k78l9gwv6xygy-source.drv f1q2j0k9id7bn0arv62r6n158my40pfn-ninja-1.13.2.drv iq642rhbgxj1a32xymvm8hycga5c72da-bison-3.8.2.drv jca4675gcv74wm7r4z6zi374avk2lzmq-flex-2.6.4.drv jnlwvbyf1mvpy5kimxs8wcnfprl6yfdc-0001-Specify-MIGCC-for-use-with-substitute.patch.drv kwg4ph6vmmr2h12phzgpivhd4bg53d78-meson-1.10.2.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh q2hjf3c0ac3h18b0hl4byp8xrap5ldjh-meson.build.in q5fj5cv4l2ild3dzw9nj7cj3ak6z2fzv-adv_cmds-deps-private-headers.drv shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh
+CA: text:sha256:02mh88mq2wk08cf035la797b8kbiql2jx7g3vlbz21ps2k612smg

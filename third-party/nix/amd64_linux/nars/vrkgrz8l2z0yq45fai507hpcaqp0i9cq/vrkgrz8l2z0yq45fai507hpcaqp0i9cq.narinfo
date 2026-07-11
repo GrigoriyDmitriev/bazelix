@@ -1,0 +1,9 @@
+StorePath: /nix/store/vrkgrz8l2z0yq45fai507hpcaqp0i9cq-touch-getdate.patch.drv
+URL: nar/0m0dasl5vl6f4lmxcjdf5rhkd2ircsz3kxqphpzsn95pih272ncb.nar
+Compression: none
+FileHash: sha256:0m0dasl5vl6f4lmxcjdf5rhkd2ircsz3kxqphpzsn95pih272ncb
+FileSize: 1016
+NarHash: sha256:0m0dasl5vl6f4lmxcjdf5rhkd2ircsz3kxqphpzsn95pih272ncb
+NarSize: 1016
+References: 
+CA: text:sha256:1fl39ycfv1if52nyaknkb1xh2d24aj9w3d9gl1jcxcgc3xapalkl

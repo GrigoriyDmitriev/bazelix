@@ -1,0 +1,9 @@
+StorePath: /nix/store/3ff9aq5jx5hs2fdl2yfqpl1nh7dfkh68-zlib-1.3.2.tar.xz.drv
+URL: nar/1h5ix4dfyjbmwvjdk67bnjixb1a2hj3gn28526dqlmvybi9cpz4p.nar
+Compression: none
+FileHash: sha256:1h5ix4dfyjbmwvjdk67bnjixb1a2hj3gn28526dqlmvybi9cpz4p
+FileSize: 880
+NarHash: sha256:1h5ix4dfyjbmwvjdk67bnjixb1a2hj3gn28526dqlmvybi9cpz4p
+NarSize: 880
+References: 
+CA: text:sha256:18c3w76gf1azl7zizy67wd3m29wprh7a13dd5mmm01xa6pw44lh2

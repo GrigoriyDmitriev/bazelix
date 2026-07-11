@@ -1,0 +1,9 @@
+StorePath: /nix/store/mbfqb9y6ryn2axyvg797s3lw1w49liz5-gzip-1.14.tar.xz.drv
+URL: nar/1414wv0hrvassdr4mh7xlmzw942w5f08craygna099yz5k6hy4cn.nar
+Compression: none
+FileHash: sha256:1414wv0hrvassdr4mh7xlmzw942w5f08craygna099yz5k6hy4cn
+FileSize: 824
+NarHash: sha256:1414wv0hrvassdr4mh7xlmzw942w5f08craygna099yz5k6hy4cn
+NarSize: 824
+References: 
+CA: text:sha256:0b16slicqdsgwdv8j4b63nhb9qij891hkwciskxpwfx7a028qb3f

@@ -1,0 +1,9 @@
+StorePath: /nix/store/izbfj3rckm6lyip0y99dw9hyyap52kg6-libtool-2.5.4.tar.gz.drv
+URL: nar/1f0yf7j6afgcrimh2pdry1dwd83kphk4dnwcr4s87lrlrfvq5llx.nar
+Compression: none
+FileHash: sha256:1f0yf7j6afgcrimh2pdry1dwd83kphk4dnwcr4s87lrlrfvq5llx
+FileSize: 856
+NarHash: sha256:1f0yf7j6afgcrimh2pdry1dwd83kphk4dnwcr4s87lrlrfvq5llx
+NarSize: 856
+References: 
+CA: text:sha256:10k22aik6x32bv04q5acvzsbd15hcv6rhxg14y5wwxyhyr6l90p9

@@ -1,0 +1,9 @@
+StorePath: /nix/store/4gxjrq3f7wnvwqincwf122lfh8pq3lfx-db-5.3.28.drv
+URL: nar/0sc9baa83dl93vj8llwx58kn3a58395608wvh6ny953xwinfvsf5.nar
+Compression: none
+FileHash: sha256:0sc9baa83dl93vj8llwx58kn3a58395608wvh6ny953xwinfvsf5
+FileSize: 3688
+NarHash: sha256:0sc9baa83dl93vj8llwx58kn3a58395608wvh6ny953xwinfvsf5
+NarSize: 3688
+References: ayz0g9b3bwvs4s08x4cf990rw57sjgy3-db-5.3.28.tar.gz.drv g7p7rs03xah2w00a142hzas9h4fkwpck-bash-5.3p9.drv gr4cgmb1i7szb68q8rgq6gynma7n0yrv-gcc15.patch.drv jsmjmnb4ry9yysx3snavw80rq968a7d5-autoreconf-hook.drv ky3k9vamivjyji36043nrkz194l7966g-CVE-2017-10140-cwd-db_config.patch l0x59a9gpwqh6rxxx2sxbl5nd72r4bc8-stdenv-linux.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh p56njrk3dmlrjy3ah8c36swji3kiym60-clang-5.3.patch shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh w1si7nrykydfkxrcfhhf7yl3c2x2kfdc-darwin-mutexes.patch
+CA: text:sha256:1b4gfc5fpsj0j0jpbvwcl1sgkxfq0v2hw2wxyp754l053ny25dca

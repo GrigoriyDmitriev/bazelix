@@ -1,0 +1,9 @@
+StorePath: /nix/store/ibf3lirw1fv393q7gdig9v76262gdxff-libiconv-1.19.drv
+URL: nar/16qp5bdcp5xa2s22z1jbhl747zbnnhshy9bf1pz792dlm5xndfpx.nar
+Compression: none
+FileHash: sha256:16qp5bdcp5xa2s22z1jbhl747zbnnhshy9bf1pz792dlm5xndfpx
+FileSize: 2560
+NarHash: sha256:16qp5bdcp5xa2s22z1jbhl747zbnnhshy9bf1pz792dlm5xndfpx
+NarSize: 2560
+References: 87sqj49g66k5yi1sf51mih5hf61cfb2q-bash-5.3p9.drv 9qd3dnc10syaak6k2m6h2c9wwgnqlj33-libiconv-1.19.tar.gz.drv frkgrv893x7kn3va8v09v0n48pf1db32-update-autotools-gnu-config-scripts-hook.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh v9034cqc4h5bm10z4vz3n1q2n55grv5y-role.bash vm3i040rkmzzpxfl3b4p5gzqvc1ng5zb-stdenv-darwin.drv xrvbfm0ahaiik1vlxzn3vsp5gyhksy2n-setup-hook.sh
+CA: text:sha256:124y8858hqr6lf9sivbmxr73ig14qw4sgnhjswd6h0r6dps4qlpp

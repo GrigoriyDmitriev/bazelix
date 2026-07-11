@@ -1,0 +1,9 @@
+StorePath: /nix/store/rrnck32i2fypb4jrdn279bnnnqh2pymg-cp-no-socket.patch
+URL: nar/0nh60kpmfdd9k3nx32dv9jhmm4g8d2iax83v28a3la3ss6hski0w.nar
+Compression: none
+FileHash: sha256:0nh60kpmfdd9k3nx32dv9jhmm4g8d2iax83v28a3la3ss6hski0w
+FileSize: 2464
+NarHash: sha256:0nh60kpmfdd9k3nx32dv9jhmm4g8d2iax83v28a3la3ss6hski0w
+NarSize: 2464
+References: 
+CA: fixed:r:sha256:0nh60kpmfdd9k3nx32dv9jhmm4g8d2iax83v28a3la3ss6hski0w

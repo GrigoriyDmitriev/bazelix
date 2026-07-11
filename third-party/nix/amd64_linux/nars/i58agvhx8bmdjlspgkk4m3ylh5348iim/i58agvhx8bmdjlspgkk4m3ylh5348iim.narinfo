@@ -1,0 +1,9 @@
+StorePath: /nix/store/i58agvhx8bmdjlspgkk4m3ylh5348iim-use-etc-ssl-certs.patch
+URL: nar/1qxyqn357w0f316h3661s3bg2g4n6cg49rzwbr5yzb1vjyaxjxa1.nar
+Compression: none
+FileHash: sha256:1qxyqn357w0f316h3661s3bg2g4n6cg49rzwbr5yzb1vjyaxjxa1
+FileSize: 688
+NarHash: sha256:1qxyqn357w0f316h3661s3bg2g4n6cg49rzwbr5yzb1vjyaxjxa1
+NarSize: 688
+References: 
+CA: fixed:r:sha256:1qxyqn357w0f316h3661s3bg2g4n6cg49rzwbr5yzb1vjyaxjxa1

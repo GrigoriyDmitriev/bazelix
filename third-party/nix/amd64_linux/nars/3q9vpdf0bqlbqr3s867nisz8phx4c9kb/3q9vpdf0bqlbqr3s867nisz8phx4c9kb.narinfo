@@ -1,0 +1,9 @@
+StorePath: /nix/store/3q9vpdf0bqlbqr3s867nisz8phx4c9kb-tzdata-setup-hook.sh
+URL: nar/1g0389bb7bfh8w2z381m286001g54fham5z4f9204ifbd19fvjk8.nar
+Compression: none
+FileHash: sha256:1g0389bb7bfh8w2z381m286001g54fham5z4f9204ifbd19fvjk8
+FileSize: 208
+NarHash: sha256:1g0389bb7bfh8w2z381m286001g54fham5z4f9204ifbd19fvjk8
+NarSize: 208
+References: 
+CA: fixed:r:sha256:1g0389bb7bfh8w2z381m286001g54fham5z4f9204ifbd19fvjk8

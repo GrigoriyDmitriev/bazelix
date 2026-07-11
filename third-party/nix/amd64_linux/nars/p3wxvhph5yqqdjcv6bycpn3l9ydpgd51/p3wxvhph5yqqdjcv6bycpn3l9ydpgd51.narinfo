@@ -1,0 +1,9 @@
+StorePath: /nix/store/p3wxvhph5yqqdjcv6bycpn3l9ydpgd51-main.mk
+URL: nar/01q88fa5sp1am9222v7vghznjy8asr92prrhvfvwg38nja6rhl43.nar
+Compression: none
+FileHash: sha256:01q88fa5sp1am9222v7vghznjy8asr92prrhvfvwg38nja6rhl43
+FileSize: 1112
+NarHash: sha256:01q88fa5sp1am9222v7vghznjy8asr92prrhvfvwg38nja6rhl43
+NarSize: 1112
+References: 
+CA: fixed:r:sha256:01q88fa5sp1am9222v7vghznjy8asr92prrhvfvwg38nja6rhl43

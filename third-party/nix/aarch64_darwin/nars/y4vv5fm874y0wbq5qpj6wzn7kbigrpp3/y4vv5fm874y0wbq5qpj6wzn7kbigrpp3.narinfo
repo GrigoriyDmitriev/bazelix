@@ -1,0 +1,9 @@
+StorePath: /nix/store/y4vv5fm874y0wbq5qpj6wzn7kbigrpp3-ProductTypes.xcspec
+URL: nar/0gzkjvw6yad860s8zrf9gpc7gz0j234n7ss5h6krw4p47hsrj22w.nar
+Compression: none
+FileHash: sha256:0gzkjvw6yad860s8zrf9gpc7gz0j234n7ss5h6krw4p47hsrj22w
+FileSize: 6088
+NarHash: sha256:0gzkjvw6yad860s8zrf9gpc7gz0j234n7ss5h6krw4p47hsrj22w
+NarSize: 6088
+References: 
+CA: text:sha256:08vrlpjh0lmnv4si3p74lfmm5zfks0f4lj7qzsmfgsaxca7jxqqw

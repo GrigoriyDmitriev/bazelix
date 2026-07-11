@@ -1,0 +1,9 @@
+StorePath: /nix/store/w21cbhiilhcrf1wkbhqj9rcyql2v041z-swig-4.4.1.drv
+URL: nar/0p8l1b0pvrg66vp97igmninhq2xa3kghbyj3c5af58x7fjhd2qhw.nar
+Compression: none
+FileHash: sha256:0p8l1b0pvrg66vp97igmninhq2xa3kghbyj3c5af58x7fjhd2qhw
+FileSize: 2552
+NarHash: sha256:0p8l1b0pvrg66vp97igmninhq2xa3kghbyj3c5af58x7fjhd2qhw
+NarSize: 2552
+References: 5akrq0li1rniv47m6lnw9sdq2g8wnq8a-libtool-2.5.4.drv a5x7dw7pxjl1brksw8m6lrrxh5mkg5a4-source.drv g72zjwzbsw1sghzchkgbk4dcjnxih8vb-pcre2-10.46.drv g7p7rs03xah2w00a142hzas9h4fkwpck-bash-5.3p9.drv l0x59a9gpwqh6rxxx2sxbl5nd72r4bc8-stdenv-linux.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh lbhbg7ijl1cyrp0302c1mf4w9npbvi0s-automake-1.18.1.drv nbvvyd2hwj5w97dfdj1dn6zq7qxgdbf2-autoconf-2.73.drv nknz8ri8dklpxl4gflr6sln7z6djfvz4-bison-3.8.2.drv shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh
+CA: text:sha256:19k8sh263a0vd50ab8yifilacp7qjvlsmvhscqncnnfldq9w0384

@@ -1,0 +1,9 @@
+StorePath: /nix/store/lpbl7bzc00zmsrlmrg2c2fbnrhm5glgh-tzdata-2026b.drv
+URL: nar/1jsy2f3hdcnwansdx70a6d2w5zrzj993p811il3s87mn1fa3jb6d.nar
+Compression: none
+FileHash: sha256:1jsy2f3hdcnwansdx70a6d2w5zrzj993p811il3s87mn1fa3jb6d
+FileSize: 3504
+NarHash: sha256:1jsy2f3hdcnwansdx70a6d2w5zrzj993p811il3s87mn1fa3jb6d
+NarSize: 3504
+References: 3q9vpdf0bqlbqr3s867nisz8phx4c9kb-tzdata-setup-hook.sh 4kkspxgcsfh09frqgwrgyidibyf7389n-tzcode2026b.tar.gz.drv g7p7rs03xah2w00a142hzas9h4fkwpck-bash-5.3p9.drv h3n8fkn8b2gid2lqh4n51ap9gpf5v9vq-tzdata2026b.tar.gz.drv l0x59a9gpwqh6rxxx2sxbl5nd72r4bc8-stdenv-linux.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh
+CA: text:sha256:03zkij9z3wwphrw2qvsag5rxkw067da9hnn4q3sp3zad1zwh4a1c

@@ -1,0 +1,9 @@
+StorePath: /nix/store/dfxx6gjnya5f876sf152swznsacb95gp-vsscanf.drv
+URL: nar/0vq96mragv67pq9yri5jrzsp0i8inh4gmswz14qxnwzhrb4y9cgh.nar
+Compression: none
+FileHash: sha256:0vq96mragv67pq9yri5jrzsp0i8inh4gmswz14qxnwzhrb4y9cgh
+FileSize: 1080
+NarHash: sha256:0vq96mragv67pq9yri5jrzsp0i8inh4gmswz14qxnwzhrb4y9cgh
+NarSize: 1080
+References: 3qi2a5212jjx0jn49vwxqlw369zabl3j-vsscanf-builder.drv pz3m6g7iabylyazm40p363y8795vybf9-mescc-tools-1.9.1.drv yjp7zwabw9xcm6g42736mbhlvcddw410-mescc-tools-extra-1.9.1.drv zlsfxdxsnzp1nzzw113avl2v0s5mgjpr-kaem-1.9.1.drv
+CA: text:sha256:0yyq3ij6k9v57rcsqlzm8q8r35h0f88xmb35xrmh430cvm631mnv

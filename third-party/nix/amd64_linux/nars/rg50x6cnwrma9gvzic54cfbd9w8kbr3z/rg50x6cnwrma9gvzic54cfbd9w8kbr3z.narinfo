@@ -1,0 +1,9 @@
+StorePath: /nix/store/rg50x6cnwrma9gvzic54cfbd9w8kbr3z-auto-patchelf-hook.drv
+URL: nar/1fgvckdzkwv1b1jzb6adqyxgjfwc54r2qapmz9i59j92lpmb8c6n.nar
+Compression: none
+FileHash: sha256:1fgvckdzkwv1b1jzb6adqyxgjfwc54r2qapmz9i59j92lpmb8c6n
+FileSize: 2360
+NarHash: sha256:1fgvckdzkwv1b1jzb6adqyxgjfwc54r2qapmz9i59j92lpmb8c6n
+NarSize: 2360
+References: 1yigzmaajsh5y7w98cw0f6gsh2cdycwz-auto-patchelf-0-unstable-2024-08-14.drv 5jxx3x60d2hza2d8056ld9r63cfawx7a-binutils-wrapper-2.46.drv bxlz3hzl8k02rnxpgml6krqkrnpird91-stdenv-linux.drv g7p7rs03xah2w00a142hzas9h4fkwpck-bash-5.3p9.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh w8j58126hf9qsl0m4blj2dqrkykm7mi8-auto-patchelf.sh
+CA: text:sha256:1q1vi9bcfl9yywb4nfkg6zbrj6zpzid9a725lamq9qy6armi9i0g

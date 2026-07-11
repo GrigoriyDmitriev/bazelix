@@ -1,0 +1,9 @@
+StorePath: /nix/store/wmx260j1fnsx6i642sl8yjjpry3rxahp-pypa-install-hook.drv
+URL: nar/1lzjxjy0sl6fkw4r2060aq19b7636q8hx4a9071rjng2brw0874f.nar
+Compression: none
+FileHash: sha256:1lzjxjy0sl6fkw4r2060aq19b7636q8hx4a9071rjng2brw0874f
+FileSize: 2736
+NarHash: sha256:1lzjxjy0sl6fkw4r2060aq19b7636q8hx4a9071rjng2brw0874f
+NarSize: 2736
+References: 0kzzha3wv08i1qbx1l7lxqwmvlz3968x-pypa-install-hook.sh 24cp9zrkk9clr1r963rl2z0z1y42gimi-python3.13-installer-1.0.0.drv 87sqj49g66k5yi1sf51mih5hf61cfb2q-bash-5.3p9.drv ffz1bwjdzglryqx0pn3jngal4bz66xfh-python3-3.13.13.drv hwnbm0fr95vv6fz8mzp78nhyjjdfqv8v-stdenv-darwin.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh
+CA: text:sha256:0kg8gpnq5qgq1y2hndb7pz3phcqlvikgsrxrx8nx386q17fiwgwm

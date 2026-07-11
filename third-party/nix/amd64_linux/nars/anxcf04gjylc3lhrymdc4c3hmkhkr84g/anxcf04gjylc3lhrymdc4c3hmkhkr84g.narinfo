@@ -1,0 +1,9 @@
+StorePath: /nix/store/anxcf04gjylc3lhrymdc4c3hmkhkr84g-struct-builder.drv
+URL: nar/1lv1d6v3z7vn0s3bzr5695q2s9933phs2imj9dix7yakkdqsw8x9.nar
+Compression: none
+FileHash: sha256:1lv1d6v3z7vn0s3bzr5695q2s9933phs2imj9dix7yakkdqsw8x9
+FileSize: 1512
+NarHash: sha256:1lv1d6v3z7vn0s3bzr5695q2s9933phs2imj9dix7yakkdqsw8x9
+NarSize: 1512
+References: h6pi2cyw7j5liy0fbzq8i1ippcqwdjd3-mes-src-0.27.1.drv m48r7nsm8wgjy69jg442vc7jjdfmcnl7-write-text-file.kaem yjp7zwabw9xcm6g42736mbhlvcddw410-mescc-tools-extra-1.9.1.drv zlsfxdxsnzp1nzzw113avl2v0s5mgjpr-kaem-1.9.1.drv
+CA: text:sha256:07qnvf8ddfz7l5mybf2cgwgxjkf6h542gkv4qhp6fl6d3wmgwmqa

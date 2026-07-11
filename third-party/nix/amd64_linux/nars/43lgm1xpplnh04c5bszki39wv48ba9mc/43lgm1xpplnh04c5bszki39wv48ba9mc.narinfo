@@ -1,0 +1,9 @@
+StorePath: /nix/store/43lgm1xpplnh04c5bszki39wv48ba9mc-module.drv
+URL: nar/1dw36cfv2gla8llf53kzhj3irz502xx0xliwwf0yy453cg1qvgzi.nar
+Compression: none
+FileHash: sha256:1dw36cfv2gla8llf53kzhj3irz502xx0xliwwf0yy453cg1qvgzi
+FileSize: 1072
+NarHash: sha256:1dw36cfv2gla8llf53kzhj3irz502xx0xliwwf0yy453cg1qvgzi
+NarSize: 1072
+References: 7gxscgn6gvpczrdy9vhlpahw130p6zk9-module-builder.drv pz3m6g7iabylyazm40p363y8795vybf9-mescc-tools-1.9.1.drv yjp7zwabw9xcm6g42736mbhlvcddw410-mescc-tools-extra-1.9.1.drv zlsfxdxsnzp1nzzw113avl2v0s5mgjpr-kaem-1.9.1.drv
+CA: text:sha256:1ra6qblvgdgbxpzcxgxkifwmm1phkga4fx2ipp4fbkzssp567xvh

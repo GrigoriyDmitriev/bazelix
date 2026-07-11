@@ -1,0 +1,9 @@
+StorePath: /nix/store/fxgid84c7kz0jkac0gwpahxpwvr5nsap-rmdir.drv
+URL: nar/04z7pfv0aggagzmi1nrv0ar7xzdp3j9q8qm6hf9lm4rcj2gwd1xg.nar
+Compression: none
+FileHash: sha256:04z7pfv0aggagzmi1nrv0ar7xzdp3j9q8qm6hf9lm4rcj2gwd1xg
+FileSize: 1072
+NarHash: sha256:04z7pfv0aggagzmi1nrv0ar7xzdp3j9q8qm6hf9lm4rcj2gwd1xg
+NarSize: 1072
+References: f5g8kz53hxyz1k9q4nlnp7kpvik4yd15-rmdir-builder.drv pz3m6g7iabylyazm40p363y8795vybf9-mescc-tools-1.9.1.drv yjp7zwabw9xcm6g42736mbhlvcddw410-mescc-tools-extra-1.9.1.drv zlsfxdxsnzp1nzzw113avl2v0s5mgjpr-kaem-1.9.1.drv
+CA: text:sha256:1ap957cyp3za13jbllfpz7yl0m0ypbxakkl2kxfc3wiaz8xafi16

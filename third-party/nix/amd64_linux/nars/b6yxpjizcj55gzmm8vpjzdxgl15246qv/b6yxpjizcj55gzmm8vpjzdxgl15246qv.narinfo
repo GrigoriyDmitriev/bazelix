@@ -1,0 +1,9 @@
+StorePath: /nix/store/b6yxpjizcj55gzmm8vpjzdxgl15246qv-byacc-20241231.tgz.drv
+URL: nar/1k48wmljcjn0n94z5zgnacbvn9r4cxwxrh2pll93ql1124paahim.nar
+Compression: none
+FileHash: sha256:1k48wmljcjn0n94z5zgnacbvn9r4cxwxrh2pll93ql1124paahim
+FileSize: 864
+NarHash: sha256:1k48wmljcjn0n94z5zgnacbvn9r4cxwxrh2pll93ql1124paahim
+NarSize: 864
+References: 
+CA: text:sha256:1yr9rpcgp6kxska8nz019vssswh5ap95kp0hwkmdv25987y3jigz

@@ -1,0 +1,9 @@
+StorePath: /nix/store/86x3nhabnia98ihxzwcvmf19hy5fby1k-readdir.drv
+URL: nar/1sq29wxc2nkjcdias9xi7x178fni4lpkb9wdif01ffzidni6nfd1.nar
+Compression: none
+FileHash: sha256:1sq29wxc2nkjcdias9xi7x178fni4lpkb9wdif01ffzidni6nfd1
+FileSize: 1080
+NarHash: sha256:1sq29wxc2nkjcdias9xi7x178fni4lpkb9wdif01ffzidni6nfd1
+NarSize: 1080
+References: g9cwbx1jfj0vfxla7ifxcrk2xjnw1bsz-readdir-builder.drv pz3m6g7iabylyazm40p363y8795vybf9-mescc-tools-1.9.1.drv yjp7zwabw9xcm6g42736mbhlvcddw410-mescc-tools-extra-1.9.1.drv zlsfxdxsnzp1nzzw113avl2v0s5mgjpr-kaem-1.9.1.drv
+CA: text:sha256:0n8pjsv9b38nv8nyrfp7lnm5kx8g94v4qqqyjy9xlvbpw93piw6h

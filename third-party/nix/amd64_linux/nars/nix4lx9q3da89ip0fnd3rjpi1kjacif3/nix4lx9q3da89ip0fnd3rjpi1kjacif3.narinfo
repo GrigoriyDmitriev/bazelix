@@ -1,0 +1,9 @@
+StorePath: /nix/store/nix4lx9q3da89ip0fnd3rjpi1kjacif3-mes-libc-mini-0.27.1-builder.drv
+URL: nar/1f3n9jkykzbq0xl1cqcywkqchq1krmwy18mxqdxz5pkdynirfmxz.nar
+Compression: none
+FileHash: sha256:1f3n9jkykzbq0xl1cqcywkqchq1krmwy18mxqdxz5pkdynirfmxz
+FileSize: 2952
+NarHash: sha256:1f3n9jkykzbq0xl1cqcywkqchq1krmwy18mxqdxz5pkdynirfmxz
+NarSize: 2952
+References: k9map8ma3f064ibw34sr5mrnd818fk35-globals.drv llki4kvcykzkpn69hpkvxk86gpjb8cmn-oputs.drv m48r7nsm8wgjy69jg442vc7jjdfmcnl7-write-text-file.kaem m6wmvp7bp6c8kn3jlbl4my0g467kdl0l-strlen.drv pxzj1p0myjc6zd2q95i8f82y8vg4ymyi-__init_io.drv pyy0lwwdfhrxws0g4w4kq88x4qikyvc1-puts.drv vcjywcg8j3zy9i3may1p25scpwjsa441-exit.drv vd81g2231n9h6pm282j0fij7dj88pmh0-write.drv w9ncwnrxfgg0mhq5bnv9i25ahx7zfm7a-eputs.drv y8xglficy4lqy8g4k0vfb0lbr4zzgk5x-_write.drv yjp7zwabw9xcm6g42736mbhlvcddw410-mescc-tools-extra-1.9.1.drv ynn3b7sb95w08pc639sr5m9n1s6m9lcc-_exit.drv zlsfxdxsnzp1nzzw113avl2v0s5mgjpr-kaem-1.9.1.drv
+CA: text:sha256:1xh6rzfgkaxkbxq09x69pmw786c6apsk6q3rq89y6f8i4x54n7mm

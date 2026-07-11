@@ -1,0 +1,9 @@
+StorePath: /nix/store/yglzrih7p6n7myi80gidsxv1v8f4v1ka-diffutils-3.8.tar.xz.drv
+URL: nar/18cmqm930na0z9zx8c482s8s2d36a4jp5lb4lylmwgjl23s26m0w.nar
+Compression: none
+FileHash: sha256:18cmqm930na0z9zx8c482s8s2d36a4jp5lb4lylmwgjl23s26m0w
+FileSize: 856
+NarHash: sha256:18cmqm930na0z9zx8c482s8s2d36a4jp5lb4lylmwgjl23s26m0w
+NarSize: 856
+References: 
+CA: text:sha256:0fr9qm2m5prbiwlq2qcpakf109g417xkd2acni9dm35v4588h73y

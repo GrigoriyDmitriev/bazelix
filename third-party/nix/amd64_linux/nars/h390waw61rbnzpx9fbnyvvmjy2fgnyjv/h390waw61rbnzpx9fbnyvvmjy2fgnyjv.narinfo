@@ -1,0 +1,9 @@
+StorePath: /nix/store/h390waw61rbnzpx9fbnyvvmjy2fgnyjv-stubs.h
+URL: nar/0bfsxa2s5krcbgcxv3fbphzgids5q956gbsa9ivivqywdjpdbsrg.nar
+Compression: none
+FileHash: sha256:0bfsxa2s5krcbgcxv3fbphzgids5q956gbsa9ivivqywdjpdbsrg
+FileSize: 1296
+NarHash: sha256:0bfsxa2s5krcbgcxv3fbphzgids5q956gbsa9ivivqywdjpdbsrg
+NarSize: 1296
+References: 
+CA: fixed:r:sha256:0bfsxa2s5krcbgcxv3fbphzgids5q956gbsa9ivivqywdjpdbsrg

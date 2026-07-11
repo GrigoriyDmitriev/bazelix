@@ -1,0 +1,9 @@
+StorePath: /nix/store/wxbms5xmv39yyyqy337w0xylps100055-nyacc-1.09.1.drv
+URL: nar/1xzpzkwgazxa7sgczcr5j0kxach4j704kd44lmv6hy2rcqqw4mrg.nar
+Compression: none
+FileHash: sha256:1xzpzkwgazxa7sgczcr5j0kxach4j704kd44lmv6hy2rcqqw4mrg
+FileSize: 1144
+NarHash: sha256:1xzpzkwgazxa7sgczcr5j0kxach4j704kd44lmv6hy2rcqqw4mrg
+NarSize: 1144
+References: hz2a2dlrpqz662khc2f2nqcfx03wgn3r-nyacc-1.09.1-builder.drv pz3m6g7iabylyazm40p363y8795vybf9-mescc-tools-1.9.1.drv yjp7zwabw9xcm6g42736mbhlvcddw410-mescc-tools-extra-1.9.1.drv zlsfxdxsnzp1nzzw113avl2v0s5mgjpr-kaem-1.9.1.drv
+CA: text:sha256:0fd1s8bpgkqkazj9ad318bl7czqvnd9m2wh2f52s56pxa08wq8iq

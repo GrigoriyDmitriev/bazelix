@@ -1,0 +1,9 @@
+StorePath: /nix/store/0503axqc4s61phxbb3iw1gfyg9kjzjqf-signing-utils.drv
+URL: nar/1ln9ycb022cq20mr47gssq6m9drp83nk788vqj7fprll2f6qc8f7.nar
+Compression: none
+FileHash: sha256:1ln9ycb022cq20mr47gssq6m9drp83nk788vqj7fprll2f6qc8f7
+FileSize: 2256
+NarHash: sha256:1ln9ycb022cq20mr47gssq6m9drp83nk788vqj7fprll2f6qc8f7
+NarSize: 2256
+References: 4dq81yma6drk9701h17h64zx47r7p5n8-utils.sh 87sqj49g66k5yi1sf51mih5hf61cfb2q-bash-5.3p9.drv a76s9q2b2q6yxf9id0iigfs54x5ginhg-sigtool-0.1.3.drv fl3nz747b15052mr32ngpbvwgz8110q1-cctools-1010.6.drv hwnbm0fr95vv6fz8mzp78nhyjjdfqv8v-stdenv-darwin.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh
+CA: text:sha256:1jz2g0ix6ikgy6p126m7x50knh6c3hvq0rgrvp2yaznndx6zd3fz

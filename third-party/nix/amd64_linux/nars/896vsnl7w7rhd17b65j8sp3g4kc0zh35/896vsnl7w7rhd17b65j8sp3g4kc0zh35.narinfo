@@ -1,0 +1,9 @@
+StorePath: /nix/store/896vsnl7w7rhd17b65j8sp3g4kc0zh35-texinfo-7.2.tar.xz.drv
+URL: nar/1p5ckd39gp1fgkxlfp8k4aa4156hx1zaw2zkl4mcy5cjhj3jw6x6.nar
+Compression: none
+FileHash: sha256:1p5ckd39gp1fgkxlfp8k4aa4156hx1zaw2zkl4mcy5cjhj3jw6x6
+FileSize: 840
+NarHash: sha256:1p5ckd39gp1fgkxlfp8k4aa4156hx1zaw2zkl4mcy5cjhj3jw6x6
+NarSize: 840
+References: 
+CA: text:sha256:0csdm9g7jgi37ns42h79adkysi5snqir5bmd9g1nhw87mk190ifl

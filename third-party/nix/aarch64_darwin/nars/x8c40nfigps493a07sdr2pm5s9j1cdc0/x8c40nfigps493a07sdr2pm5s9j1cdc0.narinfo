@@ -1,0 +1,9 @@
+StorePath: /nix/store/x8c40nfigps493a07sdr2pm5s9j1cdc0-patch-shebangs.sh
+URL: nar/1lpy8ppkfh6vcq7i4rjypjkwxwx9lpjry111halr0sgapwqr7sb3.nar
+Compression: none
+FileHash: sha256:1lpy8ppkfh6vcq7i4rjypjkwxwx9lpjry111halr0sgapwqr7sb3
+FileSize: 6032
+NarHash: sha256:1lpy8ppkfh6vcq7i4rjypjkwxwx9lpjry111halr0sgapwqr7sb3
+NarSize: 6032
+References: 
+CA: fixed:r:sha256:1lpy8ppkfh6vcq7i4rjypjkwxwx9lpjry111halr0sgapwqr7sb3

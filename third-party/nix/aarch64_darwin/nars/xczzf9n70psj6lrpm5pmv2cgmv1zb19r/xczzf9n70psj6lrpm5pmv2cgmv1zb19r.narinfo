@@ -1,0 +1,9 @@
+StorePath: /nix/store/xczzf9n70psj6lrpm5pmv2cgmv1zb19r-gnutar-1.35.drv
+URL: nar/0xgi7ljrl5agj1c0j6avshdx0zfxjb2y2yv6k82f3y7llkh3nwca.nar
+Compression: none
+FileHash: sha256:0xgi7ljrl5agj1c0j6avshdx0zfxjb2y2yv6k82f3y7llkh3nwca
+FileSize: 2752
+NarHash: sha256:0xgi7ljrl5agj1c0j6avshdx0zfxjb2y2yv6k82f3y7llkh3nwca
+NarSize: 2752
+References: 22z4g7mci70kvm5caiypap0mz369f1ws-tar-1.35.tar.xz.drv 87sqj49g66k5yi1sf51mih5hf61cfb2q-bash-5.3p9.drv 9nck30zg0dni9apxf0k8xz77j4naz6y8-gettext-1.0.drv c2ibyb2xa6xn7bj412mng6whyjhfqp5v-bootstrap-stage4-stdenv-darwin.drv cqp3iy487ns6cwsa54s1rgk14130rcw6-version-check-hook.drv j7bd2a4fafw9rchrf1ag9xf920g37kk7-link-libiconv.patch l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh xdfnyv9wzaqvb5l7yx3990ypvh6im4ip-autoreconf-hook.drv
+CA: text:sha256:1b0cynasxlynmgfrmbvamy55w7dj19b65fz5m17f80gzx07fng9w

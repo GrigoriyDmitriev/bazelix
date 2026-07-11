@@ -1,0 +1,9 @@
+StorePath: /nix/store/bd6qgq10q1a160zvzi006zz1s4cz2ry1-Suppress-unknown-key-warnings.patch
+URL: nar/1dcqvwf639gnmvs6z9xi8q4yy3n1fip5gf4nsp4xqh6wblpwkgwa.nar
+Compression: none
+FileHash: sha256:1dcqvwf639gnmvs6z9xi8q4yy3n1fip5gf4nsp4xqh6wblpwkgwa
+FileSize: 1112
+NarHash: sha256:1dcqvwf639gnmvs6z9xi8q4yy3n1fip5gf4nsp4xqh6wblpwkgwa
+NarSize: 1112
+References: 
+CA: fixed:r:sha256:1dcqvwf639gnmvs6z9xi8q4yy3n1fip5gf4nsp4xqh6wblpwkgwa

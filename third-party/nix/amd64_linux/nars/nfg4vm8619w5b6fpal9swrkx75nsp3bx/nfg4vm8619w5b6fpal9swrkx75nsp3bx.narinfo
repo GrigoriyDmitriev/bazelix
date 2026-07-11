@@ -1,0 +1,9 @@
+StorePath: /nix/store/nfg4vm8619w5b6fpal9swrkx75nsp3bx-crt.drv
+URL: nar/0298232irrbp0ln4p9ciq2zy6rydal51ma833hrqzlqqc5a6hyb5.nar
+Compression: none
+FileHash: sha256:0298232irrbp0ln4p9ciq2zy6rydal51ma833hrqzlqqc5a6hyb5
+FileSize: 1056
+NarHash: sha256:0298232irrbp0ln4p9ciq2zy6rydal51ma833hrqzlqqc5a6hyb5
+NarSize: 1056
+References: n5j4h0w3fspyk6f5q197ii440gsjmk1k-crt-builder.drv pz3m6g7iabylyazm40p363y8795vybf9-mescc-tools-1.9.1.drv yjp7zwabw9xcm6g42736mbhlvcddw410-mescc-tools-extra-1.9.1.drv zlsfxdxsnzp1nzzw113avl2v0s5mgjpr-kaem-1.9.1.drv
+CA: text:sha256:1siacfwpb4jfl9c29rxyzs2d1ipacav048asqvj8d4cr8grw67y3

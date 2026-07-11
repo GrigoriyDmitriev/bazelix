@@ -1,0 +1,9 @@
+StorePath: /nix/store/kdgdsf1c3knsqmyb1vvz1cywkja176lx-python3.13-bootstrap-installer-1.0.0.drv
+URL: nar/0bci3476msswv5nxg23lxrz1x5k31fykim31glb3xlwyaw8dirfs.nar
+Compression: none
+FileHash: sha256:0bci3476msswv5nxg23lxrz1x5k31fykim31glb3xlwyaw8dirfs
+FileSize: 2520
+NarHash: sha256:0bci3476msswv5nxg23lxrz1x5k31fykim31glb3xlwyaw8dirfs
+NarSize: 2520
+References: 4raaxh379jg81ib5zd0nqwfrxnmlw8y9-cross.patch d8rrzn9gg475brqyfpdaa3w76gzwmvx4-python3-3.13.13.drv g7p7rs03xah2w00a142hzas9h4fkwpck-bash-5.3p9.drv ip11b52mg28qs082hdhpg6ll7c1c63n7-source.drv l0x59a9gpwqh6rxxx2sxbl5nd72r4bc8-stdenv-linux.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh lca1vqwwnnw9gzkyz860pgcf0mgbxmwn-python3.13-bootstrap-flit-core-3.12.0.drv shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh
+CA: text:sha256:10l6n51l6ilqzm6rxccvyqldzijzk3bvnxcd3rnh5b4lw7f391hv

@@ -1,0 +1,9 @@
+StorePath: /nix/store/q14n7xivsfrsfvpkvf2id38cs4aj58yb-0017-Fix-time-format-for-musl.patch
+URL: nar/04x4ah01r8plsbn0kkyxvga5qddpzlwah846c2kjfq19y18wy2k2.nar
+Compression: none
+FileHash: sha256:04x4ah01r8plsbn0kkyxvga5qddpzlwah846c2kjfq19y18wy2k2
+FileSize: 2512
+NarHash: sha256:04x4ah01r8plsbn0kkyxvga5qddpzlwah846c2kjfq19y18wy2k2
+NarSize: 2512
+References: 
+CA: fixed:r:sha256:04x4ah01r8plsbn0kkyxvga5qddpzlwah846c2kjfq19y18wy2k2

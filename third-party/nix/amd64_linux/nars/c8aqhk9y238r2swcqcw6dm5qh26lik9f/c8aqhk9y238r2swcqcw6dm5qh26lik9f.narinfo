@@ -1,0 +1,9 @@
+StorePath: /nix/store/c8aqhk9y238r2swcqcw6dm5qh26lik9f-chmod.drv
+URL: nar/191lm0kkajwhwbrk2ap7zydp2a3bpprbvs4ydcm6akwaw1i08w59.nar
+Compression: none
+FileHash: sha256:191lm0kkajwhwbrk2ap7zydp2a3bpprbvs4ydcm6akwaw1i08w59
+FileSize: 1072
+NarHash: sha256:191lm0kkajwhwbrk2ap7zydp2a3bpprbvs4ydcm6akwaw1i08w59
+NarSize: 1072
+References: dmz6h2m7nf6n698mm14i6zyms33dhaay-chmod-builder.drv pz3m6g7iabylyazm40p363y8795vybf9-mescc-tools-1.9.1.drv yjp7zwabw9xcm6g42736mbhlvcddw410-mescc-tools-extra-1.9.1.drv zlsfxdxsnzp1nzzw113avl2v0s5mgjpr-kaem-1.9.1.drv
+CA: text:sha256:01d1gf0wcix78zwl4dqsy36vbv5s0r6zkd5vnsns17mhzz03wi7z

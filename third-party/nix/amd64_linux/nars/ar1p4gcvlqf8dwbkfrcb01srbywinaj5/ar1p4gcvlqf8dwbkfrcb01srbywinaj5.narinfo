@@ -1,0 +1,9 @@
+StorePath: /nix/store/ar1p4gcvlqf8dwbkfrcb01srbywinaj5-check-pc-files-hook.sh
+URL: nar/1jvpqr3mrkr9aamxs846zqhp860k2k3iylxix1qsm8ms4bmdl58q.nar
+Compression: none
+FileHash: sha256:1jvpqr3mrkr9aamxs846zqhp860k2k3iylxix1qsm8ms4bmdl58q
+FileSize: 888
+NarHash: sha256:1jvpqr3mrkr9aamxs846zqhp860k2k3iylxix1qsm8ms4bmdl58q
+NarSize: 888
+References: 
+CA: fixed:r:sha256:1jvpqr3mrkr9aamxs846zqhp860k2k3iylxix1qsm8ms4bmdl58q

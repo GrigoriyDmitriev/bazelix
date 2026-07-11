@@ -1,0 +1,9 @@
+StorePath: /nix/store/pf7919pkd4r4rvngp1pwbgb5jvk4ag11-0011-Fix-missing-includes-and-silence-string-format-warni.patch
+URL: nar/1d7scl0c8p936rx32d191h49s8ysbm46l302yzfrqv5zzjig1zwi.nar
+Compression: none
+FileHash: sha256:1d7scl0c8p936rx32d191h49s8ysbm46l302yzfrqv5zzjig1zwi
+FileSize: 3208
+NarHash: sha256:1d7scl0c8p936rx32d191h49s8ysbm46l302yzfrqv5zzjig1zwi
+NarSize: 3208
+References: 
+CA: fixed:r:sha256:1d7scl0c8p936rx32d191h49s8ysbm46l302yzfrqv5zzjig1zwi

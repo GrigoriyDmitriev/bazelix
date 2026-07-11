@@ -1,0 +1,9 @@
+StorePath: /nix/store/pdqbag9saj8i15pq5226i40gga55jnfy-sdk-hook.sh
+URL: nar/17pyh5azz68zcjjaag3sdyqp3j4l07ii5kxq8f19yrhw4xbpy1d1.nar
+Compression: none
+FileHash: sha256:17pyh5azz68zcjjaag3sdyqp3j4l07ii5kxq8f19yrhw4xbpy1d1
+FileSize: 728
+NarHash: sha256:17pyh5azz68zcjjaag3sdyqp3j4l07ii5kxq8f19yrhw4xbpy1d1
+NarSize: 728
+References: 
+CA: fixed:r:sha256:17pyh5azz68zcjjaag3sdyqp3j4l07ii5kxq8f19yrhw4xbpy1d1

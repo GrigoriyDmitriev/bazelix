@@ -1,0 +1,9 @@
+StorePath: /nix/store/bappdxpph235p3j4da40866xmbdvpv8m-unzip-6.0.drv
+URL: nar/1vvazqzc8357gnahj5z2wrkg191x77s4hfxp5bnk70mjbjyfilbr.nar
+Compression: none
+FileHash: sha256:1vvazqzc8357gnahj5z2wrkg191x77s4hfxp5bnk70mjbjyfilbr
+FileSize: 5264
+NarHash: sha256:1vvazqzc8357gnahj5z2wrkg191x77s4hfxp5bnk70mjbjyfilbr
+NarSize: 5264
+References: 0gdn7zv7v4a7pkpi3hc8h5ljsgs8pf79-CVE-2019-13232-1.patch.drv 1k1wn8807yizgz3ghnbd4k6zsc0dzfkr-CVE-2014-9913.patch 2cq4hsc1v8ylccspw8351r72s56w1fia-CVE-2015-7697.diff 6np2acjv1nxcg0xzsv9a76wyrpxznkna-CVE-2014-8141.diff 6zqn6w9rwkgfa6z1hpagnh5xhz2dag6m-CVE-2015-7696.diff 705g035ind4dzrnxwjaw5gp6wy32bkar-implicit-declarations-fix.patch 87sqj49g66k5yi1sf51mih5hf61cfb2q-bash-5.3p9.drv 97d26l91h0db8h0qkmhxwi5d8shrilv6-CVE-2016-9844.patch amci2iinssy84n0wp2m583jdbcwwpzbm-28-cve-2022-0529-and-cve-2022-0530.patch cciw7lgkldvx25d77cxpjhh1iw4xghd9-setup-hook.sh d9b2qrrq32jzdsdx4y33inzrra5n5z5n-CVE-2014-8140.diff fszrkxdsgplm2bgldyf2d3j8fs5dmq67-06-initialize-the-symlink-flag.patch l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh m6fbmmvi8n20rd8qw71ha7cfj8rdi8z4-CVE-2019-13232-2.patch.drv p46prhgmv7ibjh9igfkbc6zfxbbi6sk5-dont-hardcode-cc.patch p55a764pi2f4kkx3adb43bxb2dnb4z6r-CVE-2018-18384.patch pdcj2chp5c2gvm2jc3shbajfc62kbx1i-CVE-2014-9636.diff pf6f3n4l5n3nfsjyc4fzfp887lwn34pc-unzip60.tar.gz.drv rdkdki1f24q8mqgnbsyk7gmh28c027ks-CVE-2014-8139.diff shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh v1b0mmparp2n511kqwc6iw06ag8imhyc-bzip2-1.0.8.drv vm3i040rkmzzpxfl3b4p5gzqvc1ng5zb-stdenv-darwin.drv w3pm1ypv02i8skmnv1h1iagpqf3r75ll-CVE-2021-4217.patch y3m4a5prac79wgsn4hd6f1zdiw4g5ws3-CVE-2019-13232-3.patch.drv
+CA: text:sha256:0izlspim4gsnrajq3ivghlm51k4did17ckab7wjiqfylqsbcyhma

@@ -1,0 +1,9 @@
+StorePath: /nix/store/5aa45k5r21ni942hcdjlkgigpyzg7dbg-gnumake-static-4.4.1.drv
+URL: nar/07bbwnvqchlxd0jmpgxgwfc7gza0sqgvhyzk8bhy19qk0szm9mbs.nar
+Compression: none
+FileHash: sha256:07bbwnvqchlxd0jmpgxgwfc7gza0sqgvhyzk8bhy19qk0szm9mbs
+FileSize: 3664
+NarHash: sha256:07bbwnvqchlxd0jmpgxgwfc7gza0sqgvhyzk8bhy19qk0szm9mbs
+NarSize: 3664
+References: 2k52bklbjhhq47dn35gm833vlh06fgfn-0001-No-impure-bin-sh.patch 41kp7bkyk4g0lk2xq45hiqn268nbmx8a-gawk-5.3.2.drv 6b0xnqkbv7qnbbbc7zhqwahygjf7mc2i-findutils-4.10.0.drv 6cc64ayl3fd2nc28ffw47cqsqi2bg1sn-0002-remove-impure-dirs.patch 70acbfgbz5cxsx4sqzcnj8qaqhb4i9ay-bash-builder.sh 9gwpvw0ssr7xmfzvy97c6f493fhc2f7r-diffutils-3.8.drv bv4a5fw05q4ysq24wy0z06bd5jysq1p2-gzip-1.2.4.drv fw6qa513xbkv6cmywc5bmnl42vn3is7a-make-4.4.1.tar.gz.drv h545qb92mx5i9q4amb44d2phh9by0zrq-gcc-15.2.0.drv hxagi71byf79kd6630nkzzslsmmjir34-gnutar-1.35.drv jm8c5a9ysfm3fckryllnl6pd3nm1hd17-bootstrap-coreutils-musl-9.10.drv l6a6rj0gy31gp6k7k80qzn4ni0yvyzgh-gnumake-musl-4.4.1.drv s2g0la1392ys0bp34d0m38kmlzwi30v1-binutils-2.46.0.drv sb1sw1wqkaswx04a9pds57ms69gfi2ya-gnugrep-2.4.drv v8jl1cziqai2qqgn0axr9cv3masm5nb5-bash-5.3.drv vf5nz05lk9n6xm1h1sh3c8s951ybk08h-musl-1.2.6.drv xlhf3ibq6r6qy2myin330ay7qscfzi1g-gnused-4.2.drv zmvpmmh7i1qba20c97v4cl6yi7zqpv3a-gnupatch-2.5.9.drv
+CA: text:sha256:1aidah61yfpwgrv6a0ij8mcmyal66h0gfcsl824vgf7k4kfsk46a

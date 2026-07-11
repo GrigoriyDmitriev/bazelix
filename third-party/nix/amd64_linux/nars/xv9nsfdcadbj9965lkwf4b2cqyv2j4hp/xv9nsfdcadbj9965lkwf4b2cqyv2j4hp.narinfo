@@ -1,0 +1,9 @@
+StorePath: /nix/store/xv9nsfdcadbj9965lkwf4b2cqyv2j4hp-CVE-2026-42250.patch
+URL: nar/0n59xxvhsnyblr40ajvf0ywcbf34yl7x6q51aqaj6p8qimsgx7fh.nar
+Compression: none
+FileHash: sha256:0n59xxvhsnyblr40ajvf0ywcbf34yl7x6q51aqaj6p8qimsgx7fh
+FileSize: 1280
+NarHash: sha256:0n59xxvhsnyblr40ajvf0ywcbf34yl7x6q51aqaj6p8qimsgx7fh
+NarSize: 1280
+References: 
+CA: fixed:r:sha256:0n59xxvhsnyblr40ajvf0ywcbf34yl7x6q51aqaj6p8qimsgx7fh

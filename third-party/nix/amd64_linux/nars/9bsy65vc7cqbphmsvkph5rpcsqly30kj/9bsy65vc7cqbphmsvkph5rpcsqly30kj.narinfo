@@ -1,0 +1,9 @@
+StorePath: /nix/store/9bsy65vc7cqbphmsvkph5rpcsqly30kj-0003-tinycc-support.patch
+URL: nar/00x7xqp61qprzlpdyab0gkspqy76js0jqg8zsz5zhd8il31zv23d.nar
+Compression: none
+FileHash: sha256:00x7xqp61qprzlpdyab0gkspqy76js0jqg8zsz5zhd8il31zv23d
+FileSize: 2032
+NarHash: sha256:00x7xqp61qprzlpdyab0gkspqy76js0jqg8zsz5zhd8il31zv23d
+NarSize: 2032
+References: 
+CA: fixed:r:sha256:00x7xqp61qprzlpdyab0gkspqy76js0jqg8zsz5zhd8il31zv23d

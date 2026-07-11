@@ -1,0 +1,9 @@
+StorePath: /nix/store/0dardlkmsznhi89jywhcz4yd3h1s5gh5-compiler-rt-21.1.8.drv
+URL: nar/1mbr00cym6bywidixnnhh79yv22m6b97d8pykpdjh4vvrhx80j25.nar
+Compression: none
+FileHash: sha256:1mbr00cym6bywidixnnhh79yv22m6b97d8pykpdjh4vvrhx80j25
+FileSize: 5512
+NarHash: sha256:1mbr00cym6bywidixnnhh79yv22m6b97d8pykpdjh4vvrhx80j25
+NarSize: 5512
+References: 05crra4jl1c9yba4i6fv2a5qnkc3p4na-compiler-rt-src-21.1.8.drv 4j4l1gkzxsw1m4p014frf42bbzmza8zs-bash-5.3p9.drv 5iw6blkmfa1ygcvbw4nc616d6a1ly4i8-cctools-binutils-darwin-1010.6.drv 7pzpdmk3f88yp18kdlxi18s3fdjx6xix-jq-1.8.1.drv 8lr6ldlf6hv4qgaaiwsqrnlihvnadynd-cmake-minimal-4.1.2.drv 8mvcwn96881p7v9zgjgl6n37128ppfig-armv6-no-ldrexd-strexd.patch ccd2c9bazx4sc1fphcsmq2743qp4kyck-bootstrap-stage-xclang-stdenv-darwin.drv iy4wp1wspv98nl2hlqn2w7y5pghfl9jh-normalize-var.patch j9lspxnlbkrcskxpxg7q6nb74wnn6v2b-darwin-plistbuddy-workaround.patch l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh msf66qwbdwxl660wpd823crbf2jgf6m8-armv6-scudo-libatomic.patch qb7zamihb7ywsbk8cfqznqvj02057rbf-python3-3.13.13.drv qvyl9jgm1a1mlix44qbsgrd1ipwciamk-X86-support-extension.patch r5vn3hvq58asq660qqxlshxvck6cvlki-ninja-1.13.2.drv shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh xr86ly3sx56brblp2247nq78iz6q23gx-cctools-binutils-darwin-wrapper-1010.6.drv
+CA: text:sha256:0af2wpxqh6l27rg8w226bcmmbs8k9b0hs10gwyid0v1akq1s4hs0

@@ -1,0 +1,9 @@
+StorePath: /nix/store/m1n6hnajwhnv5qm4mwh2b2briv8vrkb3-findutils-4.10.0.drv
+URL: nar/1gdckr899qrs243b86rics2wbpmzabl9g151qnc558hc8iq9cclw.nar
+Compression: none
+FileHash: sha256:1gdckr899qrs243b86rics2wbpmzabl9g151qnc558hc8iq9cclw
+FileSize: 3384
+NarHash: sha256:1gdckr899qrs243b86rics2wbpmzabl9g151qnc558hc8iq9cclw
+NarSize: 3384
+References: 130xp3xbhxwms383bbf7wpcvc6ksjjnk-findutils-4.10.0.tar.xz.drv 2cm45zg1k42c30wp23xycv42dp8zx4jx-update-autotools-gnu-config-scripts-hook.drv 2lblyyyyr9sppy6c94n4k13w2lagswwl-bootstrap-stage4-stdenv-linux.drv 4r8s8hcwyvvvnpcncps09zscqkh5qapx-no-install-statedir.patch fnx1c1gsrqi4dq0pfng6niaw3f3x5p6j-gnulib-float-h-tests-port-to-C23-PowerPC-GCC.patch l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh yzawmmja3azkam2gyf3b0z5a8aafja9m-coreutils-9.11.drv z1a6zj82v13glfvrfnhjkpic03y4kppc-bash-static-5.3.drv
+CA: text:sha256:0cbyar6dhi1s9774wdnqq92gz13y4hlvl72s9kf0zy0nvfgimvkz

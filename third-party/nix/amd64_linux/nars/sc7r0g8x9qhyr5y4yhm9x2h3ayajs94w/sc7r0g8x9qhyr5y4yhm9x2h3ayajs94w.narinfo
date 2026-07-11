@@ -1,0 +1,9 @@
+StorePath: /nix/store/sc7r0g8x9qhyr5y4yhm9x2h3ayajs94w-kaem-wrapper.kaem
+URL: nar/0azscyir7yiqg7jqqdavgxpysi840v9y91i0mc1214g6sgvqdxhd.nar
+Compression: none
+FileHash: sha256:0azscyir7yiqg7jqqdavgxpysi840v9y91i0mc1214g6sgvqdxhd
+FileSize: 200
+NarHash: sha256:0azscyir7yiqg7jqqdavgxpysi840v9y91i0mc1214g6sgvqdxhd
+NarSize: 200
+References: 
+CA: text:sha256:0w6qrbxf7pp8y1pdmzb9y88bayg9rp64pxls84kfvd3ydzh6269a

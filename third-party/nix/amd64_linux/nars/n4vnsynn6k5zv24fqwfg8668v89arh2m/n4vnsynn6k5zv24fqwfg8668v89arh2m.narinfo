@@ -1,0 +1,9 @@
+StorePath: /nix/store/n4vnsynn6k5zv24fqwfg8668v89arh2m-clang-4.8.patch
+URL: nar/1zjp09k69hlblrlr4yx5rnydrdvadzp9lywizsk6al5mpywgais1.nar
+Compression: none
+FileHash: sha256:1zjp09k69hlblrlr4yx5rnydrdvadzp9lywizsk6al5mpywgais1
+FileSize: 7552
+NarHash: sha256:1zjp09k69hlblrlr4yx5rnydrdvadzp9lywizsk6al5mpywgais1
+NarSize: 7552
+References: 
+CA: fixed:r:sha256:1zjp09k69hlblrlr4yx5rnydrdvadzp9lywizsk6al5mpywgais1

@@ -1,0 +1,9 @@
+StorePath: /nix/store/hgfmcqfq0jmdf5vwmjg1l9qgdhbyiyms-pkg-config-wrapper-0.29.2.drv
+URL: nar/1ynb148ax6y4gjzlm8dp1b5p3f8wcla8zqfsm2jsh72yc5pn67ai.nar
+Compression: none
+FileHash: sha256:1ynb148ax6y4gjzlm8dp1b5p3f8wcla8zqfsm2jsh72yc5pn67ai
+FileSize: 4528
+NarHash: sha256:1ynb148ax6y4gjzlm8dp1b5p3f8wcla8zqfsm2jsh72yc5pn67ai
+NarSize: 4528
+References: 83nn1hs38fzwj8303704k60a46xr2a5i-pkgs-config-setup-hook.drv 87sqj49g66k5yi1sf51mih5hf61cfb2q-bash-5.3p9.drv 95d2lplpwpjxaavyyzw5nsk9ragk5m36-pkg-config-0.29.2.drv gh74gi5hsss3ry4bq84b07nnk1jn541k-add-flags.sh.drv hwnbm0fr95vv6fz8mzp78nhyjjdfqv8v-stdenv-darwin.drv hxswp8vd6knsffbgp2js392318hq9fbp-pkg-config-role-hook.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh lypyhrdqir7lhwhsvrr1cp85ywh3dhas-pkg-config-wrapper.sh shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh xs741d7fa552a7gz620haiby0r9s6dsy-utils.bash.drv
+CA: text:sha256:0148b49n5lw1qq0q6ghfw28hpz4w8skhkphs5lvb5pm5kwxwsarj

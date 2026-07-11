@@ -1,0 +1,9 @@
+StorePath: /nix/store/zkwvl1yljz9gp7zbppzslzdhyq5zwg19-mes-0.27.1.tar.gz.drv
+URL: nar/1fsak0ircr767ga8135szk3n6zjnyhw2mqplzp9camh15ifqhrhp.nar
+Compression: none
+FileHash: sha256:1fsak0ircr767ga8135szk3n6zjnyhw2mqplzp9camh15ifqhrhp
+FileSize: 832
+NarHash: sha256:1fsak0ircr767ga8135szk3n6zjnyhw2mqplzp9camh15ifqhrhp
+NarSize: 832
+References: 
+CA: text:sha256:1phxq1dfrma4ja6v7qk9hlw7f1rnmqvd01via516c84c50qxdla7

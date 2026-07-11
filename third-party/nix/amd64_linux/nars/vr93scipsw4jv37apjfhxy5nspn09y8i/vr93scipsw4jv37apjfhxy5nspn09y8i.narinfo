@@ -1,0 +1,9 @@
+StorePath: /nix/store/vr93scipsw4jv37apjfhxy5nspn09y8i-binutils-with-gold-2.46.tar.bz2.drv
+URL: nar/05lhmlcf6hc83i1yjjcq8nk5llykmiz0s0x55bnq8ybl232ffdlf.nar
+Compression: none
+FileHash: sha256:05lhmlcf6hc83i1yjjcq8nk5llykmiz0s0x55bnq8ybl232ffdlf
+FileSize: 912
+NarHash: sha256:05lhmlcf6hc83i1yjjcq8nk5llykmiz0s0x55bnq8ybl232ffdlf
+NarSize: 912
+References: 
+CA: text:sha256:1py4jb8f9rqh9n3j7sjv1sisl16mb9c8xm5z1xnzlh6q8zrg0ji9

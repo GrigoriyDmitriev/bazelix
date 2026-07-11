@@ -1,0 +1,9 @@
+StorePath: /nix/store/vfvc5imrg8sdsifm7yj35mwzsi3d6xzn-bootstrap-stage-xclang-stdenv-darwin.drv
+URL: nar/063s3zbz33ipcgnma4y99h9qixjb0vml0dchjkzhg662sfh3db3g.nar
+Compression: none
+FileHash: sha256:063s3zbz33ipcgnma4y99h9qixjb0vml0dchjkzhg662sfh3db3g
+FileSize: 4368
+NarHash: sha256:063s3zbz33ipcgnma4y99h9qixjb0vml0dchjkzhg662sfh3db3g
+NarSize: 4368
+References: 0y5xmdb7qfvimjwbq7ibg1xdgkgjwqng-no-broken-symlinks.sh 2yy9fcjf50kn7vhf4plikk4k53qr6xfv-locale-118.drv 4j4l1gkzxsw1m4p014frf42bbzmza8zs-bash-5.3p9.drv 5yzw0vhkyszf2d179m0qfkgxmp5wjjx4-move-docs.sh 6pfk5jnnid6nv9nsp64k0b1k308r3chm-gnu-config-2024-01-01.drv 85clx3b0xkdf58jn161iy80y5223ilbi-compress-man-pages.sh cickvswrvann041nqxb0rxilc46svw1n-prune-libtool-files.sh cmzya9irvxzlkh7lfy6i82gbp0saxqj3-multiple-outputs.sh cnss4bmvsa7kjmghgksgcadrxsvkyla1-builder.sh cv1d7p48379km6a85h4zp6kr86brh32q-audit-tmpdir.sh fyaryjvghbkpfnsyw97hb3lyb37s1pd6-move-lib64.sh kd4xwxjpjxi71jkm6ka0np72if9rm3y0-move-sbin.sh krar3y1mn21jn5ffmvh6gfx6774ay4wr-file-5.47.drv p3l1a5y7nllfyrjn2krlwgcc3z0cd3fq-make-symlinks-relative.sh p3zl5ikknwpx2kkfd7as38ch5hiix4jv-bootstrap-tools.drv pag6l61paj1dc9sv15l7bm5c17xn5kyk-move-systemd-user-units.sh pilsssjjdxvdphlg2h19p0bfx5q0jzkn-strip.sh rmzqag2z1khmp2d37fs383xra38k85qc-update-autotools-gnu-config-scripts-hook.drv rrz4afh2wdl5l76jnrvldiss27hiycs9-setup.sh x8c40nfigps493a07sdr2pm5s9j1cdc0-patch-shebangs.sh xyff06pkhki3qy1ls77w10s0v79c9il0-reproducible-builds.sh z7k98578dfzi6l3hsvbivzm7hfqlk0zc-set-source-date-epoch-to-latest.sh
+CA: text:sha256:0a5d43q15cr134qay7h3np0ma2m4ivjhkl3banmw4m9zw48gn77l

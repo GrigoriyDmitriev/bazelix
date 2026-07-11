@@ -1,0 +1,9 @@
+StorePath: /nix/store/09aln9yisls20di7x9wj1kiwhbp2gmm1-oputc.drv
+URL: nar/128sqqg0s1akvc5930yp01a3mdgzafiaw81bpnwcjdxrxmgg8501.nar
+Compression: none
+FileHash: sha256:128sqqg0s1akvc5930yp01a3mdgzafiaw81bpnwcjdxrxmgg8501
+FileSize: 1072
+NarHash: sha256:128sqqg0s1akvc5930yp01a3mdgzafiaw81bpnwcjdxrxmgg8501
+NarSize: 1072
+References: pz3m6g7iabylyazm40p363y8795vybf9-mescc-tools-1.9.1.drv xk5gc7f6j4h9hcx2z3in2cz12knwmj1a-oputc-builder.drv yjp7zwabw9xcm6g42736mbhlvcddw410-mescc-tools-extra-1.9.1.drv zlsfxdxsnzp1nzzw113avl2v0s5mgjpr-kaem-1.9.1.drv
+CA: text:sha256:1sn8ynq325is1hhzpyd0imvfwfl59dx7ma0dxv6slq8fds38dwfd

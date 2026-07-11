@@ -1,0 +1,9 @@
+StorePath: /nix/store/vx2wmbx2yqrkdz267650gpnn4bndjq5g-execv.drv
+URL: nar/136bdp7cziqnldpjdqbmiwhlh8xmccwnxkkshb40i83rdy5bcfbp.nar
+Compression: none
+FileHash: sha256:136bdp7cziqnldpjdqbmiwhlh8xmccwnxkkshb40i83rdy5bcfbp
+FileSize: 1072
+NarHash: sha256:136bdp7cziqnldpjdqbmiwhlh8xmccwnxkkshb40i83rdy5bcfbp
+NarSize: 1072
+References: 3299wqz95dmz5wrh0fh2d60x9r31hmbd-execv-builder.drv pz3m6g7iabylyazm40p363y8795vybf9-mescc-tools-1.9.1.drv yjp7zwabw9xcm6g42736mbhlvcddw410-mescc-tools-extra-1.9.1.drv zlsfxdxsnzp1nzzw113avl2v0s5mgjpr-kaem-1.9.1.drv
+CA: text:sha256:0w3k7bvlrzkg8dbmvgzgagmrz8rswgv7g8bjjjrf9gv5x3kvhd9c

@@ -1,0 +1,9 @@
+StorePath: /nix/store/kxv8mmwhbv272d4iw0x74fnsvk530shm-tcl-8.6.16.drv
+URL: nar/13vnwmywwlq7gy2c58i1f3blqsg8wgf9lwvmmh43filkqdyx7x55.nar
+Compression: none
+FileHash: sha256:13vnwmywwlq7gy2c58i1f3blqsg8wgf9lwvmmh43filkqdyx7x55
+FileSize: 2808
+NarHash: sha256:13vnwmywwlq7gy2c58i1f3blqsg8wgf9lwvmmh43filkqdyx7x55
+NarSize: 2808
+References: bv9zzx2h1lvvc17damjqfq9slqfkr5zi-tcl8.6.16-src.tar.gz.drv g7p7rs03xah2w00a142hzas9h4fkwpck-bash-5.3p9.drv l0x59a9gpwqh6rxxx2sxbl5nd72r4bc8-stdenv-linux.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh lpbl7bzc00zmsrlmrg2c2fbnrhm5glgh-tzdata-2026b.drv shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh
+CA: text:sha256:12cyzx73s73dvr3brj3cipsaqd9ym3y4rpm3qc7m7ibszgkigmsi

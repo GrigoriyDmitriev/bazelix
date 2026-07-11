@@ -1,0 +1,9 @@
+StorePath: /nix/store/130xp3xbhxwms383bbf7wpcvc6ksjjnk-findutils-4.10.0.tar.xz.drv
+URL: nar/0687wyni4c6zjcnwa5yvbaidn7wf0wn0fb8yfyqgwxmw36nahxlh.nar
+Compression: none
+FileHash: sha256:0687wyni4c6zjcnwa5yvbaidn7wf0wn0fb8yfyqgwxmw36nahxlh
+FileSize: 880
+NarHash: sha256:0687wyni4c6zjcnwa5yvbaidn7wf0wn0fb8yfyqgwxmw36nahxlh
+NarSize: 880
+References: 
+CA: text:sha256:1l480b4vdn9ry1qx3glx09qqkgflwmfmxr31ydh6xk3qnhhrwgfx

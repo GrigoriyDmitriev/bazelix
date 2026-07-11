@@ -1,0 +1,9 @@
+StorePath: /nix/store/yp52g0wbhcr26dfwbbn0663qml3hfwfd-0015-Fix-segfault-in-xar_attrcopy_from_heap.patch
+URL: nar/0qy0c64nnc3bhvf6rf1acnvw9cdwsky7jq7n6yzng0pva1nbn42d.nar
+Compression: none
+FileHash: sha256:0qy0c64nnc3bhvf6rf1acnvw9cdwsky7jq7n6yzng0pva1nbn42d
+FileSize: 2296
+NarHash: sha256:0qy0c64nnc3bhvf6rf1acnvw9cdwsky7jq7n6yzng0pva1nbn42d
+NarSize: 2296
+References: 
+CA: fixed:r:sha256:0qy0c64nnc3bhvf6rf1acnvw9cdwsky7jq7n6yzng0pva1nbn42d

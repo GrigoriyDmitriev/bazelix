@@ -1,0 +1,9 @@
+StorePath: /nix/store/1cnglsb0a5017gk6f19k0hikb4f7nrpr-isxdigit-builder.drv
+URL: nar/07p9v84iyrdhkwa39n24wi5sbac4kbwmlzgixhd8pvkn1pxx9v1b.nar
+Compression: none
+FileHash: sha256:07p9v84iyrdhkwa39n24wi5sbac4kbwmlzgixhd8pvkn1pxx9v1b
+FileSize: 1528
+NarHash: sha256:07p9v84iyrdhkwa39n24wi5sbac4kbwmlzgixhd8pvkn1pxx9v1b
+NarSize: 1528
+References: h6pi2cyw7j5liy0fbzq8i1ippcqwdjd3-mes-src-0.27.1.drv m48r7nsm8wgjy69jg442vc7jjdfmcnl7-write-text-file.kaem yjp7zwabw9xcm6g42736mbhlvcddw410-mescc-tools-extra-1.9.1.drv zlsfxdxsnzp1nzzw113avl2v0s5mgjpr-kaem-1.9.1.drv
+CA: text:sha256:1kn2q8nm4wlvdchgdhv4ndg29c2f2484f7ffhpy003dxqqraczay

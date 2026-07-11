@@ -1,0 +1,9 @@
+StorePath: /nix/store/nbyxkp1yqjksg8vz08gsn9hawzf9vmph-fix-darwin-dylib-names-hook.drv
+URL: nar/1d66bly9yazymqq50za7wrc4z5pr7684mc04hdzw2z2i9m1fr1bi.nar
+Compression: none
+FileHash: sha256:1d66bly9yazymqq50za7wrc4z5pr7684mc04hdzw2z2i9m1fr1bi
+FileSize: 2384
+NarHash: sha256:1d66bly9yazymqq50za7wrc4z5pr7684mc04hdzw2z2i9m1fr1bi
+NarSize: 2384
+References: 4j4l1gkzxsw1m4p014frf42bbzmza8zs-bash-5.3p9.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh vfvc5imrg8sdsifm7yj35mwzsi3d6xzn-bootstrap-stage-xclang-stdenv-darwin.drv yndags23r8fss0a8ib4dxrq2jyhqqxaw-fix-darwin-dylib-names.sh
+CA: text:sha256:0m9s21889mvcyrvx4vpbl12a5bk7r2r3ghl8rb8ss6pkd3pbdh1g

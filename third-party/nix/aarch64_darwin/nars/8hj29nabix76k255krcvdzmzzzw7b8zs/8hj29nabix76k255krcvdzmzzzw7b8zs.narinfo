@@ -1,0 +1,9 @@
+StorePath: /nix/store/8hj29nabix76k255krcvdzmzzzw7b8zs-sqlite-src-3510200.zip.drv
+URL: nar/03hf5jv7m9x51k87gkac4vpbvi0hps99yplwmhkyscz6bv8q9w3b.nar
+Compression: none
+FileHash: sha256:03hf5jv7m9x51k87gkac4vpbvi0hps99yplwmhkyscz6bv8q9w3b
+FileSize: 3896
+NarHash: sha256:03hf5jv7m9x51k87gkac4vpbvi0hps99yplwmhkyscz6bv8q9w3b
+NarSize: 3896
+References: 3xn2i4kbc424wjrjk1mw23fbp6zc3im6-mirrors-list.drv 5iyybv91b30k2hjsfjkiq76837lqk1jx-bootstrap-stage0-stdenv-darwin.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh p3zl5ikknwpx2kkfd7as38ch5hiix4jv-bootstrap-tools.drv vvlgjnnch92k53af32iwim3d7jdxai3y-builder.sh
+CA: text:sha256:15ivrn0g26mnm8cd3gkm0ji645dcl6nxh40fqraij7rc2q5ca1fs

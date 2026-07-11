@@ -1,0 +1,9 @@
+StorePath: /nix/store/d4p16n5n0kx7hss8kqa8dmrlf8zxf356-chdir-builder.drv
+URL: nar/100clw068gv4j4hrxwh187526fqfvhfh1qplz2hhjh70f6kk3k12.nar
+Compression: none
+FileHash: sha256:100clw068gv4j4hrxwh187526fqfvhfh1qplz2hhjh70f6kk3k12
+FileSize: 1512
+NarHash: sha256:100clw068gv4j4hrxwh187526fqfvhfh1qplz2hhjh70f6kk3k12
+NarSize: 1512
+References: h6pi2cyw7j5liy0fbzq8i1ippcqwdjd3-mes-src-0.27.1.drv m48r7nsm8wgjy69jg442vc7jjdfmcnl7-write-text-file.kaem yjp7zwabw9xcm6g42736mbhlvcddw410-mescc-tools-extra-1.9.1.drv zlsfxdxsnzp1nzzw113avl2v0s5mgjpr-kaem-1.9.1.drv
+CA: text:sha256:0iagfq99vvm3v4w35nvdifrdcgp4ci71zp4ipbskb552qjc01r7n

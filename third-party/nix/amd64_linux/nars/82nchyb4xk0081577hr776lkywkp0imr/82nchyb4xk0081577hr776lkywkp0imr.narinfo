@@ -1,0 +1,9 @@
+StorePath: /nix/store/82nchyb4xk0081577hr776lkywkp0imr-diffutils-static-get-version-3.12.drv
+URL: nar/0cbc449jvrfcl96rwcx7wzjdr9bwmsg2468lvmqxq4vrqs7ki66k.nar
+Compression: none
+FileHash: sha256:0cbc449jvrfcl96rwcx7wzjdr9bwmsg2468lvmqxq4vrqs7ki66k
+FileSize: 1280
+NarHash: sha256:0cbc449jvrfcl96rwcx7wzjdr9bwmsg2468lvmqxq4vrqs7ki66k
+NarSize: 1280
+References: 70acbfgbz5cxsx4sqzcnj8qaqhb4i9ay-bash-builder.sh fb3zzjczy1sbr0w1n2818d6zkdpkad90-diffutils-static-3.12.drv jm8c5a9ysfm3fckryllnl6pd3nm1hd17-bootstrap-coreutils-musl-9.10.drv v8jl1cziqai2qqgn0axr9cv3masm5nb5-bash-5.3.drv
+CA: text:sha256:0xa924lskwlrvvxwxa65cbqmh0hhwk8yrqnpzlpyk36zy4mgwp4z

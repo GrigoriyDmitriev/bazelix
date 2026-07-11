@@ -1,0 +1,9 @@
+StorePath: /nix/store/jpznnnk3yi0v85f3fx1b0giqnyrfvsml-glibc-iconv-2.42.drv
+URL: nar/14ag57pfr7m4zprgzfc0wrdl2rx7j6acy4jk5j3ayjhv5zcw5h1m.nar
+Compression: none
+FileHash: sha256:14ag57pfr7m4zprgzfc0wrdl2rx7j6acy4jk5j3ayjhv5zcw5h1m
+FileSize: 1808
+NarHash: sha256:14ag57pfr7m4zprgzfc0wrdl2rx7j6acy4jk5j3ayjhv5zcw5h1m
+NarSize: 1808
+References: 8ky82wqb2hrwww20kbq2v3vlwvn0bddi-glibc-2.42-67.drv bxlz3hzl8k02rnxpgml6krqkrnpird91-stdenv-linux.drv g7p7rs03xah2w00a142hzas9h4fkwpck-bash-5.3p9.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh
+CA: text:sha256:1gsqrpcafjyrd7g7xg8if0mdig6d539cvd9nbkz2yma576jxp4p2

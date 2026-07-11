@@ -1,0 +1,9 @@
+StorePath: /nix/store/wzbw9g2rzl3a9rlw6gm3yvy1gshawg79-brk-builder.drv
+URL: nar/16qca8srbypf8lrwa24rg0fc0ssinm9m1gmb3hh3mnba9n3b62hd.nar
+Compression: none
+FileHash: sha256:16qca8srbypf8lrwa24rg0fc0ssinm9m1gmb3hh3mnba9n3b62hd
+FileSize: 1504
+NarHash: sha256:16qca8srbypf8lrwa24rg0fc0ssinm9m1gmb3hh3mnba9n3b62hd
+NarSize: 1504
+References: h6pi2cyw7j5liy0fbzq8i1ippcqwdjd3-mes-src-0.27.1.drv m48r7nsm8wgjy69jg442vc7jjdfmcnl7-write-text-file.kaem yjp7zwabw9xcm6g42736mbhlvcddw410-mescc-tools-extra-1.9.1.drv zlsfxdxsnzp1nzzw113avl2v0s5mgjpr-kaem-1.9.1.drv
+CA: text:sha256:0mlmji6qzglgv80vmv9m0pxiy13dpj25nycnfakwwzfqgypsw66i

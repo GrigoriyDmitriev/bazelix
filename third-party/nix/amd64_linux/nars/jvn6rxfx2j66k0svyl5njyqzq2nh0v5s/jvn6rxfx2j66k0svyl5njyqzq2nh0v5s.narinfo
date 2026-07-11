@@ -1,0 +1,9 @@
+StorePath: /nix/store/jvn6rxfx2j66k0svyl5njyqzq2nh0v5s-gnutar-musl-1.12.drv
+URL: nar/0qk1vgkhkv31xysm6n6y8g2lyqwm1s87wjx2smmvzklc3g8b4mna.nar
+Compression: none
+FileHash: sha256:0qk1vgkhkv31xysm6n6y8g2lyqwm1s87wjx2smmvzklc3g8b4mna
+FileSize: 2704
+NarHash: sha256:0qk1vgkhkv31xysm6n6y8g2lyqwm1s87wjx2smmvzklc3g8b4mna
+NarSize: 2704
+References: 4hfq6p045k7knv86fc57kq5cnf2djia6-tinycc-musl-unstable-2025-12-03-libs.drv 54jdq8vp944qn49b18harrbjw34dlxcp-bash-2.05b.drv 9hvp9axa7zm732xi5jvg8pckvfk6ixcj-bash-builder.sh 9ms5jx08n6hdg7ji8fxln4lsfbzd92fa-gnused-mes-4.0.9.drv b0faqgmz5282qmis5v2m13b7bsc0y9jg-gnumake-4.4.1.drv d9hngw468h7b7fpcyx284kqwdgcn3gzy-bootstrap-coreutils-5.0.drv j1aiw0pfh51nyay8zavyx3adq86xdnkl-tinycc-musl-unstable-2025-12-03-compiler.drv s3jjrqw6ay6nllpng4f1m1cffa11bhsb-tar-1.12.tar.gz.drv sb1sw1wqkaswx04a9pds57ms69gfi2ya-gnugrep-2.4.drv yjp7zwabw9xcm6g42736mbhlvcddw410-mescc-tools-extra-1.9.1.drv
+CA: text:sha256:0szzl0i84dcfjwdk44zjikyimsc29gnwd13a3xirg0zv18mld658

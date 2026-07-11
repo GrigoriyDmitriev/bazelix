@@ -1,0 +1,9 @@
+StorePath: /nix/store/zhcn39kfdxys6z6kmwn9k3krc5iwp8r7-0001-Don-t-try-to-unmount-nix-or-nix-store.patch
+URL: nar/0sqp5x9qkvs2s2djrzq51g3f70sxzb781lwpp76v44rvr1k7y8y1.nar
+Compression: none
+FileHash: sha256:0sqp5x9qkvs2s2djrzq51g3f70sxzb781lwpp76v44rvr1k7y8y1
+FileSize: 1792
+NarHash: sha256:0sqp5x9qkvs2s2djrzq51g3f70sxzb781lwpp76v44rvr1k7y8y1
+NarSize: 1792
+References: 
+CA: fixed:r:sha256:0sqp5x9qkvs2s2djrzq51g3f70sxzb781lwpp76v44rvr1k7y8y1

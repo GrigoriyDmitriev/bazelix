@@ -1,0 +1,9 @@
+StorePath: /nix/store/gy95ardpys0lm0djcwpq4mym7iid5636-brk.drv
+URL: nar/07xq9lrblxxcl62rznrvx4wmn05asgj1ggss71b0hqk44908vqh2.nar
+Compression: none
+FileHash: sha256:07xq9lrblxxcl62rznrvx4wmn05asgj1ggss71b0hqk44908vqh2
+FileSize: 1056
+NarHash: sha256:07xq9lrblxxcl62rznrvx4wmn05asgj1ggss71b0hqk44908vqh2
+NarSize: 1056
+References: pz3m6g7iabylyazm40p363y8795vybf9-mescc-tools-1.9.1.drv wzbw9g2rzl3a9rlw6gm3yvy1gshawg79-brk-builder.drv yjp7zwabw9xcm6g42736mbhlvcddw410-mescc-tools-extra-1.9.1.drv zlsfxdxsnzp1nzzw113avl2v0s5mgjpr-kaem-1.9.1.drv
+CA: text:sha256:054q70gvcamn7vgrq011hjz7h774y6i1wdjxg9rsxz29ndxyz5di

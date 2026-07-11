@@ -1,0 +1,9 @@
+StorePath: /nix/store/nkkdyw3igr31xcdypzlz99idkzjk2c21-fix-interactive-apps.patch
+URL: nar/0xcd9bd74b3804f3bp292giijyh7yp7w807krkc66z3sq0jgx9kg.nar
+Compression: none
+FileHash: sha256:0xcd9bd74b3804f3bp292giijyh7yp7w807krkc66z3sq0jgx9kg
+FileSize: 5224
+NarHash: sha256:0xcd9bd74b3804f3bp292giijyh7yp7w807krkc66z3sq0jgx9kg
+NarSize: 5224
+References: 
+CA: fixed:r:sha256:0xcd9bd74b3804f3bp292giijyh7yp7w807krkc66z3sq0jgx9kg

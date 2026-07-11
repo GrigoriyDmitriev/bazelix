@@ -1,0 +1,9 @@
+StorePath: /nix/store/9ms5jx08n6hdg7ji8fxln4lsfbzd92fa-gnused-mes-4.0.9.drv
+URL: nar/19h5lp0mgdkrcw6ygw6ih8fr288l0i7v0zixblkigjihsx3la3qf.nar
+Compression: none
+FileHash: sha256:19h5lp0mgdkrcw6ygw6ih8fr288l0i7v0zixblkigjihsx3la3qf
+FileSize: 2256
+NarHash: sha256:19h5lp0mgdkrcw6ygw6ih8fr288l0i7v0zixblkigjihsx3la3qf
+NarSize: 2256
+References: 54jdq8vp944qn49b18harrbjw34dlxcp-bash-2.05b.drv 64w55pscmwz6wl53nh5x11n5qag8gylp-sed-4.0.9.tar.gz.drv 9hvp9axa7zm732xi5jvg8pckvfk6ixcj-bash-builder.sh b0faqgmz5282qmis5v2m13b7bsc0y9jg-gnumake-4.4.1.drv d9hngw468h7b7fpcyx284kqwdgcn3gzy-bootstrap-coreutils-5.0.drv fj69pic5k2hr161cw3spagly2cspp3x7-main.mk.drv ikynbpdjj2lr2ivhzlmzv9gw05fa7ibn-tinycc-bootstrappable-unstable-2024-07-07.drv xi8dy016hq7842iplkgfdmzribiy8a3m-tinycc-bootstrappable-libs-unstable-2024-07-07.drv yjp7zwabw9xcm6g42736mbhlvcddw410-mescc-tools-extra-1.9.1.drv
+CA: text:sha256:19n7fa2nxdlvcgqp0d2fxg8s6rgi7hvs729pv4zkgix8kvbzf2hf

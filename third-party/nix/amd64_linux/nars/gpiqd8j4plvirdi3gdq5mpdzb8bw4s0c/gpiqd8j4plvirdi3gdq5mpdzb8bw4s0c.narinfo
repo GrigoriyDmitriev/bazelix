@@ -1,0 +1,9 @@
+StorePath: /nix/store/gpiqd8j4plvirdi3gdq5mpdzb8bw4s0c-tcl-package-hook.sh
+URL: nar/06ylcysv4b70c0w6p58ljranx670bg0bcvx4353xd0bxyyvycjxi.nar
+Compression: none
+FileHash: sha256:06ylcysv4b70c0w6p58ljranx670bg0bcvx4353xd0bxyyvycjxi
+FileSize: 2520
+NarHash: sha256:06ylcysv4b70c0w6p58ljranx670bg0bcvx4353xd0bxyyvycjxi
+NarSize: 2520
+References: 
+CA: fixed:r:sha256:06ylcysv4b70c0w6p58ljranx670bg0bcvx4353xd0bxyyvycjxi

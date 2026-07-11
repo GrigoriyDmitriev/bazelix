@@ -1,0 +1,9 @@
+StorePath: /nix/store/zc4i6kv4525v20s2zh7fhxj1gcbcgggq-sigsetjmp.patch.drv
+URL: nar/18v64yynx7lkx8vd2xcrq50038i5a08rcnxnxfz90diqbf6a7ssp.nar
+Compression: none
+FileHash: sha256:18v64yynx7lkx8vd2xcrq50038i5a08rcnxnxfz90diqbf6a7ssp
+FileSize: 984
+NarHash: sha256:18v64yynx7lkx8vd2xcrq50038i5a08rcnxnxfz90diqbf6a7ssp
+NarSize: 984
+References: 
+CA: text:sha256:0px6wrcbk7ja2x4qv2hcvrp868wdnrayfm10s0dg7q3yj0rl6i2j

@@ -1,0 +1,9 @@
+StorePath: /nix/store/4y9kzg6h4wxyfpvw3ml99ia9cgn8p6n7-perl-5.42.0.tar.gz.drv
+URL: nar/12jn2s9237zk1ki3gzrxdjy7cgnllri9n854yh6lb51rvkph2bam.nar
+Compression: none
+FileHash: sha256:12jn2s9237zk1ki3gzrxdjy7cgnllri9n854yh6lb51rvkph2bam
+FileSize: 848
+NarHash: sha256:12jn2s9237zk1ki3gzrxdjy7cgnllri9n854yh6lb51rvkph2bam
+NarSize: 848
+References: 
+CA: text:sha256:0bmnfxw2hd1ixpk2i0y28ki5py4nglbw484wak2bxqazqnk47k4z

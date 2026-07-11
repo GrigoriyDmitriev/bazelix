@@ -1,0 +1,9 @@
+StorePath: /nix/store/wjhzc9ql2bqw954pffvfhm3ljbxnli9n-0018-Replace-memcpy-with-memmove-for-musl.patch
+URL: nar/1hmbrph4y85fimzwisqb5hhc3253npxb5c0k17k1a2p25ldg9fln.nar
+Compression: none
+FileHash: sha256:1hmbrph4y85fimzwisqb5hhc3253npxb5c0k17k1a2p25ldg9fln
+FileSize: 888
+NarHash: sha256:1hmbrph4y85fimzwisqb5hhc3253npxb5c0k17k1a2p25ldg9fln
+NarSize: 888
+References: 
+CA: fixed:r:sha256:1hmbrph4y85fimzwisqb5hhc3253npxb5c0k17k1a2p25ldg9fln

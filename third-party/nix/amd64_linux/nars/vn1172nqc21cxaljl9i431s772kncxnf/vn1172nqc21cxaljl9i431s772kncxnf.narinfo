@@ -1,0 +1,9 @@
+StorePath: /nix/store/vn1172nqc21cxaljl9i431s772kncxnf-vprintf.patch
+URL: nar/04wxv8xqasy7gv5qzm54x6z895wjp8ybm8hvpdk77yxivcgnhyx5.nar
+Compression: none
+FileHash: sha256:04wxv8xqasy7gv5qzm54x6z895wjp8ybm8hvpdk77yxivcgnhyx5
+FileSize: 3408
+NarHash: sha256:04wxv8xqasy7gv5qzm54x6z895wjp8ybm8hvpdk77yxivcgnhyx5
+NarSize: 3408
+References: 
+CA: fixed:r:sha256:04wxv8xqasy7gv5qzm54x6z895wjp8ybm8hvpdk77yxivcgnhyx5

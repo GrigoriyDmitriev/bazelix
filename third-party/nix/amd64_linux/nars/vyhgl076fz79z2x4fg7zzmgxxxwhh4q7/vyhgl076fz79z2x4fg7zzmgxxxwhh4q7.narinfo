@@ -1,0 +1,9 @@
+StorePath: /nix/store/vyhgl076fz79z2x4fg7zzmgxxxwhh4q7-perl5.42.0-TimeDate-2.33.drv
+URL: nar/0gp78rn2fy0sqa0l104m3zyvl95rqkppkglm9743ddxgzgzfy5p0.nar
+Compression: none
+FileHash: sha256:0gp78rn2fy0sqa0l104m3zyvl95rqkppkglm9743ddxgzgzfy5p0
+FileSize: 2288
+NarHash: sha256:0gp78rn2fy0sqa0l104m3zyvl95rqkppkglm9743ddxgzgzfy5p0
+NarSize: 2288
+References: 119w10l5ic8izi6igxqpq0wdmccs9mbc-builder.sh 4yd1qh0kfi7zc5a2zvi3s2v47vq174lm-perl-5.42.0.drv g7p7rs03xah2w00a142hzas9h4fkwpck-bash-5.3p9.drv l0x59a9gpwqh6rxxx2sxbl5nd72r4bc8-stdenv-linux.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh npp70hp9fhzq1mw1m9g4k7f94fdiwa7s-TimeDate-2.33.tar.gz.drv
+CA: text:sha256:01nhvn4pdzbzqrcz6yhg60dksy74153dnzlkz575zcra08x8pfrb

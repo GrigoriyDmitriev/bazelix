@@ -1,0 +1,9 @@
+StorePath: /nix/store/770zb1h3n0n1sianimw8d419q9k4cxgz-readline-8.3p3.drv
+URL: nar/047vr4pn7rvdijrvwllk8ca998gr1s66jkmcpm7vy1hms7xa20g9.nar
+Compression: none
+FileHash: sha256:047vr4pn7rvdijrvwllk8ca998gr1s66jkmcpm7vy1hms7xa20g9
+FileSize: 3784
+NarHash: sha256:047vr4pn7rvdijrvwllk8ca998gr1s66jkmcpm7vy1hms7xa20g9
+NarSize: 3784
+References: 0v7w62jca8nw6w31zs4y2805jj670f6p-no-arch_only-8.2.patch 2rh85i4b4y87fw56m7xgxmq5qqgb34a5-readline-8.3.tar.gz.drv 87sqj49g66k5yi1sf51mih5hf61cfb2q-bash-5.3p9.drv avrl6kygym2ry6y9q2p4c92qgsf7zy44-readline83-003.drv bw6aa38615ww5karcn8kslsf5hxgz412-link-against-ncurses.patch dxnhd8za69hvzazq8rzf4y4852sa4pkx-readline83-001.drv frkgrv893x7kn3va8v09v0n48pf1db32-update-autotools-gnu-config-scripts-hook.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh mlxbcb7pa6w03g3y0hj6v0kfky3axa1b-readline83-002.drv njbyl7b42myksy2s6dr92ggh426qa5vp-ncurses-6.6.drv shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh vm3i040rkmzzpxfl3b4p5gzqvc1ng5zb-stdenv-darwin.drv
+CA: text:sha256:0mgjbfzxf6lhavj8zvpvknwb6bpfp9y6v9yqlyh3517bnanjy4x0

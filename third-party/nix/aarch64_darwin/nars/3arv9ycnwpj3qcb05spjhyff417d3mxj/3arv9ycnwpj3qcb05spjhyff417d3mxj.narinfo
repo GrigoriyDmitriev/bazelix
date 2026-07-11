@@ -1,0 +1,9 @@
+StorePath: /nix/store/3arv9ycnwpj3qcb05spjhyff417d3mxj-0001-Support-static-module-loading.patch
+URL: nar/18rykn6m5bwm78f1dxajg84618l08i1kx521a7sm3c0bq6y51vzs.nar
+Compression: none
+FileHash: sha256:18rykn6m5bwm78f1dxajg84618l08i1kx521a7sm3c0bq6y51vzs
+FileSize: 1936
+NarHash: sha256:18rykn6m5bwm78f1dxajg84618l08i1kx521a7sm3c0bq6y51vzs
+NarSize: 1936
+References: 
+CA: fixed:r:sha256:18rykn6m5bwm78f1dxajg84618l08i1kx521a7sm3c0bq6y51vzs

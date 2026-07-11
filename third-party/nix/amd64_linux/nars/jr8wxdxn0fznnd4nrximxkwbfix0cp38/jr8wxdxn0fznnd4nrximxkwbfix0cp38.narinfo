@@ -1,0 +1,9 @@
+StorePath: /nix/store/jr8wxdxn0fznnd4nrximxkwbfix0cp38-vsprintf.drv
+URL: nar/1abk3shh11glndbk267y48856z1qkwqr05jmby66acl87y9ldvmx.nar
+Compression: none
+FileHash: sha256:1abk3shh11glndbk267y48856z1qkwqr05jmby66acl87y9ldvmx
+FileSize: 1080
+NarHash: sha256:1abk3shh11glndbk267y48856z1qkwqr05jmby66acl87y9ldvmx
+NarSize: 1080
+References: i0bhjf8ai1bl51bvpyc112bjmk46hby3-vsprintf-builder.drv pz3m6g7iabylyazm40p363y8795vybf9-mescc-tools-1.9.1.drv yjp7zwabw9xcm6g42736mbhlvcddw410-mescc-tools-extra-1.9.1.drv zlsfxdxsnzp1nzzw113avl2v0s5mgjpr-kaem-1.9.1.drv
+CA: text:sha256:1qrralq2srqn8ki3s59gn9rq1l7f0ykwlvnm9046cnmam84jsmrm

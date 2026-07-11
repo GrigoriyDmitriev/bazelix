@@ -1,0 +1,9 @@
+StorePath: /nix/store/107yxwxbaac3d8pfyi2hww1lv3f11i5q-python3.13-pytz-2026.1.post1.drv
+URL: nar/1n2479m1vs0c2vaj72nw5j76xr95571ygrmpwrflvq3hpx1cyjrm.nar
+Compression: none
+FileHash: sha256:1n2479m1vs0c2vaj72nw5j76xr95571ygrmpwrflvq3hpx1cyjrm
+FileSize: 4584
+NarHash: sha256:1n2479m1vs0c2vaj72nw5j76xr95571ygrmpwrflvq3hpx1cyjrm
+NarSize: 4584
+References: 0h02qzq4lz14ndrmsqjk3zsp7y91qz6k-python-runtime-deps-check-hook.sh.drv 2375z3llh9bpbafn8g4r0ybjv598w7zh-pypa-install-hook.drv 7mivz25pyddkbcb0wzpnikm4a6w73yl1-pypa-build-hook.sh.drv d8rrzn9gg475brqyfpdaa3w76gzwmvx4-python3-3.13.13.drv d9n0h2q64p96wg3f203am55vaw3yx8f8-wrap-python-hook.drv g7p7rs03xah2w00a142hzas9h4fkwpck-bash-5.3p9.drv javm8r6vd4rkxy2nbgxfkxxgxaxqk6aa-python-imports-check-hook.sh.drv k1mkbchvv659cw241d35m2scni4qia4d-python3.13-setuptools-80.10.1.drv kxi4v51hb5ymfrjrbraqs8nyf8pjdadf-python-namespaces-hook.sh.drv l0x59a9gpwqh6rxxx2sxbl5nd72r4bc8-stdenv-linux.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh lnjlhmh9b0rhd15i93f8wbn4flgqbhd7-pytz-2026.1.post1.tar.gz.drv lpbl7bzc00zmsrlmrg2c2fbnrhm5glgh-tzdata-2026b.drv m0cyinjvr4dxpx4w228893mba5wm4jj8-python-remove-tests-dir-hook.drv m11g0w0jy3n5rszcwclijpjsrw2pacif-ensure-newer-sources-hook.drv n5aqqzcl4km723p3smy26grjifg9a5av-python-output-dist-hook.drv nf4iivjnl9gi8abyhiwgznvxw8l24qmb-unittest-check-hook.drv pr2mqih6salsjcr39w6lm57hfqr0dlrd-python-catch-conflicts-hook.drv q642ipsvlvx66ahzky9drklq5hbylkxb-python-remove-bin-bytecode-hook.drv shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh
+CA: text:sha256:1dh083mysq6msskgky8wczgdqfqhcl9nzsg8c7vb7vvymkhaqkxf

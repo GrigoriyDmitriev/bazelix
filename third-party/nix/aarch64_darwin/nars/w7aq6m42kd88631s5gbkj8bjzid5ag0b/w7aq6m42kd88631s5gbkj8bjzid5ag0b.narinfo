@@ -1,0 +1,9 @@
+StorePath: /nix/store/w7aq6m42kd88631s5gbkj8bjzid5ag0b-add-nixpkgs-libc-paths.patch
+URL: nar/0hhxbkadx1xjix6w8z79qgj6slpj5az51n6c5knnq3pc3d1y6nrz.nar
+Compression: none
+FileHash: sha256:0hhxbkadx1xjix6w8z79qgj6slpj5az51n6c5knnq3pc3d1y6nrz
+FileSize: 2088
+NarHash: sha256:0hhxbkadx1xjix6w8z79qgj6slpj5az51n6c5knnq3pc3d1y6nrz
+NarSize: 2088
+References: 
+CA: fixed:r:sha256:0hhxbkadx1xjix6w8z79qgj6slpj5az51n6c5knnq3pc3d1y6nrz

@@ -1,0 +1,9 @@
+StorePath: /nix/store/nd7x1d10v271n5fg4vddkhdr3kp2fbjg-lld-21.1.8.drv
+URL: nar/135vx57195i8df8f1367y56r976nn7k427ps9ik3g3crscnjwzcx.nar
+Compression: none
+FileHash: sha256:135vx57195i8df8f1367y56r976nn7k427ps9ik3g3crscnjwzcx
+FileSize: 3224
+NarHash: sha256:135vx57195i8df8f1367y56r976nn7k427ps9ik3g3crscnjwzcx
+NarSize: 3224
+References: 87sqj49g66k5yi1sf51mih5hf61cfb2q-bash-5.3p9.drv 8lr6ldlf6hv4qgaaiwsqrnlihvnadynd-cmake-minimal-4.1.2.drv csz6pb79ig0901195svb0d83m7j7sv9f-libxml2-2.15.3.drv cydfsqlg2j3hvnmprcai0sanmjx272fa-gnu-install-dirs.patch i3rmqd0w8qv7jxdx6m4gcwai76p8cg75-llvm-tblgen-21.1.8.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh r5vn3hvq58asq660qqxlshxvck6cvlki-ninja-1.13.2.drv rsvjjb8346nrls29jm0pgy82b8nqdkkm-llvm-21.1.8.drv shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh wzaiv5nfcwx6fmm4972sf7m9vvy8bjh6-lld-src-21.1.8.drv xaqwai6nng02nic1jkcfsakjx9xdrnj1-bootstrap-stage3-stdenv-darwin.drv
+CA: text:sha256:1i2yl7qvx130cqi73awpsf0mbdn0fk25425p1qd35lwsf0mch593

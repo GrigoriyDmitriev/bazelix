@@ -1,0 +1,9 @@
+StorePath: /nix/store/lrs8wfi7jl06d1dxpcdpqvhbzz17cfk5-0013-Enable-extended-attributes-for-btrfs.patch
+URL: nar/1h28wm4kf5ryj52fk042h4crd59l2bspy2bil6m0dqv3pv9f12lp.nar
+Compression: none
+FileHash: sha256:1h28wm4kf5ryj52fk042h4crd59l2bspy2bil6m0dqv3pv9f12lp
+FileSize: 1440
+NarHash: sha256:1h28wm4kf5ryj52fk042h4crd59l2bspy2bil6m0dqv3pv9f12lp
+NarSize: 1440
+References: 
+CA: fixed:r:sha256:1h28wm4kf5ryj52fk042h4crd59l2bspy2bil6m0dqv3pv9f12lp

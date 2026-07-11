@@ -1,0 +1,9 @@
+StorePath: /nix/store/3q9ql8z69p1mmhihn2gn1bi7qz2zg182-deterministic-uname.sh
+URL: nar/0249flcq2l3l5jjv53908sqsylhy54dga1gxj06s4s1i8hhp19mz.nar
+Compression: none
+FileHash: sha256:0249flcq2l3l5jjv53908sqsylhy54dga1gxj06s4s1i8hhp19mz
+FileSize: 4632
+NarHash: sha256:0249flcq2l3l5jjv53908sqsylhy54dga1gxj06s4s1i8hhp19mz
+NarSize: 4632
+References: 
+CA: fixed:r:sha256:0249flcq2l3l5jjv53908sqsylhy54dga1gxj06s4s1i8hhp19mz

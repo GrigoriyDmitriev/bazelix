@@ -1,0 +1,9 @@
+StorePath: /nix/store/63wq5c9s7h61fs0w2r8r0pd69anbfw0z-automake-1.18.1.drv
+URL: nar/1s156xl2b92y1r8p9l0g9ng7sg3fjvzw1afiz54308cv91bqmjmr.nar
+Compression: none
+FileHash: sha256:1s156xl2b92y1r8p9l0g9ng7sg3fjvzw1afiz54308cv91bqmjmr
+FileSize: 2688
+NarHash: sha256:1s156xl2b92y1r8p9l0g9ng7sg3fjvzw1afiz54308cv91bqmjmr
+NarSize: 2688
+References: 3vjmwgj5c8bsd50x001l5i5j3p62vpbi-perl-5.42.0.drv 4cmjzk8yr6i5vls5d2050p653zzdvmvp-setup-hook.sh 87sqj49g66k5yi1sf51mih5hf61cfb2q-bash-5.3p9.drv asx7fg9q9cf33w2smgwn47lmcphghmlh-automake-1.18.1.tar.xz.drv frkgrv893x7kn3va8v09v0n48pf1db32-update-autotools-gnu-config-scripts-hook.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh mykf9gs1bg9k2y0745gymwvnymsbwfil-autoconf-2.73.drv shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh vm3i040rkmzzpxfl3b4p5gzqvc1ng5zb-stdenv-darwin.drv
+CA: text:sha256:04rl4wm4x4xd9nv9bmj9nfqcqs58nc6kmvb9js8bff9yv29b8iq0

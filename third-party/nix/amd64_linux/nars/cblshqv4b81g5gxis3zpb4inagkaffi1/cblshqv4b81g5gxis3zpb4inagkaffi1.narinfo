@@ -1,0 +1,9 @@
+StorePath: /nix/store/cblshqv4b81g5gxis3zpb4inagkaffi1-binutils-2.46.0.tar.xz.drv
+URL: nar/0frxjh4xwad3qg56fi69cmg1jcfixadb17pm0wll2i8hpsixgwiy.nar
+Compression: none
+FileHash: sha256:0frxjh4xwad3qg56fi69cmg1jcfixadb17pm0wll2i8hpsixgwiy
+FileSize: 864
+NarHash: sha256:0frxjh4xwad3qg56fi69cmg1jcfixadb17pm0wll2i8hpsixgwiy
+NarSize: 864
+References: 
+CA: text:sha256:1gcgmhbisvfxy11vc089m78gfgzx7sdh43ldhh8isizvmafy4j2l

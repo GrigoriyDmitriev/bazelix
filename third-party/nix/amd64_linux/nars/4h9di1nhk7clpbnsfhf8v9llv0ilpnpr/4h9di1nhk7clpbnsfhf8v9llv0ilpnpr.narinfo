@@ -1,0 +1,9 @@
+StorePath: /nix/store/4h9di1nhk7clpbnsfhf8v9llv0ilpnpr-db-4.8.30.drv
+URL: nar/08rr9lsjm4r9fik2s335x5j0a16y8r03irzwfhy8piyg3118zr2x.nar
+Compression: none
+FileHash: sha256:08rr9lsjm4r9fik2s335x5j0a16y8r03irzwfhy8piyg3118zr2x
+FileSize: 3896
+NarHash: sha256:08rr9lsjm4r9fik2s335x5j0a16y8r03irzwfhy8piyg3118zr2x
+NarSize: 3896
+References: g7p7rs03xah2w00a142hzas9h4fkwpck-bash-5.3p9.drv gamz3ch89qq558irc2m03j6kkj5wjn58-darwin-mutexes-4.8.patch gr4cgmb1i7szb68q8rgq6gynma7n0yrv-gcc15.patch.drv jsmjmnb4ry9yysx3snavw80rq968a7d5-autoreconf-hook.drv l0x59a9gpwqh6rxxx2sxbl5nd72r4bc8-stdenv-linux.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh lcy7dhbiz6dlfd6536qwqi15122dl0ha-db-4.8.30.tar.gz.drv n4vnsynn6k5zv24fqwfg8668v89arh2m-clang-4.8.patch shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh wbgiyhlnih7pl2d67700940cwf6qp5i8-CVE-2017-10140-4.8-cwd-db_config.patch
+CA: text:sha256:0ssl4b3s8z70kbhz92yif8y3mghdsmfkry1yc8v78jr1xz4xv744

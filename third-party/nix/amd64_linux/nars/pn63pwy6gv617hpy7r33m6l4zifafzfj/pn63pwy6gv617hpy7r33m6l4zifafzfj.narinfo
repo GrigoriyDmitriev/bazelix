@@ -1,0 +1,9 @@
+StorePath: /nix/store/pn63pwy6gv617hpy7r33m6l4zifafzfj-calloc.drv
+URL: nar/0lr5hdk6zkhma3wwl50qnzcjvghrs1hgwgs7prlbyfi6x2333wwy.nar
+Compression: none
+FileHash: sha256:0lr5hdk6zkhma3wwl50qnzcjvghrs1hgwgs7prlbyfi6x2333wwy
+FileSize: 1072
+NarHash: sha256:0lr5hdk6zkhma3wwl50qnzcjvghrs1hgwgs7prlbyfi6x2333wwy
+NarSize: 1072
+References: cm0rq8z9vapni52r76hsn0r1y5rbq227-calloc-builder.drv pz3m6g7iabylyazm40p363y8795vybf9-mescc-tools-1.9.1.drv yjp7zwabw9xcm6g42736mbhlvcddw410-mescc-tools-extra-1.9.1.drv zlsfxdxsnzp1nzzw113avl2v0s5mgjpr-kaem-1.9.1.drv
+CA: text:sha256:0m2xxsmn1hmj3jkp7v1qfhbqwffpvbp8i2y1q7bkrmb6pzyy5bzf

@@ -1,0 +1,9 @@
+StorePath: /nix/store/n9y1n1w3cwwlivnqhv98axp155wv1b76-sed-4.2.tar.gz.drv
+URL: nar/1xap5jclgxzyax023hv03whl6f5fqd0w489nyrank4gy5psr2cqh.nar
+Compression: none
+FileHash: sha256:1xap5jclgxzyax023hv03whl6f5fqd0w489nyrank4gy5psr2cqh
+FileSize: 816
+NarHash: sha256:1xap5jclgxzyax023hv03whl6f5fqd0w489nyrank4gy5psr2cqh
+NarSize: 816
+References: 
+CA: text:sha256:1lckfij92l31b8dxpx1g8x14mfl8p0jyqpibn9syrrn62r7fwas0

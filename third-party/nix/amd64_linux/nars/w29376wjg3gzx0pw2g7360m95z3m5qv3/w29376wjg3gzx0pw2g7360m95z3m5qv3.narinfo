@@ -1,0 +1,9 @@
+StorePath: /nix/store/w29376wjg3gzx0pw2g7360m95z3m5qv3-file-5.47.drv
+URL: nar/0ldjh0lrnr1hbkrkly79y8xb74qjnspgd71blz6nzr5gxvz87wn6.nar
+Compression: none
+FileHash: sha256:0ldjh0lrnr1hbkrkly79y8xb74qjnspgd71blz6nzr5gxvz87wn6
+FileSize: 2864
+NarHash: sha256:0ldjh0lrnr1hbkrkly79y8xb74qjnspgd71blz6nzr5gxvz87wn6
+NarSize: 2864
+References: 2cm45zg1k42c30wp23xycv42dp8zx4jx-update-autotools-gnu-config-scripts-hook.drv 2lblyyyyr9sppy6c94n4k13w2lagswwl-bootstrap-stage4-stdenv-linux.drv 92yhjpd6g9n92dxn52xv2f29h55g6n4z-zlib-1.3.2.drv c97lni7llcvf2fgyang2iq7csaykyxrj-0001-PR-745-streamout-Don-t-flush-when-trying-to-set-nega.patch g2r1gl4ddyamsv8zvq1v1bnq7qw4j90b-0002-PR-725-inliniac-Revert-previous-and-always-set-offse.patch l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh z1a6zj82v13glfvrfnhjkpic03y4kppc-bash-static-5.3.drv zx5b0pppdvd1sja114g29zh80y1zn9f7-file-5.47.tar.gz.drv
+CA: text:sha256:1y419361bxj43i5jr2d7ywfzm3y2lb2maqpy73il3na16pwlfgwy

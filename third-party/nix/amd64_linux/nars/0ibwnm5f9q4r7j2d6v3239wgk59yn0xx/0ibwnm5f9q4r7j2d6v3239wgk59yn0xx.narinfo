@@ -1,0 +1,9 @@
+StorePath: /nix/store/0ibwnm5f9q4r7j2d6v3239wgk59yn0xx-heirloom-devtools-070527.tar.bz2.drv
+URL: nar/18xrpmfni4h155n420a8kv2a6ijamgk6735vpwrl7zzdk4xs7xyq.nar
+Compression: none
+FileHash: sha256:18xrpmfni4h155n420a8kv2a6ijamgk6735vpwrl7zzdk4xs7xyq
+FileSize: 984
+NarHash: sha256:18xrpmfni4h155n420a8kv2a6ijamgk6735vpwrl7zzdk4xs7xyq
+NarSize: 984
+References: 
+CA: text:sha256:0nh7wxnd0a0zq7amxxcdxipbpgdbvq8a1fn4dadhkw96c5r6w2iq

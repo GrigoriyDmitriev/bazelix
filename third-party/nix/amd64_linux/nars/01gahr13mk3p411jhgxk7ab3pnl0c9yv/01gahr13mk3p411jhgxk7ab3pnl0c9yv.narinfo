@@ -1,0 +1,9 @@
+StorePath: /nix/store/01gahr13mk3p411jhgxk7ab3pnl0c9yv-0001-No-impure-bin-sh.patch
+URL: nar/0phr7gbi15dqnnnmq2jhs7y02ckskhnzdwj19p7bdwvayrp3in01.nar
+Compression: none
+FileHash: sha256:0phr7gbi15dqnnnmq2jhs7y02ckskhnzdwj19p7bdwvayrp3in01
+FileSize: 1768
+NarHash: sha256:0phr7gbi15dqnnnmq2jhs7y02ckskhnzdwj19p7bdwvayrp3in01
+NarSize: 1768
+References: 
+CA: fixed:r:sha256:0phr7gbi15dqnnnmq2jhs7y02ckskhnzdwj19p7bdwvayrp3in01

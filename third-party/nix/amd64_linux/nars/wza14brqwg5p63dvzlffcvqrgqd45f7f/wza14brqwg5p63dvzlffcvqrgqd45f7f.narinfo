@@ -1,0 +1,9 @@
+StorePath: /nix/store/wza14brqwg5p63dvzlffcvqrgqd45f7f-gnumake-static-get-version-4.4.1.drv
+URL: nar/1lhl56kl8b9w8cfqq6cm6yhxgwsd53ahzpmiqnyzrdlgk04d8jsq.nar
+Compression: none
+FileHash: sha256:1lhl56kl8b9w8cfqq6cm6yhxgwsd53ahzpmiqnyzrdlgk04d8jsq
+FileSize: 1272
+NarHash: sha256:1lhl56kl8b9w8cfqq6cm6yhxgwsd53ahzpmiqnyzrdlgk04d8jsq
+NarSize: 1272
+References: 5aa45k5r21ni942hcdjlkgigpyzg7dbg-gnumake-static-4.4.1.drv 70acbfgbz5cxsx4sqzcnj8qaqhb4i9ay-bash-builder.sh jm8c5a9ysfm3fckryllnl6pd3nm1hd17-bootstrap-coreutils-musl-9.10.drv v8jl1cziqai2qqgn0axr9cv3masm5nb5-bash-5.3.drv
+CA: text:sha256:1fvcypp0ycqphgm63q56256n4n39ysdmqlmjszdm159m3i3j1qrl

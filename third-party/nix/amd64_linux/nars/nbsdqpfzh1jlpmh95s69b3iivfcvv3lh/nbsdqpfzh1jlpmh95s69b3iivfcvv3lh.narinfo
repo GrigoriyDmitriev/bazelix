@@ -1,0 +1,9 @@
+StorePath: /nix/store/nbsdqpfzh1jlpmh95s69b3iivfcvv3lh-config.sub-948ae97.drv
+URL: nar/17w3s4rs1ddxngfd4gmqk2qf40dgsdy1cjs11bj85zi0xmxxfs5g.nar
+Compression: none
+FileHash: sha256:17w3s4rs1ddxngfd4gmqk2qf40dgsdy1cjs11bj85zi0xmxxfs5g
+FileSize: 944
+NarHash: sha256:17w3s4rs1ddxngfd4gmqk2qf40dgsdy1cjs11bj85zi0xmxxfs5g
+NarSize: 944
+References: 
+CA: text:sha256:1wsibh8wnl7ixr3c7x1lz0gywb07ckxjcafs7mndxvcnv79x2i8y

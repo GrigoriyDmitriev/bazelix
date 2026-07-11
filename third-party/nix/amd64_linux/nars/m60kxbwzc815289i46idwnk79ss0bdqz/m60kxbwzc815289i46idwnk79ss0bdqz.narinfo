@@ -1,0 +1,9 @@
+StorePath: /nix/store/m60kxbwzc815289i46idwnk79ss0bdqz-HTTP-Tiny-0.094.tar.gz.drv
+URL: nar/05gsxs5fbi3sixcaj5bhcvcmzp63ffrk67igify1wrv5b8vcbscm.nar
+Compression: none
+FileHash: sha256:05gsxs5fbi3sixcaj5bhcvcmzp63ffrk67igify1wrv5b8vcbscm
+FileSize: 888
+NarHash: sha256:05gsxs5fbi3sixcaj5bhcvcmzp63ffrk67igify1wrv5b8vcbscm
+NarSize: 888
+References: 
+CA: text:sha256:02jjq7i0ixccg47gz83mdhm45h859hv9qzylxqivlcnzsx6yhrdc

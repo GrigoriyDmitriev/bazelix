@@ -1,0 +1,9 @@
+StorePath: /nix/store/w7skxq7bn25rvbxazn7prxvc8c5jjpjr-syscall-internal-builder.drv
+URL: nar/1ivzkpwkb9w9yi97c5i2yidpk12cg2bs63m03lyxpiv1cdswizyz.nar
+Compression: none
+FileHash: sha256:1ivzkpwkb9w9yi97c5i2yidpk12cg2bs63m03lyxpiv1cdswizyz
+FileSize: 1576
+NarHash: sha256:1ivzkpwkb9w9yi97c5i2yidpk12cg2bs63m03lyxpiv1cdswizyz
+NarSize: 1576
+References: h6pi2cyw7j5liy0fbzq8i1ippcqwdjd3-mes-src-0.27.1.drv m48r7nsm8wgjy69jg442vc7jjdfmcnl7-write-text-file.kaem yjp7zwabw9xcm6g42736mbhlvcddw410-mescc-tools-extra-1.9.1.drv zlsfxdxsnzp1nzzw113avl2v0s5mgjpr-kaem-1.9.1.drv
+CA: text:sha256:13ppphdm7s37a4965pgfrlgkymj8m4rvdarxsk34k7n36hgkfg4a

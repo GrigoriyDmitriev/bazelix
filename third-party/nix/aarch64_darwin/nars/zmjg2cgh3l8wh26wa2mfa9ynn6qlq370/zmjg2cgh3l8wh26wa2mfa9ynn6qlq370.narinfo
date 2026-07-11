@@ -1,0 +1,9 @@
+StorePath: /nix/store/zmjg2cgh3l8wh26wa2mfa9ynn6qlq370-PackageTypes.xcspec
+URL: nar/06sgdm757c6sz9a22psxhshdpxlsmrmjwq7fkzlah4417vyyl42z.nar
+Compression: none
+FileHash: sha256:06sgdm757c6sz9a22psxhshdpxlsmrmjwq7fkzlah4417vyyl42z
+FileSize: 6184
+NarHash: sha256:06sgdm757c6sz9a22psxhshdpxlsmrmjwq7fkzlah4417vyyl42z
+NarSize: 6184
+References: 
+CA: text:sha256:1pqjwqcwgcgm77c75g84yyaza4qah853p6jma1wp293f5598hazk

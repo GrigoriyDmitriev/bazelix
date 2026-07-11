@@ -1,0 +1,9 @@
+StorePath: /nix/store/l4q7jsk9n0ys3qb31zafgzwakpwq0360-libssh2-1.11.1.tar.gz.drv
+URL: nar/15nixm4pvfpcknmxch37kz7lz6rk0fqbf8w9vfnr3pf6a869idls.nar
+Compression: none
+FileHash: sha256:15nixm4pvfpcknmxch37kz7lz6rk0fqbf8w9vfnr3pf6a869idls
+FileSize: 856
+NarHash: sha256:15nixm4pvfpcknmxch37kz7lz6rk0fqbf8w9vfnr3pf6a869idls
+NarSize: 856
+References: 
+CA: text:sha256:0jxa7zqrylikczjd3zdkj4px40ql4d8rzh2xwigr3cxlk8amkmr6

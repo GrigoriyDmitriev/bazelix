@@ -1,0 +1,9 @@
+StorePath: /nix/store/q9nj3bw34c6ag70kcss8zlbanrqs5maq-ioctl3.drv
+URL: nar/0zgqkhfhr9xgqgsmpvcprwdik8bsb8y5pms2jsvah52av44zl3k2.nar
+Compression: none
+FileHash: sha256:0zgqkhfhr9xgqgsmpvcprwdik8bsb8y5pms2jsvah52av44zl3k2
+FileSize: 1072
+NarHash: sha256:0zgqkhfhr9xgqgsmpvcprwdik8bsb8y5pms2jsvah52av44zl3k2
+NarSize: 1072
+References: 6vppdb8z7bm6nsvhmbp7ajcbwnjdz39i-ioctl3-builder.drv pz3m6g7iabylyazm40p363y8795vybf9-mescc-tools-1.9.1.drv yjp7zwabw9xcm6g42736mbhlvcddw410-mescc-tools-extra-1.9.1.drv zlsfxdxsnzp1nzzw113avl2v0s5mgjpr-kaem-1.9.1.drv
+CA: text:sha256:0hw34i7jwwyhmyklsf8cxhw1gbnirz93cx8rgjjfdy29x47nch7i

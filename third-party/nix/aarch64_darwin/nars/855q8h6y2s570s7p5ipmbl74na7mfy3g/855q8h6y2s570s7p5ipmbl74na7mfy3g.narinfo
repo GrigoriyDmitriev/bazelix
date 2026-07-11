@@ -1,0 +1,9 @@
+StorePath: /nix/store/855q8h6y2s570s7p5ipmbl74na7mfy3g-0014-Replace-corecrypto-and-CommonCrypto-with-OpenSSL.patch
+URL: nar/06zq1alnxmwkfj81niphj4j05cgxxxxrsv3llcqfmvmjll2r6844.nar
+Compression: none
+FileHash: sha256:06zq1alnxmwkfj81niphj4j05cgxxxxrsv3llcqfmvmjll2r6844
+FileSize: 12408
+NarHash: sha256:06zq1alnxmwkfj81niphj4j05cgxxxxrsv3llcqfmvmjll2r6844
+NarSize: 12408
+References: 
+CA: fixed:r:sha256:06zq1alnxmwkfj81niphj4j05cgxxxxrsv3llcqfmvmjll2r6844

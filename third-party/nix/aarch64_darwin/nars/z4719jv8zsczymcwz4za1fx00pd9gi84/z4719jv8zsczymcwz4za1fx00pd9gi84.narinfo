@@ -1,0 +1,9 @@
+StorePath: /nix/store/z4719jv8zsczymcwz4za1fx00pd9gi84-conditionalize-security-transition-shims.patch
+URL: nar/01rpvzb5y6cy5g9v0qk8a4xcfrpc9n6d6rr80h5drbqaxinrss1w.nar
+Compression: none
+FileHash: sha256:01rpvzb5y6cy5g9v0qk8a4xcfrpc9n6d6rr80h5drbqaxinrss1w
+FileSize: 1320
+NarHash: sha256:01rpvzb5y6cy5g9v0qk8a4xcfrpc9n6d6rr80h5drbqaxinrss1w
+NarSize: 1320
+References: 
+CA: fixed:r:sha256:01rpvzb5y6cy5g9v0qk8a4xcfrpc9n6d6rr80h5drbqaxinrss1w

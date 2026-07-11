@@ -1,0 +1,9 @@
+StorePath: /nix/store/0i89ydplmfyhw5rykihdpcr1ndki1bp3-patchelf-0.15.2.tar.bz2.drv
+URL: nar/127q7imygypnbh3j7ny3rkm1sbxmlkq8micszwii9aqmjl4d3n2g.nar
+Compression: none
+FileHash: sha256:127q7imygypnbh3j7ny3rkm1sbxmlkq8micszwii9aqmjl4d3n2g
+FileSize: 920
+NarHash: sha256:127q7imygypnbh3j7ny3rkm1sbxmlkq8micszwii9aqmjl4d3n2g
+NarSize: 920
+References: 
+CA: text:sha256:0p5wdjyzvpp0gdq1a6cvaz905qz7hdw59vv5ww30nvh9m9dm3kh7

@@ -1,0 +1,9 @@
+StorePath: /nix/store/h5bls36dwyyy882dz5pdy2ng5s7h9fv4-0005-core-don-t-taint-on-unmerged-usr.patch
+URL: nar/12s28gpk3n2qsb1vdj6msgx482wnzxwzrn9ap3w9z1pig9py266g.nar
+Compression: none
+FileHash: sha256:12s28gpk3n2qsb1vdj6msgx482wnzxwzrn9ap3w9z1pig9py266g
+FileSize: 1728
+NarHash: sha256:12s28gpk3n2qsb1vdj6msgx482wnzxwzrn9ap3w9z1pig9py266g
+NarSize: 1728
+References: 
+CA: fixed:r:sha256:12s28gpk3n2qsb1vdj6msgx482wnzxwzrn9ap3w9z1pig9py266g

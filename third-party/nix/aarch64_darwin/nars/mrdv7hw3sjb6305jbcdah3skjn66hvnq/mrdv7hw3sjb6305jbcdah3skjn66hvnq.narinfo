@@ -1,0 +1,9 @@
+StorePath: /nix/store/mrdv7hw3sjb6305jbcdah3skjn66hvnq-ngtcp2-1.22.1.drv
+URL: nar/1dji2iscl2007id5rkgp5jaww2w6jdcqa4qlj10492b5z550w78b.nar
+Compression: none
+FileHash: sha256:1dji2iscl2007id5rkgp5jaww2w6jdcqa4qlj10492b5z550w78b
+FileSize: 2976
+NarHash: sha256:1dji2iscl2007id5rkgp5jaww2w6jdcqa4qlj10492b5z550w78b
+NarSize: 2976
+References: 1w1f0r76yr6cav9j7q1i3r0h144jbv75-libev-4.33.drv 26cxr2dcrx4nj5kh2a2fvymnznrm6pss-brotli-1.2.0.drv 87sqj49g66k5yi1sf51mih5hf61cfb2q-bash-5.3p9.drv hv2vcmspya5jkdjbvrlkkpr9h6s1igjv-openssl-3.6.2.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh mpidyw88sg0nnb3as085m0l4hxykcgvp-cmake-4.1.2.drv shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh shw4lm7vh7g9csn6bhqyhl4nrznkghmd-ngtcp2-1.22.1.tar.bz2.drv vm3i040rkmzzpxfl3b4p5gzqvc1ng5zb-stdenv-darwin.drv z6c3qh5bh4fzka59kdcc6srgdz29zmnk-nghttp3-1.15.0.drv
+CA: text:sha256:1qd0vxvrkigr78b3fwg6l0w2k5i3asnfy23xh5bsn4rbabbqi4sc

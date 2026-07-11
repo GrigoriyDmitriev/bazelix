@@ -1,0 +1,9 @@
+StorePath: /nix/store/kpg9rvnnj20hmjlhagakbh370b0wgmj8-memcmp.drv
+URL: nar/17lvc5czhsdbvri0hy403b7648j9fnix2kdj905483a1zr4a3max.nar
+Compression: none
+FileHash: sha256:17lvc5czhsdbvri0hy403b7648j9fnix2kdj905483a1zr4a3max
+FileSize: 1072
+NarHash: sha256:17lvc5czhsdbvri0hy403b7648j9fnix2kdj905483a1zr4a3max
+NarSize: 1072
+References: pz3m6g7iabylyazm40p363y8795vybf9-mescc-tools-1.9.1.drv wzkj5hhzwm6ppkw8nyan97h6aw358av2-memcmp-builder.drv yjp7zwabw9xcm6g42736mbhlvcddw410-mescc-tools-extra-1.9.1.drv zlsfxdxsnzp1nzzw113avl2v0s5mgjpr-kaem-1.9.1.drv
+CA: text:sha256:1ncvic4hd6dhjlg0mb5icmr2cjghfbbmzqx2kykc02ql4ys5z14x

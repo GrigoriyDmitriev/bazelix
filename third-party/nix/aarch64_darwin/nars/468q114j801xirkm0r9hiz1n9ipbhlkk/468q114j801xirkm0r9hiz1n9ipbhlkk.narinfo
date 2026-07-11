@@ -1,0 +1,9 @@
+StorePath: /nix/store/468q114j801xirkm0r9hiz1n9ipbhlkk-make-binary-wrapper-hook.drv
+URL: nar/1qywk0h2m30ylqxkhwq9gik5fgdfaa4870jjvk9jpynrax0qh8dn.nar
+Compression: none
+FileHash: sha256:1qywk0h2m30ylqxkhwq9gik5fgdfaa4870jjvk9jpynrax0qh8dn
+FileSize: 2664
+NarHash: sha256:1qywk0h2m30ylqxkhwq9gik5fgdfaa4870jjvk9jpynrax0qh8dn
+NarSize: 2664
+References: 7pklannin3b2frkshrlrl4k4xm43xhzc-bootstrap-stage1-stdenv-darwin.drv br38n06v4i618krk7hc03g1vyndghhni-make-binary-wrapper.sh cvbnm50li5rsd1v8dnkszx0gr6xishh5-bootstrap-stage0-clang-wrapper-boot.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh mjxjn6vlqdymag236x18zxnxf120w87m-die-hook.drv p3zl5ikknwpx2kkfd7as38ch5hiix4jv-bootstrap-tools.drv shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh
+CA: text:sha256:09rri5ikgrn3lxc1j9i3b9xii879653ad6vgyzakbajixx0lnzan

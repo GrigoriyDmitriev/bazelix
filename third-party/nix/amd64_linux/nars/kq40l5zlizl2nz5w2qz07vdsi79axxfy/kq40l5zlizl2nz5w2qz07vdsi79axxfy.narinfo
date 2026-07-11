@@ -1,0 +1,9 @@
+StorePath: /nix/store/kq40l5zlizl2nz5w2qz07vdsi79axxfy-heirloom-get-version-070715.drv
+URL: nar/0b7i5r8227g5ryh6c7h37ak12vxpysjh4nf8y5k9pnrf76fnw7as.nar
+Compression: none
+FileHash: sha256:0b7i5r8227g5ryh6c7h37ak12vxpysjh4nf8y5k9pnrf76fnw7as
+FileSize: 1408
+NarHash: sha256:0b7i5r8227g5ryh6c7h37ak12vxpysjh4nf8y5k9pnrf76fnw7as
+NarSize: 1408
+References: 4wl34cclbr0f19xnsfb2jfsr10xz28kj-heirloom-070715.drv 54jdq8vp944qn49b18harrbjw34dlxcp-bash-2.05b.drv 9hvp9axa7zm732xi5jvg8pckvfk6ixcj-bash-builder.sh d9hngw468h7b7fpcyx284kqwdgcn3gzy-bootstrap-coreutils-5.0.drv yjp7zwabw9xcm6g42736mbhlvcddw410-mescc-tools-extra-1.9.1.drv
+CA: text:sha256:0hr7mz8zrwx790jw9055rxxy9hgyp2kd21cqqlnv9zjs0zhk9vfs

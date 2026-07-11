@@ -1,0 +1,9 @@
+StorePath: /nix/store/7mq8skw5qdwpypgy5jcci2qxvhmslnvm-pkg-config-wrapper-0.29.2.drv
+URL: nar/17rqa8xcym2nbpjxbw8xh8p9dgj1mlbc8dz0r8ywiax8cg8xpr18.nar
+Compression: none
+FileHash: sha256:17rqa8xcym2nbpjxbw8xh8p9dgj1mlbc8dz0r8ywiax8cg8xpr18
+FileSize: 4272
+NarHash: sha256:17rqa8xcym2nbpjxbw8xh8p9dgj1mlbc8dz0r8ywiax8cg8xpr18
+NarSize: 4272
+References: 4y9lq0nhr4fy3q957d9c52j12k9xh84s-pkgs-config-setup-hook.drv 5j92l325i4y87s11252034yc24khv1bh-pkg-config-0.29.2.drv bxlz3hzl8k02rnxpgml6krqkrnpird91-stdenv-linux.drv g7p7rs03xah2w00a142hzas9h4fkwpck-bash-5.3p9.drv i8h3as2x4lp6mbl97i2zb4y85nfi8rny-utils.bash.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh lypyhrdqir7lhwhsvrr1cp85ywh3dhas-pkg-config-wrapper.sh shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh whmq370dsp8ikkg3r8way6blckzrd8y3-add-flags.sh.drv ysdnzja6xb5yd1h2gvjzai3vyaycn1wv-pkg-config-role-hook.drv
+CA: text:sha256:0dxxv7dhp9gvqgqihvb9av43nr2ya7qiyq37smg3g6bl5vwackw9

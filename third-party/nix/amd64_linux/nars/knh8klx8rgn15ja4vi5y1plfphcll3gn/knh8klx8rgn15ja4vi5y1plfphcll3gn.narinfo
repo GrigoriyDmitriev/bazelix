@@ -1,0 +1,9 @@
+StorePath: /nix/store/knh8klx8rgn15ja4vi5y1plfphcll3gn-util-linux-2.42.tar.xz.drv
+URL: nar/0v8waq9mrf1g5f4dnn4sgzd188ml0qi0z4rl36msrk9y3anpxkg3.nar
+Compression: none
+FileHash: sha256:0v8waq9mrf1g5f4dnn4sgzd188ml0qi0z4rl36msrk9y3anpxkg3
+FileSize: 904
+NarHash: sha256:0v8waq9mrf1g5f4dnn4sgzd188ml0qi0z4rl36msrk9y3anpxkg3
+NarSize: 904
+References: 
+CA: text:sha256:1xbbxn0fkm89h7icw9w21g6krynp8fy7vlm5b0cvycq6pqzk4xgg

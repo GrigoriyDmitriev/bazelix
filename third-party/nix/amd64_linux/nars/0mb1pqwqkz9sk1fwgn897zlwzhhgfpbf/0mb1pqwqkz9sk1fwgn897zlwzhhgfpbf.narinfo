@@ -1,0 +1,9 @@
+StorePath: /nix/store/0mb1pqwqkz9sk1fwgn897zlwzhhgfpbf-0001-Revert-Remove-all-usage-of-BASH-or-BASH-in-installed.patch
+URL: nar/030lcffi63jffjkajkv3bbadd1rydifjv9m6gw67v4cyq5rrv4wn.nar
+Compression: none
+FileHash: sha256:030lcffi63jffjkajkv3bbadd1rydifjv9m6gw67v4cyq5rrv4wn
+FileSize: 4720
+NarHash: sha256:030lcffi63jffjkajkv3bbadd1rydifjv9m6gw67v4cyq5rrv4wn
+NarSize: 4720
+References: 
+CA: fixed:r:sha256:030lcffi63jffjkajkv3bbadd1rydifjv9m6gw67v4cyq5rrv4wn

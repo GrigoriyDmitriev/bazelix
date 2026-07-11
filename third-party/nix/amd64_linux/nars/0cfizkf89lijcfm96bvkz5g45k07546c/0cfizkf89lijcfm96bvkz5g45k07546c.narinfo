@@ -1,0 +1,9 @@
+StorePath: /nix/store/0cfizkf89lijcfm96bvkz5g45k07546c-musl-simple-program-1.2.6.drv
+URL: nar/0lcslc4kj0qwmar18i3kn92yc8linlldmhpjvsj69x4af53qk0k0.nar
+Compression: none
+FileHash: sha256:0lcslc4kj0qwmar18i3kn92yc8linlldmhpjvsj69x4af53qk0k0
+FileSize: 1624
+NarHash: sha256:0lcslc4kj0qwmar18i3kn92yc8linlldmhpjvsj69x4af53qk0k0
+NarSize: 1624
+References: 18d4rgqv4dfdd3qq09r312hpzjjxwrky-gcc-4.6.4.drv 70acbfgbz5cxsx4sqzcnj8qaqhb4i9ay-bash-builder.sh jm8c5a9ysfm3fckryllnl6pd3nm1hd17-bootstrap-coreutils-musl-9.10.drv s2g0la1392ys0bp34d0m38kmlzwi30v1-binutils-2.46.0.drv v8jl1cziqai2qqgn0axr9cv3masm5nb5-bash-5.3.drv vf5nz05lk9n6xm1h1sh3c8s951ybk08h-musl-1.2.6.drv
+CA: text:sha256:04lql7442r23iza03hszf9wfz1nzalzpyic70bp6152fdr013gsv

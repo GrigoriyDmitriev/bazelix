@@ -1,0 +1,9 @@
+StorePath: /nix/store/x9sj5ai5qx2c6wmy5qz6dpl90g6rbrxg-blood-elf-0-0.hex2-1.9.1.drv
+URL: nar/1mh4lvj869cr003ph8p87cf169hrn1x8nkbcd3zl5a59rpr1dh05.nar
+Compression: none
+FileHash: sha256:1mh4lvj869cr003ph8p87cf169hrn1x8nkbcd3zl5a59rpr1dh05
+FileSize: 1016
+NarHash: sha256:1mh4lvj869cr003ph8p87cf169hrn1x8nkbcd3zl5a59rpr1dh05
+NarSize: 1016
+References: 2jwh5pdbg0mff2bhxvc2vam8bm05wa08-catm-1.9.1.drv 2kbbzfsz1hzd21yj0h989s3z40cgrp58-stage0-posix-1.9.1-source.drv nnkx70rnb45cksjrsh24ral5jd6al5h2-blood-elf-0.hex2-1.9.1.drv
+CA: text:sha256:0awjpyby8fmfmfx1q617dv1sppyjzsn3saqav93la6jx8yv6vzn3

@@ -1,0 +1,9 @@
+StorePath: /nix/store/fz62pskw7fka0b8xk7dzhrhhgrrqn3fr-getenv-signature.patch
+URL: nar/0bm9k1pn1fa7q9b6y97k7ifvnjixc1jjlw2dh93vv931lchm1y0n.nar
+Compression: none
+FileHash: sha256:0bm9k1pn1fa7q9b6y97k7ifvnjixc1jjlw2dh93vv931lchm1y0n
+FileSize: 1568
+NarHash: sha256:0bm9k1pn1fa7q9b6y97k7ifvnjixc1jjlw2dh93vv931lchm1y0n
+NarSize: 1568
+References: 
+CA: fixed:r:sha256:0bm9k1pn1fa7q9b6y97k7ifvnjixc1jjlw2dh93vv931lchm1y0n

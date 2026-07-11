@@ -1,0 +1,9 @@
+StorePath: /nix/store/32hsbj91fsx4f8ff3imjfx8aa99qrsr7-perl5.42.0-Module-Build-Tiny-0.047.drv
+URL: nar/12aixjsd0waa5by2fsiigsjza0yv256y8qxljh4y3kh61ckzfp6w.nar
+Compression: none
+FileHash: sha256:12aixjsd0waa5by2fsiigsjza0yv256y8qxljh4y3kh61ckzfp6w
+FileSize: 3352
+NarHash: sha256:12aixjsd0waa5by2fsiigsjza0yv256y8qxljh4y3kh61ckzfp6w
+NarSize: 3352
+References: 119w10l5ic8izi6igxqpq0wdmccs9mbc-builder.sh 1ywk5h0lqy03v0v8hawxbpb3wq6m7270-perl5.42.0-Module-Build-0.4234.drv 4kpc9a1awpv63xbksg0czy11kpi34q54-perl5.42.0-ExtUtils-Helpers-0.026.drv 4yd1qh0kfi7zc5a2zvi3s2v47vq174lm-perl-5.42.0.drv 76hf9psar1a35bmqy1r8bvi5vmi90mgw-perl5.42.0-ExtUtils-InstallPaths-0.012.drv g7p7rs03xah2w00a142hzas9h4fkwpck-bash-5.3p9.drv l0x59a9gpwqh6rxxx2sxbl5nd72r4bc8-stdenv-linux.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh n8dz4dpyiimivwsjc7prpy86warw6psi-perl5.42.0-File-ShareDir-1.118.drv p2v4qksw0wrs10ygay5dny1hbvk5b9mz-Module-Build-Tiny-0.047.tar.gz.drv
+CA: text:sha256:1rnywz5hwsygh9qix9hnzxns1bw0fpgaxyyak9xhq0xgs6kh58q2

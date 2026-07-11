@@ -1,0 +1,9 @@
+StorePath: /nix/store/b4y37lavqnv8js40zfk9gv4bsa4cfzdh-pypa-install-hook.drv
+URL: nar/199yy69g4q4c1bdp8pffba15z2bxg977w65mwc7b7xyv1j7k91vf.nar
+Compression: none
+FileHash: sha256:199yy69g4q4c1bdp8pffba15z2bxg977w65mwc7b7xyv1j7k91vf
+FileSize: 2784
+NarHash: sha256:199yy69g4q4c1bdp8pffba15z2bxg977w65mwc7b7xyv1j7k91vf
+NarSize: 2784
+References: 0kzzha3wv08i1qbx1l7lxqwmvlz3968x-pypa-install-hook.sh 7pklannin3b2frkshrlrl4k4xm43xhzc-bootstrap-stage1-stdenv-darwin.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh p3zl5ikknwpx2kkfd7as38ch5hiix4jv-bootstrap-tools.drv qb7zamihb7ywsbk8cfqznqvj02057rbf-python3-3.13.13.drv shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh wcdmhyii26v0z9zx2yna3kgq9y6i5r3h-python3.13-installer-1.0.0.drv
+CA: text:sha256:1b3d25qkqqn4mxdwdzfyscxq2kb7ldcx1ic8rv36qp6m8q7kq50m

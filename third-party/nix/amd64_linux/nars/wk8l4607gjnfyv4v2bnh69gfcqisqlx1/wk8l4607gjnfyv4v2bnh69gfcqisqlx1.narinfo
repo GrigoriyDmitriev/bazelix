@@ -1,0 +1,9 @@
+StorePath: /nix/store/wk8l4607gjnfyv4v2bnh69gfcqisqlx1-fdgetc.drv
+URL: nar/09yz4f88nl8w08q24ydgkm96f85c77gldh4dy8zlqy66xksfb1pz.nar
+Compression: none
+FileHash: sha256:09yz4f88nl8w08q24ydgkm96f85c77gldh4dy8zlqy66xksfb1pz
+FileSize: 1072
+NarHash: sha256:09yz4f88nl8w08q24ydgkm96f85c77gldh4dy8zlqy66xksfb1pz
+NarSize: 1072
+References: jfvmc8risbjpwar6fg5if3yy3zw7hzmc-fdgetc-builder.drv pz3m6g7iabylyazm40p363y8795vybf9-mescc-tools-1.9.1.drv yjp7zwabw9xcm6g42736mbhlvcddw410-mescc-tools-extra-1.9.1.drv zlsfxdxsnzp1nzzw113avl2v0s5mgjpr-kaem-1.9.1.drv
+CA: text:sha256:0vwj8jwgcc9yhyjfrjr6ckhxfkmw4yxgaply3pr12f07a9p5wf3g

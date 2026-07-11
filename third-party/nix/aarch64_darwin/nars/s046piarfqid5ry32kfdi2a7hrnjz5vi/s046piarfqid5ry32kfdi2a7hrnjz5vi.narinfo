@@ -1,0 +1,9 @@
+StorePath: /nix/store/s046piarfqid5ry32kfdi2a7hrnjz5vi-meson.build.in
+URL: nar/1kwzrm1skc72n7b51c37l26bhv61j8hcldy4rxgjjdf25xyl8a7r.nar
+Compression: none
+FileHash: sha256:1kwzrm1skc72n7b51c37l26bhv61j8hcldy4rxgjjdf25xyl8a7r
+FileSize: 1224
+NarHash: sha256:1kwzrm1skc72n7b51c37l26bhv61j8hcldy4rxgjjdf25xyl8a7r
+NarSize: 1224
+References: 
+CA: fixed:r:sha256:1kwzrm1skc72n7b51c37l26bhv61j8hcldy4rxgjjdf25xyl8a7r

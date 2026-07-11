@@ -1,0 +1,9 @@
+StorePath: /nix/store/bfdv40gz0x4n9dj1kx1p1qd1mx0fkpxn-getopt-1.1.6.drv
+URL: nar/0firs18291bdv4kqnl19prs7lg7b0cwwjxnzzm9mjlv28az4pxwl.nar
+Compression: none
+FileHash: sha256:0firs18291bdv4kqnl19prs7lg7b0cwwjxnzzm9mjlv28az4pxwl
+FileSize: 2104
+NarHash: sha256:0firs18291bdv4kqnl19prs7lg7b0cwwjxnzzm9mjlv28az4pxwl
+NarSize: 2104
+References: 87sqj49g66k5yi1sf51mih5hf61cfb2q-bash-5.3p9.drv a38y41smnwdbz6y79nwx278mgymrw0hq-getopt-1.1.6.tar.gz.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh vm3i040rkmzzpxfl3b4p5gzqvc1ng5zb-stdenv-darwin.drv
+CA: text:sha256:1bhmbyr26nyhwc2w89i8jrnc5sss2f0sjdrl1d73sr4w8as0004n

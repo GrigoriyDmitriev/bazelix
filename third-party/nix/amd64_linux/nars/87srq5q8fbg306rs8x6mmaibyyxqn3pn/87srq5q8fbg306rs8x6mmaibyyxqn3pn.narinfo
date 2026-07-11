@@ -1,0 +1,9 @@
+StorePath: /nix/store/87srq5q8fbg306rs8x6mmaibyyxqn3pn-0005-Fix-signatures-for-getenv-getopt.patch
+URL: nar/17j73bdvmrlkvph8ynbhjjgll0d2ijw8lxs0jxaanbqj63yrs734.nar
+Compression: none
+FileHash: sha256:17j73bdvmrlkvph8ynbhjjgll0d2ijw8lxs0jxaanbqj63yrs734
+FileSize: 1024
+NarHash: sha256:17j73bdvmrlkvph8ynbhjjgll0d2ijw8lxs0jxaanbqj63yrs734
+NarSize: 1024
+References: 
+CA: fixed:r:sha256:17j73bdvmrlkvph8ynbhjjgll0d2ijw8lxs0jxaanbqj63yrs734

@@ -1,0 +1,9 @@
+StorePath: /nix/store/hc0jiwrk1p0y3cxxv0hdhp4lnk1dp11v-docbook-xsl-ns-1.79.2.drv
+URL: nar/0v8z4sb5rm99cpajyjf82i0fz70q6pwcy18c37mk1nacf4b1clkp.nar
+Compression: none
+FileHash: sha256:0v8z4sb5rm99cpajyjf82i0fz70q6pwcy18c37mk1nacf4b1clkp
+FileSize: 2792
+NarHash: sha256:0v8z4sb5rm99cpajyjf82i0fz70q6pwcy18c37mk1nacf4b1clkp
+NarSize: 2792
+References: 6cgb46lcvnzjasl1qx1rkds76v00kyrl-find-xml-catalogs-hook.drv fndy0zrkkb4rfzf9p8clb6mpvf5ng8gn-07631601e6602bc49b8eac3aab9d2b35968d3e7a.patch.drv g7p7rs03xah2w00a142hzas9h4fkwpck-bash-5.3p9.drv l0x59a9gpwqh6rxxx2sxbl5nd72r4bc8-stdenv-linux.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh p1xbjwchdc3x8c7skz06b70y37ypxss1-docbook-xsl-1.79.2.tar.bz2.drv shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh x7nzydcym94inp7dbzx0qqycf9yn6p5x-catalog-legacy-uris.patch.drv y317l1yhllpfy9fp5xsi952akcl63cgz-docbook-style-xsl-non-recursive-string-subst.patch.drv
+CA: text:sha256:06bzngvmwb8fmrjlimw88c1622rxqgjpda3nhcsfplhcjqwj5xrd

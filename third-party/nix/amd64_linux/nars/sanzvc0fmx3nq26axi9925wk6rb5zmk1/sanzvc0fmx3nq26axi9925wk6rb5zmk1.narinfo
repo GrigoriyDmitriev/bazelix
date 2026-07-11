@@ -1,0 +1,9 @@
+StorePath: /nix/store/sanzvc0fmx3nq26axi9925wk6rb5zmk1-mpfr-4.2.2.drv
+URL: nar/1ayq9845cq0m0wr9pqrvj2phy6b28frgmyml95jvb27z2xidz70n.nar
+Compression: none
+FileHash: sha256:1ayq9845cq0m0wr9pqrvj2phy6b28frgmyml95jvb27z2xidz70n
+FileSize: 2776
+NarHash: sha256:1ayq9845cq0m0wr9pqrvj2phy6b28frgmyml95jvb27z2xidz70n
+NarSize: 2776
+References: 28ynjcjss9m1w5wx6zdbig3k0551i5hx-gmp-6.3.0.drv hzisswpz8nrmfgc5hgcvv9qlijlpazcx-update-autotools-gnu-config-scripts-hook.drv ixwy12didmgk7j4z7ghlirpw46ahmhbd-mpfr-4.2.2.tar.xz.drv kv577c7qpn57nn2mv7wixhqn7vm1q1lr-bootstrap-stage-xgcc-stdenv-linux.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh z1a6zj82v13glfvrfnhjkpic03y4kppc-bash-static-5.3.drv
+CA: text:sha256:0imrqzpb4n1mq03b47z8kvndn728hb2bwmrg5sjxc5ipnf5z1npb

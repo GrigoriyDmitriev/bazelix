@@ -1,0 +1,9 @@
+StorePath: /nix/store/119w10l5ic8izi6igxqpq0wdmccs9mbc-builder.sh
+URL: nar/16cygwk8y4lj4kd94vd5ip0cd8d11bnwp5nr1yacyc2rjyv8qc42.nar
+Compression: none
+FileHash: sha256:16cygwk8y4lj4kd94vd5ip0cd8d11bnwp5nr1yacyc2rjyv8qc42
+FileSize: 1288
+NarHash: sha256:16cygwk8y4lj4kd94vd5ip0cd8d11bnwp5nr1yacyc2rjyv8qc42
+NarSize: 1288
+References: 
+CA: fixed:r:sha256:16cygwk8y4lj4kd94vd5ip0cd8d11bnwp5nr1yacyc2rjyv8qc42

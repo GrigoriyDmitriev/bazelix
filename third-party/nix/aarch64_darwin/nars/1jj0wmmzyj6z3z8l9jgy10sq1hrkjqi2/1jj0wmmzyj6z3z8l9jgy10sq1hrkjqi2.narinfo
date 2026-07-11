@@ -1,0 +1,9 @@
+StorePath: /nix/store/1jj0wmmzyj6z3z8l9jgy10sq1hrkjqi2-CVE-2026-33947.patch
+URL: nar/1bqa5hvyxxgxinirvlgm7ka5hj84cwy436w7hqark6w3x8xrbkgn.nar
+Compression: none
+FileHash: sha256:1bqa5hvyxxgxinirvlgm7ka5hj84cwy436w7hqark6w3x8xrbkgn
+FileSize: 2200
+NarHash: sha256:1bqa5hvyxxgxinirvlgm7ka5hj84cwy436w7hqark6w3x8xrbkgn
+NarSize: 2200
+References: 
+CA: fixed:r:sha256:1bqa5hvyxxgxinirvlgm7ka5hj84cwy436w7hqark6w3x8xrbkgn

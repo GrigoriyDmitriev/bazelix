@@ -1,0 +1,9 @@
+StorePath: /nix/store/0c1rgsk0dm2i9gc3yqqgks66qkidnmva-lzip-1.26.tar.gz.drv
+URL: nar/0frb0rnq6ddy0qvjzpyl6xdvn63lgmn1smr2vdlmm6y8gbhvcmpi.nar
+Compression: none
+FileHash: sha256:0frb0rnq6ddy0qvjzpyl6xdvn63lgmn1smr2vdlmm6y8gbhvcmpi
+FileSize: 856
+NarHash: sha256:0frb0rnq6ddy0qvjzpyl6xdvn63lgmn1smr2vdlmm6y8gbhvcmpi
+NarSize: 856
+References: 
+CA: text:sha256:1wjd4xbp438ii0dwk8z4rjgzkjfh467m700b8bxsca2zwzc4qjyz

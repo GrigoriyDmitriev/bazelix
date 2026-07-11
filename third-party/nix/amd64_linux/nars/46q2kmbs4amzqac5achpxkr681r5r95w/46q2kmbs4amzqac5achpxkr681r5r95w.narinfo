@@ -1,0 +1,9 @@
+StorePath: /nix/store/46q2kmbs4amzqac5achpxkr681r5r95w-ldexp.drv
+URL: nar/0126xa49pghv5018g4zqzz5d2v652xcgi308hy1gpgp85h5yapdd.nar
+Compression: none
+FileHash: sha256:0126xa49pghv5018g4zqzz5d2v652xcgi308hy1gpgp85h5yapdd
+FileSize: 1072
+NarHash: sha256:0126xa49pghv5018g4zqzz5d2v652xcgi308hy1gpgp85h5yapdd
+NarSize: 1072
+References: 1n7hk0448wph3jshbpli7l4di11zjp90-ldexp-builder.drv pz3m6g7iabylyazm40p363y8795vybf9-mescc-tools-1.9.1.drv yjp7zwabw9xcm6g42736mbhlvcddw410-mescc-tools-extra-1.9.1.drv zlsfxdxsnzp1nzzw113avl2v0s5mgjpr-kaem-1.9.1.drv
+CA: text:sha256:1sqqnwknsaifhpr6l8kh5qvxgc8ra2nclvarm45wc5nbv7q0q7v8

@@ -1,0 +1,9 @@
+StorePath: /nix/store/l6i9qfdw2j2c3ggjifrpsyc8lmn0mrr5-crt-builder.drv
+URL: nar/0prpwhyj8h5vqn003q7lsi6k2c0qlzyp1849fg6vngq2bmh2ha1i.nar
+Compression: none
+FileHash: sha256:0prpwhyj8h5vqn003q7lsi6k2c0qlzyp1849fg6vngq2bmh2ha1i
+FileSize: 1720
+NarHash: sha256:0prpwhyj8h5vqn003q7lsi6k2c0qlzyp1849fg6vngq2bmh2ha1i
+NarSize: 1720
+References: bll3p7icr7ylyxprj5n60j2r8bkf5qa3-mes-libc-0.27.1.drv m48r7nsm8wgjy69jg442vc7jjdfmcnl7-write-text-file.kaem wyzbc8bi1ff5fyasvmq7w09yjlkd86b6-tinycc-boot1-unstable-2024-07-07.drv yjp7zwabw9xcm6g42736mbhlvcddw410-mescc-tools-extra-1.9.1.drv zlsfxdxsnzp1nzzw113avl2v0s5mgjpr-kaem-1.9.1.drv
+CA: text:sha256:1fimracydpgivvd4invc7bhdaaz1iw424h3yzqnwhhhw32qkh1rf

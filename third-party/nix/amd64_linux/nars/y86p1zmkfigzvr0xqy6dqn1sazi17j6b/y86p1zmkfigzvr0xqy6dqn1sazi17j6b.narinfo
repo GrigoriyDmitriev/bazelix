@@ -1,0 +1,9 @@
+StorePath: /nix/store/y86p1zmkfigzvr0xqy6dqn1sazi17j6b-gdbm-1.26.drv
+URL: nar/0ki3zndgvrbz2gngl4609yc10wma0rhz3kb0spxnxw64bpkbjvza.nar
+Compression: none
+FileHash: sha256:0ki3zndgvrbz2gngl4609yc10wma0rhz3kb0spxnxw64bpkbjvza
+FileSize: 2960
+NarHash: sha256:0ki3zndgvrbz2gngl4609yc10wma0rhz3kb0spxnxw64bpkbjvza
+NarSize: 2960
+References: dmd8ag9vskn18fmpx7yppbc4wwsq4zdi-gdbm-1.26.tar.gz.drv g7p7rs03xah2w00a142hzas9h4fkwpck-bash-5.3p9.drv l0x59a9gpwqh6rxxx2sxbl5nd72r4bc8-stdenv-linux.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh sgppq7c6yjbjvwd02gmdnvjdldyvgf93-update-autotools-gnu-config-scripts-hook.drv shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh
+CA: text:sha256:19vwrzyl007vr2h38cz46hkbvfm7ylnh1iv4lksmnln61jaklvia

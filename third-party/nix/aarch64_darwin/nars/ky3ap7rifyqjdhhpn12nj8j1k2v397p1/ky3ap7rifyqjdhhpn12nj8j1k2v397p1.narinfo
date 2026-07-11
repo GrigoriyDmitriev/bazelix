@@ -1,0 +1,9 @@
+StorePath: /nix/store/ky3ap7rifyqjdhhpn12nj8j1k2v397p1-python3.13-bootstrap-packaging-26.1.drv
+URL: nar/1wgq0adpvida209wa99yjc8khw4n0sdyvwpfkzwbbbsgcdiwhkqm.nar
+Compression: none
+FileHash: sha256:1wgq0adpvida209wa99yjc8khw4n0sdyvwpfkzwbbbsgcdiwhkqm
+FileSize: 3104
+NarHash: sha256:1wgq0adpvida209wa99yjc8khw4n0sdyvwpfkzwbbbsgcdiwhkqm
+NarSize: 3104
+References: 6p3fd5n0cvh4bjcb82kz48hmvjiajhgw-packaging-26.1.tar.gz.drv 7shh6q3zbpisk0i5r6v55lslkvgsvy8x-python3.13-bootstrap-flit-core-3.12.0.drv k245fpa317kxm0nr1x8pl5hrsdji8ff7-python3.13-bootstrap-installer-1.0.0.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh p3zl5ikknwpx2kkfd7as38ch5hiix4jv-bootstrap-tools.drv qb7zamihb7ywsbk8cfqznqvj02057rbf-python3-3.13.13.drv shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh si5xi5adcpz9wkvcisix1g24s2b9ciiz-bootstrap-stage1-stdenv-darwin.drv wc81z9s4jap7p71mn5ci7jjgzv16h4pn-make-shell-wrapper-hook.drv
+CA: text:sha256:1lks4ib3w7qvbzi2h12winsiqd3ns90pvn7xlgpqihlp8j2zzhlj

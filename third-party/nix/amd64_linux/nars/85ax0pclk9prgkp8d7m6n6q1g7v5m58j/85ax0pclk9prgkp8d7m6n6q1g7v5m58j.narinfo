@@ -1,0 +1,9 @@
+StorePath: /nix/store/85ax0pclk9prgkp8d7m6n6q1g7v5m58j-git-send-email-honor-PATH.patch
+URL: nar/0hxvlczvgimnzf3iwj0skr9sk00kjmv9va5vwvxmln8gckc4277k.nar
+Compression: none
+FileHash: sha256:0hxvlczvgimnzf3iwj0skr9sk00kjmv9va5vwvxmln8gckc4277k
+FileSize: 1760
+NarHash: sha256:0hxvlczvgimnzf3iwj0skr9sk00kjmv9va5vwvxmln8gckc4277k
+NarSize: 1760
+References: 
+CA: fixed:r:sha256:0hxvlczvgimnzf3iwj0skr9sk00kjmv9va5vwvxmln8gckc4277k

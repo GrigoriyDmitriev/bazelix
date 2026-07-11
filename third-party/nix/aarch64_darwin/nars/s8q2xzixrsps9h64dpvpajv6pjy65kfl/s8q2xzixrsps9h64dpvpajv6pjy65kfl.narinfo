@@ -1,0 +1,9 @@
+StorePath: /nix/store/s8q2xzixrsps9h64dpvpajv6pjy65kfl-0010-Update-configure.ac-for-openssl-libxml2-liblzma-and-.patch
+URL: nar/1n4ravfb4h74mh18xpaahz9v15n8mdmjh2ap89ryb259cdx3y9gk.nar
+Compression: none
+FileHash: sha256:1n4ravfb4h74mh18xpaahz9v15n8mdmjh2ap89ryb259cdx3y9gk
+FileSize: 4152
+NarHash: sha256:1n4ravfb4h74mh18xpaahz9v15n8mdmjh2ap89ryb259cdx3y9gk
+NarSize: 4152
+References: 
+CA: fixed:r:sha256:1n4ravfb4h74mh18xpaahz9v15n8mdmjh2ap89ryb259cdx3y9gk

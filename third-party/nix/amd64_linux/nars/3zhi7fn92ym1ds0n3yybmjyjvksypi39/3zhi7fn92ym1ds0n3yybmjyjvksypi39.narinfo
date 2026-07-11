@@ -1,0 +1,9 @@
+StorePath: /nix/store/3zhi7fn92ym1ds0n3yybmjyjvksypi39-xz-5.8.3.drv
+URL: nar/14rbszpfyvkd66hs7hhkrn22h6r0p1sgqqdxmdljxsap43rqmkfd.nar
+Compression: none
+FileHash: sha256:14rbszpfyvkd66hs7hhkrn22h6r0p1sgqqdxmdljxsap43rqmkfd
+FileSize: 3112
+NarHash: sha256:14rbszpfyvkd66hs7hhkrn22h6r0p1sgqqdxmdljxsap43rqmkfd
+NarSize: 3112
+References: 41kp7bkyk4g0lk2xq45hiqn268nbmx8a-gawk-5.3.2.drv 4hfq6p045k7knv86fc57kq5cnf2djia6-tinycc-musl-unstable-2025-12-03-libs.drv 54jdq8vp944qn49b18harrbjw34dlxcp-bash-2.05b.drv 9hvp9axa7zm732xi5jvg8pckvfk6ixcj-bash-builder.sh bv4a5fw05q4ysq24wy0z06bd5jysq1p2-gzip-1.2.4.drv d9hngw468h7b7fpcyx284kqwdgcn3gzy-bootstrap-coreutils-5.0.drv j1aiw0pfh51nyay8zavyx3adq86xdnkl-tinycc-musl-unstable-2025-12-03-compiler.drv jvn6rxfx2j66k0svyl5njyqzq2nh0v5s-gnutar-musl-1.12.drv l6a6rj0gy31gp6k7k80qzn4ni0yvyzgh-gnumake-musl-4.4.1.drv p93ssgf0b6f5bnzlsmb8zqfizhh9jfmr-xz-5.8.3.tar.gz.drv sb1sw1wqkaswx04a9pds57ms69gfi2ya-gnugrep-2.4.drv xlhf3ibq6r6qy2myin330ay7qscfzi1g-gnused-4.2.drv yjp7zwabw9xcm6g42736mbhlvcddw410-mescc-tools-extra-1.9.1.drv
+CA: text:sha256:110lz0gh1s9x9i8gw93qcavky0xhv44nkb1kl9vd12whzs6gsr8q

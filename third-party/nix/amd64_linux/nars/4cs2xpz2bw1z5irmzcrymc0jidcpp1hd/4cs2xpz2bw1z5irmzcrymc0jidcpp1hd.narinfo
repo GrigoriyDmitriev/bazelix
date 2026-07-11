@@ -1,0 +1,9 @@
+StorePath: /nix/store/4cs2xpz2bw1z5irmzcrymc0jidcpp1hd-cyrus-sasl-ac-try-run-fix.patch
+URL: nar/12qvbpw2lcrkviic84dgywwp9ciw8gx6qxidspx51ag2lbd4zgz8.nar
+Compression: none
+FileHash: sha256:12qvbpw2lcrkviic84dgywwp9ciw8gx6qxidspx51ag2lbd4zgz8
+FileSize: 592
+NarHash: sha256:12qvbpw2lcrkviic84dgywwp9ciw8gx6qxidspx51ag2lbd4zgz8
+NarSize: 592
+References: 
+CA: fixed:r:sha256:12qvbpw2lcrkviic84dgywwp9ciw8gx6qxidspx51ag2lbd4zgz8

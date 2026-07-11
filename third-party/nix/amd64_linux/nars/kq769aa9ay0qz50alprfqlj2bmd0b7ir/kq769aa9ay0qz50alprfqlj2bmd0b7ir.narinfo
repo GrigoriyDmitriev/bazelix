@@ -1,0 +1,9 @@
+StorePath: /nix/store/kq769aa9ay0qz50alprfqlj2bmd0b7ir-libtcc1.a.drv
+URL: nar/10bcicy029mprmmqwgcqm2dxz403rxpy4khas7nrasjl2pv20pc6.nar
+Compression: none
+FileHash: sha256:10bcicy029mprmmqwgcqm2dxz403rxpy4khas7nrasjl2pv20pc6
+FileSize: 1088
+NarHash: sha256:10bcicy029mprmmqwgcqm2dxz403rxpy4khas7nrasjl2pv20pc6
+NarSize: 1088
+References: gq999sv6ad4gpmqly6rm9jpq0g49pzx7-libtcc1.a-builder.drv pz3m6g7iabylyazm40p363y8795vybf9-mescc-tools-1.9.1.drv yjp7zwabw9xcm6g42736mbhlvcddw410-mescc-tools-extra-1.9.1.drv zlsfxdxsnzp1nzzw113avl2v0s5mgjpr-kaem-1.9.1.drv
+CA: text:sha256:15q13glca8jpr3wrggkgh1b92qbfgfv032hqbixy87zkziyrxnpw

@@ -1,0 +1,9 @@
+StorePath: /nix/store/3q9ycwvncsjbjqynl1lnghy7c4xa6rh0-libarchive-3.8.7.drv
+URL: nar/056f3x87wlj22j6qjn5rbp6ds30qnx3h7snssq9sp2n6vfkpff68.nar
+Compression: none
+FileHash: sha256:056f3x87wlj22j6qjn5rbp6ds30qnx3h7snssq9sp2n6vfkpff68
+FileSize: 5264
+NarHash: sha256:056f3x87wlj22j6qjn5rbp6ds30qnx3h7snssq9sp2n6vfkpff68
+NarSize: 5264
+References: 3shfyq690dsj2ldr8x3adcdzwjzmgh4p-lzo-2.10.drv 87sqj49g66k5yi1sf51mih5hf61cfb2q-bash-5.3p9.drv 9w4p1fvx3rv4xpq05q2slw0709bz2y7f-zstd-1.5.7.drv csz6pb79ig0901195svb0d83m7j7sv9f-libxml2-2.15.3.drv gyrjlpz3fad67kh9f5lf37q7wf8hcap7-xz-5.8.3.drv hgfmcqfq0jmdf5vwmjg1l9qgdhbyiyms-pkg-config-wrapper-0.29.2.drv hv2vcmspya5jkdjbvrlkkpr9h6s1igjv-openssl-3.6.2.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh m6vy5dw3cw56xz82p8angdj9z52b46m6-zlib-1.3.2.drv shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh v0m3x9hfc2x136g2h085rpb1pb0g3hb9-source.drv v1b0mmparp2n511kqwc6iw06ag8imhyc-bzip2-1.0.8.drv vm3i040rkmzzpxfl3b4p5gzqvc1ng5zb-stdenv-darwin.drv w6rpayb0lc5pbl79wavdqspvhyr14vy9-autoreconf-hook.drv
+CA: text:sha256:1gki43icdnf3w60pg68vq9k0qwrw1yl7xhc2grjcv7ags1clh1hl

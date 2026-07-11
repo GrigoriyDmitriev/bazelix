@@ -1,0 +1,9 @@
+StorePath: /nix/store/xn7sbm29b0ri3ky8sl3ilc43ad989m5v-002-clear-old-rpath.patch
+URL: nar/10jgckvm8gwnv2dkzvasgi9853s3la8s8w38vml073bm8f5r60wn.nar
+Compression: none
+FileHash: sha256:10jgckvm8gwnv2dkzvasgi9853s3la8s8w38vml073bm8f5r60wn
+FileSize: 1008
+NarHash: sha256:10jgckvm8gwnv2dkzvasgi9853s3la8s8w38vml073bm8f5r60wn
+NarSize: 1008
+References: 
+CA: fixed:r:sha256:10jgckvm8gwnv2dkzvasgi9853s3la8s8w38vml073bm8f5r60wn

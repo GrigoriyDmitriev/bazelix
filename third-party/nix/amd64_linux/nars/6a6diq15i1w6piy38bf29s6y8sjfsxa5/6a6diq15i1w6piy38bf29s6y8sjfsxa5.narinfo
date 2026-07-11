@@ -1,0 +1,9 @@
+StorePath: /nix/store/6a6diq15i1w6piy38bf29s6y8sjfsxa5-bash-5.3.tar.gz.drv
+URL: nar/16yj8qnfqrdraiy8rqya7d7g9idiii5pkxd3y1lzrilnxnlpd50m.nar
+Compression: none
+FileHash: sha256:16yj8qnfqrdraiy8rqya7d7g9idiii5pkxd3y1lzrilnxnlpd50m
+FileSize: 824
+NarHash: sha256:16yj8qnfqrdraiy8rqya7d7g9idiii5pkxd3y1lzrilnxnlpd50m
+NarSize: 824
+References: 
+CA: text:sha256:1r04k82s5jg4j3a1gx5nr7yz5x26vjmmizg2pzwq2a965zhhizbb

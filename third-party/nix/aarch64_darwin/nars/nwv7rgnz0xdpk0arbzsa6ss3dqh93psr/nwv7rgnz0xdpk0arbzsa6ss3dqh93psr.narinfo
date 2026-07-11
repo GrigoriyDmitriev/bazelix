@@ -1,0 +1,9 @@
+StorePath: /nix/store/nwv7rgnz0xdpk0arbzsa6ss3dqh93psr-help2man-1.49.3.tar.xz.drv
+URL: nar/02jy20szh68645li5zm0q0dvqx1vvnrrvnnmhwqmqb3ppk8a3zkd.nar
+Compression: none
+FileHash: sha256:02jy20szh68645li5zm0q0dvqx1vvnrrvnnmhwqmqb3ppk8a3zkd
+FileSize: 3896
+NarHash: sha256:02jy20szh68645li5zm0q0dvqx1vvnrrvnnmhwqmqb3ppk8a3zkd
+NarSize: 3896
+References: 3xn2i4kbc424wjrjk1mw23fbp6zc3im6-mirrors-list.drv 5iyybv91b30k2hjsfjkiq76837lqk1jx-bootstrap-stage0-stdenv-darwin.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh p3zl5ikknwpx2kkfd7as38ch5hiix4jv-bootstrap-tools.drv vvlgjnnch92k53af32iwim3d7jdxai3y-builder.sh
+CA: text:sha256:18sav2mzbd9hczi43f8c33yw3lgiamc5scrwdagsdzz3gnvizj5a

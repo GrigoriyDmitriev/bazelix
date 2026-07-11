@@ -1,0 +1,9 @@
+StorePath: /nix/store/0y5xmdb7qfvimjwbq7ibg1xdgkgjwqng-no-broken-symlinks.sh
+URL: nar/04rpcr2inb9nnk98izbjaxpw1cqwvpj9zpzyb20lacnplyyv15fl.nar
+Compression: none
+FileHash: sha256:04rpcr2inb9nnk98izbjaxpw1cqwvpj9zpzyb20lacnplyyv15fl
+FileSize: 3320
+NarHash: sha256:04rpcr2inb9nnk98izbjaxpw1cqwvpj9zpzyb20lacnplyyv15fl
+NarSize: 3320
+References: 
+CA: fixed:r:sha256:04rpcr2inb9nnk98izbjaxpw1cqwvpj9zpzyb20lacnplyyv15fl

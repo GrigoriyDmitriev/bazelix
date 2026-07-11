@@ -1,0 +1,9 @@
+StorePath: /nix/store/rrz4afh2wdl5l76jnrvldiss27hiycs9-setup.sh
+URL: nar/1h9njbhf3h7mlfnvxrqd4m2bjnywb7dma3rppx9i6myq0rb5jvck.nar
+Compression: none
+FileHash: sha256:1h9njbhf3h7mlfnvxrqd4m2bjnywb7dma3rppx9i6myq0rb5jvck
+FileSize: 58864
+NarHash: sha256:1h9njbhf3h7mlfnvxrqd4m2bjnywb7dma3rppx9i6myq0rb5jvck
+NarSize: 58864
+References: 
+CA: fixed:r:sha256:1h9njbhf3h7mlfnvxrqd4m2bjnywb7dma3rppx9i6myq0rb5jvck

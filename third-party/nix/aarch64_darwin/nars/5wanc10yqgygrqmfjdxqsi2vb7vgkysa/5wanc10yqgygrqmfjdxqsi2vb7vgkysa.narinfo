@@ -1,0 +1,9 @@
+StorePath: /nix/store/5wanc10yqgygrqmfjdxqsi2vb7vgkysa-libedit-20251016-3.1.drv
+URL: nar/1fsfajgdsqmrh4v42j6y5hqmmi6c6ba1wlc2nhjy3d2ryqs56klf.nar
+Compression: none
+FileHash: sha256:1fsfajgdsqmrh4v42j6y5hqmmi6c6ba1wlc2nhjy3d2ryqs56klf
+FileSize: 2904
+NarHash: sha256:1fsfajgdsqmrh4v42j6y5hqmmi6c6ba1wlc2nhjy3d2ryqs56klf
+NarSize: 2904
+References: 777hyl33dvqp3ywdj13vnalk426adpv9-libedit-20251016-3.1.tar.gz.drv 87sqj49g66k5yi1sf51mih5hf61cfb2q-bash-5.3p9.drv d89cp7008x3hr6wjvil8szhz3nlsxrda-01-cygwin.patch l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh njbyl7b42myksy2s6dr92ggh426qa5vp-ncurses-6.6.drv shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh vm3i040rkmzzpxfl3b4p5gzqvc1ng5zb-stdenv-darwin.drv w6rpayb0lc5pbl79wavdqspvhyr14vy9-autoreconf-hook.drv
+CA: text:sha256:14vdhpavnpz3jj1npwwbzy5kxpd4lq5gzyw72227c5m8llg5c62r

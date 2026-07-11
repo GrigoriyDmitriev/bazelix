@@ -1,0 +1,14 @@
+# Nix
+result
+result-*
+
+# Bazel
+bazel-bin
+bazel-out
+bazel-testlogs
+bazel-bazelix
+
+# Go
+nix/bazelix-gen/bazelix-gen
+nix/bazelix-gen/go.mod
+nix/bazelix-gen/go.sum

@@ -1,0 +1,9 @@
+StorePath: /nix/store/yrfmvci2hn064xvdyypq90arn6vw2f3p-0001-fix-build-with-gcc.patch
+URL: nar/049xkd1prg74zvzyzxa59k8dcjpzvb8n1xxni4a56n158vc8960f.nar
+Compression: none
+FileHash: sha256:049xkd1prg74zvzyzxa59k8dcjpzvb8n1xxni4a56n158vc8960f
+FileSize: 584
+NarHash: sha256:049xkd1prg74zvzyzxa59k8dcjpzvb8n1xxni4a56n158vc8960f
+NarSize: 584
+References: 
+CA: fixed:r:sha256:049xkd1prg74zvzyzxa59k8dcjpzvb8n1xxni4a56n158vc8960f

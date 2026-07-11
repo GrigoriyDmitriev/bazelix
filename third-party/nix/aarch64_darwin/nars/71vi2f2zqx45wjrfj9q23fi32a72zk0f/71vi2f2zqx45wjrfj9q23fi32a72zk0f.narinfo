@@ -1,0 +1,9 @@
+StorePath: /nix/store/71vi2f2zqx45wjrfj9q23fi32a72zk0f-005-boost-Do-not-add-system-paths-on-nix.patch
+URL: nar/0ky410zx75nq1y3wqzry9bvk0djdrrhg1dcf4505xz09z0rgw8xg.nar
+Compression: none
+FileHash: sha256:0ky410zx75nq1y3wqzry9bvk0djdrrhg1dcf4505xz09z0rgw8xg
+FileSize: 1120
+NarHash: sha256:0ky410zx75nq1y3wqzry9bvk0djdrrhg1dcf4505xz09z0rgw8xg
+NarSize: 1120
+References: 
+CA: fixed:r:sha256:0ky410zx75nq1y3wqzry9bvk0djdrrhg1dcf4505xz09z0rgw8xg

@@ -1,0 +1,9 @@
+StorePath: /nix/store/awx8fr4p5rf8ln7516qgvy4kb4glc2l4-perl-5.42.0.drv
+URL: nar/16k34kw7z4c0anm4769nqkfaqn8ib0ig4h27grcs1hiwd16day4z.nar
+Compression: none
+FileHash: sha256:16k34kw7z4c0anm4769nqkfaqn8ib0ig4h27grcs1hiwd16day4z
+FileSize: 7616
+NarHash: sha256:16k34kw7z4c0anm4769nqkfaqn8ib0ig4h27grcs1hiwd16day4z
+NarSize: 7616
+References: 3fiaam5rvj8yfacngwr7p9vs11zd8n5g-Compress-Raw-Zlib-2.222.tar.gz.drv 3ifi7476gv5ikllxbkzkchaisf5ds93y-CVE-2026-8376.patch 4y9kzg6h4wxyfpvw3ml99ia9cgn8p6n7-perl-5.42.0.tar.gz.drv 6dd4aj4q0n602yg42cqz46g76plb7wif-no-sys-dirs.patch 70dvs5gmw3dafy22kfxy4k4pjprcfck7-zlib-1.3.2.drv 7zi2040j4zk02fj86pngxpw091rkr8ms-IO-Compress-2.220.tar.gz.drv dm81j9qdcdr4c458pqbc9wvq9ymgzk4m-setup-hook.sh hhyhhkpw6v15rzpbyw2y8qzxrz3wv2gl-bootstrap-stage0-glibc-minimal-bootstrap.drv kbadg0bs1m129vqy9gjrihf30z1zy1rm-Compress-Raw-Bzip2-2.218.tar.gz.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh m60kxbwzc815289i46idwnk79ss0bdqz-HTTP-Tiny-0.094.tar.gz.drv m7hf0m4lksycc3hf48zvi74lkna0v0kh-bootstrap-stage1-gcc-wrapper-15.2.0.drv r6l6qkdqrxlx9zn9mmiq6pxb7ym90l2y-gcc-15.2.0.drv rd7pipwli0pfwc4qdygaxh8prq71izjh-bootstrap-stage1-stdenv-linux.drv shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh slcx8fdqr59dwcslw1iw9gvm9iswkrmy-Archive-Tar-3.12.tar.gz.drv z1a6zj82v13glfvrfnhjkpic03y4kppc-bash-static-5.3.drv
+CA: text:sha256:0g9sh5i85dcy64ri2010cm808f2ydfw0vawmd1pnrhg4ggywxlh6

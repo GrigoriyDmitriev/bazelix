@@ -1,0 +1,9 @@
+StorePath: /nix/store/4rgvr10qbn1via5vcc4h38qmwl695d91-apple-sdk-private-frameworks-hook.drv
+URL: nar/0lqmqggrxaap6ab4w0h9yrbirfmmy2h211dg643rqxw0agd1bv74.nar
+Compression: none
+FileHash: sha256:0lqmqggrxaap6ab4w0h9yrbirfmmy2h211dg643rqxw0agd1bv74
+FileSize: 2280
+NarHash: sha256:0lqmqggrxaap6ab4w0h9yrbirfmmy2h211dg643rqxw0agd1bv74
+NarSize: 2280
+References: 7pklannin3b2frkshrlrl4k4xm43xhzc-bootstrap-stage1-stdenv-darwin.drv fs3ahzjhxd42m4hknms96zj71ry6n93c-add-private-frameworks.sh l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh p3zl5ikknwpx2kkfd7as38ch5hiix4jv-bootstrap-tools.drv shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh
+CA: text:sha256:13mllmr3k2hagi5fjbrchwrkn3636px8gyjw8ryxcs3xrd5l1smf

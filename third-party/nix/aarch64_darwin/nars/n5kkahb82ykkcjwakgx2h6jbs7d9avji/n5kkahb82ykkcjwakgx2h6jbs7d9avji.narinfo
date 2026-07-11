@@ -1,0 +1,9 @@
+StorePath: /nix/store/n5kkahb82ykkcjwakgx2h6jbs7d9avji-gcc-15.patch
+URL: nar/02a31mifl7i6sxbf58f0pj9h22dqwrf14sb4i8mr8p4pz2qw1slr.nar
+Compression: none
+FileHash: sha256:02a31mifl7i6sxbf58f0pj9h22dqwrf14sb4i8mr8p4pz2qw1slr
+FileSize: 1176
+NarHash: sha256:02a31mifl7i6sxbf58f0pj9h22dqwrf14sb4i8mr8p4pz2qw1slr
+NarSize: 1176
+References: 
+CA: fixed:r:sha256:02a31mifl7i6sxbf58f0pj9h22dqwrf14sb4i8mr8p4pz2qw1slr

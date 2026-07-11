@@ -1,0 +1,9 @@
+StorePath: /nix/store/5kp3zisdmyvlrf52qxka2rdhp1vj1izy-tccdefs-unstable-2025-12-03.drv
+URL: nar/0isggd3zslv6xn55rx4c8mprknk5pz0pp9rry94rpzz6gzcpn7zw.nar
+Compression: none
+FileHash: sha256:0isggd3zslv6xn55rx4c8mprknk5pz0pp9rry94rpzz6gzcpn7zw
+FileSize: 1176
+NarHash: sha256:0isggd3zslv6xn55rx4c8mprknk5pz0pp9rry94rpzz6gzcpn7zw
+NarSize: 1176
+References: cjzncxj18nk2xpm15gnm3a1lgrqbicpn-tccdefs-unstable-2025-12-03-builder.drv pz3m6g7iabylyazm40p363y8795vybf9-mescc-tools-1.9.1.drv yjp7zwabw9xcm6g42736mbhlvcddw410-mescc-tools-extra-1.9.1.drv zlsfxdxsnzp1nzzw113avl2v0s5mgjpr-kaem-1.9.1.drv
+CA: text:sha256:1rn8ih38gwywpgpl78vnxbfwypnjkgnw5wiligrqy37js15z6imi

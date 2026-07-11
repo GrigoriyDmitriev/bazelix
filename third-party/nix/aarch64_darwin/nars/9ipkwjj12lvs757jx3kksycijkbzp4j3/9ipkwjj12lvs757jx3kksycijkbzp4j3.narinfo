@@ -1,0 +1,9 @@
+StorePath: /nix/store/9ipkwjj12lvs757jx3kksycijkbzp4j3-0012-Move-libcodedirectory-to-its-own-subproject.patch
+URL: nar/1h0zmgnnn6n79n4acyg0zrxch2pn5s8mq6ij8a5ip5qhy8chn3g0.nar
+Compression: none
+FileHash: sha256:1h0zmgnnn6n79n4acyg0zrxch2pn5s8mq6ij8a5ip5qhy8chn3g0
+FileSize: 23832
+NarHash: sha256:1h0zmgnnn6n79n4acyg0zrxch2pn5s8mq6ij8a5ip5qhy8chn3g0
+NarSize: 23832
+References: 
+CA: fixed:r:sha256:1h0zmgnnn6n79n4acyg0zrxch2pn5s8mq6ij8a5ip5qhy8chn3g0

@@ -1,0 +1,9 @@
+StorePath: /nix/store/y3l2fjfs2fjy1ljsgq8b7f36sxn2777a-mes-libmescc-0.27.1-builder.drv
+URL: nar/1xg8p9s7jzxvxb7maznni005samc91r4wjrpzzvsga4bl3w29n7h.nar
+Compression: none
+FileHash: sha256:1xg8p9s7jzxvxb7maznni005samc91r4wjrpzzvsga4bl3w29n7h
+FileSize: 1528
+NarHash: sha256:1xg8p9s7jzxvxb7maznni005samc91r4wjrpzzvsga4bl3w29n7h
+NarSize: 1528
+References: 6bra21k8nb03inbdy8qk2ashyj6xhcdl-syscall-internal.drv k9map8ma3f064ibw34sr5mrnd818fk35-globals.drv m48r7nsm8wgjy69jg442vc7jjdfmcnl7-write-text-file.kaem yjp7zwabw9xcm6g42736mbhlvcddw410-mescc-tools-extra-1.9.1.drv zlsfxdxsnzp1nzzw113avl2v0s5mgjpr-kaem-1.9.1.drv
+CA: text:sha256:00irs4y7y69h28lrfgw2cbyqn7v7wdwkginakl9f680q22z09slh

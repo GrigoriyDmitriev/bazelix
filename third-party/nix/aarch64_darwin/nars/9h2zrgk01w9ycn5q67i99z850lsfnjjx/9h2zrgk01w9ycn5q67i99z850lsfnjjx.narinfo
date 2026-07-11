@@ -1,0 +1,9 @@
+StorePath: /nix/store/9h2zrgk01w9ycn5q67i99z850lsfnjjx-unpack.drv
+URL: nar/0zbll1vyqimxbiz309q77klxw1pzn7c9zmbl3qj6s9bc3vmf006d.nar
+Compression: none
+FileHash: sha256:0zbll1vyqimxbiz309q77klxw1pzn7c9zmbl3qj6s9bc3vmf006d
+FileSize: 928
+NarHash: sha256:0zbll1vyqimxbiz309q77klxw1pzn7c9zmbl3qj6s9bc3vmf006d
+NarSize: 928
+References: 
+CA: text:sha256:1xbgl732jc3acpmps1bikrsgc4xn6pg9xnc631yip7hpk4yfs60r

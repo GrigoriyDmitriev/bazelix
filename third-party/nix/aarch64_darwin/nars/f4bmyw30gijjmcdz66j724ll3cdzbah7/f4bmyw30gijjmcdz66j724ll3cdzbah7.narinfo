@@ -1,0 +1,9 @@
+StorePath: /nix/store/f4bmyw30gijjmcdz66j724ll3cdzbah7-pypa-build-hook.sh
+URL: nar/158425lnjgdbb52gq7pbwin1nzhgfk7c2rx72hva4z14694ikr5d.nar
+Compression: none
+FileHash: sha256:158425lnjgdbb52gq7pbwin1nzhgfk7c2rx72hva4z14694ikr5d
+FileSize: 800
+NarHash: sha256:158425lnjgdbb52gq7pbwin1nzhgfk7c2rx72hva4z14694ikr5d
+NarSize: 800
+References: 
+CA: fixed:r:sha256:158425lnjgdbb52gq7pbwin1nzhgfk7c2rx72hva4z14694ikr5d

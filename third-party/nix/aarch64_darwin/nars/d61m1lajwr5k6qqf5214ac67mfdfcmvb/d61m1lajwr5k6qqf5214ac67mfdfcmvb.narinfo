@@ -1,0 +1,9 @@
+StorePath: /nix/store/d61m1lajwr5k6qqf5214ac67mfdfcmvb-re2c-4.5.1.drv
+URL: nar/1h4c9k014qja9si8d2cfcynwbivdlfblwyk3s49f4ia4bnrj85m1.nar
+Compression: none
+FileHash: sha256:1h4c9k014qja9si8d2cfcynwbivdlfblwyk3s49f4ia4bnrj85m1
+FileSize: 2288
+NarHash: sha256:1h4c9k014qja9si8d2cfcynwbivdlfblwyk3s49f4ia4bnrj85m1
+NarSize: 2288
+References: 87sqj49g66k5yi1sf51mih5hf61cfb2q-bash-5.3p9.drv ap0a48fvz70xmv8j7zcn7wll1s4wrkq5-source.drv ffz1bwjdzglryqx0pn3jngal4bz66xfh-python3-3.13.13.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh vm3i040rkmzzpxfl3b4p5gzqvc1ng5zb-stdenv-darwin.drv w6rpayb0lc5pbl79wavdqspvhyr14vy9-autoreconf-hook.drv
+CA: text:sha256:0kmhjhqz8zawk68fgrlf6ifv0wni7v2l15sw1cw1nga8pwmxqx1j

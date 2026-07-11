@@ -1,0 +1,9 @@
+StorePath: /nix/store/fj69pic5k2hr161cw3spagly2cspp3x7-main.mk.drv
+URL: nar/1f74bazb94438m938n9abapc19a46smq2kfmvchrhv6ryr6pgq8m.nar
+Compression: none
+FileHash: sha256:1f74bazb94438m938n9abapc19a46smq2kfmvchrhv6ryr6pgq8m
+FileSize: 936
+NarHash: sha256:1f74bazb94438m938n9abapc19a46smq2kfmvchrhv6ryr6pgq8m
+NarSize: 936
+References: 
+CA: text:sha256:030zblmysj66mpbgpsdzj813avqsn1b579xdrb23hyv8bdy252fa

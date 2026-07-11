@@ -1,0 +1,9 @@
+StorePath: /nix/store/a12jwdp6swyb0bzcbmlixi7h0hn3m8qg-mes-libc-0.27.1.drv
+URL: nar/0gh7kj123r9p6abjgcndgxy94yghl86srl0z5yb79ng571bdjmr1.nar
+Compression: none
+FileHash: sha256:0gh7kj123r9p6abjgcndgxy94yghl86srl0z5yb79ng571bdjmr1
+FileSize: 1120
+NarHash: sha256:0gh7kj123r9p6abjgcndgxy94yghl86srl0z5yb79ng571bdjmr1
+NarSize: 1120
+References: 9w2ljzcaf1crccchjhm2rsqqsnk9vnv8-mes-libc-0.27.1-builder.drv pz3m6g7iabylyazm40p363y8795vybf9-mescc-tools-1.9.1.drv yjp7zwabw9xcm6g42736mbhlvcddw410-mescc-tools-extra-1.9.1.drv zlsfxdxsnzp1nzzw113avl2v0s5mgjpr-kaem-1.9.1.drv
+CA: text:sha256:15v2cg023rf2hbc1yzzjy8xciwgkx4y8kf7kclr6jifxcgfq3q29

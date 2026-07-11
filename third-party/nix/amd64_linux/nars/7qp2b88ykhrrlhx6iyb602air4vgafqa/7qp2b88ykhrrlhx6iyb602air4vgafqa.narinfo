@@ -1,0 +1,9 @@
+StorePath: /nix/store/7qp2b88ykhrrlhx6iyb602air4vgafqa-krb5-1.22.2.drv
+URL: nar/15vk91sim0a8wkzjf7mldcn9w514l81balpgp0aiz011vnfi9iz3.nar
+Compression: none
+FileHash: sha256:15vk91sim0a8wkzjf7mldcn9w514l81balpgp0aiz011vnfi9iz3
+FileSize: 4256
+NarHash: sha256:15vk91sim0a8wkzjf7mldcn9w514l81balpgp0aiz011vnfi9iz3
+NarSize: 4256
+References: 2i1w0fsxwyff378p4pabvmj0mn52d25i-CVE-2026-40355-and-CVE-2026-40356.patch 2rsban68q6l7304qwqa2a171cyawd5c6-byacc-20241231.drv 77s1v75kfqa76vlk22aczhajafd85a2c-pkg-config-wrapper-0.29.2.drv 8pf3wji6hg6mh5pfch4g5qai0brcxkii-openssl-3.6.2.drv c7v973kcvhyl92kmmhsi27b63iyh4myv-krb5-1.22.2.tar.gz.drv g7p7rs03xah2w00a142hzas9h4fkwpck-bash-5.3p9.drv h0zjv236avgr7vzsdmkl793y0zfiyzg3-keyutils-1.6.3.drv kgfr6qdn4ihrmpwdzhy30gnih48jd05i-perl-5.42.0.drv l0x59a9gpwqh6rxxx2sxbl5nd72r4bc8-stdenv-linux.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh
+CA: text:sha256:0cdlk6znjgb9nq49bl0189s0pfqc5b35br6zbkxp5iil2hsvcx0a

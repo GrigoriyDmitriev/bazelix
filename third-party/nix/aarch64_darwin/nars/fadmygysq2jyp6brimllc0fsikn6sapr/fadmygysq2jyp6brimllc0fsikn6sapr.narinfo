@@ -1,0 +1,9 @@
+StorePath: /nix/store/fadmygysq2jyp6brimllc0fsikn6sapr-autoconf-2.73.tar.xz.drv
+URL: nar/19j2h5slkqy7wbn3122156sgrz1jxdilz95gswnmdjxyngjgcvxx.nar
+Compression: none
+FileHash: sha256:19j2h5slkqy7wbn3122156sgrz1jxdilz95gswnmdjxyngjgcvxx
+FileSize: 3888
+NarHash: sha256:19j2h5slkqy7wbn3122156sgrz1jxdilz95gswnmdjxyngjgcvxx
+NarSize: 3888
+References: 3xn2i4kbc424wjrjk1mw23fbp6zc3im6-mirrors-list.drv 5iyybv91b30k2hjsfjkiq76837lqk1jx-bootstrap-stage0-stdenv-darwin.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh p3zl5ikknwpx2kkfd7as38ch5hiix4jv-bootstrap-tools.drv vvlgjnnch92k53af32iwim3d7jdxai3y-builder.sh
+CA: text:sha256:0b5g8vjxwhrm0gjzpp14jnghc9lhkdwq4ppql377lkj7fwdj0b2m

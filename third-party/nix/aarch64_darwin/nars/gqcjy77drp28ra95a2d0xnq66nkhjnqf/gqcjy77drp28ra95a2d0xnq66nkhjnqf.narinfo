@@ -1,0 +1,9 @@
+StorePath: /nix/store/gqcjy77drp28ra95a2d0xnq66nkhjnqf-0005-Find-ld64-in-the-store.patch
+URL: nar/1zmpcrvy48qmim0iz9jg2hyp3v0y0s7rxmv7cfs38zbdp218v8v0.nar
+Compression: none
+FileHash: sha256:1zmpcrvy48qmim0iz9jg2hyp3v0y0s7rxmv7cfs38zbdp218v8v0
+FileSize: 784
+NarHash: sha256:1zmpcrvy48qmim0iz9jg2hyp3v0y0s7rxmv7cfs38zbdp218v8v0
+NarSize: 784
+References: 
+CA: fixed:r:sha256:1zmpcrvy48qmim0iz9jg2hyp3v0y0s7rxmv7cfs38zbdp218v8v0

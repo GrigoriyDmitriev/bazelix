@@ -1,0 +1,9 @@
+StorePath: /nix/store/pl273yyx1kv6ylikbh639snq59j8h96g-libxml2-2.15.3.drv
+URL: nar/04dym6mpxfzr0gxwi5rlrvyq8qfdnp7lkgzmrln9zr5wn1v8fvcb.nar
+Compression: none
+FileHash: sha256:04dym6mpxfzr0gxwi5rlrvyq8qfdnp7lkgzmrln9zr5wn1v8fvcb
+FileSize: 2872
+NarHash: sha256:04dym6mpxfzr0gxwi5rlrvyq8qfdnp7lkgzmrln9zr5wn1v8fvcb
+NarSize: 2872
+References: 6cgb46lcvnzjasl1qx1rkds76v00kyrl-find-xml-catalogs-hook.drv 7mq8skw5qdwpypgy5jcci2qxvhmslnvm-pkg-config-wrapper-0.29.2.drv g7p7rs03xah2w00a142hzas9h4fkwpck-bash-5.3p9.drv jsmjmnb4ry9yysx3snavw80rq968a7d5-autoreconf-hook.drv l0x59a9gpwqh6rxxx2sxbl5nd72r4bc8-stdenv-linux.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh zlg0wdqna9pshayq8s2fhhq1f0m8j26j-source.drv
+CA: text:sha256:0x9bn82f11sqwsa1pwa2drcgbdx1fczl281xsmcllq07ggik3gzs

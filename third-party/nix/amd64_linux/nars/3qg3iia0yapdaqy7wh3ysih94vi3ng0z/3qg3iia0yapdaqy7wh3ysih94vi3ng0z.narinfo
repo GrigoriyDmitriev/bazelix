@@ -1,0 +1,9 @@
+StorePath: /nix/store/3qg3iia0yapdaqy7wh3ysih94vi3ng0z-mes-libc.patch.drv
+URL: nar/1r4j4h3wlv0dsj03gsi75cra9awj4cgb59q5cnr88cz895f2fswz.nar
+Compression: none
+FileHash: sha256:1r4j4h3wlv0dsj03gsi75cra9awj4cgb59q5cnr88cz895f2fswz
+FileSize: 992
+NarHash: sha256:1r4j4h3wlv0dsj03gsi75cra9awj4cgb59q5cnr88cz895f2fswz
+NarSize: 992
+References: 
+CA: text:sha256:1kx393kkx5ry9ckmlz0lmy4fv970s4dfzcy3ywfa4ni1g6vlxcn9

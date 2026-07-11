@@ -1,0 +1,9 @@
+StorePath: /nix/store/yzawmmja3azkam2gyf3b0z5a8aafja9m-coreutils-9.11.drv
+URL: nar/0y1lpgxxp6q0lbp2kqvdfjn9qd9p7icjc6f60jrcrzrfdm8bmyiv.nar
+Compression: none
+FileHash: sha256:0y1lpgxxp6q0lbp2kqvdfjn9qd9p7icjc6f60jrcrzrfdm8bmyiv
+FileSize: 6288
+NarHash: sha256:0y1lpgxxp6q0lbp2kqvdfjn9qd9p7icjc6f60jrcrzrfdm8bmyiv
+NarSize: 6288
+References: 0nrb3h17g2hhf8ijisi7frcfvqwhya3w-coreutils-9.11.tar.xz.drv 27vc6p30g8kx97d37b8gvrcmrl7b002l-acl-2.3.2.drv 2lblyyyyr9sppy6c94n4k13w2lagswwl-bootstrap-stage4-stdenv-linux.drv awx8fr4p5rf8ln7516qgvy4kb4glc2l4-perl-5.42.0.drv c7aqxxiba680ccsbgfjh2x7xg35v8qf3-attr-2.5.2.drv gli33wywcb4f8c4bhccvghnjfsr2p1km-gmp-with-cxx-6.3.0.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh pw3f7sq1xmvl8whygy50kwb6jvdh6mbl-xz-5.8.3.drv r989dk196nl9frhnfsa1lb7knhbyjxw6-separate-debug-info.sh shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh z1a6zj82v13glfvrfnhjkpic03y4kppc-bash-static-5.3.drv
+CA: text:sha256:1xac7f7krjxixypai4d7nh7v3zkimsc398wnrki38b0mv74a1n43

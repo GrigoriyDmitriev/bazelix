@@ -1,0 +1,9 @@
+StorePath: /nix/store/f1qmmr4f6mi99xr5bvfrqmynjx9j038p-0001-localedata-allow-reproducible-parallel-install-of-lo.patch
+URL: nar/1vb4ygwxkcwyacgd5vj3iwd3rm4qzl89a4y7ydq2cwaz2hacc4jj.nar
+Compression: none
+FileHash: sha256:1vb4ygwxkcwyacgd5vj3iwd3rm4qzl89a4y7ydq2cwaz2hacc4jj
+FileSize: 1984
+NarHash: sha256:1vb4ygwxkcwyacgd5vj3iwd3rm4qzl89a4y7ydq2cwaz2hacc4jj
+NarSize: 1984
+References: 
+CA: fixed:r:sha256:1vb4ygwxkcwyacgd5vj3iwd3rm4qzl89a4y7ydq2cwaz2hacc4jj

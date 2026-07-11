@@ -1,0 +1,9 @@
+StorePath: /nix/store/6b9v7v02npab086yaba2j4yfqrph5mgp-utils.bash
+URL: nar/1nl4p8hbqvw4plrl6zkm1vq29zvhz4a6536r1z5nhxnmycwy1nx1.nar
+Compression: none
+FileHash: sha256:1nl4p8hbqvw4plrl6zkm1vq29zvhz4a6536r1z5nhxnmycwy1nx1
+FileSize: 5472
+NarHash: sha256:1nl4p8hbqvw4plrl6zkm1vq29zvhz4a6536r1z5nhxnmycwy1nx1
+NarSize: 5472
+References: 
+CA: fixed:r:sha256:1nl4p8hbqvw4plrl6zkm1vq29zvhz4a6536r1z5nhxnmycwy1nx1

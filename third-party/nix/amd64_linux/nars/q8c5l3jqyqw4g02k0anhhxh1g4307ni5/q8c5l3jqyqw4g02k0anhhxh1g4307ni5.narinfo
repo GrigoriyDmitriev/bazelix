@@ -1,0 +1,9 @@
+StorePath: /nix/store/q8c5l3jqyqw4g02k0anhhxh1g4307ni5-mes-src-0.27.1-builder.drv
+URL: nar/1kh29351jfcn7hnx28089hgnrqc7bbw48r9jb8hq9nrkvd0l5j4g.nar
+Compression: none
+FileHash: sha256:1kh29351jfcn7hnx28089hgnrqc7bbw48r9jb8hq9nrkvd0l5j4g
+FileSize: 9096
+NarHash: sha256:1kh29351jfcn7hnx28089hgnrqc7bbw48r9jb8hq9nrkvd0l5j4g
+NarSize: 9096
+References: c5j9vs12r91gg1vm7yzsjq8wf75yx84x-config.h i3jn2ygdzlj9dj3ypxn9my64dy3ykzhi-setjmp_x86_64.c m48r7nsm8wgjy69jg442vc7jjdfmcnl7-write-text-file.kaem pz3m6g7iabylyazm40p363y8795vybf9-mescc-tools-1.9.1.drv wxbms5xmv39yyyqy337w0xylps100055-nyacc-1.09.1.drv yjp7zwabw9xcm6g42736mbhlvcddw410-mescc-tools-extra-1.9.1.drv zkwvl1yljz9gp7zbppzslzdhyq5zwg19-mes-0.27.1.tar.gz.drv zlsfxdxsnzp1nzzw113avl2v0s5mgjpr-kaem-1.9.1.drv
+CA: text:sha256:00y6pp3ssk1q4nqv4qk4m0v52jhyyzlnz88q6ay7zzda0dcafzdk

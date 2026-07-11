@@ -1,0 +1,9 @@
+StorePath: /nix/store/9vfznpw8fbrvvjaky8rkc8lbsay31x56-libgetopt.a.drv
+URL: nar/1vw6id7gj3nhvrhb31cinncxy2h56rw3in7kcrrg29nvzhjgm7cj.nar
+Compression: none
+FileHash: sha256:1vw6id7gj3nhvrhb31cinncxy2h56rw3in7kcrrg29nvzhjgm7cj
+FileSize: 1096
+NarHash: sha256:1vw6id7gj3nhvrhb31cinncxy2h56rw3in7kcrrg29nvzhjgm7cj
+NarSize: 1096
+References: lj67kbyl99ja30x42rfcnbvzqzsxiwrj-libgetopt.a-builder.drv pz3m6g7iabylyazm40p363y8795vybf9-mescc-tools-1.9.1.drv yjp7zwabw9xcm6g42736mbhlvcddw410-mescc-tools-extra-1.9.1.drv zlsfxdxsnzp1nzzw113avl2v0s5mgjpr-kaem-1.9.1.drv
+CA: text:sha256:0m5jbmqbdajd7s4icyrxn4bvlldr0abfmf1g4kkpczla91154id8

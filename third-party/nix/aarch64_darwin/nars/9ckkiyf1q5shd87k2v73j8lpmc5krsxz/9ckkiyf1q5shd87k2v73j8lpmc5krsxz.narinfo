@@ -1,0 +1,9 @@
+StorePath: /nix/store/9ckkiyf1q5shd87k2v73j8lpmc5krsxz-python-remove-tests-dir-hook.sh
+URL: nar/11yw4br6v6wyj9wh0ach11sj6i892xdc6q79wg5cn4k3ssc3d55y.nar
+Compression: none
+FileHash: sha256:11yw4br6v6wyj9wh0ach11sj6i892xdc6q79wg5cn4k3ssc3d55y
+FileSize: 592
+NarHash: sha256:11yw4br6v6wyj9wh0ach11sj6i892xdc6q79wg5cn4k3ssc3d55y
+NarSize: 592
+References: 
+CA: fixed:r:sha256:11yw4br6v6wyj9wh0ach11sj6i892xdc6q79wg5cn4k3ssc3d55y

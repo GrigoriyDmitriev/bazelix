@@ -1,0 +1,9 @@
+StorePath: /nix/store/r1rf2p01za5ckcbz87fjvdnz2mpvy3bz-gmp-6.2.1.tar.xz.drv
+URL: nar/06p2xwvl4mn5ghlr873gv0a2084y4hwsl9acfbn561m26xxm7ai0.nar
+Compression: none
+FileHash: sha256:06p2xwvl4mn5ghlr873gv0a2084y4hwsl9acfbn561m26xxm7ai0
+FileSize: 824
+NarHash: sha256:06p2xwvl4mn5ghlr873gv0a2084y4hwsl9acfbn561m26xxm7ai0
+NarSize: 824
+References: 
+CA: text:sha256:04ylxs290xw5ss24lvp4ccxd3l7dc51w51i7024pab2r4h4wg97i

@@ -1,0 +1,9 @@
+StorePath: /nix/store/fp8n7qdg00rhrm31ag2ip9jazcqh6fgr-wrap-python-hook.drv
+URL: nar/0kvc2kykq1wi9p5c942wakzv870pb7rlkkrwar8c8yjh37sq77a8.nar
+Compression: none
+FileHash: sha256:0kvc2kykq1wi9p5c942wakzv870pb7rlkkrwar8c8yjh37sq77a8
+FileSize: 3632
+NarHash: sha256:0kvc2kykq1wi9p5c942wakzv870pb7rlkkrwar8c8yjh37sq77a8
+NarSize: 3632
+References: 7pklannin3b2frkshrlrl4k4xm43xhzc-bootstrap-stage1-stdenv-darwin.drv d4ybp0ma7zk8nxxsbdqwzj0qf1y0700j-wrap.sh l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh p3zl5ikknwpx2kkfd7as38ch5hiix4jv-bootstrap-tools.drv qb7zamihb7ywsbk8cfqznqvj02057rbf-python3-3.13.13.drv shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh wc81z9s4jap7p71mn5ci7jjgzv16h4pn-make-shell-wrapper-hook.drv
+CA: text:sha256:14vsm9hy5yniak88ihhm5prm21y13mbb8pwsb520jgncgfa75vjn

@@ -1,0 +1,9 @@
+StorePath: /nix/store/fqiw7a12nxq3k7mnw9y0gq89b7d6glmr-setup-hook.sh.drv
+URL: nar/0d6lk6zsd5zyclliss5z8ighbg1qali1vqxh60y0v7mzj9r52nqf.nar
+Compression: none
+FileHash: sha256:0d6lk6zsd5zyclliss5z8ighbg1qali1vqxh60y0v7mzj9r52nqf
+FileSize: 2328
+NarHash: sha256:0d6lk6zsd5zyclliss5z8ighbg1qali1vqxh60y0v7mzj9r52nqf
+NarSize: 2328
+References: bxlz3hzl8k02rnxpgml6krqkrnpird91-stdenv-linux.drv g7p7rs03xah2w00a142hzas9h4fkwpck-bash-5.3p9.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh zi0m9pfmvy5lw89x7a8x674rm99i8qiq-setup-hook.sh
+CA: text:sha256:1v5ml1fdc7dsz9dgvainj9racvcs8xjf43rqjvs4lf0gqlnk7zds

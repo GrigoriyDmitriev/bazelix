@@ -1,0 +1,9 @@
+StorePath: /nix/store/4ychsxk19vnw9q0dg80bwrswgs2a5780-proctab.patch
+URL: nar/19hxvbjnrmmqbs6fx0hx9yb4hkn6cj60idwxmlx4m497zas39p12.nar
+Compression: none
+FileHash: sha256:19hxvbjnrmmqbs6fx0hx9yb4hkn6cj60idwxmlx4m497zas39p12
+FileSize: 384
+NarHash: sha256:19hxvbjnrmmqbs6fx0hx9yb4hkn6cj60idwxmlx4m497zas39p12
+NarSize: 384
+References: 
+CA: fixed:r:sha256:19hxvbjnrmmqbs6fx0hx9yb4hkn6cj60idwxmlx4m497zas39p12

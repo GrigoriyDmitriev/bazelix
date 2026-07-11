@@ -1,0 +1,9 @@
+StorePath: /nix/store/6k4n3g5jahyxqn6m7bdviydxibzp7xx1-playtests-darwin.patch
+URL: nar/105cwqxib188bdm6s432dpii5k40z6xfibdjavcsv7nrqmi4wf8c.nar
+Compression: none
+FileHash: sha256:105cwqxib188bdm6s432dpii5k40z6xfibdjavcsv7nrqmi4wf8c
+FileSize: 1080
+NarHash: sha256:105cwqxib188bdm6s432dpii5k40z6xfibdjavcsv7nrqmi4wf8c
+NarSize: 1080
+References: 
+CA: fixed:r:sha256:105cwqxib188bdm6s432dpii5k40z6xfibdjavcsv7nrqmi4wf8c

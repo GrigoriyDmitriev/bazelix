@@ -1,0 +1,9 @@
+StorePath: /nix/store/pj3nw76n4ah3qq6znqrgfha3bk2cc6r3-patchutils-0.4.2.drv
+URL: nar/0awdixd4krjf9ziwh1av8k9hjs50jn6x9zvk54s9bi11g43g81gb.nar
+Compression: none
+FileHash: sha256:0awdixd4krjf9ziwh1av8k9hjs50jn6x9zvk54s9bi11g43g81gb
+FileSize: 3224
+NarHash: sha256:0awdixd4krjf9ziwh1av8k9hjs50jn6x9zvk54s9bi11g43g81gb
+NarSize: 3224
+References: 4j4l1gkzxsw1m4p014frf42bbzmza8zs-bash-5.3p9.drv a3npar10pbn4zwdkxk1sf8mibj7dkqnd-make-shell-wrapper-hook.drv b8znwq3gri3bjqwnjv95jy76329pcwsp-Make-grepdiff1-test-case-pcre-aware.patch dnqn2jc2995h60k89xcyfylybxkmph2i-bootstrap-stage2-stdenv-darwin.drv fz62pskw7fka0b8xk7dzhrhhgrrqn3fr-getenv-signature.patch hk1vvlxvkn14s65vw776m3d65kgn9y0n-patchutils-0.4.2.tar.xz.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh lahdr6z387ssb9pvjixvdzf8866b549l-perl-5.42.0.drv qb7zamihb7ywsbk8cfqznqvj02057rbf-python3-3.13.13.drv shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh
+CA: text:sha256:15iymm13y32g1mcjjxw3027fc0sh6awzscsa96zqz8w3laa6lgc1

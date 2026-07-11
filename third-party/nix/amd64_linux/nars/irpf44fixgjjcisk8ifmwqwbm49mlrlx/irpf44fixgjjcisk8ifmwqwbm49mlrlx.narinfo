@@ -1,0 +1,9 @@
+StorePath: /nix/store/irpf44fixgjjcisk8ifmwqwbm49mlrlx-mes-m2-libs-0.27.1-builder.drv
+URL: nar/1niih1riksx6l78dhncwkblqm7rvps3i6gjh2rcnxv54p2f3lmhk.nar
+Compression: none
+FileHash: sha256:1niih1riksx6l78dhncwkblqm7rvps3i6gjh2rcnxv54p2f3lmhk
+FileSize: 2520
+NarHash: sha256:1niih1riksx6l78dhncwkblqm7rvps3i6gjh2rcnxv54p2f3lmhk
+NarSize: 2520
+References: 037vygj573j4f43vw934yzayjzmxyqjw-mes-libc-mini-0.27.1.drv 5zga9hbg59nhww93dfwqdx6xc1q81pif-crt1.drv a12jwdp6swyb0bzcbmlixi7h0hn3m8qg-mes-libc-0.27.1.drv a609q8xwsiqmbq4vf1r2cg9kmw0h9nxc-mes-libc+tcc-0.27.1.drv m48r7nsm8wgjy69jg442vc7jjdfmcnl7-write-text-file.kaem v0y90g5sah7n98g296v65xlnwb00vbsq-mes-libmescc-0.27.1.drv yjp7zwabw9xcm6g42736mbhlvcddw410-mescc-tools-extra-1.9.1.drv zlsfxdxsnzp1nzzw113avl2v0s5mgjpr-kaem-1.9.1.drv
+CA: text:sha256:0wpan9akfap6cm2pgi07mkjnkzl1zgvbibqhyp2zfk04426y2f3i

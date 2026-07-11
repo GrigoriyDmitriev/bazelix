@@ -1,0 +1,9 @@
+StorePath: /nix/store/pxw263b3kwxk1fbn3s210c5hk6mp78cs-script-fix-backwards-compat.patch.drv
+URL: nar/0m8khx937mmdf9z67f8awj3jj3gwgc92vav7h7mb8r9f1y6paj9a.nar
+Compression: none
+FileHash: sha256:0m8khx937mmdf9z67f8awj3jj3gwgc92vav7h7mb8r9f1y6paj9a
+FileSize: 968
+NarHash: sha256:0m8khx937mmdf9z67f8awj3jj3gwgc92vav7h7mb8r9f1y6paj9a
+NarSize: 968
+References: 
+CA: text:sha256:1hf6hbh86bg2k2ryjzdv6jy18bbrk9a4c64xkmrb034nq316lp8c

@@ -1,0 +1,9 @@
+StorePath: /nix/store/xp4239xk0iiba8z35i58i9jk4wljs517-closedir.drv
+URL: nar/1cf5myd0g1a7y9qcc5hki842i3w1kmdnwaqkjw703d1yv4cqjg39.nar
+Compression: none
+FileHash: sha256:1cf5myd0g1a7y9qcc5hki842i3w1kmdnwaqkjw703d1yv4cqjg39
+FileSize: 1080
+NarHash: sha256:1cf5myd0g1a7y9qcc5hki842i3w1kmdnwaqkjw703d1yv4cqjg39
+NarSize: 1080
+References: agfp8f5mwgq3pvqla0gsh6zpycjjjbff-closedir-builder.drv pz3m6g7iabylyazm40p363y8795vybf9-mescc-tools-1.9.1.drv yjp7zwabw9xcm6g42736mbhlvcddw410-mescc-tools-extra-1.9.1.drv zlsfxdxsnzp1nzzw113avl2v0s5mgjpr-kaem-1.9.1.drv
+CA: text:sha256:0wflx6wkcs99br8i3d3r48s7ld28dg9dx27j8m6m91p07lrh3l37

@@ -1,0 +1,9 @@
+StorePath: /nix/store/nhwyvax1vdfd9hkvwb8cjhfsw8q19sd7-re2c-4.5.1.drv
+URL: nar/0gpgh7dlrxflnmwkfpvkdai5bvyzfkbaqg53f1cl755j3mc2ycnb.nar
+Compression: none
+FileHash: sha256:0gpgh7dlrxflnmwkfpvkdai5bvyzfkbaqg53f1cl755j3mc2ycnb
+FileSize: 2024
+NarHash: sha256:0gpgh7dlrxflnmwkfpvkdai5bvyzfkbaqg53f1cl755j3mc2ycnb
+NarSize: 2024
+References: d8rrzn9gg475brqyfpdaa3w76gzwmvx4-python3-3.13.13.drv g7p7rs03xah2w00a142hzas9h4fkwpck-bash-5.3p9.drv jn55pg4jyizg66j17fgmq5pzs6zmm4yp-source.drv jsmjmnb4ry9yysx3snavw80rq968a7d5-autoreconf-hook.drv l0x59a9gpwqh6rxxx2sxbl5nd72r4bc8-stdenv-linux.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh
+CA: text:sha256:0r1i34i2kzimvc4k9jisgz7b6pl08c53y6mfp5s07yfccr32fhzw

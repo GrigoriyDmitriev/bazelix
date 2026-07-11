@@ -1,0 +1,9 @@
+StorePath: /nix/store/giffxpxvvdncny4f42vbv6ndmv6z7q7d-fprintf.drv
+URL: nar/0wlb7by8c272kgncfa9aqq8cqp0813qkshry79828ka78lx1112s.nar
+Compression: none
+FileHash: sha256:0wlb7by8c272kgncfa9aqq8cqp0813qkshry79828ka78lx1112s
+FileSize: 1080
+NarHash: sha256:0wlb7by8c272kgncfa9aqq8cqp0813qkshry79828ka78lx1112s
+NarSize: 1080
+References: 7fsmyydkmaza3z37m84xdcg1r7dz0rmy-fprintf-builder.drv pz3m6g7iabylyazm40p363y8795vybf9-mescc-tools-1.9.1.drv yjp7zwabw9xcm6g42736mbhlvcddw410-mescc-tools-extra-1.9.1.drv zlsfxdxsnzp1nzzw113avl2v0s5mgjpr-kaem-1.9.1.drv
+CA: text:sha256:066w7hnxr19whh2ynmnvjv7m0vbcnbaj7kzcqkp6r8y5fc32b3i2

@@ -1,0 +1,9 @@
+StorePath: /nix/store/73qy0kda2d5qmnczfh7qqyq1acp62vbq-0008-Fix-configure.ac-not-finding-AR-with-target-prefix.patch
+URL: nar/06pihklpl4p2dh8girnipzcl49s8zdpfpq83kmncgynz1xhg1xbm.nar
+Compression: none
+FileHash: sha256:06pihklpl4p2dh8girnipzcl49s8zdpfpq83kmncgynz1xhg1xbm
+FileSize: 1224
+NarHash: sha256:06pihklpl4p2dh8girnipzcl49s8zdpfpq83kmncgynz1xhg1xbm
+NarSize: 1224
+References: 
+CA: fixed:r:sha256:06pihklpl4p2dh8girnipzcl49s8zdpfpq83kmncgynz1xhg1xbm

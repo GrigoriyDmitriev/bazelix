@@ -1,0 +1,9 @@
+StorePath: /nix/store/xp44d2n12ax777agfzgwqigzmsxndrwa-0010-Add-vendored-libtapi-to-the-ld64-build.patch
+URL: nar/1yjm0c49nj7lwpvp8k7zlw40m8l36jk2zs0122j7z7bpfm48dvfs.nar
+Compression: none
+FileHash: sha256:1yjm0c49nj7lwpvp8k7zlw40m8l36jk2zs0122j7z7bpfm48dvfs
+FileSize: 2816
+NarHash: sha256:1yjm0c49nj7lwpvp8k7zlw40m8l36jk2zs0122j7z7bpfm48dvfs
+NarSize: 2816
+References: 
+CA: fixed:r:sha256:1yjm0c49nj7lwpvp8k7zlw40m8l36jk2zs0122j7z7bpfm48dvfs

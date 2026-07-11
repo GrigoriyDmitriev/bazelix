@@ -1,0 +1,9 @@
+StorePath: /nix/store/srnw34vbzgg0vrliaryijrc9ak4myjfp-0002-Add-compile_stubs.h-using-Clang-s-embed-extension-fo.patch
+URL: nar/0mrdyw0ha608i81cg1r1bx799aba2pi81ff03cd4lw43v0070xn6.nar
+Compression: none
+FileHash: sha256:0mrdyw0ha608i81cg1r1bx799aba2pi81ff03cd4lw43v0070xn6
+FileSize: 952
+NarHash: sha256:0mrdyw0ha608i81cg1r1bx799aba2pi81ff03cd4lw43v0070xn6
+NarSize: 952
+References: 
+CA: fixed:r:sha256:0mrdyw0ha608i81cg1r1bx799aba2pi81ff03cd4lw43v0070xn6

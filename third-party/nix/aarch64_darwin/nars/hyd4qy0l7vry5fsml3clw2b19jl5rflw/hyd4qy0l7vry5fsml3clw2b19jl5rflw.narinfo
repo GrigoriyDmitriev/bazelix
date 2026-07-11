@@ -1,0 +1,9 @@
+StorePath: /nix/store/hyd4qy0l7vry5fsml3clw2b19jl5rflw-flex-2.6.4.tar.gz.drv
+URL: nar/15cac315xhc2a3cd9c67xybz9lyfqb5fcmqxh2i98cn1gy4dw1dn.nar
+Compression: none
+FileHash: sha256:15cac315xhc2a3cd9c67xybz9lyfqb5fcmqxh2i98cn1gy4dw1dn
+FileSize: 3968
+NarHash: sha256:15cac315xhc2a3cd9c67xybz9lyfqb5fcmqxh2i98cn1gy4dw1dn
+NarSize: 3968
+References: 2x42nh03jl983ym83xq1g0zx2aqyan0a-curl-8.20.0.drv 42irwap5c3jg2cr8gdycr91slhdw1rvi-mirrors-list.drv 87sqj49g66k5yi1sf51mih5hf61cfb2q-bash-5.3p9.drv hwnbm0fr95vv6fz8mzp78nhyjjdfqv8v-stdenv-darwin.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh vvlgjnnch92k53af32iwim3d7jdxai3y-builder.sh
+CA: text:sha256:1xaz2rqyb30jgp3v2b7ca78jfx40nhzzx8f98llhyp1vqaarnmjm

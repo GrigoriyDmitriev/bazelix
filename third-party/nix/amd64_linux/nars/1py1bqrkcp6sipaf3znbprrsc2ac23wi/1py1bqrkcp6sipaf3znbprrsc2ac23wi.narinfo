@@ -1,0 +1,9 @@
+StorePath: /nix/store/1py1bqrkcp6sipaf3znbprrsc2ac23wi-gnulib-float-h-tests-port-to-C23-PowerPC-GCC.patch
+URL: nar/1azgjr2zq9s71nf4n1idc16q4rl4rv9qaxpbnacdk0bnsy2nr2ig.nar
+Compression: none
+FileHash: sha256:1azgjr2zq9s71nf4n1idc16q4rl4rv9qaxpbnacdk0bnsy2nr2ig
+FileSize: 9888
+NarHash: sha256:1azgjr2zq9s71nf4n1idc16q4rl4rv9qaxpbnacdk0bnsy2nr2ig
+NarSize: 9888
+References: 
+CA: fixed:r:sha256:1azgjr2zq9s71nf4n1idc16q4rl4rv9qaxpbnacdk0bnsy2nr2ig

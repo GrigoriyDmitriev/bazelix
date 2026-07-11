@@ -1,0 +1,9 @@
+StorePath: /nix/store/ywrp0b1pbk385np7f6hdlrnl3rpssp1i-cacert-blocklist.txt.drv
+URL: nar/1fysgqj0b67snccgkrwbabrpk2s5chw0s0pi41v2w3cn42kg4d0m.nar
+Compression: none
+FileHash: sha256:1fysgqj0b67snccgkrwbabrpk2s5chw0s0pi41v2w3cn42kg4d0m
+FileSize: 1904
+NarHash: sha256:1fysgqj0b67snccgkrwbabrpk2s5chw0s0pi41v2w3cn42kg4d0m
+NarSize: 1904
+References: bxlz3hzl8k02rnxpgml6krqkrnpird91-stdenv-linux.drv g7p7rs03xah2w00a142hzas9h4fkwpck-bash-5.3p9.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh
+CA: text:sha256:0jg4pnr78lmab5rnmgcpw7kv2h8y15c6fj6dh0sdac7qy5xmh3zn

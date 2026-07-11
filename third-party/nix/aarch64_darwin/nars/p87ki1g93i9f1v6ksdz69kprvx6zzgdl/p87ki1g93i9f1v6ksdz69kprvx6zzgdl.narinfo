@@ -1,0 +1,9 @@
+StorePath: /nix/store/p87ki1g93i9f1v6ksdz69kprvx6zzgdl-CVE-2022-28805.patch
+URL: nar/1fx5fidlqz2w49j019wlafxkrwhv87mxl1y73xn6qfic33xj68f3.nar
+Compression: none
+FileHash: sha256:1fx5fidlqz2w49j019wlafxkrwhv87mxl1y73xn6qfic33xj68f3
+FileSize: 512
+NarHash: sha256:1fx5fidlqz2w49j019wlafxkrwhv87mxl1y73xn6qfic33xj68f3
+NarSize: 512
+References: 
+CA: fixed:r:sha256:1fx5fidlqz2w49j019wlafxkrwhv87mxl1y73xn6qfic33xj68f3

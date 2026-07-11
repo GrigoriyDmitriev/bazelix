@@ -1,0 +1,9 @@
+StorePath: /nix/store/axkmfgaz8nvjw8q0l0d1bhm7glqjjb7j-nghttp2-1.69.0.tar.bz2.drv
+URL: nar/1nllknvd3xlm1rwawahz4m7aiavw9vzcjazd4xpkjs2ax76jb12f.nar
+Compression: none
+FileHash: sha256:1nllknvd3xlm1rwawahz4m7aiavw9vzcjazd4xpkjs2ax76jb12f
+FileSize: 912
+NarHash: sha256:1nllknvd3xlm1rwawahz4m7aiavw9vzcjazd4xpkjs2ax76jb12f
+NarSize: 912
+References: 
+CA: text:sha256:1aqz4kaa8bhm4dn2486336is8v36mfpaxn4ah3ydf14rsaxp2nvd

@@ -1,0 +1,9 @@
+StorePath: /nix/store/9vrzwy9pprd5gcl6kyrdn593cwfjj384-source
+URL: nar/02ynpnzfbvwkcs2n62xl9v2lkniv25ghkjszbk3vg61vpz6jb92b.nar
+Compression: none
+FileHash: sha256:02ynpnzfbvwkcs2n62xl9v2lkniv25ghkjszbk3vg61vpz6jb92b
+FileSize: 23648
+NarHash: sha256:02ynpnzfbvwkcs2n62xl9v2lkniv25ghkjszbk3vg61vpz6jb92b
+NarSize: 23648
+References: 
+CA: fixed:r:sha256:02ynpnzfbvwkcs2n62xl9v2lkniv25ghkjszbk3vg61vpz6jb92b

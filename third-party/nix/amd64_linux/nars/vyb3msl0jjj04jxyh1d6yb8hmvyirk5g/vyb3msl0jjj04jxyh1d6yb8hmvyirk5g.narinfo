@@ -1,0 +1,9 @@
+StorePath: /nix/store/vyb3msl0jjj04jxyh1d6yb8hmvyirk5g-patchelf-0.15.2.drv
+URL: nar/0ijx38k6micnfn52swy61v0ld1zxg56wy8j8gbylk477v3lsff38.nar
+Compression: none
+FileHash: sha256:0ijx38k6micnfn52swy61v0ld1zxg56wy8j8gbylk477v3lsff38
+FileSize: 1976
+NarHash: sha256:0ijx38k6micnfn52swy61v0ld1zxg56wy8j8gbylk477v3lsff38
+NarSize: 1976
+References: 0i89ydplmfyhw5rykihdpcr1ndki1bp3-patchelf-0.15.2.tar.bz2.drv 2lblyyyyr9sppy6c94n4k13w2lagswwl-bootstrap-stage4-stdenv-linux.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh v7ihfx32zv7bdha6i9dd6a3r0knzs8j3-setup-hook.sh z1a6zj82v13glfvrfnhjkpic03y4kppc-bash-static-5.3.drv
+CA: text:sha256:1xig9l2x0axvdyp24izz1ir4ajsnp29fr85yi6i27ihzrip8gdfy

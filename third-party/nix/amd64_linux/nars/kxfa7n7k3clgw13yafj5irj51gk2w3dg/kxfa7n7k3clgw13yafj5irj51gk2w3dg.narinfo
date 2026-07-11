@@ -1,0 +1,9 @@
+StorePath: /nix/store/kxfa7n7k3clgw13yafj5irj51gk2w3dg-c++tools-dont-check-enable-default-pie.patch
+URL: nar/028cfi8alq57ywg1yqcrm4d5q8i7q28rwsgc55z8x00syjcs3ang.nar
+Compression: none
+FileHash: sha256:028cfi8alq57ywg1yqcrm4d5q8i7q28rwsgc55z8x00syjcs3ang
+FileSize: 2784
+NarHash: sha256:028cfi8alq57ywg1yqcrm4d5q8i7q28rwsgc55z8x00syjcs3ang
+NarSize: 2784
+References: 
+CA: fixed:r:sha256:028cfi8alq57ywg1yqcrm4d5q8i7q28rwsgc55z8x00syjcs3ang

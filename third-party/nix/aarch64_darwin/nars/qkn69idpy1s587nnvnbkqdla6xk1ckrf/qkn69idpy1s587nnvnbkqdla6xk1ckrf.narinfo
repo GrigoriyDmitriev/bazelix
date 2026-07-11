@@ -1,0 +1,9 @@
+StorePath: /nix/store/qkn69idpy1s587nnvnbkqdla6xk1ckrf-0001-Always-use-write-instead-of-mmap.patch
+URL: nar/00hg1zpshwigya48ay64148y3h4a2jdydsxrinch93si5zdk0d7g.nar
+Compression: none
+FileHash: sha256:00hg1zpshwigya48ay64148y3h4a2jdydsxrinch93si5zdk0d7g
+FileSize: 1776
+NarHash: sha256:00hg1zpshwigya48ay64148y3h4a2jdydsxrinch93si5zdk0d7g
+NarSize: 1776
+References: 
+CA: fixed:r:sha256:00hg1zpshwigya48ay64148y3h4a2jdydsxrinch93si5zdk0d7g

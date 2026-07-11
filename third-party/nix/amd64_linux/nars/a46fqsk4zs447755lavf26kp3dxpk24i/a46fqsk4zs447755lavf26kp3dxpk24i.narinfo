@@ -1,0 +1,9 @@
+StorePath: /nix/store/a46fqsk4zs447755lavf26kp3dxpk24i-gzip-static-get-version-1.14.drv
+URL: nar/030x31ahcj7rd9f1id8lskbawdnsam8ysvnm7jsym56kfdb13y9v.nar
+Compression: none
+FileHash: sha256:030x31ahcj7rd9f1id8lskbawdnsam8ysvnm7jsym56kfdb13y9v
+FileSize: 1256
+NarHash: sha256:030x31ahcj7rd9f1id8lskbawdnsam8ysvnm7jsym56kfdb13y9v
+NarSize: 1256
+References: 70acbfgbz5cxsx4sqzcnj8qaqhb4i9ay-bash-builder.sh jm8c5a9ysfm3fckryllnl6pd3nm1hd17-bootstrap-coreutils-musl-9.10.drv v8jl1cziqai2qqgn0axr9cv3masm5nb5-bash-5.3.drv vx4j21115j102bdd8wf5yf0x6qbpzwar-gzip-static-1.14.drv
+CA: text:sha256:018pjqmvj70cyfwz1fhwhxc9b8l5if7w531rs2wpvacpqncnypqg

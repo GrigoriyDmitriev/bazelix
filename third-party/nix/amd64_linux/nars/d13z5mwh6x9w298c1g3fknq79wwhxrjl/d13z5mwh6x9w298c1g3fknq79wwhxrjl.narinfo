@@ -1,0 +1,9 @@
+StorePath: /nix/store/d13z5mwh6x9w298c1g3fknq79wwhxrjl-gnutar-1.35.drv
+URL: nar/1ijv3gxkh1lnfgf1sr2kj7kmzxxpp3ypqvpjf7lkjnmbj9nlhx3l.nar
+Compression: none
+FileHash: sha256:1ijv3gxkh1lnfgf1sr2kj7kmzxxpp3ypqvpjf7lkjnmbj9nlhx3l
+FileSize: 2448
+NarHash: sha256:1ijv3gxkh1lnfgf1sr2kj7kmzxxpp3ypqvpjf7lkjnmbj9nlhx3l
+NarSize: 2448
+References: 27vc6p30g8kx97d37b8gvrcmrl7b002l-acl-2.3.2.drv 2lblyyyyr9sppy6c94n4k13w2lagswwl-bootstrap-stage4-stdenv-linux.drv 72cmq1ms8qih2svpnw3v1rs9a035h2gy-tar-1.35.tar.xz.drv j7bd2a4fafw9rchrf1ag9xf920g37kk7-link-libiconv.patch l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh nqc5mrlpxwilh5k20z55x2y4scah8gz0-autoreconf-hook.drv pw4akdxr4ns11y0wmnmvlsrrisl54wk7-version-check-hook.drv shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh z1a6zj82v13glfvrfnhjkpic03y4kppc-bash-static-5.3.drv
+CA: text:sha256:1ss1gzqs43dr7vxin6j3z3j4n4r63ng78w3br9dir09ifsa51a8y

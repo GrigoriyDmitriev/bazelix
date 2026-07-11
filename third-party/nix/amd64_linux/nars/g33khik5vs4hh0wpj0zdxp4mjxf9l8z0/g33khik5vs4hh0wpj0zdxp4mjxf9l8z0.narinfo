@@ -1,0 +1,9 @@
+StorePath: /nix/store/g33khik5vs4hh0wpj0zdxp4mjxf9l8z0-0002-ax_check_glx.m4-properly-quote-m4_fatal.patch
+URL: nar/0w96rrymgl2h2y90shs2p9zrxza1ixm4w1y4lddl4mc0axc85ay1.nar
+Compression: none
+FileHash: sha256:0w96rrymgl2h2y90shs2p9zrxza1ixm4w1y4lddl4mc0axc85ay1
+FileSize: 1248
+NarHash: sha256:0w96rrymgl2h2y90shs2p9zrxza1ixm4w1y4lddl4mc0axc85ay1
+NarSize: 1248
+References: 
+CA: fixed:r:sha256:0w96rrymgl2h2y90shs2p9zrxza1ixm4w1y4lddl4mc0axc85ay1

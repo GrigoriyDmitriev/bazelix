@@ -1,0 +1,9 @@
+StorePath: /nix/store/4fi5xvzq940y4fyag9sf3swmd04x23hn-getcwd-builder.drv
+URL: nar/0sv4ldmiqvxpdakx550va747a6gcvdlwk93sm9ldbw16sh7nhnvh.nar
+Compression: none
+FileHash: sha256:0sv4ldmiqvxpdakx550va747a6gcvdlwk93sm9ldbw16sh7nhnvh
+FileSize: 1520
+NarHash: sha256:0sv4ldmiqvxpdakx550va747a6gcvdlwk93sm9ldbw16sh7nhnvh
+NarSize: 1520
+References: h6pi2cyw7j5liy0fbzq8i1ippcqwdjd3-mes-src-0.27.1.drv m48r7nsm8wgjy69jg442vc7jjdfmcnl7-write-text-file.kaem yjp7zwabw9xcm6g42736mbhlvcddw410-mescc-tools-extra-1.9.1.drv zlsfxdxsnzp1nzzw113avl2v0s5mgjpr-kaem-1.9.1.drv
+CA: text:sha256:1q0jdqmvjg991vi15b4vi7dxg8zis59jbdqxn7riahzb2i97d8aj

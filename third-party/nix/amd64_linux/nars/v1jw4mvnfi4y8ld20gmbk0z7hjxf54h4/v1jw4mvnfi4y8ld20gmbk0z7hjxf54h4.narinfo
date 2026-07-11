@@ -1,0 +1,9 @@
+StorePath: /nix/store/v1jw4mvnfi4y8ld20gmbk0z7hjxf54h4-fix-musl-nsenter.patch.drv
+URL: nar/1jkxsr18dcvg5j82sxjpckzmjdj4v3qdn8w40813hlgr9xspi0p6.nar
+Compression: none
+FileHash: sha256:1jkxsr18dcvg5j82sxjpckzmjdj4v3qdn8w40813hlgr9xspi0p6
+FileSize: 936
+NarHash: sha256:1jkxsr18dcvg5j82sxjpckzmjdj4v3qdn8w40813hlgr9xspi0p6
+NarSize: 936
+References: 
+CA: text:sha256:1ysn4vpk0jqrs6b5kb0l1wfc0l0rcw8m9ibxi3wlnpq59xzh3iwd

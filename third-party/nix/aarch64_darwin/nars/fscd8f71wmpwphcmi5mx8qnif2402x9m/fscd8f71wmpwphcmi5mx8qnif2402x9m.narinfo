@@ -1,0 +1,9 @@
+StorePath: /nix/store/fscd8f71wmpwphcmi5mx8qnif2402x9m-run_setup.py
+URL: nar/05b4b371vl5bbccn70ysfhab5kdnwlpfrdlszl9fihn817f3b723.nar
+Compression: none
+FileHash: sha256:05b4b371vl5bbccn70ysfhab5kdnwlpfrdlszl9fihn817f3b723
+FileSize: 304
+NarHash: sha256:05b4b371vl5bbccn70ysfhab5kdnwlpfrdlszl9fihn817f3b723
+NarSize: 304
+References: 
+CA: fixed:r:sha256:05b4b371vl5bbccn70ysfhab5kdnwlpfrdlszl9fihn817f3b723

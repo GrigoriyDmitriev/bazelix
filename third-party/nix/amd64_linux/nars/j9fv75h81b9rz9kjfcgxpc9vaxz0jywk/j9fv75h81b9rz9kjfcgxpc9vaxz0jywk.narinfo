@@ -1,0 +1,9 @@
+StorePath: /nix/store/j9fv75h81b9rz9kjfcgxpc9vaxz0jywk-ed-1.22.5.tar.lz.drv
+URL: nar/04wk4h92w83psql0ygy0hibw5s0jwf210zb839ivl1xj67l7pvzw.nar
+Compression: none
+FileHash: sha256:04wk4h92w83psql0ygy0hibw5s0jwf210zb839ivl1xj67l7pvzw
+FileSize: 824
+NarHash: sha256:04wk4h92w83psql0ygy0hibw5s0jwf210zb839ivl1xj67l7pvzw
+NarSize: 824
+References: 
+CA: text:sha256:0jalhwnn1k9a033qb44aan37v0j93x4dhipy4qc0ifr2d9n4sxsr

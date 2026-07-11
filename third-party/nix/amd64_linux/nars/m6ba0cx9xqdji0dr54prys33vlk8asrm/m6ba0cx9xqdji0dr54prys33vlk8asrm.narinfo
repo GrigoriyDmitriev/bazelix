@@ -1,0 +1,9 @@
+StorePath: /nix/store/m6ba0cx9xqdji0dr54prys33vlk8asrm-python-output-dist-hook.sh
+URL: nar/10520bb9jkx39xlxajwasn24md3zs0lgbgq9blxpsf7fkfqg5i69.nar
+Compression: none
+FileHash: sha256:10520bb9jkx39xlxajwasn24md3zs0lgbgq9blxpsf7fkfqg5i69
+FileSize: 856
+NarHash: sha256:10520bb9jkx39xlxajwasn24md3zs0lgbgq9blxpsf7fkfqg5i69
+NarSize: 856
+References: 
+CA: fixed:r:sha256:10520bb9jkx39xlxajwasn24md3zs0lgbgq9blxpsf7fkfqg5i69

@@ -1,0 +1,9 @@
+StorePath: /nix/store/571k68jbv2qj9q1kh6g1wmq80d7r85b0-0002-Change-usr-share-zoneinfo-to-etc-zoneinfo.patch
+URL: nar/195sh8wfhisvjjsdljmjzigld24jlg1mg60bz0jx3h5lafapf3ar.nar
+Compression: none
+FileHash: sha256:195sh8wfhisvjjsdljmjzigld24jlg1mg60bz0jx3h5lafapf3ar
+FileSize: 7032
+NarHash: sha256:195sh8wfhisvjjsdljmjzigld24jlg1mg60bz0jx3h5lafapf3ar
+NarSize: 7032
+References: 
+CA: fixed:r:sha256:195sh8wfhisvjjsdljmjzigld24jlg1mg60bz0jx3h5lafapf3ar

@@ -1,0 +1,9 @@
+StorePath: /nix/store/agsl5l6inmhgyggscpcn5ng2f1943b2j-memmove-builder.drv
+URL: nar/1flkgxrvl6iladixn62p6jnaprbarm0illl1gj6zz7hbk9nr3k0i.nar
+Compression: none
+FileHash: sha256:1flkgxrvl6iladixn62p6jnaprbarm0illl1gj6zz7hbk9nr3k0i
+FileSize: 1528
+NarHash: sha256:1flkgxrvl6iladixn62p6jnaprbarm0illl1gj6zz7hbk9nr3k0i
+NarSize: 1528
+References: h6pi2cyw7j5liy0fbzq8i1ippcqwdjd3-mes-src-0.27.1.drv m48r7nsm8wgjy69jg442vc7jjdfmcnl7-write-text-file.kaem yjp7zwabw9xcm6g42736mbhlvcddw410-mescc-tools-extra-1.9.1.drv zlsfxdxsnzp1nzzw113avl2v0s5mgjpr-kaem-1.9.1.drv
+CA: text:sha256:0m84kzjfpnf429v53pjrkj48144h5r1r3sxn4nawfw7m5lgih2ra

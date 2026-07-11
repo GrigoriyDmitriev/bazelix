@@ -1,0 +1,9 @@
+StorePath: /nix/store/ki11x7l8q1b5ppzqv5gavm15xpp7p1jl-pyproject_hooks-1.2.0.tar.gz.drv
+URL: nar/1ffxh10jan25wbzgg6knii9cx0qi3cnmilahl7ayi3hsc46n2dax.nar
+Compression: none
+FileHash: sha256:1ffxh10jan25wbzgg6knii9cx0qi3cnmilahl7ayi3hsc46n2dax
+FileSize: 3928
+NarHash: sha256:1ffxh10jan25wbzgg6knii9cx0qi3cnmilahl7ayi3hsc46n2dax
+NarSize: 3928
+References: 3xn2i4kbc424wjrjk1mw23fbp6zc3im6-mirrors-list.drv 5iyybv91b30k2hjsfjkiq76837lqk1jx-bootstrap-stage0-stdenv-darwin.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh p3zl5ikknwpx2kkfd7as38ch5hiix4jv-bootstrap-tools.drv vvlgjnnch92k53af32iwim3d7jdxai3y-builder.sh
+CA: text:sha256:186yzx7rq8zffj41fg0jhn6k6nrgi99fsgy0wbnzpfx2rx7ci0dn

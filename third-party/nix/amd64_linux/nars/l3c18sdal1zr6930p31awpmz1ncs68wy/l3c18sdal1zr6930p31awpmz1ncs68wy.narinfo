@@ -1,0 +1,9 @@
+StorePath: /nix/store/l3c18sdal1zr6930p31awpmz1ncs68wy-gcc-core-4.6.4.tar.gz.drv
+URL: nar/0704wa2bcnfibd9jfccq3556srgzjjck9ynljf60ba34pmn2hny7.nar
+Compression: none
+FileHash: sha256:0704wa2bcnfibd9jfccq3556srgzjjck9ynljf60ba34pmn2hny7
+FileSize: 872
+NarHash: sha256:0704wa2bcnfibd9jfccq3556srgzjjck9ynljf60ba34pmn2hny7
+NarSize: 872
+References: 
+CA: text:sha256:0kv9r6gqbb81jqmcv9n2jybpi8g8xmsvzg5mqfkv7k16j6w1lbjs

@@ -1,0 +1,9 @@
+StorePath: /nix/store/mjxjn6vlqdymag236x18zxnxf120w87m-die-hook.drv
+URL: nar/0wlhfq5qm5hvfawwch65jkk152y0c1g0zb2pjrbza7lv8w917402.nar
+Compression: none
+FileHash: sha256:0wlhfq5qm5hvfawwch65jkk152y0c1g0zb2pjrbza7lv8w917402
+FileSize: 2144
+NarHash: sha256:0wlhfq5qm5hvfawwch65jkk152y0c1g0zb2pjrbza7lv8w917402
+NarSize: 2144
+References: 7pklannin3b2frkshrlrl4k4xm43xhzc-bootstrap-stage1-stdenv-darwin.drv 819fzxfwzp7zhhi4wy5nkapimkb1bsx5-die.sh l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh p3zl5ikknwpx2kkfd7as38ch5hiix4jv-bootstrap-tools.drv shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh
+CA: text:sha256:043nnlnasc2x89slfv07bbi0w57jhgic8fn2f70jqjzpi1kvzv7j

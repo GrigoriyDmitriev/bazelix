@@ -1,0 +1,9 @@
+StorePath: /nix/store/igpc6qjd3g30fmd47mxqls3jq4cpwvqs-mpdecimal-4.0.1.tar.gz.drv
+URL: nar/1kl29ckqwbhqvl14v8l05p3hxbal95sjwnbci06bh4bsk9v7svva.nar
+Compression: none
+FileHash: sha256:1kl29ckqwbhqvl14v8l05p3hxbal95sjwnbci06bh4bsk9v7svva
+FileSize: 3928
+NarHash: sha256:1kl29ckqwbhqvl14v8l05p3hxbal95sjwnbci06bh4bsk9v7svva
+NarSize: 3928
+References: 3xn2i4kbc424wjrjk1mw23fbp6zc3im6-mirrors-list.drv 5iyybv91b30k2hjsfjkiq76837lqk1jx-bootstrap-stage0-stdenv-darwin.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh p3zl5ikknwpx2kkfd7as38ch5hiix4jv-bootstrap-tools.drv vvlgjnnch92k53af32iwim3d7jdxai3y-builder.sh
+CA: text:sha256:0fb6w8dkn8456cy6hvbypjigndg1z9gs5r4s9vknz8w4zkxl1m7v

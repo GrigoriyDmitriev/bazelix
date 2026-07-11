@@ -1,0 +1,9 @@
+StorePath: /nix/store/g34h3g6sjisk7fqp6lc0f5mcls3x2rd6-lseek.drv
+URL: nar/000889ii1vkl11cz6w7zc8ryr0zjxd72k86ln9s61bh21vzwjrzv.nar
+Compression: none
+FileHash: sha256:000889ii1vkl11cz6w7zc8ryr0zjxd72k86ln9s61bh21vzwjrzv
+FileSize: 1072
+NarHash: sha256:000889ii1vkl11cz6w7zc8ryr0zjxd72k86ln9s61bh21vzwjrzv
+NarSize: 1072
+References: pz3m6g7iabylyazm40p363y8795vybf9-mescc-tools-1.9.1.drv yjp7zwabw9xcm6g42736mbhlvcddw410-mescc-tools-extra-1.9.1.drv zlsfxdxsnzp1nzzw113avl2v0s5mgjpr-kaem-1.9.1.drv zpph8w4vm2h6nxfm2ghxx9jvjq5dn25i-lseek-builder.drv
+CA: text:sha256:1pp9rmmvx4v0hakq3iqvs3bywp0wchm6nncrnr6l3s4yva8s502x

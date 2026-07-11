@@ -1,0 +1,9 @@
+StorePath: /nix/store/4mqy6dszgqmpgy58gnh2x8x10n560457-gnu-config-2024-01-01.drv
+URL: nar/09w3izp14522wb4fg2c17qgmzg3xdxg0p5y8z1pbdyblzxzwxzai.nar
+Compression: none
+FileHash: sha256:09w3izp14522wb4fg2c17qgmzg3xdxg0p5y8z1pbdyblzxzwxzai
+FileSize: 2872
+NarHash: sha256:09w3izp14522wb4fg2c17qgmzg3xdxg0p5y8z1pbdyblzxzwxzai
+NarSize: 2872
+References: 87sqj49g66k5yi1sf51mih5hf61cfb2q-bash-5.3p9.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh p4fp7zzgbjxxylw2p2750rqzdpzq124r-config.guess-948ae97.drv shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh w29sz3lhvlfy6lwvpxkvn6i9x9nwyh5z-config.sub-948ae97.drv xaqwai6nng02nic1jkcfsakjx9xdrnj1-bootstrap-stage3-stdenv-darwin.drv
+CA: text:sha256:0307mwhxidjsvpb5inl63w9qwwbjgjwng8f688p5cx5sp6593c0i

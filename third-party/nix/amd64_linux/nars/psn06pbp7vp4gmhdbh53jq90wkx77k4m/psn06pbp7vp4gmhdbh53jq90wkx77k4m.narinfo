@@ -1,0 +1,9 @@
+StorePath: /nix/store/psn06pbp7vp4gmhdbh53jq90wkx77k4m-findutils-get-version-4.10.0.drv
+URL: nar/0rwdfym9ihnvk2fiykz3hirlrbj69cmmmyw275k64w033jjvl9yd.nar
+Compression: none
+FileHash: sha256:0rwdfym9ihnvk2fiykz3hirlrbj69cmmmyw275k64w033jjvl9yd
+FileSize: 1256
+NarHash: sha256:0rwdfym9ihnvk2fiykz3hirlrbj69cmmmyw275k64w033jjvl9yd
+NarSize: 1256
+References: 6b0xnqkbv7qnbbbc7zhqwahygjf7mc2i-findutils-4.10.0.drv 70acbfgbz5cxsx4sqzcnj8qaqhb4i9ay-bash-builder.sh jm8c5a9ysfm3fckryllnl6pd3nm1hd17-bootstrap-coreutils-musl-9.10.drv v8jl1cziqai2qqgn0axr9cv3masm5nb5-bash-5.3.drv
+CA: text:sha256:1z5v0xwr870d8hf0bnwydwrwhzb48jdgsb4a74l14s749hzdrzhx

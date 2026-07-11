@@ -1,0 +1,9 @@
+StorePath: /nix/store/a1g2j692marrk5wlyqhxlvclv322gxdr-stat.drv
+URL: nar/0a8jcxrsisq4zilr1mdlggszkn0l7dnp1hsvvdgcl7vrbk35wimp.nar
+Compression: none
+FileHash: sha256:0a8jcxrsisq4zilr1mdlggszkn0l7dnp1hsvvdgcl7vrbk35wimp
+FileSize: 1064
+NarHash: sha256:0a8jcxrsisq4zilr1mdlggszkn0l7dnp1hsvvdgcl7vrbk35wimp
+NarSize: 1064
+References: p9x2bbq9n0mqccsg834h99sadrgmsj7c-stat-builder.drv pz3m6g7iabylyazm40p363y8795vybf9-mescc-tools-1.9.1.drv yjp7zwabw9xcm6g42736mbhlvcddw410-mescc-tools-extra-1.9.1.drv zlsfxdxsnzp1nzzw113avl2v0s5mgjpr-kaem-1.9.1.drv
+CA: text:sha256:0cibk83pz4i1zfjczagnhhwhq0lmsp7c9f0mas0qwxhanz8i5gj0

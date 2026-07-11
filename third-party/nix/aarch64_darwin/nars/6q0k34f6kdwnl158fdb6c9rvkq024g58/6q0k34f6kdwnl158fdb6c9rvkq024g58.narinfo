@@ -1,0 +1,9 @@
+StorePath: /nix/store/6q0k34f6kdwnl158fdb6c9rvkq024g58-db-5.3.28.drv
+URL: nar/03bvxyxi9m34wyay25ps6k0bk4p5d0if206j91vq0jccyj4bxibf.nar
+Compression: none
+FileHash: sha256:03bvxyxi9m34wyay25ps6k0bk4p5d0if206j91vq0jccyj4bxibf
+FileSize: 4080
+NarHash: sha256:03bvxyxi9m34wyay25ps6k0bk4p5d0if206j91vq0jccyj4bxibf
+NarSize: 4080
+References: 0vcr5syg2c1j6mlz5bp9v6xxffqf0z22-db-5.3.28.tar.gz.drv 87sqj49g66k5yi1sf51mih5hf61cfb2q-bash-5.3p9.drv ky3k9vamivjyji36043nrkz194l7966g-CVE-2017-10140-cwd-db_config.patch l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh n07ri6h0sq3jxid7ka1vw7knhdmkxsbf-autoconf-2.69.drv p56njrk3dmlrjy3ah8c36swji3kiym60-clang-5.3.patch shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh vm3i040rkmzzpxfl3b4p5gzqvc1ng5zb-stdenv-darwin.drv w1si7nrykydfkxrcfhhf7yl3c2x2kfdc-darwin-mutexes.patch w6cqva5pbbzpqgxrmkqpg31h50qw2s0w-gcc15.patch.drv w6rpayb0lc5pbl79wavdqspvhyr14vy9-autoreconf-hook.drv
+CA: text:sha256:18bfprbm02m0i4mbqj2a57nckvcyr5sb5hfn504m161jm8kl1bag

@@ -1,0 +1,9 @@
+StorePath: /nix/store/26z8pzry96y9c1vk7xyic0h1padg60y4-ensure-newer-sources-hook.drv
+URL: nar/11ml6w8iw9ci2gjfcyiwn6q9p6490jgdzzwm41z36kazkgi2agh4.nar
+Compression: none
+FileHash: sha256:11ml6w8iw9ci2gjfcyiwn6q9p6490jgdzzwm41z36kazkgi2agh4
+FileSize: 2216
+NarHash: sha256:11ml6w8iw9ci2gjfcyiwn6q9p6490jgdzzwm41z36kazkgi2agh4
+NarSize: 2216
+References: 87sqj49g66k5yi1sf51mih5hf61cfb2q-bash-5.3p9.drv hwnbm0fr95vv6fz8mzp78nhyjjdfqv8v-stdenv-darwin.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh wxagif5wvfdq5lvha8zmv7ac9y3wkv5i-ensure-newer-sources-hook.sh.drv
+CA: text:sha256:1yqmf9zi5jll89r2khnmv1m6i6bqdy8n16nh2bjhgd32x92kyxas

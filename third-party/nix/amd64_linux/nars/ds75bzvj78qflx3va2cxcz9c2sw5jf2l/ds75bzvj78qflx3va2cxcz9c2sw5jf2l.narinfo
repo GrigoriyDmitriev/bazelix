@@ -1,0 +1,9 @@
+StorePath: /nix/store/ds75bzvj78qflx3va2cxcz9c2sw5jf2l-libarchive-3.8.7.drv
+URL: nar/0b5wl7fj66rq70pq0x493xcqxhi00zk00ddvl6pzm3dg9k4p1qij.nar
+Compression: none
+FileHash: sha256:0b5wl7fj66rq70pq0x493xcqxhi00zk00ddvl6pzm3dg9k4p1qij
+FileSize: 5488
+NarHash: sha256:0b5wl7fj66rq70pq0x493xcqxhi00zk00ddvl6pzm3dg9k4p1qij
+NarSize: 5488
+References: 27vc6p30g8kx97d37b8gvrcmrl7b002l-acl-2.3.2.drv 7mq8skw5qdwpypgy5jcci2qxvhmslnvm-pkg-config-wrapper-0.29.2.drv 92yhjpd6g9n92dxn52xv2f29h55g6n4z-zlib-1.3.2.drv a7qdcshg4sivn0qr05h9q1s8z3izj5ks-glibc-locales-2.42-67.drv c7aqxxiba680ccsbgfjh2x7xg35v8qf3-attr-2.5.2.drv g7p7rs03xah2w00a142hzas9h4fkwpck-bash-5.3p9.drv jsmjmnb4ry9yysx3snavw80rq968a7d5-autoreconf-hook.drv l0x59a9gpwqh6rxxx2sxbl5nd72r4bc8-stdenv-linux.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh lh22l9xs424zlfz9zni2g0c7249iv7wd-zstd-1.5.7.drv md43bk61nwl9wwb774x5vdq7hg58r1q4-source.drv pl273yyx1kv6ylikbh639snq59j8h96g-libxml2-2.15.3.drv pw3f7sq1xmvl8whygy50kwb6jvdh6mbl-xz-5.8.3.drv shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh siijj43syp206hcmiczixh602mrnd3ik-openssl-3.6.2.drv yqdzrq3vmvxmafbd5ly77q3cs13x7kpg-lzo-2.10.drv zg6png035hsrsfcan5drsrmsayr99gkj-bzip2-1.0.8.drv
+CA: text:sha256:1aphz5f92i3c24gx8nirmdzhqcnawbja7ycllgnxafbb4s28wn3w

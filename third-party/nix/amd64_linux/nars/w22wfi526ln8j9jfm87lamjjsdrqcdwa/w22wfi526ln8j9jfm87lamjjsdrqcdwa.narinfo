@@ -1,0 +1,9 @@
+StorePath: /nix/store/w22wfi526ln8j9jfm87lamjjsdrqcdwa-isupper.drv
+URL: nar/0mnakcrmg0mi20s76s8snz08w1bx6b61jqw8i04y2sfpmywljqb9.nar
+Compression: none
+FileHash: sha256:0mnakcrmg0mi20s76s8snz08w1bx6b61jqw8i04y2sfpmywljqb9
+FileSize: 1080
+NarHash: sha256:0mnakcrmg0mi20s76s8snz08w1bx6b61jqw8i04y2sfpmywljqb9
+NarSize: 1080
+References: 334rm4dwxknvj9h9mjy319wa1bkz0id8-isupper-builder.drv pz3m6g7iabylyazm40p363y8795vybf9-mescc-tools-1.9.1.drv yjp7zwabw9xcm6g42736mbhlvcddw410-mescc-tools-extra-1.9.1.drv zlsfxdxsnzp1nzzw113avl2v0s5mgjpr-kaem-1.9.1.drv
+CA: text:sha256:1q81zlv5c8lqpj8nf2c2dbm2pi23gmgw7zdcbk56p83lhbrzds10

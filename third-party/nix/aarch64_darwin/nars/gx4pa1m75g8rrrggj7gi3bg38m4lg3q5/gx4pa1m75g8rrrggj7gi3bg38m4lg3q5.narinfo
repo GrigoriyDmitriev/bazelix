@@ -1,0 +1,9 @@
+StorePath: /nix/store/gx4pa1m75g8rrrggj7gi3bg38m4lg3q5-sitecustomize.py
+URL: nar/1mdzvpxvs3k0lmxarljza4vslkrys7fcxyf20lqj52jbyq1d6y1s.nar
+Compression: none
+FileHash: sha256:1mdzvpxvs3k0lmxarljza4vslkrys7fcxyf20lqj52jbyq1d6y1s
+FileSize: 1776
+NarHash: sha256:1mdzvpxvs3k0lmxarljza4vslkrys7fcxyf20lqj52jbyq1d6y1s
+NarSize: 1776
+References: 
+CA: fixed:r:sha256:1mdzvpxvs3k0lmxarljza4vslkrys7fcxyf20lqj52jbyq1d6y1s

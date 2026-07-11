@@ -1,0 +1,9 @@
+StorePath: /nix/store/7q387c5zr2rzn1sfl6p4l0732ag834ig-ftell.drv
+URL: nar/0zc0my2avy8z7iqi8q91bgqqyl5kig7039qacfpx34s7dr56mja0.nar
+Compression: none
+FileHash: sha256:0zc0my2avy8z7iqi8q91bgqqyl5kig7039qacfpx34s7dr56mja0
+FileSize: 1072
+NarHash: sha256:0zc0my2avy8z7iqi8q91bgqqyl5kig7039qacfpx34s7dr56mja0
+NarSize: 1072
+References: knxryyvdxg6ppqb06f25p7xfg2lw2a7v-ftell-builder.drv pz3m6g7iabylyazm40p363y8795vybf9-mescc-tools-1.9.1.drv yjp7zwabw9xcm6g42736mbhlvcddw410-mescc-tools-extra-1.9.1.drv zlsfxdxsnzp1nzzw113avl2v0s5mgjpr-kaem-1.9.1.drv
+CA: text:sha256:0r6rvxcf6wkz95ifvnbipf8lkr334z7vv0vcaarkwn37wnp9skfv

@@ -1,0 +1,9 @@
+StorePath: /nix/store/6inzcvqj75cdmg64sm6rhr50vr4k1krm-0001-Add-function-definitions-needed-to-build-zlog-in-sys.patch
+URL: nar/1w1rc4kadgm4kjgbsn1i61ak838f7blrnx2mlrv9j1r7r30gz58v.nar
+Compression: none
+FileHash: sha256:1w1rc4kadgm4kjgbsn1i61ak838f7blrnx2mlrv9j1r7r30gz58v
+FileSize: 1608
+NarHash: sha256:1w1rc4kadgm4kjgbsn1i61ak838f7blrnx2mlrv9j1r7r30gz58v
+NarSize: 1608
+References: 
+CA: fixed:r:sha256:1w1rc4kadgm4kjgbsn1i61ak838f7blrnx2mlrv9j1r7r30gz58v

@@ -1,0 +1,9 @@
+StorePath: /nix/store/6vmhm12zw6vaiwvx2xk5n956mfj34sx1-perl5.42.0-ExtUtils-Config-0.008.drv
+URL: nar/0i4jvwh907apsnpwfl383hcj970qap847n2l8cmrjiqb5l2sx282.nar
+Compression: none
+FileHash: sha256:0i4jvwh907apsnpwfl383hcj970qap847n2l8cmrjiqb5l2sx282
+FileSize: 2352
+NarHash: sha256:0i4jvwh907apsnpwfl383hcj970qap847n2l8cmrjiqb5l2sx282
+NarSize: 2352
+References: 119w10l5ic8izi6igxqpq0wdmccs9mbc-builder.sh 4yd1qh0kfi7zc5a2zvi3s2v47vq174lm-perl-5.42.0.drv g7p7rs03xah2w00a142hzas9h4fkwpck-bash-5.3p9.drv l0x59a9gpwqh6rxxx2sxbl5nd72r4bc8-stdenv-linux.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh q5c87n2ks71fbf9iawyv9y7312d82d52-ExtUtils-Config-0.008.tar.gz.drv
+CA: text:sha256:0kzja90563gb3421ah4ggchzxy024jbavz61ada67iapvs4cgzr0

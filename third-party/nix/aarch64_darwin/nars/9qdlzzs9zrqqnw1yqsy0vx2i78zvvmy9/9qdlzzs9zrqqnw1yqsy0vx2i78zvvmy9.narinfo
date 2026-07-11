@@ -1,0 +1,9 @@
+StorePath: /nix/store/9qdlzzs9zrqqnw1yqsy0vx2i78zvvmy9-flex-2.6.4.drv
+URL: nar/1g9v1n412zypigz0zay9lj2i1mj1xscnxwahv32skhlz4z622b98.nar
+Compression: none
+FileHash: sha256:1g9v1n412zypigz0zay9lj2i1mj1xscnxwahv32skhlz4z622b98
+FileSize: 3112
+NarHash: sha256:1g9v1n412zypigz0zay9lj2i1mj1xscnxwahv32skhlz4z622b98
+NarSize: 3112
+References: cvbnm50li5rsd1v8dnkszx0gr6xishh5-bootstrap-stage0-clang-wrapper-boot.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh mfx8k3r6f73kharkpxpair3j2xjfm6zz-help2man-1.49.3.drv mgn8vidfm9scl57g9dl0gq84m8lfa5zw-bison-3.8.2.drv p3zl5ikknwpx2kkfd7as38ch5hiix4jv-bootstrap-tools.drv q4yj3h3278swwy912mnhbvanvwzvrp3r-gcc-15.patch.drv shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh si5xi5adcpz9wkvcisix1g24s2b9ciiz-bootstrap-stage1-stdenv-darwin.drv vjyhpajik5f9zx68n756l8z2267kkji8-gnum4-1.4.21.drv w9d05hn042m0f4a3q2m3bwc1jg6nv25q-glibc-2.26.patch.drv wxv3844414miz46la5pfymx2wwdv2i7v-autoreconf-hook.drv xbvgkjj1nza7p9w3cm0if59ngydpxl2q-flex-2.6.4.tar.gz.drv
+CA: text:sha256:19c4rvnmkvwaizfs56vmbjzlbpncjj5nj1h7vjwgazg6ffiim73f

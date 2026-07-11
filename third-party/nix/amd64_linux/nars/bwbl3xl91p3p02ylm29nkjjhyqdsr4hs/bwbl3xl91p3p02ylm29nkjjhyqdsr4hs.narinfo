@@ -1,0 +1,9 @@
+StorePath: /nix/store/bwbl3xl91p3p02ylm29nkjjhyqdsr4hs-umask.drv
+URL: nar/0pk71fi0sxkimszshayavm1wggj9z1ckxpbxp6z7jmywl659ibsd.nar
+Compression: none
+FileHash: sha256:0pk71fi0sxkimszshayavm1wggj9z1ckxpbxp6z7jmywl659ibsd
+FileSize: 1072
+NarHash: sha256:0pk71fi0sxkimszshayavm1wggj9z1ckxpbxp6z7jmywl659ibsd
+NarSize: 1072
+References: lmflf3xziz6s4ia23j485l3gvd97vlg7-umask-builder.drv pz3m6g7iabylyazm40p363y8795vybf9-mescc-tools-1.9.1.drv yjp7zwabw9xcm6g42736mbhlvcddw410-mescc-tools-extra-1.9.1.drv zlsfxdxsnzp1nzzw113avl2v0s5mgjpr-kaem-1.9.1.drv
+CA: text:sha256:1mgaa1d7smdsd225jqnknxckz8c5q2vclh3fpwd2hryx0yvi872n

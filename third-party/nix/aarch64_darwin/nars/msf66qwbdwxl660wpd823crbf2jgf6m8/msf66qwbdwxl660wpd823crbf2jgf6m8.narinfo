@@ -1,0 +1,9 @@
+StorePath: /nix/store/msf66qwbdwxl660wpd823crbf2jgf6m8-armv6-scudo-libatomic.patch
+URL: nar/07q6v0mhrxcq5l4j8cyd57bmwzxlv5i30c4jm658r2yx46dqi9kz.nar
+Compression: none
+FileHash: sha256:07q6v0mhrxcq5l4j8cyd57bmwzxlv5i30c4jm658r2yx46dqi9kz
+FileSize: 2832
+NarHash: sha256:07q6v0mhrxcq5l4j8cyd57bmwzxlv5i30c4jm658r2yx46dqi9kz
+NarSize: 2832
+References: 
+CA: fixed:r:sha256:07q6v0mhrxcq5l4j8cyd57bmwzxlv5i30c4jm658r2yx46dqi9kz

@@ -1,0 +1,9 @@
+StorePath: /nix/store/j65nh82r90vipid8smi7wgdqbzch7vkz-ncurses-6.6.drv
+URL: nar/1inlw6rlmr2bla6p62kqnn7m349sh9dyl4f44i51rcwzk3vv4b8r.nar
+Compression: none
+FileHash: sha256:1inlw6rlmr2bla6p62kqnn7m349sh9dyl4f44i51rcwzk3vv4b8r
+FileSize: 5928
+NarHash: sha256:1inlw6rlmr2bla6p62kqnn7m349sh9dyl4f44i51rcwzk3vv4b8r
+NarSize: 5928
+References: 81lj4a22jclicgy2vy7kl14b9zjg3cvm-ncurses-6.6.tar.gz.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh mhq2akmsax4zhpi8776wasjki4mfqxb1-pkgconf-wrapper-2.5.1.drv p3zl5ikknwpx2kkfd7as38ch5hiix4jv-bootstrap-tools.drv rmzqag2z1khmp2d37fs383xra38k85qc-update-autotools-gnu-config-scripts-hook.drv shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh si5xi5adcpz9wkvcisix1g24s2b9ciiz-bootstrap-stage1-stdenv-darwin.drv
+CA: text:sha256:1y9q4jiryzpxcknlsbfz690b7zzcl4hhswp1ibm6ydyj3nwfq7wf

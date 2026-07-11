@@ -1,0 +1,9 @@
+StorePath: /nix/store/f4svikqqff9hghyrwn25bq7kf2kid2dn-bootstrap-coreutils-5.0-builder.drv
+URL: nar/1xsn1sppf2yalm2a14widnz8v5vfsk2yyywkwjim8rpx3px8v3vp.nar
+Compression: none
+FileHash: sha256:1xsn1sppf2yalm2a14widnz8v5vfsk2yyywkwjim8rpx3px8v3vp
+FileSize: 3192
+NarHash: sha256:1xsn1sppf2yalm2a14widnz8v5vfsk2yyywkwjim8rpx3px8v3vp
+NarSize: 3192
+References: 013mqc5ymx4cih72blz21l6ync49i3jg-expr-strcmp.patch.drv 7bq69blihkvvqq5np4liiszw674bcqqj-tinycc-mes-libs-unstable-2025-12-03.drv aspfvh0wlsi4w6kva34p3m9kkcxr7vym-sort-locale.patch.drv b147bn8sgyn2s58vy3cw59d89vrd482g-mbstate.patch.drv br3yqsjafxyhh91879brxq1xzbyjwlwb-ls-strcmp.patch.drv c672ird0l7wv8dr5idknpgnh1rhzlnqf-coreutils-5.0.tar.gz.drv lbn6dc55b8f36v2p2hkqbpk2z63wnjyx-touch-dereference.patch.drv m48r7nsm8wgjy69jg442vc7jjdfmcnl7-write-text-file.kaem qp9mn19nkyp680m55w409i550zni62gh-modechange.patch.drv vrkgrz8l2z0yq45fai507hpcaqp0i9cq-touch-getdate.patch.drv x7l0vwljyrwyncsxkyvzh6gmc1f8p2rw-main.mk.drv xfz5c7irzix5sakph3m18v0h400s6id6-uniq-fopen.patch.drv yjp7zwabw9xcm6g42736mbhlvcddw410-mescc-tools-extra-1.9.1.drv zlsfxdxsnzp1nzzw113avl2v0s5mgjpr-kaem-1.9.1.drv
+CA: text:sha256:1mawfanyq7afr2lg1da6ljycx011qhv2dw5aypwpv2k1v3j6pc13

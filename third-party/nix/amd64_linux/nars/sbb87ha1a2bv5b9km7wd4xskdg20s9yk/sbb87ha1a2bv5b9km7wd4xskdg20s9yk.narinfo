@@ -1,0 +1,9 @@
+StorePath: /nix/store/sbb87ha1a2bv5b9km7wd4xskdg20s9yk-perl5.42.0-libwww-perl-6.72.drv
+URL: nar/1yjwy9a7dmkp7sb8wlqgnv54vmms37x8y3i347cfqykiizmwcgn4.nar
+Compression: none
+FileHash: sha256:1yjwy9a7dmkp7sb8wlqgnv54vmms37x8y3i347cfqykiizmwcgn4
+FileSize: 4296
+NarHash: sha256:1yjwy9a7dmkp7sb8wlqgnv54vmms37x8y3i347cfqykiizmwcgn4
+NarSize: 4296
+References: 119w10l5ic8izi6igxqpq0wdmccs9mbc-builder.sh 4b2n3a3cp0ck2rwcjrq4zbnj81yfb3my-perl5.42.0-HTTP-Cookies-6.10.drv 4yd1qh0kfi7zc5a2zvi3s2v47vq174lm-perl-5.42.0.drv 5lxs1gv8az7wrg7ds6jd41bmjqm0pqq7-perl5.42.0-HTML-Parser-3.81.drv 7jd211p7jrrwnmzkhh09h7sk92s5vgir-perl5.42.0-HTTP-CookieJar-0.014.drv 9m9sn56car2l050kinkn25pxv1dkn95q-perl5.42.0-Try-Tiny-0.31.drv bdp5z08imv9plvd82y26jz4nv3zjz70r-perl5.42.0-File-Listing-6.16.drv g7p7rs03xah2w00a142hzas9h4fkwpck-bash-5.3p9.drv glvs9kh9lip5ybkn6llgqvl3b0v32ydw-libwww-perl-6.72.tar.gz.drv i6yv0c7vh4nvryjw1l59p2f5fz9fsrzi-perl5.42.0-Test-RequiresInternet-0.05.drv l0x59a9gpwqh6rxxx2sxbl5nd72r4bc8-stdenv-linux.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh qyl53fmxjz0f7y4h31bq8c6yr7i2pl97-perl5.42.0-HTTP-Daemon-6.17.drv v4r3ccf4w34sgsqvxhisrwgb2nbxycp9-perl5.42.0-Test-Fatal-0.017.drv vla4112dshixkws82yv0wpjkpn3l27pg-perl5.42.0-Net-HTTP-6.23.drv vz4pk0rkwrhkb7pwlsv4dgwhf9q95nvm-perl5.42.0-HTTP-Negotiate-6.01.drv wygs6g9cpava1pw3x45krj38arc5db1k-perl5.42.0-WWW-RobotRules-6.02.drv ydkjy4w22hzgnn0drzhixpr2v4qycnsl-perl5.42.0-Test-Needs-0.002010.drv
+CA: text:sha256:00qmc08231p5zkja8g41j9z7qvwi99mxamrhqx6mfym98brwmn7p

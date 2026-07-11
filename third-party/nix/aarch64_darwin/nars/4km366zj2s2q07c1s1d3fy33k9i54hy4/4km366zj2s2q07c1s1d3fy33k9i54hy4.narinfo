@@ -1,0 +1,9 @@
+StorePath: /nix/store/4km366zj2s2q07c1s1d3fy33k9i54hy4-find-xml-catalogs-hook.drv
+URL: nar/1iw3x24v7qyz98z3fmflh1mdfkl3q1m1yavw15xh0p1dkdng7yfk.nar
+Compression: none
+FileHash: sha256:1iw3x24v7qyz98z3fmflh1mdfkl3q1m1yavw15xh0p1dkdng7yfk
+FileSize: 2224
+NarHash: sha256:1iw3x24v7qyz98z3fmflh1mdfkl3q1m1yavw15xh0p1dkdng7yfk
+NarSize: 2224
+References: 7pklannin3b2frkshrlrl4k4xm43xhzc-bootstrap-stage1-stdenv-darwin.drv 81gwh57vnrm6qpw3gxmdmrjsp26dxi7p-find-xml-catalogs.sh l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh p3zl5ikknwpx2kkfd7as38ch5hiix4jv-bootstrap-tools.drv shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh
+CA: text:sha256:02zwhsfgdaypz8k1rg780jck9j1w5ikgiyxljbsinq458h8phyb9

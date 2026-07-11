@@ -1,0 +1,9 @@
+StorePath: /nix/store/qibwgql63779mj8q70zhggjp0qcil8yn-clang-at-least-16-LLVMgold-path.patch
+URL: nar/04cxhn2m372lw4kdr0gi26iz7q46rbv3aywb8g3v4bz4aj9ldg2j.nar
+Compression: none
+FileHash: sha256:04cxhn2m372lw4kdr0gi26iz7q46rbv3aywb8g3v4bz4aj9ldg2j
+FileSize: 808
+NarHash: sha256:04cxhn2m372lw4kdr0gi26iz7q46rbv3aywb8g3v4bz4aj9ldg2j
+NarSize: 808
+References: 
+CA: fixed:r:sha256:04cxhn2m372lw4kdr0gi26iz7q46rbv3aywb8g3v4bz4aj9ldg2j

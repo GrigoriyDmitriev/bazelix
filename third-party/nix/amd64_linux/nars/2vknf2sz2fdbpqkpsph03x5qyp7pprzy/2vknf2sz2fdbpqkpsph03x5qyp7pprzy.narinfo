@@ -1,0 +1,9 @@
+StorePath: /nix/store/2vknf2sz2fdbpqkpsph03x5qyp7pprzy-dev-tty.patch.drv
+URL: nar/0ar38yx764bbcvri13rnicg317z5yc75l42pcbrq31gmrw9wmz0g.nar
+Compression: none
+FileHash: sha256:0ar38yx764bbcvri13rnicg317z5yc75l42pcbrq31gmrw9wmz0g
+FileSize: 984
+NarHash: sha256:0ar38yx764bbcvri13rnicg317z5yc75l42pcbrq31gmrw9wmz0g
+NarSize: 984
+References: 
+CA: text:sha256:1jwg006mr3chhj7rwbbpc4k290ylw137j8gilnd9xx4d4ija0ssj

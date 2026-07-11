@@ -1,0 +1,9 @@
+StorePath: /nix/store/clw5a2da9maifwc0lxq7i6hyl59kjpw0-003-more-env-vars.patch
+URL: nar/0rgvh1n1m6azchg3lv26wr2apl7qjbqkqiivnds70rgg675dpl9n.nar
+Compression: none
+FileHash: sha256:0rgvh1n1m6azchg3lv26wr2apl7qjbqkqiivnds70rgg675dpl9n
+FileSize: 792
+NarHash: sha256:0rgvh1n1m6azchg3lv26wr2apl7qjbqkqiivnds70rgg675dpl9n
+NarSize: 792
+References: 
+CA: fixed:r:sha256:0rgvh1n1m6azchg3lv26wr2apl7qjbqkqiivnds70rgg675dpl9n

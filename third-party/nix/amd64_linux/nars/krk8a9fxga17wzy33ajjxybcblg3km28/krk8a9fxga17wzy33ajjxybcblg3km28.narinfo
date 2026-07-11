@@ -1,0 +1,9 @@
+StorePath: /nix/store/krk8a9fxga17wzy33ajjxybcblg3km28-python3.13-lxml-6.0.2.drv
+URL: nar/037dnk5rjz254p34d7hg6hd2l4b6h9a1v938m75ma1dfz6b55wzd.nar
+Compression: none
+FileHash: sha256:037dnk5rjz254p34d7hg6hd2l4b6h9a1v938m75ma1dfz6b55wzd
+FileSize: 4872
+NarHash: sha256:037dnk5rjz254p34d7hg6hd2l4b6h9a1v938m75ma1dfz6b55wzd
+NarSize: 4872
+References: 0h02qzq4lz14ndrmsqjk3zsp7y91qz6k-python-runtime-deps-check-hook.sh.drv 1170bwcchmlkqmaa50a2j4jnlm25mjwg-source.drv 2375z3llh9bpbafn8g4r0ybjv598w7zh-pypa-install-hook.drv 7mivz25pyddkbcb0wzpnikm4a6w73yl1-pypa-build-hook.sh.drv 7mq8skw5qdwpypgy5jcci2qxvhmslnvm-pkg-config-wrapper-0.29.2.drv 92yhjpd6g9n92dxn52xv2f29h55g6n4z-zlib-1.3.2.drv cv2dkbpkdfwmxh9hah5305367akpy210-libxslt-1.1.45.drv d8rrzn9gg475brqyfpdaa3w76gzwmvx4-python3-3.13.13.drv d9n0h2q64p96wg3f203am55vaw3yx8f8-wrap-python-hook.drv g7p7rs03xah2w00a142hzas9h4fkwpck-bash-5.3p9.drv javm8r6vd4rkxy2nbgxfkxxgxaxqk6aa-python-imports-check-hook.sh.drv k1mkbchvv659cw241d35m2scni4qia4d-python3.13-setuptools-80.10.1.drv kxi4v51hb5ymfrjrbraqs8nyf8pjdadf-python-namespaces-hook.sh.drv l0x59a9gpwqh6rxxx2sxbl5nd72r4bc8-stdenv-linux.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh m0cyinjvr4dxpx4w228893mba5wm4jj8-python-remove-tests-dir-hook.drv m11g0w0jy3n5rszcwclijpjsrw2pacif-ensure-newer-sources-hook.drv n5aqqzcl4km723p3smy26grjifg9a5av-python-output-dist-hook.drv pl273yyx1kv6ylikbh639snq59j8h96g-libxml2-2.15.3.drv pr2mqih6salsjcr39w6lm57hfqr0dlrd-python-catch-conflicts-hook.drv q642ipsvlvx66ahzky9drklq5hbylkxb-python-remove-bin-bytecode-hook.drv shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh wcgngy89pdshq1410msxf7fyrahx5b6h-python3.13-cython-3.2.4.drv
+CA: text:sha256:1glb4czaxvbpfk5z1hl9dpqzldz4rfm59ljxilpckjw3aqh57d2q

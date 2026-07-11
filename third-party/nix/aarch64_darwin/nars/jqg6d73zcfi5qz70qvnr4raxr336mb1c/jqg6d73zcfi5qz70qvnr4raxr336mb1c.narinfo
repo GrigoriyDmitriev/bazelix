@@ -1,0 +1,9 @@
+StorePath: /nix/store/jqg6d73zcfi5qz70qvnr4raxr336mb1c-lit-shell-script-runner-set-dyld-library-path.patch
+URL: nar/0bn22wvz05g9hqn7a7w4s2qz8kypycv3kpk96pzlp0847j7xhlv0.nar
+Compression: none
+FileHash: sha256:0bn22wvz05g9hqn7a7w4s2qz8kypycv3kpk96pzlp0847j7xhlv0
+FileSize: 664
+NarHash: sha256:0bn22wvz05g9hqn7a7w4s2qz8kypycv3kpk96pzlp0847j7xhlv0
+NarSize: 664
+References: 
+CA: fixed:r:sha256:0bn22wvz05g9hqn7a7w4s2qz8kypycv3kpk96pzlp0847j7xhlv0

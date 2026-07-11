@@ -1,0 +1,9 @@
+StorePath: /nix/store/825yx8d4nh6y3wbkns98wmfjb6f13hcw-libcxx-21.1.6+apple-sdk-26.4.drv
+URL: nar/0620mxci42iqcfdakq4yw15pqwzqmmyjv71ab9a6p2xyn4bfz7r5.nar
+Compression: none
+FileHash: sha256:0620mxci42iqcfdakq4yw15pqwzqmmyjv71ab9a6p2xyn4bfz7r5
+FileSize: 2296
+NarHash: sha256:0620mxci42iqcfdakq4yw15pqwzqmmyjv71ab9a6p2xyn4bfz7r5
+NarSize: 2296
+References: 4j4l1gkzxsw1m4p014frf42bbzmza8zs-bash-5.3p9.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh pjjbi6rlpdm9sw72spa9r0bq9g18hb29-macOS-SDK-26.4.drv shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh vfvc5imrg8sdsifm7yj35mwzsi3d6xzn-bootstrap-stage-xclang-stdenv-darwin.drv
+CA: text:sha256:18mhzibavvg1ndlvbyfgxc9b18qbb1qfq7iwyhp2ym2qgb9ylf91

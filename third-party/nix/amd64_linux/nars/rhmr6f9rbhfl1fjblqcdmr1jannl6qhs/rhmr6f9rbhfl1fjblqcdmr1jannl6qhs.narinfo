@@ -1,0 +1,9 @@
+StorePath: /nix/store/rhmr6f9rbhfl1fjblqcdmr1jannl6qhs-itoa.drv
+URL: nar/1agjidqal885fgqi1vpixrily5maw55vd6r8fpmsvga63lcnr6i2.nar
+Compression: none
+FileHash: sha256:1agjidqal885fgqi1vpixrily5maw55vd6r8fpmsvga63lcnr6i2
+FileSize: 1064
+NarHash: sha256:1agjidqal885fgqi1vpixrily5maw55vd6r8fpmsvga63lcnr6i2
+NarSize: 1064
+References: 03qi1b45nyw8bmswdwgkva41bh47z3x4-itoa-builder.drv pz3m6g7iabylyazm40p363y8795vybf9-mescc-tools-1.9.1.drv yjp7zwabw9xcm6g42736mbhlvcddw410-mescc-tools-extra-1.9.1.drv zlsfxdxsnzp1nzzw113avl2v0s5mgjpr-kaem-1.9.1.drv
+CA: text:sha256:0g2f0d6bppay8p0m329cvz41c7y47jmwbjlk6q9kf650nxvaxliq

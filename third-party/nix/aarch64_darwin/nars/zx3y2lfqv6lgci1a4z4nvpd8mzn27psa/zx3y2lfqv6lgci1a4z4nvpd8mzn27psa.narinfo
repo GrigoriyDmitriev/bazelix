@@ -1,0 +1,9 @@
+StorePath: /nix/store/zx3y2lfqv6lgci1a4z4nvpd8mzn27psa-cpio-2.15.drv
+URL: nar/0dcsf2iynpy0yxms6pkfsqqw7i2i6zz76s23x2vkv7qmkn9n7qpv.nar
+Compression: none
+FileHash: sha256:0dcsf2iynpy0yxms6pkfsqqw7i2i6zz76s23x2vkv7qmkn9n7qpv
+FileSize: 2264
+NarHash: sha256:0dcsf2iynpy0yxms6pkfsqqw7i2i6zz76s23x2vkv7qmkn9n7qpv
+NarSize: 2264
+References: 6i36ks0vysn4v7qnsl73nyrh7pk893a7-cpio-2.15.tar.bz2.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh p3zl5ikknwpx2kkfd7as38ch5hiix4jv-bootstrap-tools.drv shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh si5xi5adcpz9wkvcisix1g24s2b9ciiz-bootstrap-stage1-stdenv-darwin.drv wxv3844414miz46la5pfymx2wwdv2i7v-autoreconf-hook.drv
+CA: text:sha256:0zvcv76xpyyrwaddlgq4k2y7zjsvjx8fc6l5vggm6wdqckni6rv8

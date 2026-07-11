@@ -1,0 +1,9 @@
+StorePath: /nix/store/62qh08ij1zvw5lxj69n98lzv0byda0di-0002-Makeconfig-make-inst_complocaledir-overridable.patch
+URL: nar/080jdf3mmrp0kslkj3cihkf56vvcl4wrnpx7rzmwlh91fzcalqsz.nar
+Compression: none
+FileHash: sha256:080jdf3mmrp0kslkj3cihkf56vvcl4wrnpx7rzmwlh91fzcalqsz
+FileSize: 1728
+NarHash: sha256:080jdf3mmrp0kslkj3cihkf56vvcl4wrnpx7rzmwlh91fzcalqsz
+NarSize: 1728
+References: 
+CA: fixed:r:sha256:080jdf3mmrp0kslkj3cihkf56vvcl4wrnpx7rzmwlh91fzcalqsz

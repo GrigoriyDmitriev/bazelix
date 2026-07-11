@@ -1,0 +1,9 @@
+StorePath: /nix/store/kdgvvp9gwwhwwzy1msahai0jshml7ay0-gnulib-0a01f67.drv
+URL: nar/1j4cxi61js286bdf0mqq28cppzl56jsvdh21n46by5cwczp98ql6.nar
+Compression: none
+FileHash: sha256:1j4cxi61js286bdf0mqq28cppzl56jsvdh21n46by5cwczp98ql6
+FileSize: 2968
+NarHash: sha256:1j4cxi61js286bdf0mqq28cppzl56jsvdh21n46by5cwczp98ql6
+NarSize: 2968
+References: bxlz3hzl8k02rnxpgml6krqkrnpird91-stdenv-linux.drv cas46qz8j3y9jdyka9nrpv51jpxgb1v4-git-minimal-2.54.0.drv g7p7rs03xah2w00a142hzas9h4fkwpck-bash-5.3p9.drv h445hjgw9yqxc3yib4pd8flhpr22adjb-builder.sh j11bnypa9ci6v6cmzk520kr0cj7bkik3-nss-cacert-3.123.drv k70i6r5gsl5hg1fg2cwjjy4ihkqqx7h7-nix-prefetch-git l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh
+CA: text:sha256:0y6bbaa9zikaqvy9k4sirkgj1slnj1hfnm0iv7ima7v4sgbqajig

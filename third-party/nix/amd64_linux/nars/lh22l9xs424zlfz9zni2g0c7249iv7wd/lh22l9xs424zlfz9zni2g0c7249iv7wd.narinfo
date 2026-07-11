@@ -1,0 +1,9 @@
+StorePath: /nix/store/lh22l9xs424zlfz9zni2g0c7249iv7wd-zstd-1.5.7.drv
+URL: nar/05yp2z9z3r9i51781i9x0vkvsrwhrpfss1zrw70s2r17qyg1dwxs.nar
+Compression: none
+FileHash: sha256:05yp2z9z3r9i51781i9x0vkvsrwhrpfss1zrw70s2r17qyg1dwxs
+FileSize: 3944
+NarHash: sha256:05yp2z9z3r9i51781i9x0vkvsrwhrpfss1zrw70s2r17qyg1dwxs
+NarSize: 3944
+References: 1ixjcd8raw2i73624jdfzlm0fd7y7b0g-man-fix.patch.drv 626c4nxh4q7lm0b85h83sa8p6ry87i5z-cmake-minimal-4.1.2.drv 6k4n3g5jahyxqn6m7bdviydxibzp7xx1-playtests-darwin.patch 8aj97sdqz7m771sw8x4vcs57l5j1izma-file-5.47.drv g7p7rs03xah2w00a142hzas9h4fkwpck-bash-5.3p9.drv i9rxy91bnl6d8zmgcx0h2qxxqvwvq27m-source.drv l0x59a9gpwqh6rxxx2sxbl5nd72r4bc8-stdenv-linux.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh v747a2dhajf2rvvdaky4svsv0ks3bk4h-gnugrep-3.12.drv
+CA: text:sha256:1ad2a5r0livs5b0b0bvbv339rsjwdx071kbvm9bd2445ig4nz9a0

@@ -1,0 +1,9 @@
+StorePath: /nix/store/hcpv3xk18rznm06ikkngvl48kiz1636c-pygments-2.20.0.tar.gz.drv
+URL: nar/0154lj0nvhdp5c5pxh32pbk5rs6yljnagwq9zpz22lavn7y6b2av.nar
+Compression: none
+FileHash: sha256:0154lj0nvhdp5c5pxh32pbk5rs6yljnagwq9zpz22lavn7y6b2av
+FileSize: 3920
+NarHash: sha256:0154lj0nvhdp5c5pxh32pbk5rs6yljnagwq9zpz22lavn7y6b2av
+NarSize: 3920
+References: 2x42nh03jl983ym83xq1g0zx2aqyan0a-curl-8.20.0.drv 42irwap5c3jg2cr8gdycr91slhdw1rvi-mirrors-list.drv 87sqj49g66k5yi1sf51mih5hf61cfb2q-bash-5.3p9.drv hwnbm0fr95vv6fz8mzp78nhyjjdfqv8v-stdenv-darwin.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh vvlgjnnch92k53af32iwim3d7jdxai3y-builder.sh
+CA: text:sha256:1x1l6l3xzq9cwl2xarj93jywwmz9jh82jaw952jkwz1y45f374sy

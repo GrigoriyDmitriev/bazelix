@@ -1,0 +1,9 @@
+StorePath: /nix/store/zmvpmmh7i1qba20c97v4cl6yi7zqpv3a-gnupatch-2.5.9.drv
+URL: nar/0blgh2v8ixlpdjynyd65h1hx3jkzb9yr5p93psa6hk5c5qs5kq32.nar
+Compression: none
+FileHash: sha256:0blgh2v8ixlpdjynyd65h1hx3jkzb9yr5p93psa6hk5c5qs5kq32
+FileSize: 1328
+NarHash: sha256:0blgh2v8ixlpdjynyd65h1hx3jkzb9yr5p93psa6hk5c5qs5kq32
+NarSize: 1328
+References: 1vgxf29abq71i0mh3m5839my4664jfmh-tinycc-mes-unstable-2025-12-03.drv l9j90v4nlsfd1zgmxhz6y4f4nrjnnlr0-gnupatch-2.5.9-builder.drv pz3m6g7iabylyazm40p363y8795vybf9-mescc-tools-1.9.1.drv yjp7zwabw9xcm6g42736mbhlvcddw410-mescc-tools-extra-1.9.1.drv zlsfxdxsnzp1nzzw113avl2v0s5mgjpr-kaem-1.9.1.drv
+CA: text:sha256:0dzlllh96ipnafj7w86lb0slalls3yfspdcbf7qp60vyimvsq5n4

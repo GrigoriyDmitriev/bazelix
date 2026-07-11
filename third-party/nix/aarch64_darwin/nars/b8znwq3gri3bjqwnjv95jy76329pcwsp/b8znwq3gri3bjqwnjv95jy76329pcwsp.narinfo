@@ -1,0 +1,9 @@
+StorePath: /nix/store/b8znwq3gri3bjqwnjv95jy76329pcwsp-Make-grepdiff1-test-case-pcre-aware.patch
+URL: nar/012c43knnkaim7n4cyfyjsliz6vk48w3ndx3lxywkhhfisw5fpp7.nar
+Compression: none
+FileHash: sha256:012c43knnkaim7n4cyfyjsliz6vk48w3ndx3lxywkhhfisw5fpp7
+FileSize: 1192
+NarHash: sha256:012c43knnkaim7n4cyfyjsliz6vk48w3ndx3lxywkhhfisw5fpp7
+NarSize: 1192
+References: 
+CA: fixed:r:sha256:012c43knnkaim7n4cyfyjsliz6vk48w3ndx3lxywkhhfisw5fpp7

@@ -1,0 +1,9 @@
+StorePath: /nix/store/c4q67q5gj8f0y6hb33cak3f7sjpq63c7-fsync.drv
+URL: nar/0hwvk1pz7nvpb9wr4g79dn3q4hmwmahak6jsx28z3yxd8js9p09n.nar
+Compression: none
+FileHash: sha256:0hwvk1pz7nvpb9wr4g79dn3q4hmwmahak6jsx28z3yxd8js9p09n
+FileSize: 1072
+NarHash: sha256:0hwvk1pz7nvpb9wr4g79dn3q4hmwmahak6jsx28z3yxd8js9p09n
+NarSize: 1072
+References: j8j2dnbhmvnry5ijz8qhl5n4ghjn150f-fsync-builder.drv pz3m6g7iabylyazm40p363y8795vybf9-mescc-tools-1.9.1.drv yjp7zwabw9xcm6g42736mbhlvcddw410-mescc-tools-extra-1.9.1.drv zlsfxdxsnzp1nzzw113avl2v0s5mgjpr-kaem-1.9.1.drv
+CA: text:sha256:08sfjs0xgxl9klk7vg3r2sb327znjgk077wmydjwlzhh37dxnk5d

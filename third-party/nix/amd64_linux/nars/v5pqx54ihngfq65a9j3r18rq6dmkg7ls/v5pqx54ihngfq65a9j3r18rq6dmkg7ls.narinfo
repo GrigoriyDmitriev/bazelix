@@ -1,0 +1,9 @@
+StorePath: /nix/store/v5pqx54ihngfq65a9j3r18rq6dmkg7ls-0006-timesyncd-disable-NSCD-when-DNSSEC-validation-is-dis.patch
+URL: nar/148kglqnq31vy6g3cy349jclvwzkfn7hs0r4n913g0bsk8zrbf9s.nar
+Compression: none
+FileHash: sha256:148kglqnq31vy6g3cy349jclvwzkfn7hs0r4n913g0bsk8zrbf9s
+FileSize: 1816
+NarHash: sha256:148kglqnq31vy6g3cy349jclvwzkfn7hs0r4n913g0bsk8zrbf9s
+NarSize: 1816
+References: 
+CA: fixed:r:sha256:148kglqnq31vy6g3cy349jclvwzkfn7hs0r4n913g0bsk8zrbf9s

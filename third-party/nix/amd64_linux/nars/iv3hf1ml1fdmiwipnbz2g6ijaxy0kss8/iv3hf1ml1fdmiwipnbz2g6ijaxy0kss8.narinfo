@@ -1,0 +1,9 @@
+StorePath: /nix/store/iv3hf1ml1fdmiwipnbz2g6ijaxy0kss8-sed-4.9.tar.xz.drv
+URL: nar/0m6ngcgyh81jfqvw62r674y46qv65j01w3iz0d16f0w3vvxsgkfm.nar
+Compression: none
+FileHash: sha256:0m6ngcgyh81jfqvw62r674y46qv65j01w3iz0d16f0w3vvxsgkfm
+FileSize: 816
+NarHash: sha256:0m6ngcgyh81jfqvw62r674y46qv65j01w3iz0d16f0w3vvxsgkfm
+NarSize: 816
+References: 
+CA: text:sha256:04wi96ay50lfn1012mxy6415arsdgwgkmgzs25mflpdgfhzqqi9b

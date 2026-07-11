@@ -1,0 +1,9 @@
+StorePath: /nix/store/cas46qz8j3y9jdyka9nrpv51jpxgb1v4-git-minimal-2.54.0.drv
+URL: nar/1psy4g3lq2ri52a9m239s0i5qklwl56i2ixssw0kwnvpp8vaqwr1.nar
+Compression: none
+FileHash: sha256:1psy4g3lq2ri52a9m239s0i5qklwl56i2ixssw0kwnvpp8vaqwr1
+FileSize: 10880
+NarHash: sha256:1psy4g3lq2ri52a9m239s0i5qklwl56i2ixssw0kwnvpp8vaqwr1
+NarSize: 10880
+References: 2d3l3a9xzr1pqcpsckbvcljnhcqdd9zk-expect-gui--askyesno-failure-in-t1517.patch.drv 36zlh236ywdjm8s37aygm5cbd80dw8zv-zlib-ng-2.3.3.drv 426mziy0yn9wijy39xhacyajjnbqdngr-make-shell-wrapper-hook.drv 4yd1qh0kfi7zc5a2zvi3s2v47vq174lm-perl-5.42.0.drv 7mq8skw5qdwpypgy5jcci2qxvhmslnvm-pkg-config-wrapper-0.29.2.drv 85ax0pclk9prgkp8d7m6n6q1g7v5m58j-git-send-email-honor-PATH.patch bqkkkbhr1lzvllh4fvica204ppb7ybqn-t7703-ignore-ls-total.patch.drv cgrzc3wys8sljv5k23xfmmlzx0s21vjv-git-2.54.0.tar.xz.drv dyc6zck7wfyh1l8c0qphc1lfipp8fap7-bash-interactive-5.3p9.drv g7p7rs03xah2w00a142hzas9h4fkwpck-bash-5.3p9.drv j6vpikcvv4ry0pwalvpz1m65k2wckavl-docbook2texi.patch jpznnnk3yi0v85f3fx1b0giqnyrfvsml-glibc-iconv-2.42.drv l0x59a9gpwqh6rxxx2sxbl5nd72r4bc8-stdenv-linux.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh mcnc5s6m2qzmbh5m6i2ac8ay1ccw83ib-gawk-5.4.0.drv mgv3vazn4vhk6drkzs642ly6lp26nxnq-gnused-4.9.drv r989dk196nl9frhnfsa1lb7knhbyjxw6-separate-debug-info.sh rvg5yrjbnfisy94jb75smv1q1j8gk4h1-uname.drv shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh siijj43syp206hcmiczixh602mrnd3ik-openssl-3.6.2.drv v747a2dhajf2rvvdaky4svsv0ks3bk4h-gnugrep-3.12.drv vlyzhn7cj2w0ckcdvfaaim5i7rrsflp5-gettext-1.0.drv xprdd33cnqprwk19lxi57h907fz7xic2-git-sh-i18n.patch yp25hck0a9y0971gzrxivlpzbcqhzbaq-expat-2.8.1.drv yzawmmja3azkam2gyf3b0z5a8aafja9m-coreutils-9.11.drv zqkrwwbym85n95fd4xl1x2x2sg3iyihc-curl-8.20.0.drv
+CA: text:sha256:1jibs7haxfr09ril0fxn3m7rf66z78nq8gql5i274b84966nz4jm

@@ -1,0 +1,9 @@
+StorePath: /nix/store/yr5x5aha0agxc1jj209hrw3sy0743fb3-perl5.42.0-Capture-Tiny-0.48.drv
+URL: nar/0ggiqmsn6yajpmbzrhvzq4iip8kn9azzaq7kvj6csd36k2fks0g2.nar
+Compression: none
+FileHash: sha256:0ggiqmsn6yajpmbzrhvzq4iip8kn9azzaq7kvj6csd36k2fks0g2
+FileSize: 2320
+NarHash: sha256:0ggiqmsn6yajpmbzrhvzq4iip8kn9azzaq7kvj6csd36k2fks0g2
+NarSize: 2320
+References: 119w10l5ic8izi6igxqpq0wdmccs9mbc-builder.sh 4yd1qh0kfi7zc5a2zvi3s2v47vq174lm-perl-5.42.0.drv 8j1i6s6ldgxwywizr9nbgq98n1xl6pq2-Capture-Tiny-0.48.tar.gz.drv g7p7rs03xah2w00a142hzas9h4fkwpck-bash-5.3p9.drv l0x59a9gpwqh6rxxx2sxbl5nd72r4bc8-stdenv-linux.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh
+CA: text:sha256:1xvzrllj32ipkxgpvrhhnmmk4iy1h29sac8l9ppsmk518wij92c2

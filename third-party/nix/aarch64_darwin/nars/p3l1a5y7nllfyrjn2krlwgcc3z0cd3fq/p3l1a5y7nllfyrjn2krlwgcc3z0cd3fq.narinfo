@@ -1,0 +1,9 @@
+StorePath: /nix/store/p3l1a5y7nllfyrjn2krlwgcc3z0cd3fq-make-symlinks-relative.sh
+URL: nar/0c5hmv4y7lr9zn37j9424fwqyd7ks1lif9dsn4khw6l3wyh6b6wk.nar
+Compression: none
+FileHash: sha256:0c5hmv4y7lr9zn37j9424fwqyd7ks1lif9dsn4khw6l3wyh6b6wk
+FileSize: 1168
+NarHash: sha256:0c5hmv4y7lr9zn37j9424fwqyd7ks1lif9dsn4khw6l3wyh6b6wk
+NarSize: 1168
+References: 
+CA: fixed:r:sha256:0c5hmv4y7lr9zn37j9424fwqyd7ks1lif9dsn4khw6l3wyh6b6wk

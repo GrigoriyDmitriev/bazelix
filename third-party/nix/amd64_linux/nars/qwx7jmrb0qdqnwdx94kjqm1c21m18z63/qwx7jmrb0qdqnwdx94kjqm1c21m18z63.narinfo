@@ -1,0 +1,9 @@
+StorePath: /nix/store/qwx7jmrb0qdqnwdx94kjqm1c21m18z63-pytest-hook.drv
+URL: nar/0z0qfgs70i1zrzwfp199dqgix559vvn1dhq6qf2wzgpmljyix4jj.nar
+Compression: none
+FileHash: sha256:0z0qfgs70i1zrzwfp199dqgix559vvn1dhq6qf2wzgpmljyix4jj
+FileSize: 2696
+NarHash: sha256:0z0qfgs70i1zrzwfp199dqgix559vvn1dhq6qf2wzgpmljyix4jj
+NarSize: 2696
+References: bxlz3hzl8k02rnxpgml6krqkrnpird91-stdenv-linux.drv g7p7rs03xah2w00a142hzas9h4fkwpck-bash-5.3p9.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh
+CA: text:sha256:1vd9bnb210bwdm4izsc943q4xps8m10zr4yajvwwmqljz0qlba14

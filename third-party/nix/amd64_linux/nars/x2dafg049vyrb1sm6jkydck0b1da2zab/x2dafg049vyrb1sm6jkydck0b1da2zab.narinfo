@@ -1,0 +1,9 @@
+StorePath: /nix/store/x2dafg049vyrb1sm6jkydck0b1da2zab-coreutils-9.10.tar.gz.drv
+URL: nar/1swhjrbvc8csayydr8dbngi1asfwg4mm1qphp16k0p07jangb2kd.nar
+Compression: none
+FileHash: sha256:1swhjrbvc8csayydr8dbngi1asfwg4mm1qphp16k0p07jangb2kd
+FileSize: 864
+NarHash: sha256:1swhjrbvc8csayydr8dbngi1asfwg4mm1qphp16k0p07jangb2kd
+NarSize: 864
+References: 
+CA: text:sha256:1sbzcdvkk6av8d89s8jdcba06lrhkk6ssrkwyms653i9r4p88mf8

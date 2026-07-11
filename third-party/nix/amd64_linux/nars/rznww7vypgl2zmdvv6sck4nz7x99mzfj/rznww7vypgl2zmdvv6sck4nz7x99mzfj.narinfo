@@ -1,0 +1,9 @@
+StorePath: /nix/store/rznww7vypgl2zmdvv6sck4nz7x99mzfj-remove-impure-search-paths.patch
+URL: nar/169jslpak8mp5bqicm8rw1rdz9drilmij8c4l6657hw6jcl5sjfc.nar
+Compression: none
+FileHash: sha256:169jslpak8mp5bqicm8rw1rdz9drilmij8c4l6657hw6jcl5sjfc
+FileSize: 62120
+NarHash: sha256:169jslpak8mp5bqicm8rw1rdz9drilmij8c4l6657hw6jcl5sjfc
+NarSize: 62120
+References: 
+CA: fixed:r:sha256:169jslpak8mp5bqicm8rw1rdz9drilmij8c4l6657hw6jcl5sjfc

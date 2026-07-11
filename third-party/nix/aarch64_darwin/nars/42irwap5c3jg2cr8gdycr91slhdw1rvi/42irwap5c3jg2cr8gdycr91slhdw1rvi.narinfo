@@ -1,0 +1,9 @@
+StorePath: /nix/store/42irwap5c3jg2cr8gdycr91slhdw1rvi-mirrors-list.drv
+URL: nar/1b5y7daikyjplrf2ayfr31fnzfbm46c4ikxg8h3s4i755zj5z4sh.nar
+Compression: none
+FileHash: sha256:1b5y7daikyjplrf2ayfr31fnzfbm46c4ikxg8h3s4i755zj5z4sh
+FileSize: 10312
+NarHash: sha256:1b5y7daikyjplrf2ayfr31fnzfbm46c4ikxg8h3s4i755zj5z4sh
+NarSize: 10312
+References: 87sqj49g66k5yi1sf51mih5hf61cfb2q-bash-5.3p9.drv hwnbm0fr95vv6fz8mzp78nhyjjdfqv8v-stdenv-darwin.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh sx3mhm7h4dhqa4p3avrckcda69yg0fid-write-mirror-list.sh
+CA: text:sha256:0vi2k127fzc3gb4yiva77rmlcp2axh00v5919rnffzddjgvf9amp

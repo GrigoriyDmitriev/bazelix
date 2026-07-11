@@ -1,0 +1,9 @@
+StorePath: /nix/store/2xy9v2qajsvlhlq7wdfscvc2658qvkk4-getenv.drv
+URL: nar/1xwnswc0m1vrfkiqwz62cld0s4wflk7bw957ndjy16cxz90fqq2f.nar
+Compression: none
+FileHash: sha256:1xwnswc0m1vrfkiqwz62cld0s4wflk7bw957ndjy16cxz90fqq2f
+FileSize: 1072
+NarHash: sha256:1xwnswc0m1vrfkiqwz62cld0s4wflk7bw957ndjy16cxz90fqq2f
+NarSize: 1072
+References: 8sx493k2xnfwakm089q5w1g6pg2npr30-getenv-builder.drv pz3m6g7iabylyazm40p363y8795vybf9-mescc-tools-1.9.1.drv yjp7zwabw9xcm6g42736mbhlvcddw410-mescc-tools-extra-1.9.1.drv zlsfxdxsnzp1nzzw113avl2v0s5mgjpr-kaem-1.9.1.drv
+CA: text:sha256:0rgw2wk3nqsb5m6mw9jg2rwwrvjzvkk9r1a7wyc50pzw1qp5hlkc

@@ -1,0 +1,9 @@
+StorePath: /nix/store/777hyl33dvqp3ywdj13vnalk426adpv9-libedit-20251016-3.1.tar.gz.drv
+URL: nar/1savcnr7w47c4zyqyz4145qihrmy4c1scap5ipamli7hhr5a286a.nar
+Compression: none
+FileHash: sha256:1savcnr7w47c4zyqyz4145qihrmy4c1scap5ipamli7hhr5a286a
+FileSize: 3944
+NarHash: sha256:1savcnr7w47c4zyqyz4145qihrmy4c1scap5ipamli7hhr5a286a
+NarSize: 3944
+References: 2x42nh03jl983ym83xq1g0zx2aqyan0a-curl-8.20.0.drv 42irwap5c3jg2cr8gdycr91slhdw1rvi-mirrors-list.drv 87sqj49g66k5yi1sf51mih5hf61cfb2q-bash-5.3p9.drv hwnbm0fr95vv6fz8mzp78nhyjjdfqv8v-stdenv-darwin.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh vvlgjnnch92k53af32iwim3d7jdxai3y-builder.sh
+CA: text:sha256:162w95gw3bw0xig2djg0vpk30pxjyyr96f9i1bg38rsfb1hb4h4l

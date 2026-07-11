@@ -1,0 +1,9 @@
+StorePath: /nix/store/k3f1j20sax11l61frp7kfn3sns54qv1x-putc.drv
+URL: nar/0jnjh9y5a4jwkc7say98cdkfdyhg3jpfj7dsb9zlisg1bk2v97i4.nar
+Compression: none
+FileHash: sha256:0jnjh9y5a4jwkc7say98cdkfdyhg3jpfj7dsb9zlisg1bk2v97i4
+FileSize: 1064
+NarHash: sha256:0jnjh9y5a4jwkc7say98cdkfdyhg3jpfj7dsb9zlisg1bk2v97i4
+NarSize: 1064
+References: 2h2jx5jrglyqws10sa53n2bvyjqpi9mp-putc-builder.drv pz3m6g7iabylyazm40p363y8795vybf9-mescc-tools-1.9.1.drv yjp7zwabw9xcm6g42736mbhlvcddw410-mescc-tools-extra-1.9.1.drv zlsfxdxsnzp1nzzw113avl2v0s5mgjpr-kaem-1.9.1.drv
+CA: text:sha256:0nj142gbmshf82bq9lmxhyxwv9apz0xbydkd5yp4n10jgmpjg2kg

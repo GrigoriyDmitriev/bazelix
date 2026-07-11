@@ -1,0 +1,9 @@
+StorePath: /nix/store/bfv3bdh9hq14gs1rjh8n52v43wccwr5b-perl5.42.0-CPAN-Meta-Check-0.018.drv
+URL: nar/007cxp2f76jgcaycxzr0x681pfix1fm2a43h0xpvdfq5r7pvji67.nar
+Compression: none
+FileHash: sha256:007cxp2f76jgcaycxzr0x681pfix1fm2a43h0xpvdfq5r7pvji67
+FileSize: 2512
+NarHash: sha256:007cxp2f76jgcaycxzr0x681pfix1fm2a43h0xpvdfq5r7pvji67
+NarSize: 2512
+References: 119w10l5ic8izi6igxqpq0wdmccs9mbc-builder.sh 4yd1qh0kfi7zc5a2zvi3s2v47vq174lm-perl-5.42.0.drv 7avqmrpx9aiqicsbcz4iy960y92cs2dm-perl5.42.0-Test-Deep-1.204.drv g7p7rs03xah2w00a142hzas9h4fkwpck-bash-5.3p9.drv l0x59a9gpwqh6rxxx2sxbl5nd72r4bc8-stdenv-linux.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh qncfj8kaa2gr4nnixc0v05a91ykwa1cv-CPAN-Meta-Check-0.018.tar.gz.drv
+CA: text:sha256:1g1sf020l0bzljpmvhr0kxjlzj6mfkal22xs2ngmz34xc8qxrrjd

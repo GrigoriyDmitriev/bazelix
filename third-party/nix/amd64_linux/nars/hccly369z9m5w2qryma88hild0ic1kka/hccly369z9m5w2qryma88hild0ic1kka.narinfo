@@ -1,0 +1,9 @@
+StorePath: /nix/store/hccly369z9m5w2qryma88hild0ic1kka-dejagnu-1.6.3.drv
+URL: nar/1wk8gdnpyj4f6h80hs566k8nypi8mnxc3ll6qskb7shiiipm8yil.nar
+Compression: none
+FileHash: sha256:1wk8gdnpyj4f6h80hs566k8nypi8mnxc3ll6qskb7shiiipm8yil
+FileSize: 2728
+NarHash: sha256:1wk8gdnpyj4f6h80hs566k8nypi8mnxc3ll6qskb7shiiipm8yil
+NarSize: 2728
+References: 426mziy0yn9wijy39xhacyajjnbqdngr-make-shell-wrapper-hook.drv brb6dg8d9lid1hzvn869whirnmwhi6jg-expect-5.45.4.drv g7p7rs03xah2w00a142hzas9h4fkwpck-bash-5.3p9.drv l0x59a9gpwqh6rxxx2sxbl5nd72r4bc8-stdenv-linux.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh sgppq7c6yjbjvwd02gmdnvjdldyvgf93-update-autotools-gnu-config-scripts-hook.drv shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh vgrmbgykj8gppzk7p8csqiv7z014yvr2-dejagnu-1.6.3.tar.gz.drv
+CA: text:sha256:0yw2y8dsy2m1ahkhq9icf490cmw7y8aj21ya5ifa6nsn5frb1pjf

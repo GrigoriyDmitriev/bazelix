@@ -1,0 +1,9 @@
+StorePath: /nix/store/lfxx5kymf1bv302jzxz0mrc7rlgfc16h-python3.13-flit-core-3.12.0.drv
+URL: nar/0yhyz1bkmpbjmvlkyvcxlqhsy9qj2vfckl005ydg2cmhjjr5q5ni.nar
+Compression: none
+FileHash: sha256:0yhyz1bkmpbjmvlkyvcxlqhsy9qj2vfckl005ydg2cmhjjr5q5ni
+FileSize: 4080
+NarHash: sha256:0yhyz1bkmpbjmvlkyvcxlqhsy9qj2vfckl005ydg2cmhjjr5q5ni
+NarSize: 4080
+References: 40ygg7zkrlif24c8v5jx51kpyznalhhz-python-imports-check-hook.sh.drv 4g02mjkhzyvi50h7dl4m7g4rpm19696d-pypa-install-hook.drv 8nn8ibwzy32rbyp0wqxg4jrvaz74vrpf-python-namespaces-hook.sh.drv 97vcl1k22s7s4zb1zalb44k0y2cnn6x1-pypa-build-hook.sh.drv azr2csc2lxzfr6ddiviqxrb0cxb62dyi-python-output-dist-hook.drv c647gzvy5cknginkf3djvsqbzy55zhq1-ensure-newer-sources-hook.drv fp8n7qdg00rhrm31ag2ip9jazcqh6fgr-wrap-python-hook.drv gqm33k0klci4mggcgb2r7ls4cn06nrkx-source.drv ic7dszmqzx5bik10qlrkhbnypl1dhdp8-python-remove-bin-bytecode-hook.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh p3zl5ikknwpx2kkfd7as38ch5hiix4jv-bootstrap-tools.drv qb7zamihb7ywsbk8cfqznqvj02057rbf-python3-3.13.13.drv shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh si5xi5adcpz9wkvcisix1g24s2b9ciiz-bootstrap-stage1-stdenv-darwin.drv sqn3kzc9dwirkz17pvwrwflki2bhpyfj-python-remove-tests-dir-hook.drv sy1nbsckbcxyzyfxgg0fqsinkqrk6zbx-python-runtime-deps-check-hook.sh.drv
+CA: text:sha256:18n694pvyw6dpgmp2gjj2jg3q6zivvl9l3ai897n1rfcf952pmlf

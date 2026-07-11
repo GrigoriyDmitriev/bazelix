@@ -1,0 +1,9 @@
+StorePath: /nix/store/2hllx4ry8g4yjcwqhqymy5s3cpmkkdjp-expand-response-params.drv
+URL: nar/031nbymvrxa6mrmdxzm3wfrdp2sdswdmbfv1a7y9gih9m3rcfnir.nar
+Compression: none
+FileHash: sha256:031nbymvrxa6mrmdxzm3wfrdp2sdswdmbfv1a7y9gih9m3rcfnir
+FileSize: 2632
+NarHash: sha256:031nbymvrxa6mrmdxzm3wfrdp2sdswdmbfv1a7y9gih9m3rcfnir
+NarSize: 2632
+References: 5iyybv91b30k2hjsfjkiq76837lqk1jx-bootstrap-stage0-stdenv-darwin.drv d53vjnyw14nkg0wkik1zln873jmhqqb2-apple-sdk-14.4.drv jik02mkz72r2f6hhxnlhp6h5f0fi89gw-expand-response-params.c l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh p3zl5ikknwpx2kkfd7as38ch5hiix4jv-bootstrap-tools.drv shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh
+CA: text:sha256:1ym7vn6hq6cl9iig34rv2jy14bz91y3kagxzk8jzs1klhbar8zxv

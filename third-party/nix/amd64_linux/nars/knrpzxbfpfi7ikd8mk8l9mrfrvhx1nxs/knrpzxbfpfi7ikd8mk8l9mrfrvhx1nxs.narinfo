@@ -1,0 +1,9 @@
+StorePath: /nix/store/knrpzxbfpfi7ikd8mk8l9mrfrvhx1nxs-libpsl-0.21.5.drv
+URL: nar/1yn84ydi7n5a2cjwxrf15drdb97ln1s4vxisfrgaiz3c5xd04qcj.nar
+Compression: none
+FileHash: sha256:1yn84ydi7n5a2cjwxrf15drdb97ln1s4vxisfrgaiz3c5xd04qcj
+FileSize: 4272
+NarHash: sha256:1yn84ydi7n5a2cjwxrf15drdb97ln1s4vxisfrgaiz3c5xd04qcj
+NarSize: 4272
+References: 1jc43v75d8g2d2y78x0zl2w2b0ir94zb-libidn2-2.3.8.drv 7mq8skw5qdwpypgy5jcci2qxvhmslnvm-pkg-config-wrapper-0.29.2.drv 9zcmbwwp0gnm1drzhy9ixyihghl66hk2-libpsl-0.21.5.tar.lz.drv cs62zls0chpk697p90hwf4czw86zmpjc-lzip-1.26.drv cv2dkbpkdfwmxh9hah5305367akpy210-libxslt-1.1.45.drv d8rrzn9gg475brqyfpdaa3w76gzwmvx4-python3-3.13.13.drv f71y7gcv50xs2609h37nkc8wbk2d1fl1-publicsuffix-list-0-unstable-2026-05-13.drv g3slpbbchvcdvbialj8lq8plaxs111gv-docbook-xsl-nons-1.79.2.drv g7p7rs03xah2w00a142hzas9h4fkwpck-bash-5.3p9.drv jsmjmnb4ry9yysx3snavw80rq968a7d5-autoreconf-hook.drv l0x59a9gpwqh6rxxx2sxbl5nd72r4bc8-stdenv-linux.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh nmmw7vvi81ibrswxb5b7dhy5n70chyhs-docbook-xml-4.3.drv nvvs7yl3y5kijv8rpd7b9dw181aqwlc4-static.patch.drv shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh vh94ppnrbqmlmvy13xwyiz1wygmv2n0x-gtk-doc-1.35.1.drv y6w1db9hfbyq855k0cziz05zxfabc5z2-libunistring-1.4.2.drv
+CA: text:sha256:0sbqd0mjg9bnzvwx0px2b9px7s6z5c3bs0yjfmvmjn9zv2hj765l

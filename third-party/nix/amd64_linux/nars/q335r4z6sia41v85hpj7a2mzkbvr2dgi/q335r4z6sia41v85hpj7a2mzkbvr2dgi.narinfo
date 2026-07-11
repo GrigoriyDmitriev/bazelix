@@ -1,0 +1,9 @@
+StorePath: /nix/store/q335r4z6sia41v85hpj7a2mzkbvr2dgi-putchar-builder.drv
+URL: nar/19xkm14ah8jxw4y2fc141zih08ybv9psyiwbli8qm16xry6and3s.nar
+Compression: none
+FileHash: sha256:19xkm14ah8jxw4y2fc141zih08ybv9psyiwbli8qm16xry6and3s
+FileSize: 1520
+NarHash: sha256:19xkm14ah8jxw4y2fc141zih08ybv9psyiwbli8qm16xry6and3s
+NarSize: 1520
+References: h6pi2cyw7j5liy0fbzq8i1ippcqwdjd3-mes-src-0.27.1.drv m48r7nsm8wgjy69jg442vc7jjdfmcnl7-write-text-file.kaem yjp7zwabw9xcm6g42736mbhlvcddw410-mescc-tools-extra-1.9.1.drv zlsfxdxsnzp1nzzw113avl2v0s5mgjpr-kaem-1.9.1.drv
+CA: text:sha256:007nlqdy7b4v0qcvwv4r8rf5zjx2v0pq3mna1s6bwbyy2xsj0n39

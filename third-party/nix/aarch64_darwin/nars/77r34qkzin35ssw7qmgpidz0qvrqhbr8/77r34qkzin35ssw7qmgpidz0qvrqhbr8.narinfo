@@ -1,0 +1,9 @@
+StorePath: /nix/store/77r34qkzin35ssw7qmgpidz0qvrqhbr8-Info.plist
+URL: nar/0mizslhxzlzkyvfpv8ajba4bjcnj7pmxdqnd1kfaqv1d6q8vk04m.nar
+Compression: none
+FileHash: sha256:0mizslhxzlzkyvfpv8ajba4bjcnj7pmxdqnd1kfaqv1d6q8vk04m
+FileSize: 1024
+NarHash: sha256:0mizslhxzlzkyvfpv8ajba4bjcnj7pmxdqnd1kfaqv1d6q8vk04m
+NarSize: 1024
+References: 
+CA: text:sha256:0r0mr9k2vq5xw2hfg0f5kcpp6j1rrrignq7sgyfzq30kbird43dn

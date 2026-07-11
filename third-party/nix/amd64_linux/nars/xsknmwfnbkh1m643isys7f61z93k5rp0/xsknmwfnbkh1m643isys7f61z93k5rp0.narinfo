@@ -1,0 +1,9 @@
+StorePath: /nix/store/xsknmwfnbkh1m643isys7f61z93k5rp0-avr-size.patch
+URL: nar/0myh64hjjafqbjbpd5gvw79jvyz8y8rc4s6g1ibz5qrlradxsv1z.nar
+Compression: none
+FileHash: sha256:0myh64hjjafqbjbpd5gvw79jvyz8y8rc4s6g1ibz5qrlradxsv1z
+FileSize: 14944
+NarHash: sha256:0myh64hjjafqbjbpd5gvw79jvyz8y8rc4s6g1ibz5qrlradxsv1z
+NarSize: 14944
+References: 
+CA: fixed:r:sha256:0myh64hjjafqbjbpd5gvw79jvyz8y8rc4s6g1ibz5qrlradxsv1z

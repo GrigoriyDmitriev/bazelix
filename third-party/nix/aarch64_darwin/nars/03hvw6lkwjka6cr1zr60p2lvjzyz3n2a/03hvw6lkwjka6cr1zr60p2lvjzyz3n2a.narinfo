@@ -1,0 +1,9 @@
+StorePath: /nix/store/03hvw6lkwjka6cr1zr60p2lvjzyz3n2a-kyua-check-hook.sh
+URL: nar/1p4xkwqcacq9hysk4cj632qia1hkc2i0rmyqyvfvl7g63wdi9947.nar
+Compression: none
+FileHash: sha256:1p4xkwqcacq9hysk4cj632qia1hkc2i0rmyqyvfvl7g63wdi9947
+FileSize: 360
+NarHash: sha256:1p4xkwqcacq9hysk4cj632qia1hkc2i0rmyqyvfvl7g63wdi9947
+NarSize: 360
+References: 
+CA: fixed:r:sha256:1p4xkwqcacq9hysk4cj632qia1hkc2i0rmyqyvfvl7g63wdi9947

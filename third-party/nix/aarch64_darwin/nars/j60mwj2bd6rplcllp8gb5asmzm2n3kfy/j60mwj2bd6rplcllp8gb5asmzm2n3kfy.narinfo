@@ -1,0 +1,9 @@
+StorePath: /nix/store/j60mwj2bd6rplcllp8gb5asmzm2n3kfy-python-catch-conflicts-hook.sh
+URL: nar/1xrr1g92qllwi2vbx02f7ps8d11rms74ndqw0wqb9z0rz6w1b65g.nar
+Compression: none
+FileHash: sha256:1xrr1g92qllwi2vbx02f7ps8d11rms74ndqw0wqb9z0rz6w1b65g
+FileSize: 464
+NarHash: sha256:1xrr1g92qllwi2vbx02f7ps8d11rms74ndqw0wqb9z0rz6w1b65g
+NarSize: 464
+References: 
+CA: fixed:r:sha256:1xrr1g92qllwi2vbx02f7ps8d11rms74ndqw0wqb9z0rz6w1b65g

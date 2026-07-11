@@ -1,0 +1,9 @@
+StorePath: /nix/store/70ph6wa755qr51i6m9qjsj8j4mwq0r0x-utimensat.drv
+URL: nar/1c5sqjgzaa1vipg6g63x7nr7p4xdg1w292bsbh3p60s19p71qzrd.nar
+Compression: none
+FileHash: sha256:1c5sqjgzaa1vipg6g63x7nr7p4xdg1w292bsbh3p60s19p71qzrd
+FileSize: 1088
+NarHash: sha256:1c5sqjgzaa1vipg6g63x7nr7p4xdg1w292bsbh3p60s19p71qzrd
+NarSize: 1088
+References: 6vh5kn7pd1k9x103kbrb66yy91chanz0-utimensat-builder.drv pz3m6g7iabylyazm40p363y8795vybf9-mescc-tools-1.9.1.drv yjp7zwabw9xcm6g42736mbhlvcddw410-mescc-tools-extra-1.9.1.drv zlsfxdxsnzp1nzzw113avl2v0s5mgjpr-kaem-1.9.1.drv
+CA: text:sha256:05wy9dxfnsaivy9v0hsi0jpnq35r8afh1i9wr0jja0919b201x7r

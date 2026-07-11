@@ -1,0 +1,9 @@
+StorePath: /nix/store/cv2dkbpkdfwmxh9hah5305367akpy210-libxslt-1.1.45.drv
+URL: nar/1dk9jskbkm540gxqs1ap5llaccgilr2da118ng8y4r1d61nk0c0b.nar
+Compression: none
+FileHash: sha256:1dk9jskbkm540gxqs1ap5llaccgilr2da118ng8y4r1d61nk0c0b
+FileSize: 3352
+NarHash: sha256:1dk9jskbkm540gxqs1ap5llaccgilr2da118ng8y4r1d61nk0c0b
+NarSize: 3352
+References: 6cgb46lcvnzjasl1qx1rkds76v00kyrl-find-xml-catalogs-hook.drv 7mq8skw5qdwpypgy5jcci2qxvhmslnvm-pkg-config-wrapper-0.29.2.drv g7p7rs03xah2w00a142hzas9h4fkwpck-bash-5.3p9.drv id4ng0365zcsav1lx4zh7q3bdqgw0vnh-77-Use-a-dedicated-node-type-to-maintain-the-list-of-cached-rv-ts.patch jsmjmnb4ry9yysx3snavw80rq968a7d5-autoreconf-hook.drv l0x59a9gpwqh6rxxx2sxbl5nd72r4bc8-stdenv-linux.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh pl273yyx1kv6ylikbh639snq59j8h96g-libxml2-2.15.3.drv shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh y3v342bn04in5lr70iz7sajr87rn2iay-libxslt-1.1.45.tar.xz.drv
+CA: text:sha256:11p4516dvfk7f3swvnrffagc72zhn39cpm84h0z9z5asllmkg3b4

@@ -1,0 +1,9 @@
+StorePath: /nix/store/id4ng0365zcsav1lx4zh7q3bdqgw0vnh-77-Use-a-dedicated-node-type-to-maintain-the-list-of-cached-rv-ts.patch
+URL: nar/0nn3jxbqp94xlkncb5sqg48mch8cy917d5vd9ssiwv37zvqfpkgz.nar
+Compression: none
+FileHash: sha256:0nn3jxbqp94xlkncb5sqg48mch8cy917d5vd9ssiwv37zvqfpkgz
+FileSize: 22896
+NarHash: sha256:0nn3jxbqp94xlkncb5sqg48mch8cy917d5vd9ssiwv37zvqfpkgz
+NarSize: 22896
+References: 
+CA: fixed:r:sha256:0nn3jxbqp94xlkncb5sqg48mch8cy917d5vd9ssiwv37zvqfpkgz

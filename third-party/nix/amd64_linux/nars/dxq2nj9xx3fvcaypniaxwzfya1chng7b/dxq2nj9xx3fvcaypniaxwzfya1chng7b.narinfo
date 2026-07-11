@@ -1,0 +1,9 @@
+StorePath: /nix/store/dxq2nj9xx3fvcaypniaxwzfya1chng7b-build.kaem
+URL: nar/0cqijxvly5m5w56p5g849ma1zhj288qyz04248zzq49azyd9xnh2.nar
+Compression: none
+FileHash: sha256:0cqijxvly5m5w56p5g849ma1zhj288qyz04248zzq49azyd9xnh2
+FileSize: 7120
+NarHash: sha256:0cqijxvly5m5w56p5g849ma1zhj288qyz04248zzq49azyd9xnh2
+NarSize: 7120
+References: 
+CA: fixed:r:sha256:0cqijxvly5m5w56p5g849ma1zhj288qyz04248zzq49azyd9xnh2

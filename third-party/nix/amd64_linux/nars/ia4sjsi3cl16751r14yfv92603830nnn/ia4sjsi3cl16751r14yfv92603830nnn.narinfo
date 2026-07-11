@@ -1,0 +1,9 @@
+StorePath: /nix/store/ia4sjsi3cl16751r14yfv92603830nnn-gmp-4.3.2.tar.gz.drv
+URL: nar/1ida6nlhcy68dlvw4xjyz8qkh6y8ypxsddgdim6dcvl7bnbjd2bq.nar
+Compression: none
+FileHash: sha256:1ida6nlhcy68dlvw4xjyz8qkh6y8ypxsddgdim6dcvl7bnbjd2bq
+FileSize: 832
+NarHash: sha256:1ida6nlhcy68dlvw4xjyz8qkh6y8ypxsddgdim6dcvl7bnbjd2bq
+NarSize: 832
+References: 
+CA: text:sha256:0vn1xl7wgr0dyv0325r7igfqw8zv0py8hz081hacyn97qbqq2xnh

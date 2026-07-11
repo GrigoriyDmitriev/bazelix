@@ -1,0 +1,9 @@
+StorePath: /nix/store/lirdj23l5dcqfwcrdc1jx0dmbirlsn3j-perl5.42.0-gettext-1.07.drv
+URL: nar/04jpw0dlh8f21n1dy0nagsn1lpc3vkvrrnp2rq8ms5r3c0jsgrcy.nar
+Compression: none
+FileHash: sha256:04jpw0dlh8f21n1dy0nagsn1lpc3vkvrrnp2rq8ms5r3c0jsgrcy
+FileSize: 2736
+NarHash: sha256:04jpw0dlh8f21n1dy0nagsn1lpc3vkvrrnp2rq8ms5r3c0jsgrcy
+NarSize: 2736
+References: 119w10l5ic8izi6igxqpq0wdmccs9mbc-builder.sh f2d6rc3zwrxg9d1036b1lsqx26q5y65g-gettext-1.0.drv khfx512z30f9gfxm7nzv2cwm86nnsk2r-gettext-1.07.tar.gz.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh lahdr6z387ssb9pvjixvdzf8866b549l-perl-5.42.0.drv p3zl5ikknwpx2kkfd7as38ch5hiix4jv-bootstrap-tools.drv si5xi5adcpz9wkvcisix1g24s2b9ciiz-bootstrap-stage1-stdenv-darwin.drv
+CA: text:sha256:04n4nh3l91dalj3jj4imk1rjwcxl3wy67ksykvh0brs5n36w9mh8

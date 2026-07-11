@@ -1,0 +1,9 @@
+StorePath: /nix/store/rnfscgcynwbijmznzmwwvvdj2sqi5f03-docbook5-5.0.1.drv
+URL: nar/0wlk1yryl5yn62p1y5kdpkb1knrxhcqsw4jhibqlg24154cahskk.nar
+Compression: none
+FileHash: sha256:0wlk1yryl5yn62p1y5kdpkb1knrxhcqsw4jhibqlg24154cahskk
+FileSize: 2128
+NarHash: sha256:0wlk1yryl5yn62p1y5kdpkb1knrxhcqsw4jhibqlg24154cahskk
+NarSize: 2128
+References: d0cbbhinqf02lhpi7x359ci7d0gjnh5n-unzip-6.0.drv g7p7rs03xah2w00a142hzas9h4fkwpck-bash-5.3p9.drv gfd40afr1ngzfg1i4pyd7jmw7aja9gwy-docbook-5.0.1.zip.drv l0x59a9gpwqh6rxxx2sxbl5nd72r4bc8-stdenv-linux.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh
+CA: text:sha256:1wihfxl2wv7bzya5s8fmq5qfxfg2jvzmk48qb2i7558m3403n5kd

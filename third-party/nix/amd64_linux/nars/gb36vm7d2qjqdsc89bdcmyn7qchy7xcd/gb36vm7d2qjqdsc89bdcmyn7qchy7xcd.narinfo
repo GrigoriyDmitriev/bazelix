@@ -1,0 +1,9 @@
+StorePath: /nix/store/gb36vm7d2qjqdsc89bdcmyn7qchy7xcd-access.drv
+URL: nar/0i2d1i3mb796k8dmgg98y2kmg2i5mgxikywzgp9sxw0z3fl257md.nar
+Compression: none
+FileHash: sha256:0i2d1i3mb796k8dmgg98y2kmg2i5mgxikywzgp9sxw0z3fl257md
+FileSize: 1072
+NarHash: sha256:0i2d1i3mb796k8dmgg98y2kmg2i5mgxikywzgp9sxw0z3fl257md
+NarSize: 1072
+References: h51d0h0pwlgli2m8rx4r5a97pihqvsm2-access-builder.drv pz3m6g7iabylyazm40p363y8795vybf9-mescc-tools-1.9.1.drv yjp7zwabw9xcm6g42736mbhlvcddw410-mescc-tools-extra-1.9.1.drv zlsfxdxsnzp1nzzw113avl2v0s5mgjpr-kaem-1.9.1.drv
+CA: text:sha256:1b92hm6vqaw764wnjbxyzxglh1zlqvfm1sz0l5nm6qrwnzwq95yl

@@ -1,0 +1,9 @@
+StorePath: /nix/store/l37j4rs7jrbf2193jl28mp4hfblvppvx-sdk-hook.sh.drv
+URL: nar/1282a9408qhfbwigy02zkwqhkmmg95iaha69hjflpjff8np6c6lk.nar
+Compression: none
+FileHash: sha256:1282a9408qhfbwigy02zkwqhkmmg95iaha69hjflpjff8np6c6lk
+FileSize: 1976
+NarHash: sha256:1282a9408qhfbwigy02zkwqhkmmg95iaha69hjflpjff8np6c6lk
+NarSize: 1976
+References: 6n31khdh5axal16074afb98p4839q786-substitute.sh 7pklannin3b2frkshrlrl4k4xm43xhzc-bootstrap-stage1-stdenv-darwin.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh p3zl5ikknwpx2kkfd7as38ch5hiix4jv-bootstrap-tools.drv pdqbag9saj8i15pq5226i40gga55jnfy-sdk-hook.sh
+CA: text:sha256:1pb9qbhn9lpk221wnv73s6c39n0wdificac7jdlykfh7k1lc5hmq

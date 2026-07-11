@@ -1,0 +1,9 @@
+StorePath: /nix/store/kz2sllm5q23bc5wb7k919lmasb9kgk61-perl5.42.0-HTTP-Message-6.45.drv
+URL: nar/12990lw9v13qfa20hy8fh88bcyvbjwa4rb386lvrx917slb6lhyb.nar
+Compression: none
+FileHash: sha256:12990lw9v13qfa20hy8fh88bcyvbjwa4rb386lvrx917slb6lhyb
+FileSize: 3568
+NarHash: sha256:12990lw9v13qfa20hy8fh88bcyvbjwa4rb386lvrx917slb6lhyb
+NarSize: 3568
+References: 00i7gh9q7x3rn3qs9i4nk98r5wbzgwhw-perl5.42.0-IO-HTML-1.004.drv 119w10l5ic8izi6igxqpq0wdmccs9mbc-builder.sh 4yd1qh0kfi7zc5a2zvi3s2v47vq174lm-perl-5.42.0.drv 6q3032hyzhgjhr8mbx7iyfdfbjp1nlsd-perl5.42.0-Encode-Locale-1.05.drv 9m9sn56car2l050kinkn25pxv1dkn95q-perl5.42.0-Try-Tiny-0.31.drv a680w7yc1nhyd72yjp58zi46mgf6qhad-perl5.42.0-URI-5.21.drv bmklaz5qjj2dvp1yinz75hd4jcvk15y0-HTTP-Message-6.45.tar.gz.drv g5v7jlynpyxinikypksslf9b5sl8102l-perl5.42.0-HTTP-Date-6.06.drv g7p7rs03xah2w00a142hzas9h4fkwpck-bash-5.3p9.drv gw0559p8hys6rjmqy1girb577d6nlxjy-perl5.42.0-LWP-MediaTypes-6.04.drv l0x59a9gpwqh6rxxx2sxbl5nd72r4bc8-stdenv-linux.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh nv0s143pbpx60aqfa3zpj1hvhzms027r-perl5.42.0-Clone-0.46.drv ydkjy4w22hzgnn0drzhixpr2v4qycnsl-perl5.42.0-Test-Needs-0.002010.drv
+CA: text:sha256:1m9filclqzyqjfwh60pbma8y495whnngcw8l6pghn5paqs1p9ylx

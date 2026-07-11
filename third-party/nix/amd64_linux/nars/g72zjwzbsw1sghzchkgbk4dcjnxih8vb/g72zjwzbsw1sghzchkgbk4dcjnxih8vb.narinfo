@@ -1,0 +1,9 @@
+StorePath: /nix/store/g72zjwzbsw1sghzchkgbk4dcjnxih8vb-pcre2-10.46.drv
+URL: nar/00zh2i01z393w0j2n3gsjrpfwv6v10plly3v1289m7lh1pfgrd2i.nar
+Compression: none
+FileHash: sha256:00zh2i01z393w0j2n3gsjrpfwv6v10plly3v1289m7lh1pfgrd2i
+FileSize: 2776
+NarHash: sha256:00zh2i01z393w0j2n3gsjrpfwv6v10plly3v1289m7lh1pfgrd2i
+NarSize: 2776
+References: 2cm45zg1k42c30wp23xycv42dp8zx4jx-update-autotools-gnu-config-scripts-hook.drv 2lblyyyyr9sppy6c94n4k13w2lagswwl-bootstrap-stage4-stdenv-linux.drv 3siddy2kzlx0pj7h8s15jgqdicg3j3lr-pcre2-10.46.tar.bz2.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh z1a6zj82v13glfvrfnhjkpic03y4kppc-bash-static-5.3.drv
+CA: text:sha256:07yrdhfvjbjkxs7zy6hszrqn1bq9xss6lpqsibksj6cy2yb2qjrq

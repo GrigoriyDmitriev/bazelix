@@ -1,0 +1,9 @@
+StorePath: /nix/store/jpb0zmky24yjmmli9hlwa9q45agq9a44-openssl-3.6.2.drv
+URL: nar/0jqsxm6pwyh8hm7f3i53sw35lg039d3imd7q9f9s0ay63y7sbkq5.nar
+Compression: none
+FileHash: sha256:0jqsxm6pwyh8hm7f3i53sw35lg039d3imd7q9f9s0ay63y7sbkq5
+FileSize: 5120
+NarHash: sha256:0jqsxm6pwyh8hm7f3i53sw35lg039d3imd7q9f9s0ay63y7sbkq5
+NarSize: 5120
+References: 468q114j801xirkm0r9hiz1n9ipbhlkk-make-binary-wrapper-hook.drv cklrwbwi889pp2fdsswdjvn12sdy5i5j-openssl-disable-kernel-detection.patch d2iaq0041hkxczq8az864dq2xklmcz09-use-etc-ssl-certs-darwin.patch i2fr1472kp4j2ff2lpx5bdwmrg55n78l-coreutils-9.11.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh lahdr6z387ssb9pvjixvdzf8866b549l-perl-5.42.0.drv p3zl5ikknwpx2kkfd7as38ch5hiix4jv-bootstrap-tools.drv pfjd1fy4217w9xd8bs48vwrbdmaln36v-openssl-3.6.2.tar.gz.drv shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh si5xi5adcpz9wkvcisix1g24s2b9ciiz-bootstrap-stage1-stdenv-darwin.drv sq4h6bqjx12v9whvm65pjss25hg1538q-nix-ssl-cert-file.patch
+CA: text:sha256:1am084pfza79qcz9npi8v8w10665y32scdzrf93j2fv6imprz2b2

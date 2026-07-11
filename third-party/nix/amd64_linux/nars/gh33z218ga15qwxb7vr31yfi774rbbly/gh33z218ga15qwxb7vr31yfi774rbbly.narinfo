@@ -1,0 +1,9 @@
+StorePath: /nix/store/gh33z218ga15qwxb7vr31yfi774rbbly-fopen.drv
+URL: nar/1pmr37nm7ksjlzahpkk7nlldlgm2rqrhf4mcrjn9k5dkx8dqmyrq.nar
+Compression: none
+FileHash: sha256:1pmr37nm7ksjlzahpkk7nlldlgm2rqrhf4mcrjn9k5dkx8dqmyrq
+FileSize: 1072
+NarHash: sha256:1pmr37nm7ksjlzahpkk7nlldlgm2rqrhf4mcrjn9k5dkx8dqmyrq
+NarSize: 1072
+References: 70pnb6xgjxzj6v6v27sxfjsbbbpaa3jy-fopen-builder.drv pz3m6g7iabylyazm40p363y8795vybf9-mescc-tools-1.9.1.drv yjp7zwabw9xcm6g42736mbhlvcddw410-mescc-tools-extra-1.9.1.drv zlsfxdxsnzp1nzzw113avl2v0s5mgjpr-kaem-1.9.1.drv
+CA: text:sha256:0410b5kima7cb5s92ysl6q1v3hbcdxfp17fqyjsix6cs8j2d2x0a

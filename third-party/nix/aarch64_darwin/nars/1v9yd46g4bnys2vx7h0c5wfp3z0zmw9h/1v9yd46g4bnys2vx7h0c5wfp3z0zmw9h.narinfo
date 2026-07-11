@@ -1,0 +1,9 @@
+StorePath: /nix/store/1v9yd46g4bnys2vx7h0c5wfp3z0zmw9h-unittest-check-hook.sh
+URL: nar/08qy4x7scsg6jcachjqmplix106ssa0k5rqpyl89cx4lvx5y5vmb.nar
+Compression: none
+FileHash: sha256:08qy4x7scsg6jcachjqmplix106ssa0k5rqpyl89cx4lvx5y5vmb
+FileSize: 832
+NarHash: sha256:08qy4x7scsg6jcachjqmplix106ssa0k5rqpyl89cx4lvx5y5vmb
+NarSize: 832
+References: 
+CA: fixed:r:sha256:08qy4x7scsg6jcachjqmplix106ssa0k5rqpyl89cx4lvx5y5vmb

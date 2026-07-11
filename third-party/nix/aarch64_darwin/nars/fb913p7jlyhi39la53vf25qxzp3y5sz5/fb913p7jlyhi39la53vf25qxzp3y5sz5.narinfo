@@ -1,0 +1,9 @@
+StorePath: /nix/store/fb913p7jlyhi39la53vf25qxzp3y5sz5-libiconv-1.19.tar.gz.drv
+URL: nar/0yb2r6qp04k50228fbafpxvg4xvrl8m6k1dlg20iq2nwnaccc9r8.nar
+Compression: none
+FileHash: sha256:0yb2r6qp04k50228fbafpxvg4xvrl8m6k1dlg20iq2nwnaccc9r8
+FileSize: 3888
+NarHash: sha256:0yb2r6qp04k50228fbafpxvg4xvrl8m6k1dlg20iq2nwnaccc9r8
+NarSize: 3888
+References: 3xn2i4kbc424wjrjk1mw23fbp6zc3im6-mirrors-list.drv 5iyybv91b30k2hjsfjkiq76837lqk1jx-bootstrap-stage0-stdenv-darwin.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh p3zl5ikknwpx2kkfd7as38ch5hiix4jv-bootstrap-tools.drv vvlgjnnch92k53af32iwim3d7jdxai3y-builder.sh
+CA: text:sha256:1jbx8pli6w67i0hn9icak72l8q6pl39lg097bicvwxv8gkq8hr8g

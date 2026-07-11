@@ -1,0 +1,9 @@
+StorePath: /nix/store/g6jdwzkxrdp7cbf5pi1kj439a5zks25f-libiconv-113.drv
+URL: nar/1s6jdfscjc2mjhrgldr306l171q0cfrvd183a0wwwp4i4wpldaq9.nar
+Compression: none
+FileHash: sha256:1s6jdfscjc2mjhrgldr306l171q0cfrvd183a0wwwp4i4wpldaq9
+FileSize: 4784
+NarHash: sha256:1s6jdfscjc2mjhrgldr306l171q0cfrvd183a0wwwp4i4wpldaq9
+NarSize: 4784
+References: 3arv9ycnwpj3qcb05spjhyff417d3mxj-0001-Support-static-module-loading.patch 5q4h797siw8l0zj2ivlgyymmif24f7rr-source.drv 6wajvaiid5h7c9yxgcligs8bl9v5h9mv-meson.build.in 90gm4fhg7c7pmm16im1295vxsgm2rrc4-meson.options c0zicjjx64409l73fa648hh4x45h3dp4-atf-0.23.drv dlndvx0aywrawpwrw9c1fil91jn8p8kz-xcode-project-check-hook.drv fs3yzwjlx81qw5na95ya212r3sfd8qdg-nixpkgs_test.c l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh mhq2akmsax4zhpi8776wasjki4mfqxb1-pkgconf-wrapper-2.5.1.drv p3zl5ikknwpx2kkfd7as38ch5hiix4jv-bootstrap-tools.drv r5vn3hvq58asq660qqxlshxvck6cvlki-ninja-1.13.2.drv rlx1api3brqd38xakyig1lmrpbriacwc-meson-1.10.2.drv shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh si5xi5adcpz9wkvcisix1g24s2b9ciiz-bootstrap-stage1-stdenv-darwin.drv sw2bfbv9jfz2b99c8qk178xx06qf1x5i-0002-Fix-ISO-2022-out-of-bounds-write-with-encoded-charac.patch
+CA: text:sha256:0d5q01264rd2hwhpw2kw3f7vmlz881y8ljbizv2lfcb06yhjslis

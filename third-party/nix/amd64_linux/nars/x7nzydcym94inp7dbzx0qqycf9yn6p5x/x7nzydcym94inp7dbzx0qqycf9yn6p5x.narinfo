@@ -1,0 +1,9 @@
+StorePath: /nix/store/x7nzydcym94inp7dbzx0qqycf9yn6p5x-catalog-legacy-uris.patch.drv
+URL: nar/1r6p6igjlki3zr77rycfaw970pww2jr9lq455518py3k0bwrnpfz.nar
+Compression: none
+FileHash: sha256:1r6p6igjlki3zr77rycfaw970pww2jr9lq455518py3k0bwrnpfz
+FileSize: 2424
+NarHash: sha256:1r6p6igjlki3zr77rycfaw970pww2jr9lq455518py3k0bwrnpfz
+NarSize: 2424
+References: 5fsvq785lgmmx884r4g83a2mywgfh7vb-catalog-legacy-uris.patch bxlz3hzl8k02rnxpgml6krqkrnpird91-stdenv-linux.drv g7p7rs03xah2w00a142hzas9h4fkwpck-bash-5.3p9.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh
+CA: text:sha256:0xk6cjnl61g2rjcyw51ns1f5w5k3kpawa2s2pyv59lyjlfdn1r9c

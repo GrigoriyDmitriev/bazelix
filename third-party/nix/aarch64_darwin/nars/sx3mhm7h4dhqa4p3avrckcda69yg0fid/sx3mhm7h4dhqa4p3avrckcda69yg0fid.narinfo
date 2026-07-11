@@ -1,0 +1,9 @@
+StorePath: /nix/store/sx3mhm7h4dhqa4p3avrckcda69yg0fid-write-mirror-list.sh
+URL: nar/0afnin9iixhn5wr8vl4xj1rq8k1yky50afavng0c5add1rscyzzj.nar
+Compression: none
+FileHash: sha256:0afnin9iixhn5wr8vl4xj1rq8k1yky50afavng0c5add1rscyzzj
+FileSize: 184
+NarHash: sha256:0afnin9iixhn5wr8vl4xj1rq8k1yky50afavng0c5add1rscyzzj
+NarSize: 184
+References: 
+CA: fixed:r:sha256:0afnin9iixhn5wr8vl4xj1rq8k1yky50afavng0c5add1rscyzzj

@@ -1,0 +1,9 @@
+StorePath: /nix/store/ins9k4dw0gs9iqi2gd2dhj1g4y9dcycw-0005-Fix-configure.ac-for-Linux-headers.patch
+URL: nar/1v4ragcj0q17h17p9y342n7n6nmdwjf0w1svr1rnw72ly78xlsk4.nar
+Compression: none
+FileHash: sha256:1v4ragcj0q17h17p9y342n7n6nmdwjf0w1svr1rnw72ly78xlsk4
+FileSize: 3888
+NarHash: sha256:1v4ragcj0q17h17p9y342n7n6nmdwjf0w1svr1rnw72ly78xlsk4
+NarSize: 3888
+References: 
+CA: fixed:r:sha256:1v4ragcj0q17h17p9y342n7n6nmdwjf0w1svr1rnw72ly78xlsk4

@@ -1,0 +1,9 @@
+StorePath: /nix/store/h4fhkingkx88wnxhq1yw36xqdqim2fd8-buffered-read-builder.drv
+URL: nar/0by4vzx1yx71mz1n54m56przyp86qnrmw378sg6661iydap310ip.nar
+Compression: none
+FileHash: sha256:0by4vzx1yx71mz1n54m56przyp86qnrmw378sg6661iydap310ip
+FileSize: 1544
+NarHash: sha256:0by4vzx1yx71mz1n54m56przyp86qnrmw378sg6661iydap310ip
+NarSize: 1544
+References: h6pi2cyw7j5liy0fbzq8i1ippcqwdjd3-mes-src-0.27.1.drv m48r7nsm8wgjy69jg442vc7jjdfmcnl7-write-text-file.kaem yjp7zwabw9xcm6g42736mbhlvcddw410-mescc-tools-extra-1.9.1.drv zlsfxdxsnzp1nzzw113avl2v0s5mgjpr-kaem-1.9.1.drv
+CA: text:sha256:1rbnkhkjpx7dc97jb50ivbkdd64r7hr68bn56g5ki9pc8f40cn4y

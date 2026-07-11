@@ -1,0 +1,9 @@
+StorePath: /nix/store/0j6kpwz4dm9964pssxn1zf5vql05y3fl-hello-2.12.3.drv
+URL: nar/0m76wfm4zh63hc058z66k1fgv8wqyn7f0vdjl3c3f2bf0zxli7ni.nar
+Compression: none
+FileHash: sha256:0m76wfm4zh63hc058z66k1fgv8wqyn7f0vdjl3c3f2bf0zxli7ni
+FileSize: 1976
+NarHash: sha256:0m76wfm4zh63hc058z66k1fgv8wqyn7f0vdjl3c3f2bf0zxli7ni
+NarSize: 1976
+References: 9w4h6mwgy4vivksdb54jhz6i2dihqv1l-hello-2.12.3.tar.gz.drv g7p7rs03xah2w00a142hzas9h4fkwpck-bash-5.3p9.drv i1fmvnw4pqbjhcygp8rggs6n88jg1bny-version-check-hook.drv l0x59a9gpwqh6rxxx2sxbl5nd72r4bc8-stdenv-linux.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh
+CA: text:sha256:0xjw3c53vmhy7ic4ffnk6hbwj16lbq551yjj5rjdg3pi07dmw99f

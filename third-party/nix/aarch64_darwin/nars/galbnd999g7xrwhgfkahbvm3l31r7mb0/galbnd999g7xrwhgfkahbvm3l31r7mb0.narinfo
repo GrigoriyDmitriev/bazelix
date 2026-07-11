@@ -1,0 +1,9 @@
+StorePath: /nix/store/galbnd999g7xrwhgfkahbvm3l31r7mb0-libxo-1.7.5.drv
+URL: nar/1p9rqjx6ibaf1kbhscjc7sc7gqliyj1659i1qwkrn2ncyf5cagr5.nar
+Compression: none
+FileHash: sha256:1p9rqjx6ibaf1kbhscjc7sc7gqliyj1659i1qwkrn2ncyf5cagr5
+FileSize: 3536
+NarHash: sha256:1p9rqjx6ibaf1kbhscjc7sc7gqliyj1659i1qwkrn2ncyf5cagr5
+NarSize: 3536
+References: 15dd025zsx0g7y9hjs7rikzfp3jm0jih-libtool-2.5.4.drv 4j4l1gkzxsw1m4p014frf42bbzmza8zs-bash-5.3p9.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh lahdr6z387ssb9pvjixvdzf8866b549l-perl-5.42.0.drv p3zl5ikknwpx2kkfd7as38ch5hiix4jv-bootstrap-tools.drv rc5srvna0j1r1iinnwakg1dr5p99a6bj-source.drv shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh si5xi5adcpz9wkvcisix1g24s2b9ciiz-bootstrap-stage1-stdenv-darwin.drv wxv3844414miz46la5pfymx2wwdv2i7v-autoreconf-hook.drv
+CA: text:sha256:1i8rj5zjllfjryjl6648j01j4f7sbr02g0ihn9yfqnigh9sslrxq

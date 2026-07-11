@@ -1,0 +1,9 @@
+StorePath: /nix/store/r78s609apr1sim2gafawm5az6va9gkn0-__buffered_read.drv
+URL: nar/1nbwry0n640595l68f018yalwi2lwib1gzgd84ph0227n6g512b8.nar
+Compression: none
+FileHash: sha256:1nbwry0n640595l68f018yalwi2lwib1gzgd84ph0227n6g512b8
+FileSize: 1120
+NarHash: sha256:1nbwry0n640595l68f018yalwi2lwib1gzgd84ph0227n6g512b8
+NarSize: 1120
+References: cxyal2ckly5vlzvyxkggkl2y9xirz2f6-__buffered_read-builder.drv pz3m6g7iabylyazm40p363y8795vybf9-mescc-tools-1.9.1.drv yjp7zwabw9xcm6g42736mbhlvcddw410-mescc-tools-extra-1.9.1.drv zlsfxdxsnzp1nzzw113avl2v0s5mgjpr-kaem-1.9.1.drv
+CA: text:sha256:1x88ikcfl4mrcx5c37zmp5n5xmfa40ll2vv2i9xqzsr944fxv91y

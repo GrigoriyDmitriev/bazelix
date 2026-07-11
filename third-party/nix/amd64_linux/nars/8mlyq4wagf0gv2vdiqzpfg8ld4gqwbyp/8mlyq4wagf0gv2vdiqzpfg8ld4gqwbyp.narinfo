@@ -1,0 +1,9 @@
+StorePath: /nix/store/8mlyq4wagf0gv2vdiqzpfg8ld4gqwbyp-fdopen.drv
+URL: nar/1ixcj3l7jm2nxzb3aaqsmw31q9hfvxwfp9821pf58xp6cmg75gs5.nar
+Compression: none
+FileHash: sha256:1ixcj3l7jm2nxzb3aaqsmw31q9hfvxwfp9821pf58xp6cmg75gs5
+FileSize: 1072
+NarHash: sha256:1ixcj3l7jm2nxzb3aaqsmw31q9hfvxwfp9821pf58xp6cmg75gs5
+NarSize: 1072
+References: pz3m6g7iabylyazm40p363y8795vybf9-mescc-tools-1.9.1.drv wl53f1adanfm6qfdkh77xqsj5c8dkwsf-fdopen-builder.drv yjp7zwabw9xcm6g42736mbhlvcddw410-mescc-tools-extra-1.9.1.drv zlsfxdxsnzp1nzzw113avl2v0s5mgjpr-kaem-1.9.1.drv
+CA: text:sha256:1v0j3hjvcnm5wvsj3y9s7bbdzp227jjbwhcnbf6in3z0prhrggnr

@@ -1,0 +1,9 @@
+StorePath: /nix/store/3gb2r5srli7xwmvs6mk8bwk374g247cs-musl-llvm.patch
+URL: nar/1i601f3cj2yq26lh9zihlca19cajy89q97x3rw3lbpkkgv6c0l69.nar
+Compression: none
+FileHash: sha256:1i601f3cj2yq26lh9zihlca19cajy89q97x3rw3lbpkkgv6c0l69
+FileSize: 1104
+NarHash: sha256:1i601f3cj2yq26lh9zihlca19cajy89q97x3rw3lbpkkgv6c0l69
+NarSize: 1104
+References: 
+CA: fixed:r:sha256:1i601f3cj2yq26lh9zihlca19cajy89q97x3rw3lbpkkgv6c0l69

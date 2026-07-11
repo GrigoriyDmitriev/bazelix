@@ -1,0 +1,9 @@
+StorePath: /nix/store/m82njs8mgyd81b5alyg5ic3p31d860il-builder.pl
+URL: nar/1rjb3fw07cw6zl1c3imd31clgzw9dj28bsphz2nzjsr5qz8h69w8.nar
+Compression: none
+FileHash: sha256:1rjb3fw07cw6zl1c3imd31clgzw9dj28bsphz2nzjsr5qz8h69w8
+FileSize: 10408
+NarHash: sha256:1rjb3fw07cw6zl1c3imd31clgzw9dj28bsphz2nzjsr5qz8h69w8
+NarSize: 10408
+References: 
+CA: fixed:r:sha256:1rjb3fw07cw6zl1c3imd31clgzw9dj28bsphz2nzjsr5qz8h69w8

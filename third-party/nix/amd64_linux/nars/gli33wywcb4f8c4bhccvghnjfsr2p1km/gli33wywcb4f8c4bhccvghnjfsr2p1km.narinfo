@@ -1,0 +1,9 @@
+StorePath: /nix/store/gli33wywcb4f8c4bhccvghnjfsr2p1km-gmp-with-cxx-6.3.0.drv
+URL: nar/05ks0ka7c3lpqyxr6z2r97z24lxh2bqicqp9a5bjn1rdnd656dis.nar
+Compression: none
+FileHash: sha256:05ks0ka7c3lpqyxr6z2r97z24lxh2bqicqp9a5bjn1rdnd656dis
+FileSize: 2560
+NarHash: sha256:05ks0ka7c3lpqyxr6z2r97z24lxh2bqicqp9a5bjn1rdnd656dis
+NarSize: 2560
+References: 2lblyyyyr9sppy6c94n4k13w2lagswwl-bootstrap-stage4-stdenv-linux.drv kq3b79cb2a8qa1r94ga0hj1b7gp1h88i-bootstrap-stage4-gcc-wrapper-15.2.0.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh v520nngwnn1hyzyx6pjsd77lyas14v36-gnum4-1.4.21.drv z1a6zj82v13glfvrfnhjkpic03y4kppc-bash-static-5.3.drv z4x4wa4ahsc6xn40j847dsrnagxd41w0-gmp-6.3.0.tar.bz2.drv
+CA: text:sha256:06gx0cw07781lr6yhhx4i8hb8g7skzvvznw8297syxb9hcbnj1xh

@@ -1,0 +1,9 @@
+StorePath: /nix/store/c7v973kcvhyl92kmmhsi27b63iyh4myv-krb5-1.22.2.tar.gz.drv
+URL: nar/1fbl0vp7yk4nyi2arr57a8sg5s5f4jcjp9ya5yrzg4nfzzjw9rhr.nar
+Compression: none
+FileHash: sha256:1fbl0vp7yk4nyi2arr57a8sg5s5f4jcjp9ya5yrzg4nfzzjw9rhr
+FileSize: 848
+NarHash: sha256:1fbl0vp7yk4nyi2arr57a8sg5s5f4jcjp9ya5yrzg4nfzzjw9rhr
+NarSize: 848
+References: 
+CA: text:sha256:1ll930qxkrrkk17rjvi1r9qgx2rvk37rybsn084mmk2mcd3vk6xm

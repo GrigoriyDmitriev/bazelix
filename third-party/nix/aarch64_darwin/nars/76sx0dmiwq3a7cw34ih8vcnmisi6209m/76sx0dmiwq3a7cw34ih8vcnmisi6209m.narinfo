@@ -1,0 +1,9 @@
+StorePath: /nix/store/76sx0dmiwq3a7cw34ih8vcnmisi6209m-llvm-tblgen-21.1.8.drv
+URL: nar/0009m4v5bw7jlrimv6v40gyix23i23z7i4nscqw6nmq22nzcpya7.nar
+Compression: none
+FileHash: sha256:0009m4v5bw7jlrimv6v40gyix23i23z7i4nscqw6nmq22nzcpya7
+FileSize: 3848
+NarHash: sha256:0009m4v5bw7jlrimv6v40gyix23i23z7i4nscqw6nmq22nzcpya7
+NarSize: 3848
+References: 4j4l1gkzxsw1m4p014frf42bbzmza8zs-bash-5.3p9.drv 8lr6ldlf6hv4qgaaiwsqrnlihvnadynd-cmake-minimal-4.1.2.drv 96cbfymn788ssbhmay4sy7h268qg81fl-gnu-install-dirs.patch cvqzr3i3m5b3xgni0bv8iby7b6m5lm0n-gnu-install-dirs.patch d5i1a9anm1hmkfsvl0wxly0mr8sh3pbn-llvm-tblgen-src-21.1.8.drv ix1a4fvjiw5dzpbs3l38zyfwb71c4d9l-bootstrap-stage-xclang-stdenv-darwin.drv jh2pda7psaasq85b2rrigmkjdbl8d0a1-llvm-lit-cfg-add-libs-to-dylib-path.patch jqg6d73zcfi5qz70qvnr4raxr336mb1c-lit-shell-script-runner-set-dyld-library-path.patch l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh qb7zamihb7ywsbk8cfqznqvj02057rbf-python3-3.13.13.drv r5vn3hvq58asq660qqxlshxvck6cvlki-ninja-1.13.2.drv riagh7wa14mbp84lzmjgv311im2plaf3-update-autotools-gnu-config-scripts-hook.drv shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh
+CA: text:sha256:0wxvk2m32qf2yhmqjkzlwm3qdjac0908z70ikh6iq66z5kairv71

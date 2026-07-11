@@ -1,0 +1,9 @@
+StorePath: /nix/store/8psl70bgq47wkm69p5dm6kx1ylnpa6b8-_getcwd.drv
+URL: nar/01l2665ggfrc9s4rk9njljbznxpbjwx48jzhsbph8dk00j45rg95.nar
+Compression: none
+FileHash: sha256:01l2665ggfrc9s4rk9njljbznxpbjwx48jzhsbph8dk00j45rg95
+FileSize: 1080
+NarHash: sha256:01l2665ggfrc9s4rk9njljbznxpbjwx48jzhsbph8dk00j45rg95
+NarSize: 1080
+References: 1f1ni464i1yi79k5ln2cp4wn6idg0a9p-_getcwd-builder.drv pz3m6g7iabylyazm40p363y8795vybf9-mescc-tools-1.9.1.drv yjp7zwabw9xcm6g42736mbhlvcddw410-mescc-tools-extra-1.9.1.drv zlsfxdxsnzp1nzzw113avl2v0s5mgjpr-kaem-1.9.1.drv
+CA: text:sha256:1dl38lfr4qan5cg7lfi0j6si2nd495m9af22v8w9gyz3cl4sxnw7

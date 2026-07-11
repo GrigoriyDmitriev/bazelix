@@ -1,0 +1,9 @@
+StorePath: /nix/store/73x954rq8rd7k1090ccrda5l7w177g7r-findutils-4.10.0.drv
+URL: nar/0xmaaw6lkawg9006vd6h2q173x83kww2m6nkrmm8385fyvmzpcpw.nar
+Compression: none
+FileHash: sha256:0xmaaw6lkawg9006vd6h2q173x83kww2m6nkrmm8385fyvmzpcpw
+FileSize: 3688
+NarHash: sha256:0xmaaw6lkawg9006vd6h2q173x83kww2m6nkrmm8385fyvmzpcpw
+NarSize: 3688
+References: 4r8s8hcwyvvvnpcncps09zscqkh5qapx-no-install-statedir.patch 6w199mpjc4fq56dplmgbjvnvqxlsxlab-findutils-4.10.0.tar.xz.drv fnx1c1gsrqi4dq0pfng6niaw3f3x5p6j-gnulib-float-h-tests-port-to-C23-PowerPC-GCC.patch i2fr1472kp4j2ff2lpx5bdwmrg55n78l-coreutils-9.11.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh p3zl5ikknwpx2kkfd7as38ch5hiix4jv-bootstrap-tools.drv rmzqag2z1khmp2d37fs383xra38k85qc-update-autotools-gnu-config-scripts-hook.drv shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh si5xi5adcpz9wkvcisix1g24s2b9ciiz-bootstrap-stage1-stdenv-darwin.drv
+CA: text:sha256:153nyhzbxhmw9bc3k9h2rpd7f1xixvif6fs93kyzb5ashlgn0p0v

@@ -1,0 +1,9 @@
+StorePath: /nix/store/ppm26x60zvaqzapqjnp540rislz3ml48-autoreconf.sh
+URL: nar/1j7ry7f5k4l1lvyc6zvh5d9lclayjr3w1q06i8c12mymbzbg7yz3.nar
+Compression: none
+FileHash: sha256:1j7ry7f5k4l1lvyc6zvh5d9lclayjr3w1q06i8c12mymbzbg7yz3
+FileSize: 448
+NarHash: sha256:1j7ry7f5k4l1lvyc6zvh5d9lclayjr3w1q06i8c12mymbzbg7yz3
+NarSize: 448
+References: 
+CA: fixed:r:sha256:1j7ry7f5k4l1lvyc6zvh5d9lclayjr3w1q06i8c12mymbzbg7yz3

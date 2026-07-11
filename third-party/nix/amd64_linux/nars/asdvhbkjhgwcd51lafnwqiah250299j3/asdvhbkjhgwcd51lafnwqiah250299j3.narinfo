@@ -1,0 +1,9 @@
+StorePath: /nix/store/asdvhbkjhgwcd51lafnwqiah250299j3-dtoab.drv
+URL: nar/1rmzxpj3rxs9wcqnykh1d9401a6ardc87c9bqf8kj1nbb6h203j6.nar
+Compression: none
+FileHash: sha256:1rmzxpj3rxs9wcqnykh1d9401a6ardc87c9bqf8kj1nbb6h203j6
+FileSize: 1072
+NarHash: sha256:1rmzxpj3rxs9wcqnykh1d9401a6ardc87c9bqf8kj1nbb6h203j6
+NarSize: 1072
+References: pz3m6g7iabylyazm40p363y8795vybf9-mescc-tools-1.9.1.drv sfxibi1q7pz850ah56lk91lr2rc6qciv-dtoab-builder.drv yjp7zwabw9xcm6g42736mbhlvcddw410-mescc-tools-extra-1.9.1.drv zlsfxdxsnzp1nzzw113avl2v0s5mgjpr-kaem-1.9.1.drv
+CA: text:sha256:0p3sp8k9vz35vwsd7x4fdadlgx1vi5ib7s4i6pjcwhfinay7nd10

@@ -1,0 +1,9 @@
+StorePath: /nix/store/6gh1gq29k92x7z31vzxn1qpv1ni5pvxv-0002-Always-remove-working-directory.patch
+URL: nar/1ysn324y3g3d5ljzj0l2hi072716ambzm7nr3368zr7g9dy7vb5f.nar
+Compression: none
+FileHash: sha256:1ysn324y3g3d5ljzj0l2hi072716ambzm7nr3368zr7g9dy7vb5f
+FileSize: 504
+NarHash: sha256:1ysn324y3g3d5ljzj0l2hi072716ambzm7nr3368zr7g9dy7vb5f
+NarSize: 504
+References: 
+CA: fixed:r:sha256:1ysn324y3g3d5ljzj0l2hi072716ambzm7nr3368zr7g9dy7vb5f

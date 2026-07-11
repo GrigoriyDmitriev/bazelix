@@ -1,0 +1,9 @@
+StorePath: /nix/store/an791rac20in20im3mlfkirch2pwaw0s-fputc.drv
+URL: nar/10gnw9lv0gqr9vf9xcmjivds3wx73a48sz4aj2sy12hpjwj0fg3k.nar
+Compression: none
+FileHash: sha256:10gnw9lv0gqr9vf9xcmjivds3wx73a48sz4aj2sy12hpjwj0fg3k
+FileSize: 1072
+NarHash: sha256:10gnw9lv0gqr9vf9xcmjivds3wx73a48sz4aj2sy12hpjwj0fg3k
+NarSize: 1072
+References: d23sd66xkg81wd8j7m0jgw91wmsafspp-fputc-builder.drv pz3m6g7iabylyazm40p363y8795vybf9-mescc-tools-1.9.1.drv yjp7zwabw9xcm6g42736mbhlvcddw410-mescc-tools-extra-1.9.1.drv zlsfxdxsnzp1nzzw113avl2v0s5mgjpr-kaem-1.9.1.drv
+CA: text:sha256:0aknrds9vj73qc154k2jdayrd1gsc2qxf22andhxssigs50ms9ab

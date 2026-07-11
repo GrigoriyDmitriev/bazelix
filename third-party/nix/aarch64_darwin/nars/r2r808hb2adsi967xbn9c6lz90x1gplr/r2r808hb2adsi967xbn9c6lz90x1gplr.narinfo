@@ -1,0 +1,9 @@
+StorePath: /nix/store/r2r808hb2adsi967xbn9c6lz90x1gplr-install-shell-files.drv
+URL: nar/064ynhpg94h7l5p8dmrfjcqfwisqm018rpr899m72s3hin0vvvc9.nar
+Compression: none
+FileHash: sha256:064ynhpg94h7l5p8dmrfjcqfwisqm018rpr899m72s3hin0vvvc9
+FileSize: 2200
+NarHash: sha256:064ynhpg94h7l5p8dmrfjcqfwisqm018rpr899m72s3hin0vvvc9
+NarSize: 2200
+References: 0yanklhkvs3ygb149mxayfvd8vwjqfra-setup-hook.sh 7pklannin3b2frkshrlrl4k4xm43xhzc-bootstrap-stage1-stdenv-darwin.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh p3zl5ikknwpx2kkfd7as38ch5hiix4jv-bootstrap-tools.drv shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh
+CA: text:sha256:00iaxkp5mhndalmgh4x99m95p1dyhjvjqv3xb62nq9z0sq84pvzg

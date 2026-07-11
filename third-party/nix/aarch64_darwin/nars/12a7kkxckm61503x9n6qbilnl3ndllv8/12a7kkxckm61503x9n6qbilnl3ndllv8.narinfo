@@ -1,0 +1,9 @@
+StorePath: /nix/store/12a7kkxckm61503x9n6qbilnl3ndllv8-unittest-check-hook.drv
+URL: nar/1zzzgga7da5ayn4wszl922xvr0y2l3gvqx96ixk1yi25bhjjzliv.nar
+Compression: none
+FileHash: sha256:1zzzgga7da5ayn4wszl922xvr0y2l3gvqx96ixk1yi25bhjjzliv
+FileSize: 2456
+NarHash: sha256:1zzzgga7da5ayn4wszl922xvr0y2l3gvqx96ixk1yi25bhjjzliv
+NarSize: 2456
+References: 1v9yd46g4bnys2vx7h0c5wfp3z0zmw9h-unittest-check-hook.sh 87sqj49g66k5yi1sf51mih5hf61cfb2q-bash-5.3p9.drv ffz1bwjdzglryqx0pn3jngal4bz66xfh-python3-3.13.13.drv hwnbm0fr95vv6fz8mzp78nhyjjdfqv8v-stdenv-darwin.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh
+CA: text:sha256:0ij2cmlidmsj78c4kdkfpg10zqs14bphidfs5wzwi088a4zh39jr

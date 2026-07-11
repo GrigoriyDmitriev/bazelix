@@ -1,0 +1,9 @@
+StorePath: /nix/store/lbhaq8j9kp694vf7wgpgk1bndcphs7sq-libev-4.33.drv
+URL: nar/136a3ag32nilgvdpgz2rqkhpb358b0w67iz295dl5fwm80nbgs1f.nar
+Compression: none
+FileHash: sha256:136a3ag32nilgvdpgz2rqkhpb358b0w67iz295dl5fwm80nbgs1f
+FileSize: 1960
+NarHash: sha256:136a3ag32nilgvdpgz2rqkhpb358b0w67iz295dl5fwm80nbgs1f
+NarSize: 1960
+References: 5idyglp4ryvwxl4l018r1yr57lba1v1w-patch-ev.c.drv g7p7rs03xah2w00a142hzas9h4fkwpck-bash-5.3p9.drv l0x59a9gpwqh6rxxx2sxbl5nd72r4bc8-stdenv-linux.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh sgppq7c6yjbjvwd02gmdnvjdldyvgf93-update-autotools-gnu-config-scripts-hook.drv shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh wwzc9qgk9hdxzn28b2xw2h1nhxvqhi3s-libev-4.33.tar.gz.drv
+CA: text:sha256:0hpqxcj61sls7xn4my44hm28jxfcynmk9svjlshws1984fx18qnk

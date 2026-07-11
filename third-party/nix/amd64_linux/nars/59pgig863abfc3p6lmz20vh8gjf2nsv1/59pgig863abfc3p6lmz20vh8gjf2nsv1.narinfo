@@ -1,0 +1,9 @@
+StorePath: /nix/store/59pgig863abfc3p6lmz20vh8gjf2nsv1-musl-1.2.6.tar.gz.drv
+URL: nar/01fq6l4amnpmwh453jkaxa0lz8c8nwla5ibmm3zg0h3609141li6.nar
+Compression: none
+FileHash: sha256:01fq6l4amnpmwh453jkaxa0lz8c8nwla5ibmm3zg0h3609141li6
+FileSize: 832
+NarHash: sha256:01fq6l4amnpmwh453jkaxa0lz8c8nwla5ibmm3zg0h3609141li6
+NarSize: 832
+References: 
+CA: text:sha256:13fkasd8989vlfr6z4rj9260ag72g4dczvpw0732vjqyjfkcxgv6

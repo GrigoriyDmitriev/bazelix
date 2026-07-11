@@ -1,0 +1,9 @@
+StorePath: /nix/store/dpx3qn66di2g74234vi7xq4iizknmicd-gcc-get-version-4.6.4.drv
+URL: nar/0v5pd2vriygcgxn032k4dl66mm4cy4034p1kyv3bz9afsh0jkkpx.nar
+Compression: none
+FileHash: sha256:0v5pd2vriygcgxn032k4dl66mm4cy4034p1kyv3bz9afsh0jkkpx
+FileSize: 1216
+NarHash: sha256:0v5pd2vriygcgxn032k4dl66mm4cy4034p1kyv3bz9afsh0jkkpx
+NarSize: 1216
+References: 18d4rgqv4dfdd3qq09r312hpzjjxwrky-gcc-4.6.4.drv 70acbfgbz5cxsx4sqzcnj8qaqhb4i9ay-bash-builder.sh jm8c5a9ysfm3fckryllnl6pd3nm1hd17-bootstrap-coreutils-musl-9.10.drv v8jl1cziqai2qqgn0axr9cv3masm5nb5-bash-5.3.drv
+CA: text:sha256:0ln9kkg6c78bs9ag4mc0i9b1k78fkjpad8n7pybpsq17bf5jxing

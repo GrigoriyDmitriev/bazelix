@@ -1,0 +1,9 @@
+StorePath: /nix/store/c5j9vs12r91gg1vm7yzsjq8wf75yx84x-config.h
+URL: nar/0048r76nsv0846ajidsfjaz8n3xq9wpjvc1ws3fms19k4b5cfrk5.nar
+Compression: none
+FileHash: sha256:0048r76nsv0846ajidsfjaz8n3xq9wpjvc1ws3fms19k4b5cfrk5
+FileSize: 464
+NarHash: sha256:0048r76nsv0846ajidsfjaz8n3xq9wpjvc1ws3fms19k4b5cfrk5
+NarSize: 464
+References: 
+CA: text:sha256:1rlfwqrpgvgjgb94zpajrd75q0zbvjyvvpw3cxr97vxn1amwx1yn

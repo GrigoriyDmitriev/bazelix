@@ -1,0 +1,9 @@
+StorePath: /nix/store/z5ifqh8nj2r76zmc1xq26hzwc2a8xzsc-oniguruma-6.9.10.drv
+URL: nar/13hvn5jn1zz02yp6phhz7ikdjpiv4mg8ypmj3sn6nqcxaidyxr8y.nar
+Compression: none
+FileHash: sha256:13hvn5jn1zz02yp6phhz7ikdjpiv4mg8ypmj3sn6nqcxaidyxr8y
+FileSize: 2504
+NarHash: sha256:13hvn5jn1zz02yp6phhz7ikdjpiv4mg8ypmj3sn6nqcxaidyxr8y
+NarSize: 2504
+References: 71l5hf8c92if9riyvn4642k755m98fph-onig-6.9.10.tar.gz.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh p3zl5ikknwpx2kkfd7as38ch5hiix4jv-bootstrap-tools.drv shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh si5xi5adcpz9wkvcisix1g24s2b9ciiz-bootstrap-stage1-stdenv-darwin.drv wxv3844414miz46la5pfymx2wwdv2i7v-autoreconf-hook.drv
+CA: text:sha256:0ii1rc6acr9bs283wmpvil3bwpq4dr3ln8sv6a729ixw82ckl2ja

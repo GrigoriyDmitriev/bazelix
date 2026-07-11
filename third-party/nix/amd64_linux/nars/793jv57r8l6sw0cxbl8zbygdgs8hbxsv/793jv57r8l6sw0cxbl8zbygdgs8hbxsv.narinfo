@@ -1,0 +1,9 @@
+StorePath: /nix/store/793jv57r8l6sw0cxbl8zbygdgs8hbxsv-gnugrep-get-version-2.4.drv
+URL: nar/1l1y9p24gz9sk250m6k0anc7yxbi4am50z9b6581wwna0s4gc9nz.nar
+Compression: none
+FileHash: sha256:1l1y9p24gz9sk250m6k0anc7yxbi4am50z9b6581wwna0s4gc9nz
+FileSize: 1384
+NarHash: sha256:1l1y9p24gz9sk250m6k0anc7yxbi4am50z9b6581wwna0s4gc9nz
+NarSize: 1384
+References: 54jdq8vp944qn49b18harrbjw34dlxcp-bash-2.05b.drv 9hvp9axa7zm732xi5jvg8pckvfk6ixcj-bash-builder.sh d9hngw468h7b7fpcyx284kqwdgcn3gzy-bootstrap-coreutils-5.0.drv sb1sw1wqkaswx04a9pds57ms69gfi2ya-gnugrep-2.4.drv yjp7zwabw9xcm6g42736mbhlvcddw410-mescc-tools-extra-1.9.1.drv
+CA: text:sha256:13kqkx3qwy2nfljznp1m1c03xgvpkkgdc9ffah58mspf8zmhxxkj

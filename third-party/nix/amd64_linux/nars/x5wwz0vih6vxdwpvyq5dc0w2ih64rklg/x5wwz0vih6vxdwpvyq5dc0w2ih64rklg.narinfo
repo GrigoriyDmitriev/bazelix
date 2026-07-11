@@ -1,0 +1,9 @@
+StorePath: /nix/store/x5wwz0vih6vxdwpvyq5dc0w2ih64rklg-gnutar-get-version-1.12.drv
+URL: nar/0dgyxj8sa27ymjr9xdai9df6pxrwhar6xrdli96k9nc0a5iihymr.nar
+Compression: none
+FileHash: sha256:0dgyxj8sa27ymjr9xdai9df6pxrwhar6xrdli96k9nc0a5iihymr
+FileSize: 1384
+NarHash: sha256:0dgyxj8sa27ymjr9xdai9df6pxrwhar6xrdli96k9nc0a5iihymr
+NarSize: 1384
+References: 54jdq8vp944qn49b18harrbjw34dlxcp-bash-2.05b.drv 9hvp9axa7zm732xi5jvg8pckvfk6ixcj-bash-builder.sh d9hngw468h7b7fpcyx284kqwdgcn3gzy-bootstrap-coreutils-5.0.drv pshx4r5vypzz5cjy5ikscgjyzhv2s99x-gnutar-1.12.drv yjp7zwabw9xcm6g42736mbhlvcddw410-mescc-tools-extra-1.9.1.drv
+CA: text:sha256:1k6a3b9c8q3c1yas3j9dzp261vjd5kwyy2zfqk6ycj7qzj59x4v8

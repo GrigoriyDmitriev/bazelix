@@ -1,0 +1,9 @@
+StorePath: /nix/store/h9vn2sf6z5ikr4cfpsb8scz4z3aiqk6q-setuptools-build-hook.sh
+URL: nar/0slj6hypca1qn8pa0p3mjhbvbb6qvhyg9xgnbqw2pl6bq3y11bip.nar
+Compression: none
+FileHash: sha256:0slj6hypca1qn8pa0p3mjhbvbb6qvhyg9xgnbqw2pl6bq3y11bip
+FileSize: 1192
+NarHash: sha256:0slj6hypca1qn8pa0p3mjhbvbb6qvhyg9xgnbqw2pl6bq3y11bip
+NarSize: 1192
+References: 
+CA: fixed:r:sha256:0slj6hypca1qn8pa0p3mjhbvbb6qvhyg9xgnbqw2pl6bq3y11bip

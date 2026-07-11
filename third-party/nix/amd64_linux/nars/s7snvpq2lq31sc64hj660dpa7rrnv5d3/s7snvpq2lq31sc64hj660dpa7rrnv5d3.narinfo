@@ -1,0 +1,9 @@
+StorePath: /nix/store/s7snvpq2lq31sc64hj660dpa7rrnv5d3-linux-headers-6.18.7.drv
+URL: nar/0i8ywfcr9m4wx5ryz9ibqi0q7sivi7yyifbrl91dxynvzn5y28ks.nar
+Compression: none
+FileHash: sha256:0i8ywfcr9m4wx5ryz9ibqi0q7sivi7yyifbrl91dxynvzn5y28ks
+FileSize: 2776
+NarHash: sha256:0i8ywfcr9m4wx5ryz9ibqi0q7sivi7yyifbrl91dxynvzn5y28ks
+NarSize: 2776
+References: 69lyjyca86317hdsc1rwf3ahn7s5kiyn-no-relocs.patch 8lfpv18kcxvb7ipxrbw10pahkg5iw61k-linux-6.18.7.tar.xz.drv 9ls1fxazpaq0wy94djljyqlwhnf4h6z4-bootstrap-stage2-stdenv-linux.drv awx8fr4p5rf8ln7516qgvy4kb4glc2l4-perl-5.42.0.drv b6a85082gdkx5whvpmj99kk3cip9jzp3-bootstrap-stage2-gcc-wrapper-15.2.0.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh z1a6zj82v13glfvrfnhjkpic03y4kppc-bash-static-5.3.drv
+CA: text:sha256:16dbdxmrnw3j02f8llmm8h9yvi7y6hds92sf2xbnwc69hkan066v

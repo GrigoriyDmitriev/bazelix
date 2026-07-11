@@ -1,0 +1,9 @@
+StorePath: /nix/store/4gyczlx8y1xdn47irjidfbl8bwvxh74n-fix-cmake-config-includedir.patch
+URL: nar/1pp23r3xb1y34x73j5f6cl3qs77r7ndhzcm83x4vy3c4q97qp0l2.nar
+Compression: none
+FileHash: sha256:1pp23r3xb1y34x73j5f6cl3qs77r7ndhzcm83x4vy3c4q97qp0l2
+FileSize: 1784
+NarHash: sha256:1pp23r3xb1y34x73j5f6cl3qs77r7ndhzcm83x4vy3c4q97qp0l2
+NarSize: 1784
+References: 
+CA: fixed:r:sha256:1pp23r3xb1y34x73j5f6cl3qs77r7ndhzcm83x4vy3c4q97qp0l2

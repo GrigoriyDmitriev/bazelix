@@ -1,0 +1,9 @@
+StorePath: /nix/store/3298jfza8zv78425rrpr80xxcnnrbgr9-bzip2-1.0.8.drv
+URL: nar/1dczz84jkjb17123flypivy4wb1vxx80zr6ml44cgwkhym90pahy.nar
+Compression: none
+FileHash: sha256:1dczz84jkjb17123flypivy4wb1vxx80zr6ml44cgwkhym90pahy
+FileSize: 2208
+NarHash: sha256:1dczz84jkjb17123flypivy4wb1vxx80zr6ml44cgwkhym90pahy
+NarSize: 2208
+References: 19vlv640sa5fr6cpnr14s166v9vd2p9m-bzip2-1.0.8.tar.gz.drv 4hfq6p045k7knv86fc57kq5cnf2djia6-tinycc-musl-unstable-2025-12-03-libs.drv 70acbfgbz5cxsx4sqzcnj8qaqhb4i9ay-bash-builder.sh bv4a5fw05q4ysq24wy0z06bd5jysq1p2-gzip-1.2.4.drv j1aiw0pfh51nyay8zavyx3adq86xdnkl-tinycc-musl-unstable-2025-12-03-compiler.drv jm8c5a9ysfm3fckryllnl6pd3nm1hd17-bootstrap-coreutils-musl-9.10.drv jvn6rxfx2j66k0svyl5njyqzq2nh0v5s-gnutar-musl-1.12.drv l6a6rj0gy31gp6k7k80qzn4ni0yvyzgh-gnumake-musl-4.4.1.drv v8jl1cziqai2qqgn0axr9cv3masm5nb5-bash-5.3.drv
+CA: text:sha256:17dfva4r84lpypdgbgwyz22jhj3ra6r3kj3rkv2j77sgylpl0kay

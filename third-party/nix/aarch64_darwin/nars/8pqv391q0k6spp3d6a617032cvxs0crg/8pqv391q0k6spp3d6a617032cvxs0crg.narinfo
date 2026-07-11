@@ -1,0 +1,9 @@
+StorePath: /nix/store/8pqv391q0k6spp3d6a617032cvxs0crg-gnugrep-3.12.drv
+URL: nar/04aw2v9hdkrv139fc8j01y42r00mn74bj2nmb2g3vyqp5xhjqgjx.nar
+Compression: none
+FileHash: sha256:04aw2v9hdkrv139fc8j01y42r00mn74bj2nmb2g3vyqp5xhjqgjx
+FileSize: 3408
+NarHash: sha256:04aw2v9hdkrv139fc8j01y42r00mn74bj2nmb2g3vyqp5xhjqgjx
+NarSize: 3408
+References: 03169rfh3h40rps2ypc8982nl3r2z1m1-pcre2-10.46.drv 4j4l1gkzxsw1m4p014frf42bbzmza8zs-bash-5.3p9.drv g6jdwzkxrdp7cbf5pi1kj439a5zks25f-libiconv-113.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh mcgd0wa6sv13ns20f9vh8pp5x5n730ll-gnulib-float-h-tests-port-to-C23-PowerPC-GCC.patch p3zl5ikknwpx2kkfd7as38ch5hiix4jv-bootstrap-tools.drv rmzqag2z1khmp2d37fs383xra38k85qc-update-autotools-gnu-config-scripts-hook.drv shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh si5xi5adcpz9wkvcisix1g24s2b9ciiz-bootstrap-stage1-stdenv-darwin.drv wxahb4c3cx9l6qyn91hlkc1vbwx9y9cq-grep-3.12.tar.xz.drv
+CA: text:sha256:1jbr8z4rndpbc56xyr6p0d1vrsfa5qii1l4zxb60m28bkkiw961c

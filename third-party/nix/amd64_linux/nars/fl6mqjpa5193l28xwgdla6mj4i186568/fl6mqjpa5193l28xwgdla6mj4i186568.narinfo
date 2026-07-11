@@ -1,0 +1,9 @@
+StorePath: /nix/store/fl6mqjpa5193l28xwgdla6mj4i186568-tinycc-mes-chain-unstable-2025-12-03.drv
+URL: nar/08ii856fijkzhd19kmzlbsqzdfqz8frvc5bmd3iglfmhikjg2di1.nar
+Compression: none
+FileHash: sha256:08ii856fijkzhd19kmzlbsqzdfqz8frvc5bmd3iglfmhikjg2di1
+FileSize: 1224
+NarHash: sha256:08ii856fijkzhd19kmzlbsqzdfqz8frvc5bmd3iglfmhikjg2di1
+NarSize: 1224
+References: 0978f9k46zgxwpc8lwzk9fxajma156kr-tinycc-mes-chain-unstable-2025-12-03-builder.drv pz3m6g7iabylyazm40p363y8795vybf9-mescc-tools-1.9.1.drv yjp7zwabw9xcm6g42736mbhlvcddw410-mescc-tools-extra-1.9.1.drv zlsfxdxsnzp1nzzw113avl2v0s5mgjpr-kaem-1.9.1.drv
+CA: text:sha256:0vqnqzfqwrx1iybfmyq97h6gf349aqi9md3q9c56h84pwh7h71z3

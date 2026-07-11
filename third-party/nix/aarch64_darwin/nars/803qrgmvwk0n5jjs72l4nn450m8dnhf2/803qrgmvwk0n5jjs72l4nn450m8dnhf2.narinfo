@@ -1,0 +1,9 @@
+StorePath: /nix/store/803qrgmvwk0n5jjs72l4nn450m8dnhf2-patch-2.8.drv
+URL: nar/0adl1ngkphh3vin8vagrlxwjnakv7zaj297j0p4vr8y1kpmzmcih.nar
+Compression: none
+FileHash: sha256:0adl1ngkphh3vin8vagrlxwjnakv7zaj297j0p4vr8y1kpmzmcih
+FileSize: 2280
+NarHash: sha256:0adl1ngkphh3vin8vagrlxwjnakv7zaj297j0p4vr8y1kpmzmcih
+NarSize: 2280
+References: 87sqj49g66k5yi1sf51mih5hf61cfb2q-bash-5.3p9.drv 9f0xj537642w9fqjq67ckchcrq1vwwgw-patch-2.8.tar.xz.drv c2ibyb2xa6xn7bj412mng6whyjhfqp5v-bootstrap-stage4-stdenv-darwin.drv dl6x5ypbywjn1v8knhy6py3k25zf0b25-ed-1.22.5.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh xdfnyv9wzaqvb5l7yx3990ypvh6im4ip-autoreconf-hook.drv
+CA: text:sha256:0gi9rxxyihnnxap4si08373nwq1x3808c1gm47xd0b0hbynk0nqr

@@ -1,0 +1,9 @@
+StorePath: /nix/store/i3rmqd0w8qv7jxdx6m4gcwai76p8cg75-llvm-tblgen-21.1.8.drv
+URL: nar/0v7d3g0i8gd7xrhzss594ydq3cni1a8cqawzw0ylr070dqm9pzx1.nar
+Compression: none
+FileHash: sha256:0v7d3g0i8gd7xrhzss594ydq3cni1a8cqawzw0ylr070dqm9pzx1
+FileSize: 3840
+NarHash: sha256:0v7d3g0i8gd7xrhzss594ydq3cni1a8cqawzw0ylr070dqm9pzx1
+NarSize: 3840
+References: 87sqj49g66k5yi1sf51mih5hf61cfb2q-bash-5.3p9.drv 8lr6ldlf6hv4qgaaiwsqrnlihvnadynd-cmake-minimal-4.1.2.drv 96cbfymn788ssbhmay4sy7h268qg81fl-gnu-install-dirs.patch cvqzr3i3m5b3xgni0bv8iby7b6m5lm0n-gnu-install-dirs.patch jh2pda7psaasq85b2rrigmkjdbl8d0a1-llvm-lit-cfg-add-libs-to-dylib-path.patch jqg6d73zcfi5qz70qvnr4raxr336mb1c-lit-shell-script-runner-set-dyld-library-path.patch l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh m1zdvvcyzhhqfricmnxbvn9f71zg6y0n-llvm-tblgen-src-21.1.8.drv p5gbd3wjrk8742k25xwh9cvyhzj9zgxz-update-autotools-gnu-config-scripts-hook.drv qb7zamihb7ywsbk8cfqznqvj02057rbf-python3-3.13.13.drv r5vn3hvq58asq660qqxlshxvck6cvlki-ninja-1.13.2.drv shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh xaqwai6nng02nic1jkcfsakjx9xdrnj1-bootstrap-stage3-stdenv-darwin.drv
+CA: text:sha256:1airxhw0iyvvn2g534yihjyjy1vkq53c5jx791xzs42w5f9zr2ns

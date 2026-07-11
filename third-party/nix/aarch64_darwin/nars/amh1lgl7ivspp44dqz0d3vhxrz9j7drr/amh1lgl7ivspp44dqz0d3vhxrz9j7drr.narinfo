@@ -1,0 +1,9 @@
+StorePath: /nix/store/amh1lgl7ivspp44dqz0d3vhxrz9j7drr-HTTP-Tiny-0.094.tar.gz.drv
+URL: nar/1m05pzy0ddszn1mfinmjkigwchk3lq1p3wkp7y4rwazixil4s2mv.nar
+Compression: none
+FileHash: sha256:1m05pzy0ddszn1mfinmjkigwchk3lq1p3wkp7y4rwazixil4s2mv
+FileSize: 3936
+NarHash: sha256:1m05pzy0ddszn1mfinmjkigwchk3lq1p3wkp7y4rwazixil4s2mv
+NarSize: 3936
+References: 2x42nh03jl983ym83xq1g0zx2aqyan0a-curl-8.20.0.drv 42irwap5c3jg2cr8gdycr91slhdw1rvi-mirrors-list.drv 87sqj49g66k5yi1sf51mih5hf61cfb2q-bash-5.3p9.drv hwnbm0fr95vv6fz8mzp78nhyjjdfqv8v-stdenv-darwin.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh vvlgjnnch92k53af32iwim3d7jdxai3y-builder.sh
+CA: text:sha256:1by3ann1lg3r8mykg42lvrn0lsnwprxnafg28kd1bai53d40whya

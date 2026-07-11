@@ -1,0 +1,9 @@
+StorePath: /nix/store/j0vzgjprvnr2hxgvhgk1jwx3hg2vgp0z-texinfo-7.2.drv
+URL: nar/04fab9ghj53bnp1x2rjkjpa6vkn5gb8gx554kcd6dvgmhg3k0aa7.nar
+Compression: none
+FileHash: sha256:04fab9ghj53bnp1x2rjkjpa6vkn5gb8gx554kcd6dvgmhg3k0aa7
+FileSize: 2984
+NarHash: sha256:04fab9ghj53bnp1x2rjkjpa6vkn5gb8gx554kcd6dvgmhg3k0aa7
+NarSize: 2984
+References: 0gf0cpz0kvm106c38xkzzp77vxppwb05-perl-5.42.0.drv 3gikjvcg6faajrr3v60zvcnmhs4xm36a-update-autotools-gnu-config-scripts-hook.drv 87sqj49g66k5yi1sf51mih5hf61cfb2q-bash-5.3p9.drv 8fq28ik5990npp5vy0yb7pfnins07qag-texinfo-7.2.tar.xz.drv 9nck30zg0dni9apxf0k8xz77j4naz6y8-gettext-1.0.drv c2ibyb2xa6xn7bj412mng6whyjhfqp5v-bootstrap-stage4-stdenv-darwin.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh y9jnqjvjdmzvwbix6pypyfxqrp7k61v4-clang-wrapper-21.1.8.drv
+CA: text:sha256:0nm1cff5r5lzqdc9wg6knskjkra5szbd3mkf5axfzr8bydpwzjhn

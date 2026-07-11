@@ -1,0 +1,9 @@
+StorePath: /nix/store/fiq7dnghkj9p46a8zlwp2clydk8hkk8a-locales-setup-hook.sh.drv
+URL: nar/1yis96q5az5pl4rbcr7xi6942adp1wlc3w69gd5lh4xs31810m4l.nar
+Compression: none
+FileHash: sha256:1yis96q5az5pl4rbcr7xi6942adp1wlc3w69gd5lh4xs31810m4l
+FileSize: 1960
+NarHash: sha256:1yis96q5az5pl4rbcr7xi6942adp1wlc3w69gd5lh4xs31810m4l
+NarSize: 1960
+References: bxlz3hzl8k02rnxpgml6krqkrnpird91-stdenv-linux.drv g7p7rs03xah2w00a142hzas9h4fkwpck-bash-5.3p9.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh
+CA: text:sha256:05yg02vkjdacz2axwn1251qhajgcbaz3sda0vpivvq0gzbfm6hrb

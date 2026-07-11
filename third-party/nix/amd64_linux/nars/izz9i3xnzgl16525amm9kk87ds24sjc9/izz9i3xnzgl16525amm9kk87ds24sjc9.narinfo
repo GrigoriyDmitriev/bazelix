@@ -1,0 +1,9 @@
+StorePath: /nix/store/izz9i3xnzgl16525amm9kk87ds24sjc9-audit-4.1.4.drv
+URL: nar/11smi9ydsgjdw4vbb2gimc4livnsb9as73n9337f6sa566zf0c2r.nar
+Compression: none
+FileHash: sha256:11smi9ydsgjdw4vbb2gimc4livnsb9as73n9337f6sa566zf0c2r
+FileSize: 5304
+NarHash: sha256:11smi9ydsgjdw4vbb2gimc4livnsb9as73n9337f6sa566zf0c2r
+NarSize: 5304
+References: 426mziy0yn9wijy39xhacyajjnbqdngr-make-shell-wrapper-hook.drv 96k378nh4lla5z5pfkwgl72sp9k7wk4z-libcap-ng-0.9.3.drv ar9cflhsxqdaaicabxppb0jjkm5b0xvp-linux-headers-6.18.7.drv bmwhgbaq6jk87imr4nsldixk9ccc1vl4-gcc-wrapper-15.2.0.drv d8rrzn9gg475brqyfpdaa3w76gzwmvx4-python3-3.13.13.drv dyc6zck7wfyh1l8c0qphc1lfipp8fap7-bash-interactive-5.3p9.drv g7p7rs03xah2w00a142hzas9h4fkwpck-bash-5.3p9.drv i1g7a70nnpc0ii4wl1vxf5fl16b2zx09-source.drv jsmjmnb4ry9yysx3snavw80rq968a7d5-autoreconf-hook.drv l0x59a9gpwqh6rxxx2sxbl5nd72r4bc8-stdenv-linux.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh mcnc5s6m2qzmbh5m6i2ac8ay1ccw83ib-gawk-5.4.0.drv shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh v747a2dhajf2rvvdaky4svsv0ks3bk4h-gnugrep-3.12.drv w21cbhiilhcrf1wkbhqj9rcyql2v041z-swig-4.4.1.drv xk8m6ai5q00gr0h3vm8afc5dk1plpw9i-install-shell-files.drv yzawmmja3azkam2gyf3b0z5a8aafja9m-coreutils-9.11.drv
+CA: text:sha256:0h4ir1c3qh9grw19r3z2l6hl5i23va37ck9scaqd45znwkhchqr4

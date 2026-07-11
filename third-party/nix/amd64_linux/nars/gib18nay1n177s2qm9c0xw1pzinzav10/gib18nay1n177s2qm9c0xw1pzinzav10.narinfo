@@ -1,0 +1,9 @@
+StorePath: /nix/store/gib18nay1n177s2qm9c0xw1pzinzav10-python3.13-pytest-mock-3.15.1.drv
+URL: nar/00pndk973dvww7ngla5rakdcmahm4a75c2dlr7wyy99pa7dnpqza.nar
+Compression: none
+FileHash: sha256:00pndk973dvww7ngla5rakdcmahm4a75c2dlr7wyy99pa7dnpqza
+FileSize: 4736
+NarHash: sha256:00pndk973dvww7ngla5rakdcmahm4a75c2dlr7wyy99pa7dnpqza
+NarSize: 4736
+References: 0h02qzq4lz14ndrmsqjk3zsp7y91qz6k-python-runtime-deps-check-hook.sh.drv 2375z3llh9bpbafn8g4r0ybjv598w7zh-pypa-install-hook.drv 4zjk3qi5z1s9kjl82qj7ziaxmfyxqfzn-python3.13-setuptools-scm-9.2.2.drv 7mivz25pyddkbcb0wzpnikm4a6w73yl1-pypa-build-hook.sh.drv d8rrzn9gg475brqyfpdaa3w76gzwmvx4-python3-3.13.13.drv d9n0h2q64p96wg3f203am55vaw3yx8f8-wrap-python-hook.drv djjvm5b18v6r0yfsdk6zprxs183x2rjm-python3.13-pytest-asyncio-1.3.0.drv g7p7rs03xah2w00a142hzas9h4fkwpck-bash-5.3p9.drv iapwlpp259nxrlasrsdx3kmpl68ki21m-python3.13-pytest-9.0.3.drv javm8r6vd4rkxy2nbgxfkxxgxaxqk6aa-python-imports-check-hook.sh.drv k1mkbchvv659cw241d35m2scni4qia4d-python3.13-setuptools-80.10.1.drv kxi4v51hb5ymfrjrbraqs8nyf8pjdadf-python-namespaces-hook.sh.drv l0x59a9gpwqh6rxxx2sxbl5nd72r4bc8-stdenv-linux.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh m0cyinjvr4dxpx4w228893mba5wm4jj8-python-remove-tests-dir-hook.drv m11g0w0jy3n5rszcwclijpjsrw2pacif-ensure-newer-sources-hook.drv n5aqqzcl4km723p3smy26grjifg9a5av-python-output-dist-hook.drv pf1z5zk3w751fr9pwwfn1h4w5iy0gnk6-pytest-check-hook.drv pr2mqih6salsjcr39w6lm57hfqr0dlrd-python-catch-conflicts-hook.drv q642ipsvlvx66ahzky9drklq5hbylkxb-python-remove-bin-bytecode-hook.drv s8lhp236qwprnwfcpyi0n6nnfvfb5lm8-source.drv shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh
+CA: text:sha256:0v1bya4h9qsb2brrn68vzp6pw6yxnyi8pkdm72q98msi0hwsj9n0

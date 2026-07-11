@@ -1,0 +1,9 @@
+StorePath: /nix/store/hxswp8vd6knsffbgp2js392318hq9fbp-pkg-config-role-hook.drv
+URL: nar/0mzi14fvim42szfq2g6fmbs3g0ra7qh2fq4qa463863nfdgxhp7k.nar
+Compression: none
+FileHash: sha256:0mzi14fvim42szfq2g6fmbs3g0ra7qh2fq4qa463863nfdgxhp7k
+FileSize: 2320
+NarHash: sha256:0mzi14fvim42szfq2g6fmbs3g0ra7qh2fq4qa463863nfdgxhp7k
+NarSize: 2320
+References: 87sqj49g66k5yi1sf51mih5hf61cfb2q-bash-5.3p9.drv hwnbm0fr95vv6fz8mzp78nhyjjdfqv8v-stdenv-darwin.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh v9034cqc4h5bm10z4vz3n1q2n55grv5y-role.bash
+CA: text:sha256:0ikrk5g7s98w91h852vgzpbg6njnciphkfb1pzfn240y3i0r79ns

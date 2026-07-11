@@ -1,0 +1,9 @@
+StorePath: /nix/store/m48r7nsm8wgjy69jg442vc7jjdfmcnl7-write-text-file.kaem
+URL: nar/1bff2h0hk5h9w0hyyczj11bplpmx3rsh3k8w2h9jycl9wygd43js.nar
+Compression: none
+FileHash: sha256:1bff2h0hk5h9w0hyyczj11bplpmx3rsh3k8w2h9jycl9wygd43js
+FileSize: 200
+NarHash: sha256:1bff2h0hk5h9w0hyyczj11bplpmx3rsh3k8w2h9jycl9wygd43js
+NarSize: 200
+References: 
+CA: text:sha256:05hrgdpv4b76nqk62la6l4h41zb9qqap5cf5y8n1h773g6fqyy94

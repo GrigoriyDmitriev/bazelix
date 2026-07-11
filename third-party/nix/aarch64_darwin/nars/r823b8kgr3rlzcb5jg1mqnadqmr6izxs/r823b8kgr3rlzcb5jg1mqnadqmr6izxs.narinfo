@@ -1,0 +1,9 @@
+StorePath: /nix/store/r823b8kgr3rlzcb5jg1mqnadqmr6izxs-Use-system-toolchain-for-usr-bin.patch
+URL: nar/0638q3xa9wq408l402plxyynfzsi4nkvh8ircsv98fs0w6jsbsdk.nar
+Compression: none
+FileHash: sha256:0638q3xa9wq408l402plxyynfzsi4nkvh8ircsv98fs0w6jsbsdk
+FileSize: 3688
+NarHash: sha256:0638q3xa9wq408l402plxyynfzsi4nkvh8ircsv98fs0w6jsbsdk
+NarSize: 3688
+References: 
+CA: fixed:r:sha256:0638q3xa9wq408l402plxyynfzsi4nkvh8ircsv98fs0w6jsbsdk

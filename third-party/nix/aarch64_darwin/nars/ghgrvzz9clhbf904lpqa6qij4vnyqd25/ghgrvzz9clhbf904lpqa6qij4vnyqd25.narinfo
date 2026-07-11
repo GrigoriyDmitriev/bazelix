@@ -1,0 +1,9 @@
+StorePath: /nix/store/ghgrvzz9clhbf904lpqa6qij4vnyqd25-publicsuffix-list-0-unstable-2026-05-13.drv
+URL: nar/0f0n1raa7vl7nlbr8cvwy21f2f193jj3agk2g4zn2645rp99dyg8.nar
+Compression: none
+FileHash: sha256:0f0n1raa7vl7nlbr8cvwy21f2f193jj3agk2g4zn2645rp99dyg8
+FileSize: 2160
+NarHash: sha256:0f0n1raa7vl7nlbr8cvwy21f2f193jj3agk2g4zn2645rp99dyg8
+NarSize: 2160
+References: 87sqj49g66k5yi1sf51mih5hf61cfb2q-bash-5.3p9.drv hwnbm0fr95vv6fz8mzp78nhyjjdfqv8v-stdenv-darwin.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh xln7phvc0v86q7ixi2ayr68kdl1pa896-source.drv
+CA: text:sha256:1rd0lxisd34xn0kwvqw9zzz9ybddp3wbbky36crvvz784lp3d8qp

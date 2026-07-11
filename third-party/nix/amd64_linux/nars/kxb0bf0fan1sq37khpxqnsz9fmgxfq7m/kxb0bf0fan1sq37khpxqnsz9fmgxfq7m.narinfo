@@ -1,0 +1,9 @@
+StorePath: /nix/store/kxb0bf0fan1sq37khpxqnsz9fmgxfq7m-getdents.drv
+URL: nar/1j7zjpzq0568xplaxsbl55g5z362mkwswjdb3c4qmc2x99rd246y.nar
+Compression: none
+FileHash: sha256:1j7zjpzq0568xplaxsbl55g5z362mkwswjdb3c4qmc2x99rd246y
+FileSize: 1080
+NarHash: sha256:1j7zjpzq0568xplaxsbl55g5z362mkwswjdb3c4qmc2x99rd246y
+NarSize: 1080
+References: 4i7p4sdfbaw3y9lr963ck03y409j3lq9-getdents-builder.drv pz3m6g7iabylyazm40p363y8795vybf9-mescc-tools-1.9.1.drv yjp7zwabw9xcm6g42736mbhlvcddw410-mescc-tools-extra-1.9.1.drv zlsfxdxsnzp1nzzw113avl2v0s5mgjpr-kaem-1.9.1.drv
+CA: text:sha256:1dk4c3hxk6h8dacjc5hd6bgwqf6dz5mrlcnbwfs7fj8hn00lcws7

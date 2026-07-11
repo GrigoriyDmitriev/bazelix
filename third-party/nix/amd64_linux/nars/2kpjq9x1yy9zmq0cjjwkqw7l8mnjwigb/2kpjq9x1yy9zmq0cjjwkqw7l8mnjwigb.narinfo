@@ -1,0 +1,9 @@
+StorePath: /nix/store/2kpjq9x1yy9zmq0cjjwkqw7l8mnjwigb-raise.drv
+URL: nar/0jmx6d69cvpn046ai2bhk59slqkpc8nbsip32ni7mhshp9w2d9ql.nar
+Compression: none
+FileHash: sha256:0jmx6d69cvpn046ai2bhk59slqkpc8nbsip32ni7mhshp9w2d9ql
+FileSize: 1072
+NarHash: sha256:0jmx6d69cvpn046ai2bhk59slqkpc8nbsip32ni7mhshp9w2d9ql
+NarSize: 1072
+References: in9n30q90i5kwqf9rahhp4vnxz5y117a-raise-builder.drv pz3m6g7iabylyazm40p363y8795vybf9-mescc-tools-1.9.1.drv yjp7zwabw9xcm6g42736mbhlvcddw410-mescc-tools-extra-1.9.1.drv zlsfxdxsnzp1nzzw113avl2v0s5mgjpr-kaem-1.9.1.drv
+CA: text:sha256:1gafy3q1jcda12w45j9g46d2cs00gjj4mx5sz5khk47jri8d2xsv

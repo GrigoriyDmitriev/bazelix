@@ -1,0 +1,9 @@
+StorePath: /nix/store/wzkj5hhzwm6ppkw8nyan97h6aw358av2-memcmp-builder.drv
+URL: nar/10vpfw4pf4a0vd1kh6cw17wihwsjqwwmspl3879b8003jyyfyjn7.nar
+Compression: none
+FileHash: sha256:10vpfw4pf4a0vd1kh6cw17wihwsjqwwmspl3879b8003jyyfyjn7
+FileSize: 1520
+NarHash: sha256:10vpfw4pf4a0vd1kh6cw17wihwsjqwwmspl3879b8003jyyfyjn7
+NarSize: 1520
+References: h6pi2cyw7j5liy0fbzq8i1ippcqwdjd3-mes-src-0.27.1.drv m48r7nsm8wgjy69jg442vc7jjdfmcnl7-write-text-file.kaem yjp7zwabw9xcm6g42736mbhlvcddw410-mescc-tools-extra-1.9.1.drv zlsfxdxsnzp1nzzw113avl2v0s5mgjpr-kaem-1.9.1.drv
+CA: text:sha256:0i58drjs11g1dc9f580la2hhzgapziagqk546gha9cvh02za53mw

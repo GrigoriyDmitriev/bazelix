@@ -1,0 +1,9 @@
+StorePath: /nix/store/b1w7zbvm39ff1i52iyjggyvw2rdxz104-dont-use-system-ld-so-cache.patch
+URL: nar/01mmjbk427v6j3qf2fnryxrwmff9xaacr8sa9wr0sjhd6zkchd9f.nar
+Compression: none
+FileHash: sha256:01mmjbk427v6j3qf2fnryxrwmff9xaacr8sa9wr0sjhd6zkchd9f
+FileSize: 2224
+NarHash: sha256:01mmjbk427v6j3qf2fnryxrwmff9xaacr8sa9wr0sjhd6zkchd9f
+NarSize: 2224
+References: 
+CA: fixed:r:sha256:01mmjbk427v6j3qf2fnryxrwmff9xaacr8sa9wr0sjhd6zkchd9f

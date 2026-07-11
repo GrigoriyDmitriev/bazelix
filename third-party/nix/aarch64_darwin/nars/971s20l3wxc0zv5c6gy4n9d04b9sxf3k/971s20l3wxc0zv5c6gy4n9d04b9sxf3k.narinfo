@@ -1,0 +1,9 @@
+StorePath: /nix/store/971s20l3wxc0zv5c6gy4n9d04b9sxf3k-findutils-4.10.0.drv
+URL: nar/1dxyy8m7ndrp02hy4q2zxps55ajf5w29s92sgq82a86fhw73wknr.nar
+Compression: none
+FileHash: sha256:1dxyy8m7ndrp02hy4q2zxps55ajf5w29s92sgq82a86fhw73wknr
+FileSize: 3672
+NarHash: sha256:1dxyy8m7ndrp02hy4q2zxps55ajf5w29s92sgq82a86fhw73wknr
+NarSize: 3672
+References: 3gikjvcg6faajrr3v60zvcnmhs4xm36a-update-autotools-gnu-config-scripts-hook.drv 4r8s8hcwyvvvnpcncps09zscqkh5qapx-no-install-statedir.patch 6qj2zcxknmx7m89xp3var5rvh8c4bpx1-coreutils-9.11.drv 6w199mpjc4fq56dplmgbjvnvqxlsxlab-findutils-4.10.0.tar.xz.drv 87sqj49g66k5yi1sf51mih5hf61cfb2q-bash-5.3p9.drv c2ibyb2xa6xn7bj412mng6whyjhfqp5v-bootstrap-stage4-stdenv-darwin.drv fnx1c1gsrqi4dq0pfng6niaw3f3x5p6j-gnulib-float-h-tests-port-to-C23-PowerPC-GCC.patch l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh
+CA: text:sha256:0b9p55ygggm2qmk8mbsq941sazj88iflp6as4pc8g79dxb9rmbwz

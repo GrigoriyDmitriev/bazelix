@@ -1,0 +1,9 @@
+StorePath: /nix/store/m4pkby9pv0nwasab4jrr4l2z9qghmqjg-glibc-2.42.tar.xz.drv
+URL: nar/02iyljpqzvsd6n2j3yms0ny5619s5715jyzc4sj591mh5l21gza9.nar
+Compression: none
+FileHash: sha256:02iyljpqzvsd6n2j3yms0ny5619s5715jyzc4sj591mh5l21gza9
+FileSize: 832
+NarHash: sha256:02iyljpqzvsd6n2j3yms0ny5619s5715jyzc4sj591mh5l21gza9
+NarSize: 832
+References: 
+CA: text:sha256:0181j5v0741qvbdwcwfdwicqrvxg9alsgn04q7bg73dqsb49na9g

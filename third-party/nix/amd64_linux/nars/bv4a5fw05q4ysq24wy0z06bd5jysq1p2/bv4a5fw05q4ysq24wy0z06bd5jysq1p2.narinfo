@@ -1,0 +1,9 @@
+StorePath: /nix/store/bv4a5fw05q4ysq24wy0z06bd5jysq1p2-gzip-1.2.4.drv
+URL: nar/1wm06rs2f7rkmkvnl1z4fdkizi48k2qv1qkwh718q1azb5mch1gb.nar
+Compression: none
+FileHash: sha256:1wm06rs2f7rkmkvnl1z4fdkizi48k2qv1qkwh718q1azb5mch1gb
+FileSize: 2520
+NarHash: sha256:1wm06rs2f7rkmkvnl1z4fdkizi48k2qv1qkwh718q1azb5mch1gb
+NarSize: 2520
+References: 54jdq8vp944qn49b18harrbjw34dlxcp-bash-2.05b.drv 9hvp9axa7zm732xi5jvg8pckvfk6ixcj-bash-builder.sh 9ms5jx08n6hdg7ji8fxln4lsfbzd92fa-gnused-mes-4.0.9.drv b0faqgmz5282qmis5v2m13b7bsc0y9jg-gnumake-4.4.1.drv d9hngw468h7b7fpcyx284kqwdgcn3gzy-bootstrap-coreutils-5.0.drv ikynbpdjj2lr2ivhzlmzv9gw05fa7ibn-tinycc-bootstrappable-unstable-2024-07-07.drv rvcb8pzv5f8ax35ggc1hdk2vh5n6fq25-gzip-1.2.4.tar.gz.drv sb1sw1wqkaswx04a9pds57ms69gfi2ya-gnugrep-2.4.drv xi8dy016hq7842iplkgfdmzribiy8a3m-tinycc-bootstrappable-libs-unstable-2024-07-07.drv yjp7zwabw9xcm6g42736mbhlvcddw410-mescc-tools-extra-1.9.1.drv
+CA: text:sha256:11kq7yyidhjkpgrqmxr74zb3dfs572gkr39h23xk015hshs2n9fj

@@ -1,0 +1,9 @@
+StorePath: /nix/store/pbrsvvhf1i7d9w3h87gk60q3bsngp69z-wait-builder.drv
+URL: nar/12f7zdsmqksn92qlvjqj5p413xynyksamd5zx1w5jbjjiyg5qd1x.nar
+Compression: none
+FileHash: sha256:12f7zdsmqksn92qlvjqj5p413xynyksamd5zx1w5jbjjiyg5qd1x
+FileSize: 1512
+NarHash: sha256:12f7zdsmqksn92qlvjqj5p413xynyksamd5zx1w5jbjjiyg5qd1x
+NarSize: 1512
+References: h6pi2cyw7j5liy0fbzq8i1ippcqwdjd3-mes-src-0.27.1.drv m48r7nsm8wgjy69jg442vc7jjdfmcnl7-write-text-file.kaem yjp7zwabw9xcm6g42736mbhlvcddw410-mescc-tools-extra-1.9.1.drv zlsfxdxsnzp1nzzw113avl2v0s5mgjpr-kaem-1.9.1.drv
+CA: text:sha256:0lazqjp4m0750g4hij81vp96blgqbgx2rsrbzr8ryvnifgi24p6x

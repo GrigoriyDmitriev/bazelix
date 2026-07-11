@@ -1,0 +1,9 @@
+StorePath: /nix/store/6czr4pwq85m5206gfjxayx6c971id7sk-ferror.drv
+URL: nar/196m4ysnq2b2v0f847627lxnkzqqk1al5awvb236dy2d33fvr72b.nar
+Compression: none
+FileHash: sha256:196m4ysnq2b2v0f847627lxnkzqqk1al5awvb236dy2d33fvr72b
+FileSize: 1072
+NarHash: sha256:196m4ysnq2b2v0f847627lxnkzqqk1al5awvb236dy2d33fvr72b
+NarSize: 1072
+References: ik8l0khmd493q0mxq1c1gscmir3c8rql-ferror-builder.drv pz3m6g7iabylyazm40p363y8795vybf9-mescc-tools-1.9.1.drv yjp7zwabw9xcm6g42736mbhlvcddw410-mescc-tools-extra-1.9.1.drv zlsfxdxsnzp1nzzw113avl2v0s5mgjpr-kaem-1.9.1.drv
+CA: text:sha256:1sc64n2jv86qlbxn8kmrgbw7ak90ccmjf3dyl5yal0nkpihfxw62

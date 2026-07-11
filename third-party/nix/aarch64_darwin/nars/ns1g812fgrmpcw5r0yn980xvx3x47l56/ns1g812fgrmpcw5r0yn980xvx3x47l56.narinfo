@@ -1,0 +1,9 @@
+StorePath: /nix/store/ns1g812fgrmpcw5r0yn980xvx3x47l56-remove-references-to
+URL: nar/1brabrkkpl8zr4ac1zph0zxcf1pl9iywimgvb4f78glgb82inf7m.nar
+Compression: none
+FileHash: sha256:1brabrkkpl8zr4ac1zph0zxcf1pl9iywimgvb4f78glgb82inf7m
+FileSize: 928
+NarHash: sha256:1brabrkkpl8zr4ac1zph0zxcf1pl9iywimgvb4f78glgb82inf7m
+NarSize: 928
+References: 
+CA: fixed:r:sha256:1brabrkkpl8zr4ac1zph0zxcf1pl9iywimgvb4f78glgb82inf7m

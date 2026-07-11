@@ -1,0 +1,9 @@
+StorePath: /nix/store/ziimwk3g7vc4nji5pj5mbivmd0rw6zyh-hash.drv
+URL: nar/1dhy7ymfwp0p3078bj9j7dgdhamfidzb4cp684p336lfbf5nrrmp.nar
+Compression: none
+FileHash: sha256:1dhy7ymfwp0p3078bj9j7dgdhamfidzb4cp684p336lfbf5nrrmp
+FileSize: 1064
+NarHash: sha256:1dhy7ymfwp0p3078bj9j7dgdhamfidzb4cp684p336lfbf5nrrmp
+NarSize: 1064
+References: 0d9jqiq9g575wwcr0kv7b3f8l43ik83n-hash-builder.drv pz3m6g7iabylyazm40p363y8795vybf9-mescc-tools-1.9.1.drv yjp7zwabw9xcm6g42736mbhlvcddw410-mescc-tools-extra-1.9.1.drv zlsfxdxsnzp1nzzw113avl2v0s5mgjpr-kaem-1.9.1.drv
+CA: text:sha256:1ia3p88jnz4y61jxpsv1nav7z66pnwby2m8zwgni1qgv68nv87yd

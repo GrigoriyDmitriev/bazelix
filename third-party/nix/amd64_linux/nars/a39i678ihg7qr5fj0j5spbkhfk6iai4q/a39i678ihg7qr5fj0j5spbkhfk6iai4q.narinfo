@@ -1,0 +1,9 @@
+StorePath: /nix/store/a39i678ihg7qr5fj0j5spbkhfk6iai4q-cyrus-sasl-2.1.28-gcc15.patch.drv
+URL: nar/07cidmpki2s2z8b5wa6cdgjk7gxh2fc41hin8b17ac2a907hq9r9.nar
+Compression: none
+FileHash: sha256:07cidmpki2s2z8b5wa6cdgjk7gxh2fc41hin8b17ac2a907hq9r9
+FileSize: 5304
+NarHash: sha256:07cidmpki2s2z8b5wa6cdgjk7gxh2fc41hin8b17ac2a907hq9r9
+NarSize: 5304
+References: bxlz3hzl8k02rnxpgml6krqkrnpird91-stdenv-linux.drv dmlz8q7zbs07dsmk8b5h55y8j1wjlap4-mirrors-list.drv dp1mv8l3lh2kdih8q39kbc15vwcz0yn6-patchutils-0.3.3.drv g7p7rs03xah2w00a142hzas9h4fkwpck-bash-5.3p9.drv gsp9c4c01sf6zqhv5qmrxwa2ch3v6rw4-curl-8.20.0.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh vvlgjnnch92k53af32iwim3d7jdxai3y-builder.sh
+CA: text:sha256:0q7idsja0fsxkrbbcwgip6rmz20aa4y03dfg1icgljxhnhb7s1b6

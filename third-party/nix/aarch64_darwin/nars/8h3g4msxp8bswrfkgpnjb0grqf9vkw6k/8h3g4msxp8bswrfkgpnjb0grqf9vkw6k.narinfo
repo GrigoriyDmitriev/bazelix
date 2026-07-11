@@ -1,0 +1,9 @@
+StorePath: /nix/store/8h3g4msxp8bswrfkgpnjb0grqf9vkw6k-cctools-binutils-darwin-wrapper-1010.6.drv
+URL: nar/095sq9air13x6wd7avfk6bcwh73w1hg1ww2rzfsxvbinn77wxwsk.nar
+Compression: none
+FileHash: sha256:095sq9air13x6wd7avfk6bcwh73w1hg1ww2rzfsxvbinn77wxwsk
+FileSize: 8056
+NarHash: sha256:095sq9air13x6wd7avfk6bcwh73w1hg1ww2rzfsxvbinn77wxwsk
+NarSize: 8056
+References: 168w1f74d22hkf4q0ab27y15piw4l3y7-bootstrap-stage4-stdenv-darwin.drv 4z7xl644glz3vkfwi133684wdmvbhiny-expand-response-params.drv 50p7q3d1zv69spfad9br4s73y3cl19pj-cctools-binutils-darwin-1010.6.drv 6b9v7v02npab086yaba2j4yfqrph5mgp-utils.bash 6qj2zcxknmx7m89xp3var5rvh8c4bpx1-coreutils-9.11.drv 6xizqkp4bnhydwc7ihyqi93171gbj5n4-darwin-sdk-setup.bash 7f04bab34kwcv1n9832zz1v1j9lrdmqm-gnugrep-3.12.drv 87sqj49g66k5yi1sf51mih5hf61cfb2q-bash-5.3p9.drv 8fhj67p4n5lcp9lkl19vdcrlcbl3jcsi-add-hardening.sh bybz12bxjbk94hm58zc70sc0xhj2dxif-add-darwin-ldflags-before.sh ibqr7n0c1i9klzn5hmnkv6rqp46kx56z-apple-sdk-14.4.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh m9qvr6m0bylrjqb5ind6hfzsax14xys9-gnu-binutils-strip-wrapper.sh mrzpfh0ml9k07sw019ydagbb2z1q4sxz-add-flags.sh paaqz9ad8p8ravgs8hw3kzypqc3fwqws-ld-wrapper.sh rchrgid6xky2qmz58srsa0qn24bszxj3-setup-hook.sh shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh v588j279096g4q8lw0jq4ndafhaxmp3w-libSystem-B.drv v9034cqc4h5bm10z4vz3n1q2n55grv5y-role.bash
+CA: text:sha256:1wb9na4vpbv9dmkwmmp1mz6ab0yi8sp63xg68l6r77cvc9pdxy4c

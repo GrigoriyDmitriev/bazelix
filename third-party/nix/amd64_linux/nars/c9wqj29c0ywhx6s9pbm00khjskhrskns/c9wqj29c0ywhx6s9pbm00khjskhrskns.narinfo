@@ -1,0 +1,9 @@
+StorePath: /nix/store/c9wqj29c0ywhx6s9pbm00khjskhrskns-fix-symver-on-non-elf.patch
+URL: nar/00kqm0lyqp4bjim27lkrd7hqbfqnpp7mg5m2mxy5bzlq8mfphlhx.nar
+Compression: none
+FileHash: sha256:00kqm0lyqp4bjim27lkrd7hqbfqnpp7mg5m2mxy5bzlq8mfphlhx
+FileSize: 976
+NarHash: sha256:00kqm0lyqp4bjim27lkrd7hqbfqnpp7mg5m2mxy5bzlq8mfphlhx
+NarSize: 976
+References: 
+CA: fixed:r:sha256:00kqm0lyqp4bjim27lkrd7hqbfqnpp7mg5m2mxy5bzlq8mfphlhx

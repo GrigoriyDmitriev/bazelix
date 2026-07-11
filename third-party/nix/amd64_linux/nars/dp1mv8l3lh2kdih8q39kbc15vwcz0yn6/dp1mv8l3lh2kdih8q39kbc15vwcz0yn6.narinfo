@@ -1,0 +1,9 @@
+StorePath: /nix/store/dp1mv8l3lh2kdih8q39kbc15vwcz0yn6-patchutils-0.3.3.drv
+URL: nar/1qmkslykbj5kmhfnn0yhgsmqbyl0dkvj8fm8kn2dcfjhjcaasmf2.nar
+Compression: none
+FileHash: sha256:1qmkslykbj5kmhfnn0yhgsmqbyl0dkvj8fm8kn2dcfjhjcaasmf2
+FileSize: 2840
+NarHash: sha256:1qmkslykbj5kmhfnn0yhgsmqbyl0dkvj8fm8kn2dcfjhjcaasmf2
+NarSize: 2840
+References: 426mziy0yn9wijy39xhacyajjnbqdngr-make-shell-wrapper-hook.drv 4yd1qh0kfi7zc5a2zvi3s2v47vq174lm-perl-5.42.0.drv 8djp1rizc1dblv8svnb0mpa0c3lwvc17-drop-comments.patch fz62pskw7fka0b8xk7dzhrhhgrrqn3fr-getenv-signature.patch g7p7rs03xah2w00a142hzas9h4fkwpck-bash-5.3p9.drv l0x59a9gpwqh6rxxx2sxbl5nd72r4bc8-stdenv-linux.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh pbqxqmnj8m9f722s65fx7dnr04k9fpyq-patchutils-0.3.3.tar.xz.drv shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh
+CA: text:sha256:0i8gs88k6bh6m2hhldlj0llwwhf9ss4g5gd1l5pwz5401y3kawhb

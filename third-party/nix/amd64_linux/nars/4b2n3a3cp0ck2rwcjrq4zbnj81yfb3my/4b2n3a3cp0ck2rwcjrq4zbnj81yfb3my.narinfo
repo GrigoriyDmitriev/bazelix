@@ -1,0 +1,9 @@
+StorePath: /nix/store/4b2n3a3cp0ck2rwcjrq4zbnj81yfb3my-perl5.42.0-HTTP-Cookies-6.10.drv
+URL: nar/12di1yb1vzkqi5ml0hs266ywim4scssp338pjrki9s5rm9vyw8jc.nar
+Compression: none
+FileHash: sha256:12di1yb1vzkqi5ml0hs266ywim4scssp338pjrki9s5rm9vyw8jc
+FileSize: 2480
+NarHash: sha256:12di1yb1vzkqi5ml0hs266ywim4scssp338pjrki9s5rm9vyw8jc
+NarSize: 2480
+References: 119w10l5ic8izi6igxqpq0wdmccs9mbc-builder.sh 4yd1qh0kfi7zc5a2zvi3s2v47vq174lm-perl-5.42.0.drv g7p7rs03xah2w00a142hzas9h4fkwpck-bash-5.3p9.drv kz2sllm5q23bc5wb7k919lmasb9kgk61-perl5.42.0-HTTP-Message-6.45.drv l0x59a9gpwqh6rxxx2sxbl5nd72r4bc8-stdenv-linux.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh lmgq8dnwzn31gngcfz437634327lrlw3-HTTP-Cookies-6.10.tar.gz.drv
+CA: text:sha256:0sfrd6wwz255b9n0s2kaqvfsz59bgjcsap6x930bypqmc61firr9

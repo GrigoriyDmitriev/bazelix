@@ -1,0 +1,9 @@
+StorePath: /nix/store/q366nkdqxc0szz6xgp3rv8q8614v7p2r-expat-2.8.1.drv
+URL: nar/12c431izg4f4y0lkzryl0wa6h7sd5ic43qsydvv5imbprzmlwxk2.nar
+Compression: none
+FileHash: sha256:12c431izg4f4y0lkzryl0wa6h7sd5ic43qsydvv5imbprzmlwxk2
+FileSize: 2648
+NarHash: sha256:12c431izg4f4y0lkzryl0wa6h7sd5ic43qsydvv5imbprzmlwxk2
+NarSize: 2648
+References: l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh p3zl5ikknwpx2kkfd7as38ch5hiix4jv-bootstrap-tools.drv rmzqag2z1khmp2d37fs383xra38k85qc-update-autotools-gnu-config-scripts-hook.drv shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh si5xi5adcpz9wkvcisix1g24s2b9ciiz-bootstrap-stage1-stdenv-darwin.drv zi1rzv533sh3idvqzfksnp9hg1apr4xl-expat-2.8.1.tar.xz.drv
+CA: text:sha256:1lnbnfjs6h0p13v88zf5km1xh7pbh2w9lwkj50lchnbcc620bxyy

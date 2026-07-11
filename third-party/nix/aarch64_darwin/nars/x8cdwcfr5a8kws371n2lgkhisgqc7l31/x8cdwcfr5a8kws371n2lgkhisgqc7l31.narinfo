@@ -1,0 +1,9 @@
+StorePath: /nix/store/x8cdwcfr5a8kws371n2lgkhisgqc7l31-0012-Fix-char-signedness-for-ARM-and-PowerPC.patch
+URL: nar/0sak13r74wdzr24aqs2z7ccgf5yl184hxm1hycd7lx9b4fcwvb1j.nar
+Compression: none
+FileHash: sha256:0sak13r74wdzr24aqs2z7ccgf5yl184hxm1hycd7lx9b4fcwvb1j
+FileSize: 1688
+NarHash: sha256:0sak13r74wdzr24aqs2z7ccgf5yl184hxm1hycd7lx9b4fcwvb1j
+NarSize: 1688
+References: 
+CA: fixed:r:sha256:0sak13r74wdzr24aqs2z7ccgf5yl184hxm1hycd7lx9b4fcwvb1j

@@ -1,0 +1,9 @@
+StorePath: /nix/store/7zi2040j4zk02fj86pngxpw091rkr8ms-IO-Compress-2.220.tar.gz.drv
+URL: nar/1dirzjrnpzpz0v1ikbz54hvh4rpaaxvr7k69xby1zchdgmdlrmrb.nar
+Compression: none
+FileHash: sha256:1dirzjrnpzpz0v1ikbz54hvh4rpaaxvr7k69xby1zchdgmdlrmrb
+FileSize: 896
+NarHash: sha256:1dirzjrnpzpz0v1ikbz54hvh4rpaaxvr7k69xby1zchdgmdlrmrb
+NarSize: 896
+References: 
+CA: text:sha256:0vkfgyypngr8d7lxsykphd8hi4pkmgcsxbr9qg64vydcd1mz5ans

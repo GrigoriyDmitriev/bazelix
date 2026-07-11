@@ -1,0 +1,9 @@
+StorePath: /nix/store/cv1d7p48379km6a85h4zp6kr86brh32q-audit-tmpdir.sh
+URL: nar/1aph5x8mv840gp2m2rysq6hcdgd49cj2n068v9gnnyqbvqy0dl8s.nar
+Compression: none
+FileHash: sha256:1aph5x8mv840gp2m2rysq6hcdgd49cj2n068v9gnnyqbvqy0dl8s
+FileSize: 2536
+NarHash: sha256:1aph5x8mv840gp2m2rysq6hcdgd49cj2n068v9gnnyqbvqy0dl8s
+NarSize: 2536
+References: 
+CA: fixed:r:sha256:1aph5x8mv840gp2m2rysq6hcdgd49cj2n068v9gnnyqbvqy0dl8s

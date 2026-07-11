@@ -1,0 +1,9 @@
+StorePath: /nix/store/wn4nf9pqapc89jz1lkvn7z3g6b9rnclv-gawk-mes-get-version-3.0.6.drv
+URL: nar/0snvid5vf2049y93pydw5xsmqhx62m8y1dwa5mhahxgm9dyv7zh2.nar
+Compression: none
+FileHash: sha256:0snvid5vf2049y93pydw5xsmqhx62m8y1dwa5mhahxgm9dyv7zh2
+FileSize: 1400
+NarHash: sha256:0snvid5vf2049y93pydw5xsmqhx62m8y1dwa5mhahxgm9dyv7zh2
+NarSize: 1400
+References: 3vbridlri44i5lnczbcxqlwgzbxk3pg5-gawk-mes-3.0.6.drv 54jdq8vp944qn49b18harrbjw34dlxcp-bash-2.05b.drv 9hvp9axa7zm732xi5jvg8pckvfk6ixcj-bash-builder.sh d9hngw468h7b7fpcyx284kqwdgcn3gzy-bootstrap-coreutils-5.0.drv yjp7zwabw9xcm6g42736mbhlvcddw410-mescc-tools-extra-1.9.1.drv
+CA: text:sha256:13grdqmqxy7gk98yrns1bx7a3sfiv01s5xarkq7gi5pz7ypijl3v

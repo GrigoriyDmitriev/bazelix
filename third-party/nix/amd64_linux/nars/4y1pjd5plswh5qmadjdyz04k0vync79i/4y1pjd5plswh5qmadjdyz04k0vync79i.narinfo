@@ -1,0 +1,9 @@
+StorePath: /nix/store/4y1pjd5plswh5qmadjdyz04k0vync79i-meslibc-support.patch
+URL: nar/0fwlr5r6wdgscycwqmxdavg1rlzx0hnyk5z3sw0lfj4kc4hzs2ca.nar
+Compression: none
+FileHash: sha256:0fwlr5r6wdgscycwqmxdavg1rlzx0hnyk5z3sw0lfj4kc4hzs2ca
+FileSize: 9896
+NarHash: sha256:0fwlr5r6wdgscycwqmxdavg1rlzx0hnyk5z3sw0lfj4kc4hzs2ca
+NarSize: 9896
+References: 
+CA: fixed:r:sha256:0fwlr5r6wdgscycwqmxdavg1rlzx0hnyk5z3sw0lfj4kc4hzs2ca

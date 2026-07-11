@@ -1,0 +1,9 @@
+StorePath: /nix/store/yjp7zwabw9xcm6g42736mbhlvcddw410-mescc-tools-extra-1.9.1.drv
+URL: nar/03dx561554vf6gc7dijsdjidywaacz0qslbldid4g9984f11c8i2.nar
+Compression: none
+FileHash: sha256:03dx561554vf6gc7dijsdjidywaacz0qslbldid4g9984f11c8i2
+FileSize: 1160
+NarHash: sha256:03dx561554vf6gc7dijsdjidywaacz0qslbldid4g9984f11c8i2
+NarSize: 1160
+References: 2kbbzfsz1hzd21yj0h989s3z40cgrp58-stage0-posix-1.9.1-source.drv mls5sqcps3yi6iwbn5bbyr1pymsk8cyy-kaem-unwrapped-1.9.1.drv prb84n7lxm49jic6sj1lndwd20pmgm01-build.kaem pz3m6g7iabylyazm40p363y8795vybf9-mescc-tools-1.9.1.drv
+CA: text:sha256:01rs9aajjk0c6ic91im6h0w0xfkmilam07qk6syzcf8j6n53am6z

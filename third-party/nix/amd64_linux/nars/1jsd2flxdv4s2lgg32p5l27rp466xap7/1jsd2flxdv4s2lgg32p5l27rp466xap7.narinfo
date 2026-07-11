@@ -1,0 +1,9 @@
+StorePath: /nix/store/1jsd2flxdv4s2lgg32p5l27rp466xap7-fread.drv
+URL: nar/09wbq51j8f18rfzjhd858bq69a8kgr17bn5dplin7yhpn71vpi8i.nar
+Compression: none
+FileHash: sha256:09wbq51j8f18rfzjhd858bq69a8kgr17bn5dplin7yhpn71vpi8i
+FileSize: 1072
+NarHash: sha256:09wbq51j8f18rfzjhd858bq69a8kgr17bn5dplin7yhpn71vpi8i
+NarSize: 1072
+References: j0l7801fhy6ralfrcw6b407bksgf3hp5-fread-builder.drv pz3m6g7iabylyazm40p363y8795vybf9-mescc-tools-1.9.1.drv yjp7zwabw9xcm6g42736mbhlvcddw410-mescc-tools-extra-1.9.1.drv zlsfxdxsnzp1nzzw113avl2v0s5mgjpr-kaem-1.9.1.drv
+CA: text:sha256:190y4n73jff37w4spl91qwqrf32wnddx5dkp52ib5zc1d55vhfna

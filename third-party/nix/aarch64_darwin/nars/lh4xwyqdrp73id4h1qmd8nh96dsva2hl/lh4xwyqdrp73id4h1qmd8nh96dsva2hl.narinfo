@@ -1,0 +1,9 @@
+StorePath: /nix/store/lh4xwyqdrp73id4h1qmd8nh96dsva2hl-add-flags.sh.drv
+URL: nar/16mbkamnskma1wvz6lkfsv50xjrig5h4z63fsz09rmjs07clc5yv.nar
+Compression: none
+FileHash: sha256:16mbkamnskma1wvz6lkfsv50xjrig5h4z63fsz09rmjs07clc5yv
+FileSize: 2608
+NarHash: sha256:16mbkamnskma1wvz6lkfsv50xjrig5h4z63fsz09rmjs07clc5yv
+NarSize: 2608
+References: 168w1f74d22hkf4q0ab27y15piw4l3y7-bootstrap-stage4-stdenv-darwin.drv 1ksmnsr3m6paw8gs7jp9b623agzdrqi2-add-flags.sh 87sqj49g66k5yi1sf51mih5hf61cfb2q-bash-5.3p9.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh
+CA: text:sha256:1lp78xq0x2h45iacy5s3fnyg9lzv20gi5lpx4l1pl9yxng8y1168

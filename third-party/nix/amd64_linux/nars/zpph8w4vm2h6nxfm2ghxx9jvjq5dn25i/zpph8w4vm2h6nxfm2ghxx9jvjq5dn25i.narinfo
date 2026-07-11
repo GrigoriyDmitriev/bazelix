@@ -1,0 +1,9 @@
+StorePath: /nix/store/zpph8w4vm2h6nxfm2ghxx9jvjq5dn25i-lseek-builder.drv
+URL: nar/0dvaqpn6qdg2rsrik068l89ayk027dfyilh5mcprn4k76kcg233x.nar
+Compression: none
+FileHash: sha256:0dvaqpn6qdg2rsrik068l89ayk027dfyilh5mcprn4k76kcg233x
+FileSize: 1512
+NarHash: sha256:0dvaqpn6qdg2rsrik068l89ayk027dfyilh5mcprn4k76kcg233x
+NarSize: 1512
+References: h6pi2cyw7j5liy0fbzq8i1ippcqwdjd3-mes-src-0.27.1.drv m48r7nsm8wgjy69jg442vc7jjdfmcnl7-write-text-file.kaem yjp7zwabw9xcm6g42736mbhlvcddw410-mescc-tools-extra-1.9.1.drv zlsfxdxsnzp1nzzw113avl2v0s5mgjpr-kaem-1.9.1.drv
+CA: text:sha256:1yf8bm8m0af2a8npl08jwqxn30m383lvxj2919jr4r4823gzjqbj

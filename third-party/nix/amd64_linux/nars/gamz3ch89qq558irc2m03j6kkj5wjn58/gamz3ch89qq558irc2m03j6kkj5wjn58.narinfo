@@ -1,0 +1,9 @@
+StorePath: /nix/store/gamz3ch89qq558irc2m03j6kkj5wjn58-darwin-mutexes-4.8.patch
+URL: nar/0pypfzsqmbxzpbzs72bj274m20qbv2rp0fnf2q3s39pnln4jnrnh.nar
+Compression: none
+FileHash: sha256:0pypfzsqmbxzpbzs72bj274m20qbv2rp0fnf2q3s39pnln4jnrnh
+FileSize: 2216
+NarHash: sha256:0pypfzsqmbxzpbzs72bj274m20qbv2rp0fnf2q3s39pnln4jnrnh
+NarSize: 2216
+References: 
+CA: fixed:r:sha256:0pypfzsqmbxzpbzs72bj274m20qbv2rp0fnf2q3s39pnln4jnrnh

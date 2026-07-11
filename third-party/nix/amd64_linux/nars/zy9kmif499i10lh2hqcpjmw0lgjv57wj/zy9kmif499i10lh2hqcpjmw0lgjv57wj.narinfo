@@ -1,0 +1,9 @@
+StorePath: /nix/store/zy9kmif499i10lh2hqcpjmw0lgjv57wj-cast.drv
+URL: nar/00filh7j5ycqhp7b296i8x3yj5f0qx02abw3i252jynjpjwjvhj9.nar
+Compression: none
+FileHash: sha256:00filh7j5ycqhp7b296i8x3yj5f0qx02abw3i252jynjpjwjvhj9
+FileSize: 1064
+NarHash: sha256:00filh7j5ycqhp7b296i8x3yj5f0qx02abw3i252jynjpjwjvhj9
+NarSize: 1064
+References: pz3m6g7iabylyazm40p363y8795vybf9-mescc-tools-1.9.1.drv w4vpchc8ps72xfmi6gbbrs6iw7y9kqjn-cast-builder.drv yjp7zwabw9xcm6g42736mbhlvcddw410-mescc-tools-extra-1.9.1.drv zlsfxdxsnzp1nzzw113avl2v0s5mgjpr-kaem-1.9.1.drv
+CA: text:sha256:175dh38kwlv7h6ap4c8jj709vgs0xc4k4iqdhldrvghg298f7jh3

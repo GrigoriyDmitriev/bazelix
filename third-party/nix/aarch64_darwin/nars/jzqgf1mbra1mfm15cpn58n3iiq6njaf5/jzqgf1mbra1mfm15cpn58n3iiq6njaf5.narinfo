@@ -1,0 +1,9 @@
+StorePath: /nix/store/jzqgf1mbra1mfm15cpn58n3iiq6njaf5-python3.13-bootstrap-build-1.4.4.drv
+URL: nar/0qv2j1rlhqa1gg0wakac6hs132cj0hf02ybs8fgd4nj76s3i36s1.nar
+Compression: none
+FileHash: sha256:0qv2j1rlhqa1gg0wakac6hs132cj0hf02ybs8fgd4nj76s3i36s1
+FileSize: 3872
+NarHash: sha256:0qv2j1rlhqa1gg0wakac6hs132cj0hf02ybs8fgd4nj76s3i36s1
+NarSize: 3872
+References: 2d10zp3k67zw4k3kc1kbszjp258z434z-python3.13-bootstrap-flit-core-3.12.0.drv 7dgnrkj67mr4j6c653rfx9223dxn44hb-make-shell-wrapper-hook.drv 87sqj49g66k5yi1sf51mih5hf61cfb2q-bash-5.3p9.drv bzz61qm7l80icscxr1bzjagrg1g6nhjw-source.drv cyypai1l3giwrg50f52wyjpcx6300cwh-python3.13-bootstrap-packaging-26.1.drv dz7xn4dg7dwhg7g3mrsdp53dx4crf9hb-python3.13-bootstrap-tomli-2.4.0.drv ffz1bwjdzglryqx0pn3jngal4bz66xfh-python3-3.13.13.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh pz4ywlci3lj860m280c90xyd9bz032nc-python3.13-bootstrap-pyproject-hooks-1.2.0.drv r2zq70h5m1cfijq7dxkz8qwlag6x6dh3-python3.13-bootstrap-installer-1.0.0.drv shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh vm3i040rkmzzpxfl3b4p5gzqvc1ng5zb-stdenv-darwin.drv
+CA: text:sha256:0gvxp0cb7rjvx6znjcv447a7npbgsl83wpf9sfi2rsjpy6afwjnd

@@ -1,0 +1,9 @@
+StorePath: /nix/store/k8jw844syw3gyrpj9vkyfbgv1bh0jx6n-stack.drv
+URL: nar/0c5cz8b469hv9sj42ws5ch05pvs42fppjwrcfjns3q86l0bv3l85.nar
+Compression: none
+FileHash: sha256:0c5cz8b469hv9sj42ws5ch05pvs42fppjwrcfjns3q86l0bv3l85
+FileSize: 1072
+NarHash: sha256:0c5cz8b469hv9sj42ws5ch05pvs42fppjwrcfjns3q86l0bv3l85
+NarSize: 1072
+References: pz3m6g7iabylyazm40p363y8795vybf9-mescc-tools-1.9.1.drv rr0issf5mmnpsfmqv861x5qixs79rwpg-stack-builder.drv yjp7zwabw9xcm6g42736mbhlvcddw410-mescc-tools-extra-1.9.1.drv zlsfxdxsnzp1nzzw113avl2v0s5mgjpr-kaem-1.9.1.drv
+CA: text:sha256:1y6rxgvyladazgl3dfp0q71zw5kvpk1c0i2crfaab3rr39hpszgm

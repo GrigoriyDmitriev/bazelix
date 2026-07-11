@@ -1,0 +1,9 @@
+StorePath: /nix/store/d2iaq0041hkxczq8az864dq2xklmcz09-use-etc-ssl-certs-darwin.patch
+URL: nar/1205cyl2np435phygwihhjqcsny8pr3pmz0jmprrhzfxfz1d23jv.nar
+Compression: none
+FileHash: sha256:1205cyl2np435phygwihhjqcsny8pr3pmz0jmprrhzfxfz1d23jv
+FileSize: 712
+NarHash: sha256:1205cyl2np435phygwihhjqcsny8pr3pmz0jmprrhzfxfz1d23jv
+NarSize: 712
+References: 
+CA: fixed:r:sha256:1205cyl2np435phygwihhjqcsny8pr3pmz0jmprrhzfxfz1d23jv

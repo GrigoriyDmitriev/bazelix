@@ -1,0 +1,9 @@
+StorePath: /nix/store/w9aw4d6551cj4z0jr6rq1psx43llfrjj-system_cmds-1039.drv
+URL: nar/0g91yd4b2mcvf787z5ih0r6w5lwwxq4pyz1pwig48aj8pw0h7cfq.nar
+Compression: none
+FileHash: sha256:0g91yd4b2mcvf787z5ih0r6w5lwwxq4pyz1pwig48aj8pw0h7cfq
+FileSize: 4976
+NarHash: sha256:0g91yd4b2mcvf787z5ih0r6w5lwwxq4pyz1pwig48aj8pw0h7cfq
+NarSize: 4976
+References: 16lp1ifq13ziy7np661pjvsa0bmhsbw1-meson.build.in 4j4l1gkzxsw1m4p014frf42bbzmza8zs-bash-5.3p9.drv 6g5hvigh68wg1j9bpiqrrn75l6jwzwbr-xcode-project-check-hook.drv bvis2cinsw4mwjfnqahljwmgi6wzc918-apple-sdk-private-frameworks-hook.drv gjmj5s1ly1dab71fswbwlrnkbnyv7i3j-libutil-73.drv j5ld85qblan1v300z8lhnfqim0f8wm6j-bootstrap-stage2-stdenv-darwin.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh lfkfwsvqa3584fsah6g03av3zbsnadrv-system_cmds-deps-private-headers.drv mhq2akmsax4zhpi8776wasjki4mfqxb1-pkgconf-wrapper-2.5.1.drv njbyl7b42myksy2s6dr92ggh426qa5vp-ncurses-6.6.drv r5vn3hvq58asq660qqxlshxvck6cvlki-ninja-1.13.2.drv rgsc2v8p6y8r7y182wqnrz03n1ph5pp3-openpam-20230627.drv rlx1api3brqd38xakyig1lmrpbriacwc-meson-1.10.2.drv shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh x326dl0q05l5n69xqidmi5i5b6ls8yzb-source.drv z4719jv8zsczymcwz4za1fx00pd9gi84-conditionalize-security-transition-shims.patch
+CA: text:sha256:12mgdm37m8mb7wsl8fda55g6bjcwpnqd2bfnipijxjrh9ji5bnmq

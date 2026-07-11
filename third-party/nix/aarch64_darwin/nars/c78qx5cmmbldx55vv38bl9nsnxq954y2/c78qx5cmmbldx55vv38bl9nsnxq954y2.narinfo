@@ -1,0 +1,9 @@
+StorePath: /nix/store/c78qx5cmmbldx55vv38bl9nsnxq954y2-add-clang-cc-cflags-before.sh
+URL: nar/02f2c1a0qyw37dn24fg3dg687a3zqv89iaakkvp9zjg61jkz2qpm.nar
+Compression: none
+FileHash: sha256:02f2c1a0qyw37dn24fg3dg687a3zqv89iaakkvp9zjg61jkz2qpm
+FileSize: 1336
+NarHash: sha256:02f2c1a0qyw37dn24fg3dg687a3zqv89iaakkvp9zjg61jkz2qpm
+NarSize: 1336
+References: 
+CA: fixed:r:sha256:02f2c1a0qyw37dn24fg3dg687a3zqv89iaakkvp9zjg61jkz2qpm

@@ -1,0 +1,9 @@
+StorePath: /nix/store/2sakdmbkjgy4zzml0bmmmghlx8pfm4rl-gc.drv
+URL: nar/1rzpjwqv3f6639afbpla1jlfg1ba1xjym7drpili6lhigvb86kx2.nar
+Compression: none
+FileHash: sha256:1rzpjwqv3f6639afbpla1jlfg1ba1xjym7drpili6lhigvb86kx2
+FileSize: 1056
+NarHash: sha256:1rzpjwqv3f6639afbpla1jlfg1ba1xjym7drpili6lhigvb86kx2
+NarSize: 1056
+References: a07893l2w29xc0jpqyq7gmckdqd07974-gc-builder.drv pz3m6g7iabylyazm40p363y8795vybf9-mescc-tools-1.9.1.drv yjp7zwabw9xcm6g42736mbhlvcddw410-mescc-tools-extra-1.9.1.drv zlsfxdxsnzp1nzzw113avl2v0s5mgjpr-kaem-1.9.1.drv
+CA: text:sha256:0kzcw33mdknyapc8qklnq99drv9p5b7gdpbad2fmkvq4rh68ljh4

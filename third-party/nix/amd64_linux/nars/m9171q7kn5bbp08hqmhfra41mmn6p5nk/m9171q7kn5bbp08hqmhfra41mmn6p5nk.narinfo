@@ -1,0 +1,9 @@
+StorePath: /nix/store/m9171q7kn5bbp08hqmhfra41mmn6p5nk-CVE-2026-7598.patch
+URL: nar/0jnxjs6h3irjz7k1wm4j8zwyvwjq5yq0qrsyzk490cbhg3v81fxr.nar
+Compression: none
+FileHash: sha256:0jnxjs6h3irjz7k1wm4j8zwyvwjq5yq0qrsyzk490cbhg3v81fxr
+FileSize: 1840
+NarHash: sha256:0jnxjs6h3irjz7k1wm4j8zwyvwjq5yq0qrsyzk490cbhg3v81fxr
+NarSize: 1840
+References: 
+CA: fixed:r:sha256:0jnxjs6h3irjz7k1wm4j8zwyvwjq5yq0qrsyzk490cbhg3v81fxr

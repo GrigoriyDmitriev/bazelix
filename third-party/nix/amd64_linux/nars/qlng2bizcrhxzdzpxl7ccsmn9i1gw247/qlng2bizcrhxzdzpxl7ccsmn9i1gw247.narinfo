@@ -1,0 +1,9 @@
+StorePath: /nix/store/qlng2bizcrhxzdzpxl7ccsmn9i1gw247-cmake-4.1.2.drv
+URL: nar/19ljaif782d3ffgw9ffxq0p1wmnjmzsx6c7nsm7vf8a08dh335w0.nar
+Compression: none
+FileHash: sha256:19ljaif782d3ffgw9ffxq0p1wmnjmzsx6c7nsm7vf8a08dh335w0
+FileSize: 5680
+NarHash: sha256:19ljaif782d3ffgw9ffxq0p1wmnjmzsx6c7nsm7vf8a08dh335w0
+NarSize: 5680
+References: 444197b7jnaxsii4dgc60kgmkal79y39-rhash-1.4.6.drv 67r71jcdqv82sxzsb3bzwcwvz1ij9imh-binutils-2.46.drv 6ng27834g0gyaabqchf4192kwlkjmqf5-setup-hook.sh 7mq8skw5qdwpypgy5jcci2qxvhmslnvm-pkg-config-wrapper-0.29.2.drv 8ky82wqb2hrwww20kbq2v3vlwvn0bddi-glibc-2.42-67.drv 8lics7m8x3n4bj4c0xjzhx96hypj4ybq-nixpkgs-cmake-prefix-path.patch 92yhjpd6g9n92dxn52xv2f29h55g6n4z-zlib-1.3.2.drv ar1p4gcvlqf8dwbkfrcb01srbywinaj5-check-pc-files-hook.sh bmwhgbaq6jk87imr4nsldixk9ccc1vl4-gcc-wrapper-15.2.0.drv ds75bzvj78qflx3va2cxcz9c2sw5jf2l-libarchive-3.8.7.drv g7p7rs03xah2w00a142hzas9h4fkwpck-bash-5.3p9.drv hnh4r28zzpyvgs6lmmdgymvc3szlyhli-curl-8.20.0.drv l0x59a9gpwqh6rxxx2sxbl5nd72r4bc8-stdenv-linux.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh mbl3jjdc4i2j8xf0p5krvjv9630y15p5-cmake-4.1.2.tar.gz.drv pw3f7sq1xmvl8whygy50kwb6jvdh6mbl-xz-5.8.3.drv r989dk196nl9frhnfsa1lb7knhbyjxw6-separate-debug-info.sh rznww7vypgl2zmdvv6sck4nz7x99mzfj-remove-impure-search-paths.patch shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh siijj43syp206hcmiczixh602mrnd3ik-openssl-3.6.2.drv vmi5i1liipmc495ha74n7kig713x55gi-libuv-1.52.1.drv w7aq6m42kd88631s5gbkj8bjzid5ag0b-add-nixpkgs-libc-paths.patch yp25hck0a9y0971gzrxivlpzbcqhzbaq-expat-2.8.1.drv zg6png035hsrsfcan5drsrmsayr99gkj-bzip2-1.0.8.drv
+CA: text:sha256:1k8gi5fqld5xfmcn0avfp4jvl2ngf6mk7a5f7vp4ih9hmf5g4sif

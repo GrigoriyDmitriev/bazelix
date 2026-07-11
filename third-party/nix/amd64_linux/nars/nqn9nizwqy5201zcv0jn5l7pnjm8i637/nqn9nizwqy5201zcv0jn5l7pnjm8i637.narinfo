@@ -1,0 +1,9 @@
+StorePath: /nix/store/nqn9nizwqy5201zcv0jn5l7pnjm8i637-kaem-footer.M1-1.9.1.drv
+URL: nar/1df76b4j8c3x7jl334f014yf7ikzymyj6yf8417z05fz4k1arprd.nar
+Compression: none
+FileHash: sha256:1df76b4j8c3x7jl334f014yf7ikzymyj6yf8417z05fz4k1arprd
+FileSize: 856
+NarHash: sha256:1df76b4j8c3x7jl334f014yf7ikzymyj6yf8417z05fz4k1arprd
+NarSize: 856
+References: xsn3z4sqkn6ac7mlq35b62qs31mlnhbw-blood-elf-0-1.9.1.drv zp92khnxilvlvdha1wan9c8xh3ns7qsc-kaem.M1-1.9.1.drv
+CA: text:sha256:15rj5c4an9a0lgiha482n01xcnk67q5s5a0b3ji7vxgrairwy2k9

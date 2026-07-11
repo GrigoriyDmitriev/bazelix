@@ -1,0 +1,9 @@
+StorePath: /nix/store/329zjqfysghmg8sa9svgdd10vswbzcka-nuke-refs
+URL: nar/19vvzivdkvnfm6ki507iclk8q1wwqqgwpyiphddzd2rfkfpnn9a7.nar
+Compression: none
+FileHash: sha256:19vvzivdkvnfm6ki507iclk8q1wwqqgwpyiphddzd2rfkfpnn9a7
+FileSize: 968
+NarHash: sha256:19vvzivdkvnfm6ki507iclk8q1wwqqgwpyiphddzd2rfkfpnn9a7
+NarSize: 968
+References: 
+CA: fixed:r:sha256:19vvzivdkvnfm6ki507iclk8q1wwqqgwpyiphddzd2rfkfpnn9a7

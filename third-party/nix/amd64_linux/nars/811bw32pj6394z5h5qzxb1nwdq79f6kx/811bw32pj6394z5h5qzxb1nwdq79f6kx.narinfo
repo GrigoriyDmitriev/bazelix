@@ -1,0 +1,9 @@
+StorePath: /nix/store/811bw32pj6394z5h5qzxb1nwdq79f6kx-autoconf-archive-2024.10.16.drv
+URL: nar/01y9njhhv4a5ql6v5fq0kxhvr7pi7l5ysacmd0vz4f36pzcrczp0.nar
+Compression: none
+FileHash: sha256:01y9njhhv4a5ql6v5fq0kxhvr7pi7l5ysacmd0vz4f36pzcrczp0
+FileSize: 2536
+NarHash: sha256:01y9njhhv4a5ql6v5fq0kxhvr7pi7l5ysacmd0vz4f36pzcrczp0
+NarSize: 2536
+References: g33khik5vs4hh0wpj0zdxp4mjxf9l8z0-0002-ax_check_glx.m4-properly-quote-m4_fatal.patch g7p7rs03xah2w00a142hzas9h4fkwpck-bash-5.3p9.drv iiqz3jwhkshha7g3md65nxfc92m3w7my-0001-ax_check_gl.m4-properly-quote-m4_fatal.patch l0x59a9gpwqh6rxxx2sxbl5nd72r4bc8-stdenv-linux.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh p1pv3xh6x64mlmnjc3lyhw7baapljajg-0003-ax_switch_flags.m4-properly-quote-m4_fatal.patch pw3f7sq1xmvl8whygy50kwb6jvdh6mbl-xz-5.8.3.drv shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh vy07dqf94g7cb3mqrv1z8175vakclhld-autoconf-archive-2024.10.16.tar.xz.drv
+CA: text:sha256:005dn020v62n3bm5ajlnyq1jdrzs5wdv2klp93yqczhhp3ni08y8

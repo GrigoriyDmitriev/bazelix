@@ -1,0 +1,9 @@
+StorePath: /nix/store/vlyzhn7cj2w0ckcdvfaaim5i7rrsflp5-gettext-1.0.drv
+URL: nar/12ayqxi3wgf1293y09spg5x8vzr89izgnnv729f26g4z33cj2zfp.nar
+Compression: none
+FileHash: sha256:12ayqxi3wgf1293y09spg5x8vzr89izgnnv729f26g4z33cj2zfp
+FileSize: 4440
+NarHash: sha256:12ayqxi3wgf1293y09spg5x8vzr89izgnnv729f26g4z33cj2zfp
+NarSize: 4440
+References: 13kxix0v9s385xnilq65sipvbrmhjqg5-gettext-1.0.tar.gz.drv g7p7rs03xah2w00a142hzas9h4fkwpck-bash-5.3p9.drv l0x59a9gpwqh6rxxx2sxbl5nd72r4bc8-stdenv-linux.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh ny42y6hs4p294rvnrwbmrpwzqghw2816-gettext-setup-hook.sh p2fp6i7hjx9af1wbwr32k217wp2dxmiw-absolute-paths.diff sgppq7c6yjbjvwd02gmdnvjdldyvgf93-update-autotools-gnu-config-scripts-hook.drv shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh v9034cqc4h5bm10z4vz3n1q2n55grv5y-role.bash yqwx9yln5i68nw61mmp9gz066yz3ri99-0001-msginit-Do-not-use-POT-Creation-Date.patch
+CA: text:sha256:08vyq672k0jlq388j08bfak3jfjvpkrjx7697akd3l98lz4pv9rq

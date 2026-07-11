@@ -1,0 +1,9 @@
+StorePath: /nix/store/g5ifkaw6hws40d16zkprrgb1ddlb9wib-tinycc-boot0-unstable-2024-07-07-builder.drv
+URL: nar/18wlvlc0m72nls3pky17ihn95km4jcp3kdgma6f4ikw92jdyxjn9.nar
+Compression: none
+FileHash: sha256:18wlvlc0m72nls3pky17ihn95km4jcp3kdgma6f4ikw92jdyxjn9
+FileSize: 2808
+NarHash: sha256:18wlvlc0m72nls3pky17ihn95km4jcp3kdgma6f4ikw92jdyxjn9
+NarSize: 2808
+References: bll3p7icr7ylyxprj5n60j2r8bkf5qa3-mes-libc-0.27.1.drv jbiiiby5kxq7vwa94liwyw56h23liih7-tinycc-boot-mes-unstable-2024-07-07.drv lnfwrgak7pvwc8mjp1c58h4mhb5857pw-tinycc-bootstrappable-unstable-2024-07-07-source.drv m48r7nsm8wgjy69jg442vc7jjdfmcnl7-write-text-file.kaem yjp7zwabw9xcm6g42736mbhlvcddw410-mescc-tools-extra-1.9.1.drv z4jpll2dilfbxm6ax4ymmhr67j3nbrvv-tinycc-boot-mes-libs-unstable-2024-07-07.drv zlsfxdxsnzp1nzzw113avl2v0s5mgjpr-kaem-1.9.1.drv
+CA: text:sha256:038vqk9yn3mk1zmna55gy9na6isawq27naf3rll91fniydkppgh3

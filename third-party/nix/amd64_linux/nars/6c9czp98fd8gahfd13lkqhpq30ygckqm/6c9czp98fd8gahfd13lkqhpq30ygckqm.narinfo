@@ -1,0 +1,9 @@
+StorePath: /nix/store/6c9czp98fd8gahfd13lkqhpq30ygckqm-lex_remove_wchar.patch.drv
+URL: nar/1k2idlqv3bmmzqr8c4vdpz9ijy9lr8akxg83l8rs7zqsnavkfkmi.nar
+Compression: none
+FileHash: sha256:1k2idlqv3bmmzqr8c4vdpz9ijy9lr8akxg83l8rs7zqsnavkfkmi
+FileSize: 1056
+NarHash: sha256:1k2idlqv3bmmzqr8c4vdpz9ijy9lr8akxg83l8rs7zqsnavkfkmi
+NarSize: 1056
+References: 
+CA: text:sha256:0bhp50a3ay63qlplbl4p6i0i8q2l2frs5sly7zr535d0pjr9w0fw

@@ -1,0 +1,9 @@
+StorePath: /nix/store/1x6yq984878wwl7xif86kj8z4i5fn6yv-heirloom-devtools-070527.drv
+URL: nar/17zxd9syf6zmdxvhnfj4n61lmlzcqjjp9yqfpqf2hb3qm9gb9wnp.nar
+Compression: none
+FileHash: sha256:17zxd9syf6zmdxvhnfj4n61lmlzcqjjp9yqfpqf2hb3qm9gb9wnp
+FileSize: 1816
+NarHash: sha256:17zxd9syf6zmdxvhnfj4n61lmlzcqjjp9yqfpqf2hb3qm9gb9wnp
+NarSize: 1816
+References: 1vgxf29abq71i0mh3m5839my4664jfmh-tinycc-mes-unstable-2025-12-03.drv b0faqgmz5282qmis5v2m13b7bsc0y9jg-gnumake-4.4.1.drv bv9pjdxwgwphc534rna0d483wvjxcmwl-heirloom-devtools-070527-builder.drv d9hngw468h7b7fpcyx284kqwdgcn3gzy-bootstrap-coreutils-5.0.drv pz3m6g7iabylyazm40p363y8795vybf9-mescc-tools-1.9.1.drv yjp7zwabw9xcm6g42736mbhlvcddw410-mescc-tools-extra-1.9.1.drv zlsfxdxsnzp1nzzw113avl2v0s5mgjpr-kaem-1.9.1.drv zmvpmmh7i1qba20c97v4cl6yi7zqpv3a-gnupatch-2.5.9.drv
+CA: text:sha256:0riz8r5d0255fvkcj71iazbplc7cp1r2xfkyy92lccpgvrjq9cl0

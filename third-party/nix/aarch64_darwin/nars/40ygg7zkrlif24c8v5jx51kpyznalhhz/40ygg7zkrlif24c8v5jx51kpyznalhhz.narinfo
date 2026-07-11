@@ -1,0 +1,9 @@
+StorePath: /nix/store/40ygg7zkrlif24c8v5jx51kpyznalhhz-python-imports-check-hook.sh.drv
+URL: nar/1d1j7vwz242gmfywn98ay8fvwic2k9fp6bdahka97lmhw6aw92w9.nar
+Compression: none
+FileHash: sha256:1d1j7vwz242gmfywn98ay8fvwic2k9fp6bdahka97lmhw6aw92w9
+FileSize: 2616
+NarHash: sha256:1d1j7vwz242gmfywn98ay8fvwic2k9fp6bdahka97lmhw6aw92w9
+NarSize: 2616
+References: 7pklannin3b2frkshrlrl4k4xm43xhzc-bootstrap-stage1-stdenv-darwin.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh ncp4s7n5ghjmrfm58jpwhix42q0rkq01-python-imports-check-hook.sh p3zl5ikknwpx2kkfd7as38ch5hiix4jv-bootstrap-tools.drv qb7zamihb7ywsbk8cfqznqvj02057rbf-python3-3.13.13.drv shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh
+CA: text:sha256:1lh2v3npgp0lyqlwdyyy91rdva905yj74wx6yyz7w9r96xqd5nv6

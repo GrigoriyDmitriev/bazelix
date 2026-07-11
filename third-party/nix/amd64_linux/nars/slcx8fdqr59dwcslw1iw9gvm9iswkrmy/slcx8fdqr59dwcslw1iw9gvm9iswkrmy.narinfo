@@ -1,0 +1,9 @@
+StorePath: /nix/store/slcx8fdqr59dwcslw1iw9gvm9iswkrmy-Archive-Tar-3.12.tar.gz.drv
+URL: nar/1dx8chql6yb41g8mhhawqc86plhja1xzxf8nibk10007b95xpncf.nar
+Compression: none
+FileHash: sha256:1dx8chql6yb41g8mhhawqc86plhja1xzxf8nibk10007b95xpncf
+FileSize: 896
+NarHash: sha256:1dx8chql6yb41g8mhhawqc86plhja1xzxf8nibk10007b95xpncf
+NarSize: 896
+References: 
+CA: text:sha256:09ibz8m6yxg6di1j0vw9h2ysxylvip3yav3ymsi5683rlapc62w1

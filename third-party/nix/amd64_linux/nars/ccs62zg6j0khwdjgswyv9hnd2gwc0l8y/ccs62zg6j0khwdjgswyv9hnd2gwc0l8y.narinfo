@@ -1,0 +1,9 @@
+StorePath: /nix/store/ccs62zg6j0khwdjgswyv9hnd2gwc0l8y-isspace-builder.drv
+URL: nar/0jskkf0l6jcpl0y50qm1a4mh94dvywrs4ww2m57gl8i9rym7y5a9.nar
+Compression: none
+FileHash: sha256:0jskkf0l6jcpl0y50qm1a4mh94dvywrs4ww2m57gl8i9rym7y5a9
+FileSize: 1520
+NarHash: sha256:0jskkf0l6jcpl0y50qm1a4mh94dvywrs4ww2m57gl8i9rym7y5a9
+NarSize: 1520
+References: h6pi2cyw7j5liy0fbzq8i1ippcqwdjd3-mes-src-0.27.1.drv m48r7nsm8wgjy69jg442vc7jjdfmcnl7-write-text-file.kaem yjp7zwabw9xcm6g42736mbhlvcddw410-mescc-tools-extra-1.9.1.drv zlsfxdxsnzp1nzzw113avl2v0s5mgjpr-kaem-1.9.1.drv
+CA: text:sha256:1s91dq9jklzbsbbcv87d2zz3r33430nrr9icvwam2xvc8iwvqynn

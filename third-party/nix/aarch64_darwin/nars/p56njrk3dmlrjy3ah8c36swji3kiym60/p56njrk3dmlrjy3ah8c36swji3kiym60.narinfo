@@ -1,0 +1,9 @@
+StorePath: /nix/store/p56njrk3dmlrjy3ah8c36swji3kiym60-clang-5.3.patch
+URL: nar/15sg4qsxjrw2rn6ydp3bkzq4n0d2bihsbpfxhxm67205i3ba9m7b.nar
+Compression: none
+FileHash: sha256:15sg4qsxjrw2rn6ydp3bkzq4n0d2bihsbpfxhxm67205i3ba9m7b
+FileSize: 7832
+NarHash: sha256:15sg4qsxjrw2rn6ydp3bkzq4n0d2bihsbpfxhxm67205i3ba9m7b
+NarSize: 7832
+References: 
+CA: fixed:r:sha256:15sg4qsxjrw2rn6ydp3bkzq4n0d2bihsbpfxhxm67205i3ba9m7b

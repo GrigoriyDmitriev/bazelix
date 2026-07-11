@@ -1,0 +1,9 @@
+StorePath: /nix/store/wr06g47vwxg3xn16kf7vkqrv0r3hlczk-python3.13-bootstrap-packaging-26.1.drv
+URL: nar/0382df3ngqnhl2ynnrwj9nyglphlhw70h5ax4kavq3f4k2gds3b0.nar
+Compression: none
+FileHash: sha256:0382df3ngqnhl2ynnrwj9nyglphlhw70h5ax4kavq3f4k2gds3b0
+FileSize: 2784
+NarHash: sha256:0382df3ngqnhl2ynnrwj9nyglphlhw70h5ax4kavq3f4k2gds3b0
+NarSize: 2784
+References: 426mziy0yn9wijy39xhacyajjnbqdngr-make-shell-wrapper-hook.drv d8rrzn9gg475brqyfpdaa3w76gzwmvx4-python3-3.13.13.drv g7p7rs03xah2w00a142hzas9h4fkwpck-bash-5.3p9.drv kdgdsf1c3knsqmyb1vvz1cywkja176lx-python3.13-bootstrap-installer-1.0.0.drv kgbyashxv0b8ynhgz5bq66fn9062dl3s-packaging-26.1.tar.gz.drv l0x59a9gpwqh6rxxx2sxbl5nd72r4bc8-stdenv-linux.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh lca1vqwwnnw9gzkyz860pgcf0mgbxmwn-python3.13-bootstrap-flit-core-3.12.0.drv shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh
+CA: text:sha256:1l2ijfygn60fh3yq0fl767nbphbf2c0lj1wdsk5s462fdbgcby33

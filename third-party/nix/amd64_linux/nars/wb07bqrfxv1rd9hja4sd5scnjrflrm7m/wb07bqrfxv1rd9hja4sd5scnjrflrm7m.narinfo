@@ -1,0 +1,9 @@
+StorePath: /nix/store/wb07bqrfxv1rd9hja4sd5scnjrflrm7m-pidfd-utils-linux-only.patch.drv
+URL: nar/094xq8rjh7vxaccl24fn46d2zk62nccph77h64ryilgsgmgl1dcd.nar
+Compression: none
+FileHash: sha256:094xq8rjh7vxaccl24fn46d2zk62nccph77h64ryilgsgmgl1dcd
+FileSize: 952
+NarHash: sha256:094xq8rjh7vxaccl24fn46d2zk62nccph77h64ryilgsgmgl1dcd
+NarSize: 952
+References: 
+CA: text:sha256:10ym9jdh30nspwdpcakk5pdrspym7lz66b8xzl8yhn2pyjfx6w70

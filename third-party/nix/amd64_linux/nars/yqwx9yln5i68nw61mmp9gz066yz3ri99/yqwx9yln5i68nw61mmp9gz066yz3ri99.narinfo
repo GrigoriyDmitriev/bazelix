@@ -1,0 +1,9 @@
+StorePath: /nix/store/yqwx9yln5i68nw61mmp9gz066yz3ri99-0001-msginit-Do-not-use-POT-Creation-Date.patch
+URL: nar/0rs2ahj3rfm5n38hc6ckpdfrksyfas2slr2dr8ka5phv2lywiv05.nar
+Compression: none
+FileHash: sha256:0rs2ahj3rfm5n38hc6ckpdfrksyfas2slr2dr8ka5phv2lywiv05
+FileSize: 1248
+NarHash: sha256:0rs2ahj3rfm5n38hc6ckpdfrksyfas2slr2dr8ka5phv2lywiv05
+NarSize: 1248
+References: 
+CA: fixed:r:sha256:0rs2ahj3rfm5n38hc6ckpdfrksyfas2slr2dr8ka5phv2lywiv05

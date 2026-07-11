@@ -1,0 +1,9 @@
+StorePath: /nix/store/mls5sqcps3yi6iwbn5bbyr1pymsk8cyy-kaem-unwrapped-1.9.1.drv
+URL: nar/0g4zndhs7aalhvhwc5rhsnys4km7k5bdl7i9f5wvzqigzp7x8i3s.nar
+Compression: none
+FileHash: sha256:0g4zndhs7aalhvhwc5rhsnys4km7k5bdl7i9f5wvzqigzp7x8i3s
+FileSize: 1080
+NarHash: sha256:0g4zndhs7aalhvhwc5rhsnys4km7k5bdl7i9f5wvzqigzp7x8i3s
+NarSize: 1080
+References: 2kbbzfsz1hzd21yj0h989s3z40cgrp58-stage0-posix-1.9.1-source.drv jfgdmzd75pybl8jbyv0qharzncawvfjk-hex2-1.9.1.drv scff6n77m9an0n7wzdm221b5diz0k4rj-kaem.hex2-1.9.1.drv
+CA: text:sha256:14iix0fjk3w9s5yqz9i347rp3sxs1w32g94n00k10kljvivq4i4w

@@ -1,0 +1,9 @@
+StorePath: /nix/store/a9xrwk0gp9ni3pljp5nz5v0ch73gj5r6-openssl-3.6.2.tar.gz.drv
+URL: nar/02pcxws94f7fy8klwhp15girs6x07yh6mdzsiqkzlh50kyq5x179.nar
+Compression: none
+FileHash: sha256:02pcxws94f7fy8klwhp15girs6x07yh6mdzsiqkzlh50kyq5x179
+FileSize: 920
+NarHash: sha256:02pcxws94f7fy8klwhp15girs6x07yh6mdzsiqkzlh50kyq5x179
+NarSize: 920
+References: 
+CA: text:sha256:177mr6spdpzhm0zx9iy4khgzlj4wfhrqjyhhp82i4pildyxjryv6

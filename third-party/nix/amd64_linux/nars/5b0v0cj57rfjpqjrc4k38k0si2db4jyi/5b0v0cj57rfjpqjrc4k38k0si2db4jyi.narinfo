@@ -1,0 +1,9 @@
+StorePath: /nix/store/5b0v0cj57rfjpqjrc4k38k0si2db4jyi-islower-builder.drv
+URL: nar/1c73pd4fz9ssna86jj4sv338m5cb1hhax0n2d0bq1xk9dv9ga210.nar
+Compression: none
+FileHash: sha256:1c73pd4fz9ssna86jj4sv338m5cb1hhax0n2d0bq1xk9dv9ga210
+FileSize: 1520
+NarHash: sha256:1c73pd4fz9ssna86jj4sv338m5cb1hhax0n2d0bq1xk9dv9ga210
+NarSize: 1520
+References: h6pi2cyw7j5liy0fbzq8i1ippcqwdjd3-mes-src-0.27.1.drv m48r7nsm8wgjy69jg442vc7jjdfmcnl7-write-text-file.kaem yjp7zwabw9xcm6g42736mbhlvcddw410-mescc-tools-extra-1.9.1.drv zlsfxdxsnzp1nzzw113avl2v0s5mgjpr-kaem-1.9.1.drv
+CA: text:sha256:0wxy7ad6xgsxc7w9cldkq84dj32x2c185dy7lkfd6sqvq81117r0

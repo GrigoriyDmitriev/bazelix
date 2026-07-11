@@ -1,0 +1,9 @@
+StorePath: /nix/store/z4wfsw60rrp7zw0aw06hbvl3qcx4kjph-python3-3.13.13-env.drv
+URL: nar/021vx2k0632yqy6x3mh5i3hqlrdr7sk522y8p676r4s6bw3wbhp2.nar
+Compression: none
+FileHash: sha256:021vx2k0632yqy6x3mh5i3hqlrdr7sk522y8p676r4s6bw3wbhp2
+FileSize: 4456
+NarHash: sha256:021vx2k0632yqy6x3mh5i3hqlrdr7sk522y8p676r4s6bw3wbhp2
+NarSize: 4456
+References: 13bmcpvdphp0gpv4shp70z696ma085x9-python3.13-pyelftools-0.32.drv 2i32ilwfs86wl1wgp0f1672l1rj5niqc-make-binary-wrapper-hook.drv 3m8wkg8wgnpihlmcll6b9222iz22f4xl-bin.drv 4yd1qh0kfi7zc5a2zvi3s2v47vq174lm-perl-5.42.0.drv bxlz3hzl8k02rnxpgml6krqkrnpird91-stdenv-linux.drv d8rrzn9gg475brqyfpdaa3w76gzwmvx4-python3-3.13.13.drv g7p7rs03xah2w00a142hzas9h4fkwpck-bash-5.3p9.drv jy0p63d0qgl1z5sh8qah512zpbvblqw9-builder.pl.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh
+CA: text:sha256:1s1r22kdl7y4xw60wskmpf2lkd62mfvil6w022njdic396yrp358

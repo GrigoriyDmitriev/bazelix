@@ -1,0 +1,9 @@
+StorePath: /nix/store/h3fr2g42a1jn2j3wwlkf8jawdadj3nmh-atoi.drv
+URL: nar/0j57237b7snl78d7sixy2ycqvdk1kgi76lcl2abqq2arlp7bxkwv.nar
+Compression: none
+FileHash: sha256:0j57237b7snl78d7sixy2ycqvdk1kgi76lcl2abqq2arlp7bxkwv
+FileSize: 1064
+NarHash: sha256:0j57237b7snl78d7sixy2ycqvdk1kgi76lcl2abqq2arlp7bxkwv
+NarSize: 1064
+References: mza46h92jsn5430vmsh4sx8zq3cc2v3y-atoi-builder.drv pz3m6g7iabylyazm40p363y8795vybf9-mescc-tools-1.9.1.drv yjp7zwabw9xcm6g42736mbhlvcddw410-mescc-tools-extra-1.9.1.drv zlsfxdxsnzp1nzzw113avl2v0s5mgjpr-kaem-1.9.1.drv
+CA: text:sha256:0ihgaqy9hhb5zd506shqz2akxz28h2v4kxx57smcjz31akk0gkkp

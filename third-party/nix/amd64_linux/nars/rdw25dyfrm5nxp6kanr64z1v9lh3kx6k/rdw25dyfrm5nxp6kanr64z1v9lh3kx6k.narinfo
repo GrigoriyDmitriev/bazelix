@@ -1,0 +1,9 @@
+StorePath: /nix/store/rdw25dyfrm5nxp6kanr64z1v9lh3kx6k-reader.drv
+URL: nar/0csac3xjd4ciapna3xaz4r4fnd38j8rabcq03xxg2imwxqkkxvny.nar
+Compression: none
+FileHash: sha256:0csac3xjd4ciapna3xaz4r4fnd38j8rabcq03xxg2imwxqkkxvny
+FileSize: 1072
+NarHash: sha256:0csac3xjd4ciapna3xaz4r4fnd38j8rabcq03xxg2imwxqkkxvny
+NarSize: 1072
+References: pz3m6g7iabylyazm40p363y8795vybf9-mescc-tools-1.9.1.drv yjp7zwabw9xcm6g42736mbhlvcddw410-mescc-tools-extra-1.9.1.drv zlsfxdxsnzp1nzzw113avl2v0s5mgjpr-kaem-1.9.1.drv zrr64l06h5bg96dr9s460kkwk3fjk8jv-reader-builder.drv
+CA: text:sha256:0naj938pcbgwbqbiq59zb50ia0h00h14hgk03sm8pr1dzx7qfvl3

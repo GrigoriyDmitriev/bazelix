@@ -1,0 +1,9 @@
+StorePath: /nix/store/w30lzfrj78qpp2lnmp6c3r5bqwjna34k-strupr.drv
+URL: nar/0gm2n4qk2w4pkpc9mhy95r4mi7ny55q38dync1wz90p57zkj616y.nar
+Compression: none
+FileHash: sha256:0gm2n4qk2w4pkpc9mhy95r4mi7ny55q38dync1wz90p57zkj616y
+FileSize: 1072
+NarHash: sha256:0gm2n4qk2w4pkpc9mhy95r4mi7ny55q38dync1wz90p57zkj616y
+NarSize: 1072
+References: ay5c52823flsrmd8887q1xdi9igxq7m5-strupr-builder.drv pz3m6g7iabylyazm40p363y8795vybf9-mescc-tools-1.9.1.drv yjp7zwabw9xcm6g42736mbhlvcddw410-mescc-tools-extra-1.9.1.drv zlsfxdxsnzp1nzzw113avl2v0s5mgjpr-kaem-1.9.1.drv
+CA: text:sha256:0fx5yjvd09qaj47j0gvf9pkncsb6pmjp7gxb0654kq4wgx1jcbgr

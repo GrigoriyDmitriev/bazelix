@@ -1,0 +1,9 @@
+StorePath: /nix/store/c2p74ajc9zfg6dvmv48f4v1xkr82j7ij-time.drv
+URL: nar/0bnbpa0s60n41yq8jyb3rdz1ljszg2lf2dl75ki5l66vwms5k3wm.nar
+Compression: none
+FileHash: sha256:0bnbpa0s60n41yq8jyb3rdz1ljszg2lf2dl75ki5l66vwms5k3wm
+FileSize: 1064
+NarHash: sha256:0bnbpa0s60n41yq8jyb3rdz1ljszg2lf2dl75ki5l66vwms5k3wm
+NarSize: 1064
+References: 1vkbzh19qql99n9jv0c0ffqgyzjqlwhy-time-builder.drv pz3m6g7iabylyazm40p363y8795vybf9-mescc-tools-1.9.1.drv yjp7zwabw9xcm6g42736mbhlvcddw410-mescc-tools-extra-1.9.1.drv zlsfxdxsnzp1nzzw113avl2v0s5mgjpr-kaem-1.9.1.drv
+CA: text:sha256:11w1bii7a2hvxhvlgrlri962in7yzvn4g9g9hr7x8cvwzri6mfwg

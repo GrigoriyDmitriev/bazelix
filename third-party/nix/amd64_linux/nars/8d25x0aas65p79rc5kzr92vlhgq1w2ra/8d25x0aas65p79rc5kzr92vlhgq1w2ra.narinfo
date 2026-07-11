@@ -1,0 +1,9 @@
+StorePath: /nix/store/8d25x0aas65p79rc5kzr92vlhgq1w2ra-tinycc-bootstrappable-chain-unstable-2024-07-07.drv
+URL: nar/1dnpppzydysljcx0f35ahbxszy70lf9xvssm46zvck9b9fgi96m5.nar
+Compression: none
+FileHash: sha256:1dnpppzydysljcx0f35ahbxszy70lf9xvssm46zvck9b9fgi96m5
+FileSize: 1280
+NarHash: sha256:1dnpppzydysljcx0f35ahbxszy70lf9xvssm46zvck9b9fgi96m5
+NarSize: 1280
+References: 9ihpw1hw617rlpx9mww1w1cs7ymaa3dv-tinycc-bootstrappable-chain-unstable-2024-07-07-builder.drv pz3m6g7iabylyazm40p363y8795vybf9-mescc-tools-1.9.1.drv yjp7zwabw9xcm6g42736mbhlvcddw410-mescc-tools-extra-1.9.1.drv zlsfxdxsnzp1nzzw113avl2v0s5mgjpr-kaem-1.9.1.drv
+CA: text:sha256:01jxw1yh3lrpq8x625sld38h1dkvi6flqrshcwv0pw3inhqyb1bv

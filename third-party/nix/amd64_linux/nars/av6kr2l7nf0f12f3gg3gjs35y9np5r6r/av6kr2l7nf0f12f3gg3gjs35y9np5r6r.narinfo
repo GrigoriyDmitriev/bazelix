@@ -1,0 +1,9 @@
+StorePath: /nix/store/av6kr2l7nf0f12f3gg3gjs35y9np5r6r-0001-Revert-man-Fix-Savannah-65190.patch
+URL: nar/0dg0hl1mdlzzz1iac6spsk1sxc03w0kvcnq2lx5hgdh0d30rm7qf.nar
+Compression: none
+FileHash: sha256:0dg0hl1mdlzzz1iac6spsk1sxc03w0kvcnq2lx5hgdh0d30rm7qf
+FileSize: 6240
+NarHash: sha256:0dg0hl1mdlzzz1iac6spsk1sxc03w0kvcnq2lx5hgdh0d30rm7qf
+NarSize: 6240
+References: 
+CA: fixed:r:sha256:0dg0hl1mdlzzz1iac6spsk1sxc03w0kvcnq2lx5hgdh0d30rm7qf

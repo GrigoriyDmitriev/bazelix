@@ -1,0 +1,9 @@
+StorePath: /nix/store/plp4gvg1ry0avf74gik7knlm8jd5jy48-Compress-Raw-Zlib-2.222.tar.gz.drv
+URL: nar/014ys1xpmqrck189mif6yzcgbh3q4w45y66wvq4pv1j3i5bj3ki7.nar
+Compression: none
+FileHash: sha256:014ys1xpmqrck189mif6yzcgbh3q4w45y66wvq4pv1j3i5bj3ki7
+FileSize: 3664
+NarHash: sha256:014ys1xpmqrck189mif6yzcgbh3q4w45y66wvq4pv1j3i5bj3ki7
+NarSize: 3664
+References: bxlz3hzl8k02rnxpgml6krqkrnpird91-stdenv-linux.drv dmlz8q7zbs07dsmk8b5h55y8j1wjlap4-mirrors-list.drv g7p7rs03xah2w00a142hzas9h4fkwpck-bash-5.3p9.drv gsp9c4c01sf6zqhv5qmrxwa2ch3v6rw4-curl-8.20.0.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh vvlgjnnch92k53af32iwim3d7jdxai3y-builder.sh
+CA: text:sha256:1i6anrzbpjw7rvlsy37mg500hcgm2qkfckgnh30mjg3ap3zgqbhf

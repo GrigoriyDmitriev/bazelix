@@ -1,0 +1,9 @@
+StorePath: /nix/store/xzkmf9nskd1ab8vqdh80dr3mfn4q3wgx-python-namespaces-hook.sh
+URL: nar/1vinsmyv8j0fhy463s3yhhxj7dpaz318aghvw7p0r43y6r9gybrv.nar
+Compression: none
+FileHash: sha256:1vinsmyv8j0fhy463s3yhhxj7dpaz318aghvw7p0r43y6r9gybrv
+FileSize: 2504
+NarHash: sha256:1vinsmyv8j0fhy463s3yhhxj7dpaz318aghvw7p0r43y6r9gybrv
+NarSize: 2504
+References: 
+CA: fixed:r:sha256:1vinsmyv8j0fhy463s3yhhxj7dpaz318aghvw7p0r43y6r9gybrv

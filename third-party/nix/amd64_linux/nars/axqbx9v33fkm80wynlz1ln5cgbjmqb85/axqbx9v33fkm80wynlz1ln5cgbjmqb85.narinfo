@@ -1,0 +1,9 @@
+StorePath: /nix/store/axqbx9v33fkm80wynlz1ln5cgbjmqb85-ngtcp2-1.22.1.drv
+URL: nar/0ildpmnb56y2p7mn5hsqr9wpv3m9bdw58cbcyy2imln6wlgyl7s8.nar
+Compression: none
+FileHash: sha256:0ildpmnb56y2p7mn5hsqr9wpv3m9bdw58cbcyy2imln6wlgyl7s8
+FileSize: 2712
+NarHash: sha256:0ildpmnb56y2p7mn5hsqr9wpv3m9bdw58cbcyy2imln6wlgyl7s8
+NarSize: 2712
+References: 6ki2x8yifhyr9mi17z50361d0mr6pkiy-ngtcp2-1.22.1.tar.bz2.drv 7m8s2d1m0h9ayvcm6ghf2fdf7i2dczxd-brotli-1.2.0.drv g7p7rs03xah2w00a142hzas9h4fkwpck-bash-5.3p9.drv l0x59a9gpwqh6rxxx2sxbl5nd72r4bc8-stdenv-linux.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh lbhaq8j9kp694vf7wgpgk1bndcphs7sq-libev-4.33.drv qlng2bizcrhxzdzpxl7ccsmn9i1gw247-cmake-4.1.2.drv shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh siijj43syp206hcmiczixh602mrnd3ik-openssl-3.6.2.drv y4xyfd3rbvls11qhsrhypa5x6kgs95kx-nghttp3-1.15.0.drv
+CA: text:sha256:1346mv8p4dvfx0kw5856id3m14p6npk7a330q2mkwwkq2g1f7shy

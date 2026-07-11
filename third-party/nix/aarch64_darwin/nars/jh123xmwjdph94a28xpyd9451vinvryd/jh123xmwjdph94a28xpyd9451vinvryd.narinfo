@@ -1,0 +1,9 @@
+StorePath: /nix/store/jh123xmwjdph94a28xpyd9451vinvryd-libssh2-1.11.1.drv
+URL: nar/1dxjnwgma5j2i18hwm68zx4i6fl2s67nqhllp1gbqkz07lhzwb80.nar
+Compression: none
+FileHash: sha256:1dxjnwgma5j2i18hwm68zx4i6fl2s67nqhllp1gbqkz07lhzwb80
+FileSize: 2728
+NarHash: sha256:1dxjnwgma5j2i18hwm68zx4i6fl2s67nqhllp1gbqkz07lhzwb80
+NarSize: 2728
+References: 07fi410ws3pjgdc9k18cmqd1kzqbw5p1-libssh2-1.11.1.tar.gz.drv 87sqj49g66k5yi1sf51mih5hf61cfb2q-bash-5.3p9.drv hv2vcmspya5jkdjbvrlkkpr9h6s1igjv-openssl-3.6.2.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh m6vy5dw3cw56xz82p8angdj9z52b46m6-zlib-1.3.2.drv m9171q7kn5bbp08hqmhfra41mmn6p5nk-CVE-2026-7598.patch shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh vm3i040rkmzzpxfl3b4p5gzqvc1ng5zb-stdenv-darwin.drv
+CA: text:sha256:0wnigf56mb3mfnjnckbrik83f8l453ickgpnqbv0c4xdwsjmz0kh

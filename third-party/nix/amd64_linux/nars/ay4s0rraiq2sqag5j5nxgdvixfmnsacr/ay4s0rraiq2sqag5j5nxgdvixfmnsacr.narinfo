@@ -1,0 +1,9 @@
+StorePath: /nix/store/ay4s0rraiq2sqag5j5nxgdvixfmnsacr-nghttp3-1.15.0.tar.bz2.drv
+URL: nar/0694s90czrxx13nfjxa8pg5ndg8r8lsim15cmdhm4mhk9s279wfb.nar
+Compression: none
+FileHash: sha256:0694s90czrxx13nfjxa8pg5ndg8r8lsim15cmdhm4mhk9s279wfb
+FileSize: 3656
+NarHash: sha256:0694s90czrxx13nfjxa8pg5ndg8r8lsim15cmdhm4mhk9s279wfb
+NarSize: 3656
+References: bxlz3hzl8k02rnxpgml6krqkrnpird91-stdenv-linux.drv dmlz8q7zbs07dsmk8b5h55y8j1wjlap4-mirrors-list.drv g7p7rs03xah2w00a142hzas9h4fkwpck-bash-5.3p9.drv gsp9c4c01sf6zqhv5qmrxwa2ch3v6rw4-curl-8.20.0.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh vvlgjnnch92k53af32iwim3d7jdxai3y-builder.sh
+CA: text:sha256:1np55fx2c97xvzwskag37h63sd5kb9zzadq5cl9bb9gbf2cr063c

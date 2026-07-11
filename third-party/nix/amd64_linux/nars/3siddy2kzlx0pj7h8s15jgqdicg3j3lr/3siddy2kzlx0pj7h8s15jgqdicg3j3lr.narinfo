@@ -1,0 +1,9 @@
+StorePath: /nix/store/3siddy2kzlx0pj7h8s15jgqdicg3j3lr-pcre2-10.46.tar.bz2.drv
+URL: nar/03r60xg8n6l8qssk2ik1a3br64zqasmf9zjffxkhyv859z2hi074.nar
+Compression: none
+FileHash: sha256:03r60xg8n6l8qssk2ik1a3br64zqasmf9zjffxkhyv859z2hi074
+FileSize: 912
+NarHash: sha256:03r60xg8n6l8qssk2ik1a3br64zqasmf9zjffxkhyv859z2hi074
+NarSize: 912
+References: 
+CA: text:sha256:1gfjy0sg2b6na5r5slw0bcrgpgv8w3v1vdhx8vs5pamj35w8m1cn

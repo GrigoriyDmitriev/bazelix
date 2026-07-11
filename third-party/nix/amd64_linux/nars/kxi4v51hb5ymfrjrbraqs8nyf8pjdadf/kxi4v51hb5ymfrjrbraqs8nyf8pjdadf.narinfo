@@ -1,0 +1,9 @@
+StorePath: /nix/store/kxi4v51hb5ymfrjrbraqs8nyf8pjdadf-python-namespaces-hook.sh.drv
+URL: nar/1wj33yqkmnk41rglkcnacdmqhvr8vcsr1xkp506b49vgaxcld997.nar
+Compression: none
+FileHash: sha256:1wj33yqkmnk41rglkcnacdmqhvr8vcsr1xkp506b49vgaxcld997
+FileSize: 2256
+NarHash: sha256:1wj33yqkmnk41rglkcnacdmqhvr8vcsr1xkp506b49vgaxcld997
+NarSize: 2256
+References: bxlz3hzl8k02rnxpgml6krqkrnpird91-stdenv-linux.drv g7p7rs03xah2w00a142hzas9h4fkwpck-bash-5.3p9.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh m1n6hnajwhnv5qm4mwh2b2briv8vrkb3-findutils-4.10.0.drv shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh xzkmf9nskd1ab8vqdh80dr3mfn4q3wgx-python-namespaces-hook.sh
+CA: text:sha256:0ypqcjy22bqvdsxjgshakcsycx4443b55kkbirfhmqh2ap6798qp

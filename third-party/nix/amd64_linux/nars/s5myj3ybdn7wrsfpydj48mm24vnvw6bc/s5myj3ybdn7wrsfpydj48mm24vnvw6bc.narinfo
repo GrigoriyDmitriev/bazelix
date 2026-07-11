@@ -1,0 +1,9 @@
+StorePath: /nix/store/s5myj3ybdn7wrsfpydj48mm24vnvw6bc-no-ldconfig.patch
+URL: nar/029l0f8fmah8gvhiwqwsd3kdci4almr0a7yxv9xgiygcapa6qil3.nar
+Compression: none
+FileHash: sha256:029l0f8fmah8gvhiwqwsd3kdci4almr0a7yxv9xgiygcapa6qil3
+FileSize: 2080
+NarHash: sha256:029l0f8fmah8gvhiwqwsd3kdci4almr0a7yxv9xgiygcapa6qil3
+NarSize: 2080
+References: 
+CA: fixed:r:sha256:029l0f8fmah8gvhiwqwsd3kdci4almr0a7yxv9xgiygcapa6qil3

@@ -1,0 +1,9 @@
+StorePath: /nix/store/lbn6dc55b8f36v2p2hkqbpk2z63wnjyx-touch-dereference.patch.drv
+URL: nar/0hs623756xjc3s2wkkd1nxv9a5xah415zppxq1azpz79f5nfd6vg.nar
+Compression: none
+FileHash: sha256:0hs623756xjc3s2wkkd1nxv9a5xah415zppxq1azpz79f5nfd6vg
+FileSize: 1040
+NarHash: sha256:0hs623756xjc3s2wkkd1nxv9a5xah415zppxq1azpz79f5nfd6vg
+NarSize: 1040
+References: 
+CA: text:sha256:1cqw4xgfkfdync9r65ck0i1fg31ihmcl4kp602w4k566d8gx6zdm

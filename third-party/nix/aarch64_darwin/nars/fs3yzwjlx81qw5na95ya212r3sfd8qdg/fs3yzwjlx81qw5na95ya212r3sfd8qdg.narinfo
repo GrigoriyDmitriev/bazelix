@@ -1,0 +1,9 @@
+StorePath: /nix/store/fs3yzwjlx81qw5na95ya212r3sfd8qdg-nixpkgs_test.c
+URL: nar/0kfsgmccmcskcixd8sxkxnal9s98y8mjklxc75k8qgsx1g98r661.nar
+Compression: none
+FileHash: sha256:0kfsgmccmcskcixd8sxkxnal9s98y8mjklxc75k8qgsx1g98r661
+FileSize: 3528
+NarHash: sha256:0kfsgmccmcskcixd8sxkxnal9s98y8mjklxc75k8qgsx1g98r661
+NarSize: 3528
+References: 
+CA: fixed:r:sha256:0kfsgmccmcskcixd8sxkxnal9s98y8mjklxc75k8qgsx1g98r661

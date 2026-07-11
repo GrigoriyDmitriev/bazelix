@@ -1,0 +1,9 @@
+StorePath: /nix/store/yqdzrq3vmvxmafbd5ly77q3cs13x7kpg-lzo-2.10.drv
+URL: nar/0bp5q3i8nvclx63kcmv8wlc5hlsys15q5wflwix2kxz0ya4w1f6l.nar
+Compression: none
+FileHash: sha256:0bp5q3i8nvclx63kcmv8wlc5hlsys15q5wflwix2kxz0ya4w1f6l
+FileSize: 2208
+NarHash: sha256:0bp5q3i8nvclx63kcmv8wlc5hlsys15q5wflwix2kxz0ya4w1f6l
+NarSize: 2208
+References: arl9k8w9s1v31c2ckqs2vsw7l4vnk45b-lzo-2.10.tar.gz.drv g7p7rs03xah2w00a142hzas9h4fkwpck-bash-5.3p9.drv l0x59a9gpwqh6rxxx2sxbl5nd72r4bc8-stdenv-linux.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh sgppq7c6yjbjvwd02gmdnvjdldyvgf93-update-autotools-gnu-config-scripts-hook.drv shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh
+CA: text:sha256:03qyvibs9hac5h8ddqdfpklcwx7gbsvvn1sw9bcpvpyisyq0saxx

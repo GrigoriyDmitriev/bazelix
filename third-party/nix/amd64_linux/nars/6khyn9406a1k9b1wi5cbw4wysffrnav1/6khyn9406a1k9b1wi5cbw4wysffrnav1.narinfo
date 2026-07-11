@@ -1,0 +1,9 @@
+StorePath: /nix/store/6khyn9406a1k9b1wi5cbw4wysffrnav1-zlib-1.3.2.drv
+URL: nar/00mpbj14q3asmpcxb1xl7r7bmpcrm79dk5wsyphy9sp87aq8lw8q.nar
+Compression: none
+FileHash: sha256:00mpbj14q3asmpcxb1xl7r7bmpcrm79dk5wsyphy9sp87aq8lw8q
+FileSize: 2456
+NarHash: sha256:00mpbj14q3asmpcxb1xl7r7bmpcrm79dk5wsyphy9sp87aq8lw8q
+NarSize: 2456
+References: 3ff9aq5jx5hs2fdl2yfqpl1nh7dfkh68-zlib-1.3.2.tar.xz.drv 3zhi7fn92ym1ds0n3yybmjyjvksypi39-xz-5.8.3.drv 70acbfgbz5cxsx4sqzcnj8qaqhb4i9ay-bash-builder.sh h545qb92mx5i9q4amb44d2phh9by0zrq-gcc-15.2.0.drv hxagi71byf79kd6630nkzzslsmmjir34-gnutar-1.35.drv jm8c5a9ysfm3fckryllnl6pd3nm1hd17-bootstrap-coreutils-musl-9.10.drv l6a6rj0gy31gp6k7k80qzn4ni0yvyzgh-gnumake-musl-4.4.1.drv s2g0la1392ys0bp34d0m38kmlzwi30v1-binutils-2.46.0.drv sb1sw1wqkaswx04a9pds57ms69gfi2ya-gnugrep-2.4.drv v8jl1cziqai2qqgn0axr9cv3masm5nb5-bash-5.3.drv vf5nz05lk9n6xm1h1sh3c8s951ybk08h-musl-1.2.6.drv xlhf3ibq6r6qy2myin330ay7qscfzi1g-gnused-4.2.drv
+CA: text:sha256:0wzr77hp5bikvxv3d2q2aha625w4f40i4k3gz4m76njx8blir71h

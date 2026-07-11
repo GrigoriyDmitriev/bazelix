@@ -1,0 +1,9 @@
+StorePath: /nix/store/2kbbzfsz1hzd21yj0h989s3z40cgrp58-stage0-posix-1.9.1-source.drv
+URL: nar/1m02z99jjhxnliv8q5xvfzw0h7z8a816f0ycnf7a16m58x1zzlb0.nar
+Compression: none
+FileHash: sha256:1m02z99jjhxnliv8q5xvfzw0h7z8a816f0ycnf7a16m58x1zzlb0
+FileSize: 1816
+NarHash: sha256:1m02z99jjhxnliv8q5xvfzw0h7z8a816f0ycnf7a16m58x1zzlb0
+NarSize: 1816
+References: 
+CA: text:sha256:0zxnqhkazaig2smhfww9r4i59q04qf5ygqi1xsdggki7hzqw3dhl

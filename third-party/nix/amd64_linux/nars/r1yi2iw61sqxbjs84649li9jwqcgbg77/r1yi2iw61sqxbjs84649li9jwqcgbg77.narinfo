@@ -1,0 +1,9 @@
+StorePath: /nix/store/r1yi2iw61sqxbjs84649li9jwqcgbg77-isl-0.20.drv
+URL: nar/0nlmhw2z3i5g2105l63www5sknrqiq6pqw6mc5pr086xsi9kwzlk.nar
+Compression: none
+FileHash: sha256:0nlmhw2z3i5g2105l63www5sknrqiq6pqw6mc5pr086xsi9kwzlk
+FileSize: 2128
+NarHash: sha256:0nlmhw2z3i5g2105l63www5sknrqiq6pqw6mc5pr086xsi9kwzlk
+NarSize: 2128
+References: 28ynjcjss9m1w5wx6zdbig3k0551i5hx-gmp-6.3.0.drv hzisswpz8nrmfgc5hgcvv9qlijlpazcx-update-autotools-gnu-config-scripts-hook.drv kv577c7qpn57nn2mv7wixhqn7vm1q1lr-bootstrap-stage-xgcc-stdenv-linux.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh qxz8v1gxrrw9j138k2ajl36vcajra8mb-isl-0.20.tar.xz.drv shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh z1a6zj82v13glfvrfnhjkpic03y4kppc-bash-static-5.3.drv
+CA: text:sha256:0kv7sy1k8vmn5xma0d9kh8nkybf13kr2jncbqyw86h4dx6c6g4x1

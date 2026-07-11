@@ -1,0 +1,9 @@
+StorePath: /nix/store/gl2vqsbjakiw3gypqkpc8z8m5n7v705f-0016-Do-not-set-property-for-empty-ACL.patch
+URL: nar/02v8vsjbhqaa1kam7y68d42acyv0qnfbzm7xmfjvf2sra8pqn2qz.nar
+Compression: none
+FileHash: sha256:02v8vsjbhqaa1kam7y68d42acyv0qnfbzm7xmfjvf2sra8pqn2qz
+FileSize: 3184
+NarHash: sha256:02v8vsjbhqaa1kam7y68d42acyv0qnfbzm7xmfjvf2sra8pqn2qz
+NarSize: 3184
+References: 
+CA: fixed:r:sha256:02v8vsjbhqaa1kam7y68d42acyv0qnfbzm7xmfjvf2sra8pqn2qz

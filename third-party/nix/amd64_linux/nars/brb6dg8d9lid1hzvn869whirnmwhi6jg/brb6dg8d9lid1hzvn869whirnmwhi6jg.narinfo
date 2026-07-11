@@ -1,0 +1,9 @@
+StorePath: /nix/store/brb6dg8d9lid1hzvn869whirnmwhi6jg-expect-5.45.4.drv
+URL: nar/1h70xpprd5ryg3i062r46ckkjwgwjp2r8xvdhbq3pk4zszlw2ms7.nar
+Compression: none
+FileHash: sha256:1h70xpprd5ryg3i062r46ckkjwgwjp2r8xvdhbq3pk4zszlw2ms7
+FileSize: 4432
+NarHash: sha256:1h70xpprd5ryg3i062r46ckkjwgwjp2r8xvdhbq3pk4zszlw2ms7
+NarSize: 4432
+References: 0p753ivc052hr3mypb41kp93vrqb6yc1-expect-configure-c99.patch.drv 426mziy0yn9wijy39xhacyajjnbqdngr-make-shell-wrapper-hook.drv 4mfp86j9i0pq3p826pfzs6c4ia2k4226-0001-Add-prototype-to-function-definitions.patch.drv 4qxxm3fk8i15xvdi71zcir1ivnmdrc8z-fix-darwin-bsd-clang16.patch 5sq339xgg1yq8risiy1b6kq4wlrf8va3-0004-enable-cross-compilation.patch 7r342cv7p547bw2rnp3kqp3pdv5g711w-tcl-package-hook.drv g7p7rs03xah2w00a142hzas9h4fkwpck-bash-5.3p9.drv jsmjmnb4ry9yysx3snavw80rq968a7d5-autoreconf-hook.drv kxv8mmwhbv272d4iw0x74fnsvk530shm-tcl-8.6.16.drv l0x59a9gpwqh6rxxx2sxbl5nd72r4bc8-stdenv-linux.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh r5l76fikm4wyawvxxknx9hj2x3068r3a-tcl-requires-check-hook.drv shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh yqc8i3sjpnr4h8pxi9a3090s5fxjj4af-fix-build-time-run-tcl.patch.drv z7pds9wjplxms9cim0zr8igyc9f55h63-freebsd-unversioned.patch zi4032n5q3vqqkl3qp3wcc9cjkpw371q-expect5.45.4.tar.gz.drv
+CA: text:sha256:0w0zk5824gd674s9l3d2yr8pgfj1p9nxklzgc5m1wjam7pimljqn

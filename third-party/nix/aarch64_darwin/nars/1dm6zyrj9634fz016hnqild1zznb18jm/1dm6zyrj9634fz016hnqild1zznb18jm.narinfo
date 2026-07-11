@@ -1,0 +1,9 @@
+StorePath: /nix/store/1dm6zyrj9634fz016hnqild1zznb18jm-diffutils-3.12.drv
+URL: nar/0yilq01fc05227mfzr97jcfz3a6pv76fqbdjdy9y7ylf02hh60xq.nar
+Compression: none
+FileHash: sha256:0yilq01fc05227mfzr97jcfz3a6pv76fqbdjdy9y7ylf02hh60xq
+FileSize: 3008
+NarHash: sha256:0yilq01fc05227mfzr97jcfz3a6pv76fqbdjdy9y7ylf02hh60xq
+NarSize: 3008
+References: 1py1bqrkcp6sipaf3znbprrsc2ac23wi-gnulib-float-h-tests-port-to-C23-PowerPC-GCC.patch 3gb2r5srli7xwmvs6mk8bwk374g247cs-musl-llvm.patch 3gikjvcg6faajrr3v60zvcnmhs4xm36a-update-autotools-gnu-config-scripts-hook.drv 6qj2zcxknmx7m89xp3var5rvh8c4bpx1-coreutils-9.11.drv 6xs7q8hyz01s7kc0s56r81nr15s9kn1a-diffutils-3.12.tar.xz.drv 87sqj49g66k5yi1sf51mih5hf61cfb2q-bash-5.3p9.drv c2ibyb2xa6xn7bj412mng6whyjhfqp5v-bootstrap-stage4-stdenv-darwin.drv gyrjlpz3fad67kh9f5lf37q7wf8hcap7-xz-5.8.3.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh
+CA: text:sha256:1ms0pkrgza5sp5r669lf19azxhgymyhyr83mv7k0n0pp3z1s54yk

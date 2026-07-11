@@ -1,0 +1,9 @@
+StorePath: /nix/store/3m0blqffk7w2fwpz32zqp6a7qhsgsp7v-rdkafka-2.13.0.drv
+URL: nar/0yxwkxfida62rn52pmmarzn3zflsz7nfiszpqz3qq9909608gy2m.nar
+Compression: none
+FileHash: sha256:0yxwkxfida62rn52pmmarzn3zflsz7nfiszpqz3qq9909608gy2m
+FileSize: 3280
+NarHash: sha256:0yxwkxfida62rn52pmmarzn3zflsz7nfiszpqz3qq9909608gy2m
+NarSize: 3280
+References: 03ajmy97mrmvcm6fb8xkri0pnxwhlk06-ninja-1.13.2.drv 7mq8skw5qdwpypgy5jcci2qxvhmslnvm-pkg-config-wrapper-0.29.2.drv 92yhjpd6g9n92dxn52xv2f29h55g6n4z-zlib-1.3.2.drv g7p7rs03xah2w00a142hzas9h4fkwpck-bash-5.3p9.drv l0x59a9gpwqh6rxxx2sxbl5nd72r4bc8-stdenv-linux.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh laj1w03mqbs5dzndx1b0ii7zxvbl9b51-source.drv lh22l9xs424zlfz9zni2g0c7249iv7wd-zstd-1.5.7.drv pmzqkscxs0lp88af167kr5kgg0s9z9kp-cyrus-sasl-2.1.28.drv qlng2bizcrhxzdzpxl7ccsmn9i1gw247-cmake-4.1.2.drv rvg5yrjbnfisy94jb75smv1q1j8gk4h1-uname.drv shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh siijj43syp206hcmiczixh602mrnd3ik-openssl-3.6.2.drv zqkrwwbym85n95fd4xl1x2x2sg3iyihc-curl-8.20.0.drv
+CA: text:sha256:0p1qr4i2y6kvd0kdnc9csi9nikyn281lkggx8lp285mjqkdyi7wp

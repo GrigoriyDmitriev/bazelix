@@ -1,0 +1,9 @@
+StorePath: /nix/store/cyypai1l3giwrg50f52wyjpcx6300cwh-python3.13-bootstrap-packaging-26.1.drv
+URL: nar/0xqax8i2mkqr4jkz1k6g7lj55m5jnrdhm1v2z0mbvqc7r5pmh7ir.nar
+Compression: none
+FileHash: sha256:0xqax8i2mkqr4jkz1k6g7lj55m5jnrdhm1v2z0mbvqc7r5pmh7ir
+FileSize: 3048
+NarHash: sha256:0xqax8i2mkqr4jkz1k6g7lj55m5jnrdhm1v2z0mbvqc7r5pmh7ir
+NarSize: 3048
+References: 2d10zp3k67zw4k3kc1kbszjp258z434z-python3.13-bootstrap-flit-core-3.12.0.drv 7dgnrkj67mr4j6c653rfx9223dxn44hb-make-shell-wrapper-hook.drv 87sqj49g66k5yi1sf51mih5hf61cfb2q-bash-5.3p9.drv ffz1bwjdzglryqx0pn3jngal4bz66xfh-python3-3.13.13.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh r2zq70h5m1cfijq7dxkz8qwlag6x6dh3-python3.13-bootstrap-installer-1.0.0.drv shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh v0d149xffpy6dlc7322jmpfrlzwgdxcy-packaging-26.1.tar.gz.drv vm3i040rkmzzpxfl3b4p5gzqvc1ng5zb-stdenv-darwin.drv
+CA: text:sha256:09d4gciizamr02i7jwgdb35n4972x8zrd0b74ib6acc04kqr6pr2

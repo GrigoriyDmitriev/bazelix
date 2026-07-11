@@ -1,0 +1,9 @@
+StorePath: /nix/store/mykf9gs1bg9k2y0745gymwvnymsbwfil-autoconf-2.73.drv
+URL: nar/03kfb3nb69kz585629d2f6r1y3p67mqcqq0r64k96nys0ifjh5bg.nar
+Compression: none
+FileHash: sha256:03kfb3nb69kz585629d2f6r1y3p67mqcqq0r64k96nys0ifjh5bg
+FileSize: 2776
+NarHash: sha256:03kfb3nb69kz585629d2f6r1y3p67mqcqq0r64k96nys0ifjh5bg
+NarSize: 2776
+References: 3vjmwgj5c8bsd50x001l5i5j3p62vpbi-perl-5.42.0.drv 87sqj49g66k5yi1sf51mih5hf61cfb2q-bash-5.3p9.drv bmyff3kcpqibmwmfph5a1lh815728yx3-gnum4-1.4.21.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh mxhwpxyvfmkiaxj9zxdmhdm0g0pqs8gh-autoconf-2.73.tar.xz.drv pkqiibhb7w6lgl6d31qnzibd7hizgfps-texinfo-7.2.drv shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh vm3i040rkmzzpxfl3b4p5gzqvc1ng5zb-stdenv-darwin.drv
+CA: text:sha256:0cv2hxsf7k1l2xqvcjwvic0lqfb6ky6f3yim2s75qq6i7wb8akqx

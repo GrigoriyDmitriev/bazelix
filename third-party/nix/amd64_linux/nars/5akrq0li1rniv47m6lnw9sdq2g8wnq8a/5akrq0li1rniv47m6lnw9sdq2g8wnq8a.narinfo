@@ -1,0 +1,9 @@
+StorePath: /nix/store/5akrq0li1rniv47m6lnw9sdq2g8wnq8a-libtool-2.5.4.drv
+URL: nar/19w5qsv3x34li7rc0j83xycnfc5pgmd4nzpjdvx63ncrx130p45l.nar
+Compression: none
+FileHash: sha256:19w5qsv3x34li7rc0j83xycnfc5pgmd4nzpjdvx63ncrx130p45l
+FileSize: 2856
+NarHash: sha256:19w5qsv3x34li7rc0j83xycnfc5pgmd4nzpjdvx63ncrx130p45l
+NarSize: 2856
+References: 6xz9l9b041rpsw7fx8dq0wls1cdbk1yb-gnum4-1.4.21.drv 8aj97sdqz7m771sw8x4vcs57l5j1izma-file-5.47.drv g7p7rs03xah2w00a142hzas9h4fkwpck-bash-5.3p9.drv l0x59a9gpwqh6rxxx2sxbl5nd72r4bc8-stdenv-linux.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh sgppq7c6yjbjvwd02gmdnvjdldyvgf93-update-autotools-gnu-config-scripts-hook.drv shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh vwqcvzqhav7s7imnxsvzz1zrngnqcwqh-libtool-2.5.4.tar.gz.drv
+CA: text:sha256:1i075xfvdrcrlwxllyw0zi2303fjkxmr4226w8ljbgnrid9hfp1k

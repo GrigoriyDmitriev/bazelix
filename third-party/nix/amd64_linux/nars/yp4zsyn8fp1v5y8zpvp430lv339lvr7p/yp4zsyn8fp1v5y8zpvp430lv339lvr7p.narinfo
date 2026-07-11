@@ -1,0 +1,9 @@
+StorePath: /nix/store/yp4zsyn8fp1v5y8zpvp430lv339lvr7p-gcc-g++-4.6.4.tar.gz.drv
+URL: nar/1c5371xyzpj8c8jkx4w88h0vcdf7jrx1ln2ck0kbgr7kij1dyhz3.nar
+Compression: none
+FileHash: sha256:1c5371xyzpj8c8jkx4w88h0vcdf7jrx1ln2ck0kbgr7kij1dyhz3
+FileSize: 872
+NarHash: sha256:1c5371xyzpj8c8jkx4w88h0vcdf7jrx1ln2ck0kbgr7kij1dyhz3
+NarSize: 872
+References: 
+CA: text:sha256:11g495i92jkq4wy7xhyd039b6skppxliwh15yqkizhdbv6h77wxg

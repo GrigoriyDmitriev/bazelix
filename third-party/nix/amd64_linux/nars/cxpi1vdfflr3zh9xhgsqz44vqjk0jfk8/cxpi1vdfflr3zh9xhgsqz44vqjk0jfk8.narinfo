@@ -1,0 +1,9 @@
+StorePath: /nix/store/cxpi1vdfflr3zh9xhgsqz44vqjk0jfk8-mpfr-2.4.2.tar.gz.drv
+URL: nar/1hnr98ibidl68k08xyf7lqwp1njm87kih3wdqandgbdrc87ia51s.nar
+Compression: none
+FileHash: sha256:1hnr98ibidl68k08xyf7lqwp1njm87kih3wdqandgbdrc87ia51s
+FileSize: 840
+NarHash: sha256:1hnr98ibidl68k08xyf7lqwp1njm87kih3wdqandgbdrc87ia51s
+NarSize: 840
+References: 
+CA: text:sha256:0n65lzbz0xkj98liqp21fa95wbxj1iawq58gm67rinwjg0858hw2

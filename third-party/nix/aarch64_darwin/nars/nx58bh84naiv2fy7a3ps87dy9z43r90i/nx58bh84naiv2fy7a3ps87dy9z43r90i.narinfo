@@ -1,0 +1,9 @@
+StorePath: /nix/store/nx58bh84naiv2fy7a3ps87dy9z43r90i-pcre2-10.46.drv
+URL: nar/12ynd8zzl8ab17z8zld9nfsxp7hl6nvsv70kzvs3pzj03aq78sqv.nar
+Compression: none
+FileHash: sha256:12ynd8zzl8ab17z8zld9nfsxp7hl6nvsv70kzvs3pzj03aq78sqv
+FileSize: 3024
+NarHash: sha256:12ynd8zzl8ab17z8zld9nfsxp7hl6nvsv70kzvs3pzj03aq78sqv
+NarSize: 3024
+References: 5znshwkh22ig8jnhpxg2xzdr5h58j0zq-pcre2-10.46.tar.bz2.drv 87sqj49g66k5yi1sf51mih5hf61cfb2q-bash-5.3p9.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh p5gbd3wjrk8742k25xwh9cvyhzj9zgxz-update-autotools-gnu-config-scripts-hook.drv shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh xaqwai6nng02nic1jkcfsakjx9xdrnj1-bootstrap-stage3-stdenv-darwin.drv
+CA: text:sha256:1sqp0zqbik8xibp2j4br0ilcci1fyx5zh8a2fl7y6hyspcfbzd52

@@ -1,0 +1,9 @@
+StorePath: /nix/store/iw3z02isb0szr1rgl831nmq6nklnk2rs-flex-2.6.4.drv
+URL: nar/199iychw5iwnkbqlc2vd7x4bw26mi2mzc560ryjhx5gaf2f9wyx1.nar
+Compression: none
+FileHash: sha256:199iychw5iwnkbqlc2vd7x4bw26mi2mzc560ryjhx5gaf2f9wyx1
+FileSize: 2728
+NarHash: sha256:199iychw5iwnkbqlc2vd7x4bw26mi2mzc560ryjhx5gaf2f9wyx1
+NarSize: 2728
+References: 5psf16bv3bw49bapa2msf9jb3zj786wc-glibc-2.26.patch.drv 6xz9l9b041rpsw7fx8dq0wls1cdbk1yb-gnum4-1.4.21.drv apzxn7x7dl4ipkf9caj0z4jdkxydy9yy-gcc-15.patch.drv bmwhgbaq6jk87imr4nsldixk9ccc1vl4-gcc-wrapper-15.2.0.drv f9adijfpw23xa94jwpw9ixyliivk7p2n-flex-2.6.4.tar.gz.drv g7p7rs03xah2w00a142hzas9h4fkwpck-bash-5.3p9.drv jsmjmnb4ry9yysx3snavw80rq968a7d5-autoreconf-hook.drv kd5d1x95i21p82643n4s6wbggsfsnw16-help2man-1.49.3.drv l0x59a9gpwqh6rxxx2sxbl5nd72r4bc8-stdenv-linux.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh nknz8ri8dklpxl4gflr6sln7z6djfvz4-bison-3.8.2.drv shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh
+CA: text:sha256:0kzxaljp29vzhgiswf20w8pbrvfpfwz2lqv7lnz0v4q2pfya216l

@@ -1,0 +1,9 @@
+StorePath: /nix/store/03kg0zqhg5a8il05p56wzd0innfgk5ks-gnumake-4.4.1.drv
+URL: nar/1m7nynmp27v5v09qmji58j4nxsc5nxs4hdwcx7z9jdmvp0bc7z11.nar
+Compression: none
+FileHash: sha256:1m7nynmp27v5v09qmji58j4nxsc5nxs4hdwcx7z9jdmvp0bc7z11
+FileSize: 4112
+NarHash: sha256:1m7nynmp27v5v09qmji58j4nxsc5nxs4hdwcx7z9jdmvp0bc7z11
+NarSize: 4112
+References: 01gahr13mk3p411jhgxk7ab3pnl0c9yv-0001-No-impure-bin-sh.patch 2lblyyyyr9sppy6c94n4k13w2lagswwl-bootstrap-stage4-stdenv-linux.drv 590abfavn0h1lnbb0kjx67ymjvmnmh0y-pkg-config-wrapper-0.29.2.drv 5xr8gnqhk4s0ygg85hykglmi28v28l84-0003-Do-not-search-for-a-C-compiler-and-set-MAKE_CXX.patch 87srq5q8fbg306rs8x6mmaibyyxqn3pn-0005-Fix-signatures-for-getenv-getopt.patch cxh8cwlp0z4a7xl6bk7zsqr7ci1hzdq6-make-4.4.1.tar.gz.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh nqc5mrlpxwilh5k20z55x2y4scah8gz0-autoreconf-hook.drv pai5pnd7z8b6mg4pgq44rqgx994ibpfh-0004-Fix-signatures-for-getenv-getopt.patch pw4akdxr4ns11y0wmnmvlsrrisl54wk7-version-check-hook.drv q4nlm3ha3cvjb6gi3x9q0jn4dpv1hmdc-texinfo-7.2.drv r989dk196nl9frhnfsa1lb7knhbyjxw6-separate-debug-info.sh shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh wpap61z19ch5drvyg814sl5acik6cjgr-0002-Remove-impure-dirs.patch z1a6zj82v13glfvrfnhjkpic03y4kppc-bash-static-5.3.drv
+CA: text:sha256:1av1zrir3nmy9yanyp9lzvan05gdv8xj24v3dg4dzd42s19jbsdl

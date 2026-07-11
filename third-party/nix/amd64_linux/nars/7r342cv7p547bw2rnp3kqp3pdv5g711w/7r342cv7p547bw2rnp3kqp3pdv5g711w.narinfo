@@ -1,0 +1,9 @@
+StorePath: /nix/store/7r342cv7p547bw2rnp3kqp3pdv5g711w-tcl-package-hook.drv
+URL: nar/1km9jgq7pwrsy2kz8592dhdk07akx0lds5bqh50hhyai17ss9d68.nar
+Compression: none
+FileHash: sha256:1km9jgq7pwrsy2kz8592dhdk07akx0lds5bqh50hhyai17ss9d68
+FileSize: 2040
+NarHash: sha256:1km9jgq7pwrsy2kz8592dhdk07akx0lds5bqh50hhyai17ss9d68
+NarSize: 2040
+References: 2i32ilwfs86wl1wgp0f1672l1rj5niqc-make-binary-wrapper-hook.drv bxlz3hzl8k02rnxpgml6krqkrnpird91-stdenv-linux.drv g7p7rs03xah2w00a142hzas9h4fkwpck-bash-5.3p9.drv gpiqd8j4plvirdi3gdq5mpdzb8bw4s0c-tcl-package-hook.sh l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh
+CA: text:sha256:0w33f8x6gp4qf0518v6g8wcw899bybfxk48w5y9b2jbs4yd6347f

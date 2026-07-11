@@ -1,0 +1,9 @@
+StorePath: /nix/store/fwgifqz2mqs1wx4drppja4girqd8c3sc-0007-replace-initialized-constant-with-define-statement.patch
+URL: nar/1408lwrx2cy67qmgw4kf9kylsqa0r9czmjwfv1d2wqa4xjiiqpl5.nar
+Compression: none
+FileHash: sha256:1408lwrx2cy67qmgw4kf9kylsqa0r9czmjwfv1d2wqa4xjiiqpl5
+FileSize: 1352
+NarHash: sha256:1408lwrx2cy67qmgw4kf9kylsqa0r9czmjwfv1d2wqa4xjiiqpl5
+NarSize: 1352
+References: 
+CA: fixed:r:sha256:1408lwrx2cy67qmgw4kf9kylsqa0r9czmjwfv1d2wqa4xjiiqpl5

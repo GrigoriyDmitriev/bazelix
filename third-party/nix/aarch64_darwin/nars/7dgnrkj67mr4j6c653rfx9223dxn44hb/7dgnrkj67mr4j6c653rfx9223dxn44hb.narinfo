@@ -1,0 +1,9 @@
+StorePath: /nix/store/7dgnrkj67mr4j6c653rfx9223dxn44hb-make-shell-wrapper-hook.drv
+URL: nar/0l79bs127fcrdzydzzgfhy7f8v56pjqn3ng42bg999x7b1sijyxb.nar
+Compression: none
+FileHash: sha256:0l79bs127fcrdzydzzgfhy7f8v56pjqn3ng42bg999x7b1sijyxb
+FileSize: 2472
+NarHash: sha256:0l79bs127fcrdzydzzgfhy7f8v56pjqn3ng42bg999x7b1sijyxb
+NarSize: 2472
+References: 4x1l3vi4j5045bmmdww4ra1g6v6mmwkl-make-wrapper.sh 5rsj144025lyc3pfkzhh08kcwj65mk92-die-hook.drv 87sqj49g66k5yi1sf51mih5hf61cfb2q-bash-5.3p9.drv hwnbm0fr95vv6fz8mzp78nhyjjdfqv8v-stdenv-darwin.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh
+CA: text:sha256:0z1kp8qvbrymcmar1xwvg1ai4jsvn7h9wmdigypqf5nrcfpllm9y

@@ -1,0 +1,9 @@
+StorePath: /nix/store/bfwda436rl5b45dxisxihiynjih243qz-python3.13-build-1.4.4.drv
+URL: nar/15d9zx7qcl2q9699ps890p5l0zlwc22pzzpmr7z58b53x3ll9ymd.nar
+Compression: none
+FileHash: sha256:15d9zx7qcl2q9699ps890p5l0zlwc22pzzpmr7z58b53x3ll9ymd
+FileSize: 4456
+NarHash: sha256:15d9zx7qcl2q9699ps890p5l0zlwc22pzzpmr7z58b53x3ll9ymd
+NarSize: 4456
+References: 2375z3llh9bpbafn8g4r0ybjv598w7zh-pypa-install-hook.drv 372rl7zk8l1cfpwji5fbi8cixvhfv6y2-python3.13-packaging-26.1.drv 6gdcnwvmd7f9g1cp44pf3v6mljawgx29-python-relax-deps-hook.drv 7vmd0iapnrn1fp656a75x6d8znlshn0a-source.drv 81imkxsk0b6zrzfrka3hbxrl5cgcgmyb-pypa-build-hook.sh.drv d8rrzn9gg475brqyfpdaa3w76gzwmvx4-python3-3.13.13.drv d9n0h2q64p96wg3f203am55vaw3yx8f8-wrap-python-hook.drv g7p7rs03xah2w00a142hzas9h4fkwpck-bash-5.3p9.drv i4zkhdhggkir636qfxq4c0zxz38mwan9-python-runtime-deps-check-hook.sh.drv javm8r6vd4rkxy2nbgxfkxxgxaxqk6aa-python-imports-check-hook.sh.drv kxi4v51hb5ymfrjrbraqs8nyf8pjdadf-python-namespaces-hook.sh.drv l0x59a9gpwqh6rxxx2sxbl5nd72r4bc8-stdenv-linux.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh m0cyinjvr4dxpx4w228893mba5wm4jj8-python-remove-tests-dir-hook.drv m11g0w0jy3n5rszcwclijpjsrw2pacif-ensure-newer-sources-hook.drv n5aqqzcl4km723p3smy26grjifg9a5av-python-output-dist-hook.drv q642ipsvlvx66ahzky9drklq5hbylkxb-python-remove-bin-bytecode-hook.drv s6hzq44k0wki5c32jpv6jlc2v8a3h4iy-python3.13-flit-core-3.12.0.drv shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh sz0lhvakhvlh0n13q13x9kqsqq3fy6qr-python3.13-pyproject-hooks-1.2.0.drv
+CA: text:sha256:01zfxbs2hyy0wqm6lk5wvwmg8cacfsix8g3mibky1kbmq7df32ni

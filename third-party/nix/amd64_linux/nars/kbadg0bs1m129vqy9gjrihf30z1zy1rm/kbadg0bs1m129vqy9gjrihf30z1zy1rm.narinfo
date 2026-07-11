@@ -1,0 +1,9 @@
+StorePath: /nix/store/kbadg0bs1m129vqy9gjrihf30z1zy1rm-Compress-Raw-Bzip2-2.218.tar.gz.drv
+URL: nar/1xscxaq1g486cy53mqzd6cmzv9lnapd3vj8lzm78zscq40y0hjyn.nar
+Compression: none
+FileHash: sha256:1xscxaq1g486cy53mqzd6cmzv9lnapd3vj8lzm78zscq40y0hjyn
+FileSize: 936
+NarHash: sha256:1xscxaq1g486cy53mqzd6cmzv9lnapd3vj8lzm78zscq40y0hjyn
+NarSize: 936
+References: 
+CA: text:sha256:13i9613sd077ac5vcppcyn10xxynl1w9b0k84i35lx3371lpvxh6

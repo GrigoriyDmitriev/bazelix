@@ -1,0 +1,9 @@
+StorePath: /nix/store/9yq212m15lyqpzqa5g2wzk1x3bi8v0r2-python-catch-conflicts-hook.drv
+URL: nar/006ka6ah3d1bz4bgdssay6y24jj86xjx5g267djgfcmc33kzkwn6.nar
+Compression: none
+FileHash: sha256:006ka6ah3d1bz4bgdssay6y24jj86xjx5g267djgfcmc33kzkwn6
+FileSize: 2712
+NarHash: sha256:006ka6ah3d1bz4bgdssay6y24jj86xjx5g267djgfcmc33kzkwn6
+NarSize: 2712
+References: 87sqj49g66k5yi1sf51mih5hf61cfb2q-bash-5.3p9.drv ffz1bwjdzglryqx0pn3jngal4bz66xfh-python3-3.13.13.drv hwnbm0fr95vv6fz8mzp78nhyjjdfqv8v-stdenv-darwin.drv j60mwj2bd6rplcllp8gb5asmzm2n3kfy-python-catch-conflicts-hook.sh l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh ssxs0kj7akqn4yjmin0y3j7gpr0kf0fk-catch_conflicts.py
+CA: text:sha256:1l1gjqgvv1m1ihhvcpbbwa88sjh3mv3v7jjjkwgi3zs4246vkfi6

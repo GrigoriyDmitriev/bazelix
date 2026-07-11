@@ -1,0 +1,9 @@
+StorePath: /nix/store/d6373avfzg9j0c79mdd4q8rva2izzl19-sigaction.drv
+URL: nar/1rac99pj2hw8n7p6hc6kpbbqhks8g85vi9iwb0lkfqadvm46ky7l.nar
+Compression: none
+FileHash: sha256:1rac99pj2hw8n7p6hc6kpbbqhks8g85vi9iwb0lkfqadvm46ky7l
+FileSize: 1088
+NarHash: sha256:1rac99pj2hw8n7p6hc6kpbbqhks8g85vi9iwb0lkfqadvm46ky7l
+NarSize: 1088
+References: m9i79vj3c32hfrxbbginyz4p252jrps3-sigaction-builder.drv pz3m6g7iabylyazm40p363y8795vybf9-mescc-tools-1.9.1.drv yjp7zwabw9xcm6g42736mbhlvcddw410-mescc-tools-extra-1.9.1.drv zlsfxdxsnzp1nzzw113avl2v0s5mgjpr-kaem-1.9.1.drv
+CA: text:sha256:1sinh3kvkdalfi89wj0gqp8n9dr49wx63ckkq7l1b71dgzqsl2ps

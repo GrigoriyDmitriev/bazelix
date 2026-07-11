@@ -1,0 +1,9 @@
+StorePath: /nix/store/zrwlkrpqqcq76xh568922zw8g7y89m8f-unifdef-2.12.drv
+URL: nar/1z1lah0zrqw6f74yq69wnwcpcry4jq43zxvs464ayyz8yqka8lfp.nar
+Compression: none
+FileHash: sha256:1z1lah0zrqw6f74yq69wnwcpcry4jq43zxvs464ayyz8yqka8lfp
+FileSize: 2144
+NarHash: sha256:1z1lah0zrqw6f74yq69wnwcpcry4jq43zxvs464ayyz8yqka8lfp
+NarSize: 2144
+References: 4j4l1gkzxsw1m4p014frf42bbzmza8zs-bash-5.3p9.drv ayjx2b7kmwprikiawk9pmccxvyy4sy4k-unifdef-2.12.tar.xz.drv dnqn2jc2995h60k89xcyfylybxkmph2i-bootstrap-stage2-stdenv-darwin.drv hb0qizyzafw50kk7yc1fw5l1jmwvab9p-unifdef-fix-build-with-gcc15.patch l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh
+CA: text:sha256:02vqv75ynxq8lvd4zsrzl477l5235w7px7cr5brinq7p24jwl3p9

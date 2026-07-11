@@ -1,0 +1,9 @@
+StorePath: /nix/store/207bwzp5xxsvf8sn7nq16lfr5b575k6y-003-fix-unexport-env-test.diff
+URL: nar/0api03m3xj650dslcr9nm94x47mrsdh397bxfx4fcy4whprz5dm6.nar
+Compression: none
+FileHash: sha256:0api03m3xj650dslcr9nm94x47mrsdh397bxfx4fcy4whprz5dm6
+FileSize: 592
+NarHash: sha256:0api03m3xj650dslcr9nm94x47mrsdh397bxfx4fcy4whprz5dm6
+NarSize: 592
+References: 
+CA: fixed:r:sha256:0api03m3xj650dslcr9nm94x47mrsdh397bxfx4fcy4whprz5dm6

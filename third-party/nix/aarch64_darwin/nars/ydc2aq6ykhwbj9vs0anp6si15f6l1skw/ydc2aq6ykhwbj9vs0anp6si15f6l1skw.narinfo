@@ -1,0 +1,9 @@
+StorePath: /nix/store/ydc2aq6ykhwbj9vs0anp6si15f6l1skw-0002-Rely-on-libcd_is_blob_a_linker_signature.patch
+URL: nar/0wjd6g2plvabg6ymy5hjbziwks2m8999mlgkvxacrrc5qf1fnmj9.nar
+Compression: none
+FileHash: sha256:0wjd6g2plvabg6ymy5hjbziwks2m8999mlgkvxacrrc5qf1fnmj9
+FileSize: 1064
+NarHash: sha256:0wjd6g2plvabg6ymy5hjbziwks2m8999mlgkvxacrrc5qf1fnmj9
+NarSize: 1064
+References: 
+CA: fixed:r:sha256:0wjd6g2plvabg6ymy5hjbziwks2m8999mlgkvxacrrc5qf1fnmj9

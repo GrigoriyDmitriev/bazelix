@@ -1,0 +1,9 @@
+StorePath: /nix/store/amajpcq18ncdyibi997ram4rsrghn42b-0009-Support-LTO-in-nixpkgs.patch
+URL: nar/13lyhvw4v1cda5rysrhvw7kfpfhf08drmcdf2c003a634wq9axxz.nar
+Compression: none
+FileHash: sha256:13lyhvw4v1cda5rysrhvw7kfpfhf08drmcdf2c003a634wq9axxz
+FileSize: 3640
+NarHash: sha256:13lyhvw4v1cda5rysrhvw7kfpfhf08drmcdf2c003a634wq9axxz
+NarSize: 3640
+References: 
+CA: fixed:r:sha256:13lyhvw4v1cda5rysrhvw7kfpfhf08drmcdf2c003a634wq9axxz

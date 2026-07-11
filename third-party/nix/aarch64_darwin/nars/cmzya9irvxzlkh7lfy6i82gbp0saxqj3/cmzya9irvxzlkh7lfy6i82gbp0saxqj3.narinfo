@@ -1,0 +1,9 @@
+StorePath: /nix/store/cmzya9irvxzlkh7lfy6i82gbp0saxqj3-multiple-outputs.sh
+URL: nar/05x9dvbvs9ajp1004f01ll2mnnr6bndj2sjcbx1xsy66mybps5zp.nar
+Compression: none
+FileHash: sha256:05x9dvbvs9ajp1004f01ll2mnnr6bndj2sjcbx1xsy66mybps5zp
+FileSize: 8432
+NarHash: sha256:05x9dvbvs9ajp1004f01ll2mnnr6bndj2sjcbx1xsy66mybps5zp
+NarSize: 8432
+References: 
+CA: fixed:r:sha256:05x9dvbvs9ajp1004f01ll2mnnr6bndj2sjcbx1xsy66mybps5zp

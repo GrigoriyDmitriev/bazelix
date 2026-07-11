@@ -1,0 +1,9 @@
+StorePath: /nix/store/jvjcrks09a1dgfl2wkdmv1cfibi6a3j1-libpipeline-1.5.8.drv
+URL: nar/1qjlmy8dk7srwa0khv02w5wsaqn7ws31cknd3f4xkwcbf7j9qp83.nar
+Compression: none
+FileHash: sha256:1qjlmy8dk7srwa0khv02w5wsaqn7ws31cknd3f4xkwcbf7j9qp83
+FileSize: 1864
+NarHash: sha256:1qjlmy8dk7srwa0khv02w5wsaqn7ws31cknd3f4xkwcbf7j9qp83
+NarSize: 1864
+References: d6hpa9bqyg5mvn6cd9vgcbjpaiaqxhbd-libpipeline-1.5.8.tar.gz.drv g7p7rs03xah2w00a142hzas9h4fkwpck-bash-5.3p9.drv l0x59a9gpwqh6rxxx2sxbl5nd72r4bc8-stdenv-linux.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh sgppq7c6yjbjvwd02gmdnvjdldyvgf93-update-autotools-gnu-config-scripts-hook.drv shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh
+CA: text:sha256:0i4i8hncpr0x382shm302ssci1kbndsma4sss6hpyi5p5wblbpq2

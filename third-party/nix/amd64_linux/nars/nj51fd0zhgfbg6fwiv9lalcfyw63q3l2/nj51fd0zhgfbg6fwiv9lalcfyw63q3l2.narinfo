@@ -1,0 +1,9 @@
+StorePath: /nix/store/nj51fd0zhgfbg6fwiv9lalcfyw63q3l2-strcoll.patch
+URL: nar/1f37dkm9y1p9bg2vmp4ma0g0iw5da0586bd2ppaxbqx535g97vvl.nar
+Compression: none
+FileHash: sha256:1f37dkm9y1p9bg2vmp4ma0g0iw5da0586bd2ppaxbqx535g97vvl
+FileSize: 1960
+NarHash: sha256:1f37dkm9y1p9bg2vmp4ma0g0iw5da0586bd2ppaxbqx535g97vvl
+NarSize: 1960
+References: 
+CA: fixed:r:sha256:1f37dkm9y1p9bg2vmp4ma0g0iw5da0586bd2ppaxbqx535g97vvl

@@ -1,0 +1,9 @@
+StorePath: /nix/store/0442lf73plz43gym6ahgydmp752dxczk-acl-2.3.2.tar.gz.drv
+URL: nar/0azw3rdy7p4897xlzh1xg6wxs5q6b32vqbmnl7kkp4r3lm4zxian.nar
+Compression: none
+FileHash: sha256:0azw3rdy7p4897xlzh1xg6wxs5q6b32vqbmnl7kkp4r3lm4zxian
+FileSize: 856
+NarHash: sha256:0azw3rdy7p4897xlzh1xg6wxs5q6b32vqbmnl7kkp4r3lm4zxian
+NarSize: 856
+References: 
+CA: text:sha256:05w7nqgqfdfjb2s4w4cn1xbw1rds5326274wh8abjqn1c8bx6xh9

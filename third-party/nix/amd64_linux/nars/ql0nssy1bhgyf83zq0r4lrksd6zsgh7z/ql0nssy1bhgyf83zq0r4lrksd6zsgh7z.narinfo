@@ -1,0 +1,9 @@
+StorePath: /nix/store/ql0nssy1bhgyf83zq0r4lrksd6zsgh7z-gzip-get-version-1.2.4.drv
+URL: nar/04s38y6bswl97kw7hn8y7pqi46vjqsvzy020iahxw0sq813jrm3n.nar
+Compression: none
+FileHash: sha256:04s38y6bswl97kw7hn8y7pqi46vjqsvzy020iahxw0sq813jrm3n
+FileSize: 1376
+NarHash: sha256:04s38y6bswl97kw7hn8y7pqi46vjqsvzy020iahxw0sq813jrm3n
+NarSize: 1376
+References: 54jdq8vp944qn49b18harrbjw34dlxcp-bash-2.05b.drv 9hvp9axa7zm732xi5jvg8pckvfk6ixcj-bash-builder.sh bv4a5fw05q4ysq24wy0z06bd5jysq1p2-gzip-1.2.4.drv d9hngw468h7b7fpcyx284kqwdgcn3gzy-bootstrap-coreutils-5.0.drv yjp7zwabw9xcm6g42736mbhlvcddw410-mescc-tools-extra-1.9.1.drv
+CA: text:sha256:0jv51vv7dpb2zi5zdf606k59ya0qjd4lkjydi9lgfnzfk8zmdlch

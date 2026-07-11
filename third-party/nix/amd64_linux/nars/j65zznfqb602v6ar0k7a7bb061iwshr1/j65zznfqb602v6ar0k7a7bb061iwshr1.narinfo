@@ -1,0 +1,9 @@
+StorePath: /nix/store/j65zznfqb602v6ar0k7a7bb061iwshr1-strncmp.drv
+URL: nar/0gpc2vvbjslb3smnxc46bkjlpqg73dc0pn2dq1fkhyk2yy54mvgs.nar
+Compression: none
+FileHash: sha256:0gpc2vvbjslb3smnxc46bkjlpqg73dc0pn2dq1fkhyk2yy54mvgs
+FileSize: 1080
+NarHash: sha256:0gpc2vvbjslb3smnxc46bkjlpqg73dc0pn2dq1fkhyk2yy54mvgs
+NarSize: 1080
+References: dgpv1xd3s1mj9vc7z66610s5p1ap1k4y-strncmp-builder.drv pz3m6g7iabylyazm40p363y8795vybf9-mescc-tools-1.9.1.drv yjp7zwabw9xcm6g42736mbhlvcddw410-mescc-tools-extra-1.9.1.drv zlsfxdxsnzp1nzzw113avl2v0s5mgjpr-kaem-1.9.1.drv
+CA: text:sha256:0an3l7nwnaylbyvknp6krrzhwzdw5b3i0ir3wsrss44q8bfxl22l

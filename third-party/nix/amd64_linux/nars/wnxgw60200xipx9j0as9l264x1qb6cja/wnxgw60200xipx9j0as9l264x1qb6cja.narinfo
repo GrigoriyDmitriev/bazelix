@@ -1,0 +1,9 @@
+StorePath: /nix/store/wnxgw60200xipx9j0as9l264x1qb6cja-binutils-patchelfed-ld-2.46.drv
+URL: nar/1g9mb0pc8b100qiwyknp0104b7inxnpjsm6crl651103pypa37cd.nar
+Compression: none
+FileHash: sha256:1g9mb0pc8b100qiwyknp0104b7inxnpjsm6crl651103pypa37cd
+FileSize: 2296
+NarHash: sha256:1g9mb0pc8b100qiwyknp0104b7inxnpjsm6crl651103pypa37cd
+NarSize: 2296
+References: 8ky82wqb2hrwww20kbq2v3vlwvn0bddi-glibc-2.42-67.drv 9ls1fxazpaq0wy94djljyqlwhnf4h6z4-bootstrap-stage2-stdenv-linux.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh xazjjn2vcvd9cg4ij7kmnwv5l5wb98iy-binutils-2.46.drv z1a6zj82v13glfvrfnhjkpic03y4kppc-bash-static-5.3.drv
+CA: text:sha256:1mrkfbyh9fxvbjvwdnq4z5nnbgk50wm753xd9cjsxjmkynqnnykb

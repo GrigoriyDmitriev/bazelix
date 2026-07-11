@@ -1,0 +1,9 @@
+StorePath: /nix/store/6bra21k8nb03inbdy8qk2ashyj6xhcdl-syscall-internal.drv
+URL: nar/16in48hsqyyfp8ivgczqld82jqidr3h2rwp03400j614qmmajjcn.nar
+Compression: none
+FileHash: sha256:16in48hsqyyfp8ivgczqld82jqidr3h2rwp03400j614qmmajjcn
+FileSize: 1120
+NarHash: sha256:16in48hsqyyfp8ivgczqld82jqidr3h2rwp03400j614qmmajjcn
+NarSize: 1120
+References: pz3m6g7iabylyazm40p363y8795vybf9-mescc-tools-1.9.1.drv w7skxq7bn25rvbxazn7prxvc8c5jjpjr-syscall-internal-builder.drv yjp7zwabw9xcm6g42736mbhlvcddw410-mescc-tools-extra-1.9.1.drv zlsfxdxsnzp1nzzw113avl2v0s5mgjpr-kaem-1.9.1.drv
+CA: text:sha256:1mjshh0fgp76jyy693z3fygb4rp758ciycaj65dgpvzjy1r59ngc

@@ -1,0 +1,9 @@
+StorePath: /nix/store/llki4kvcykzkpn69hpkvxk86gpjb8cmn-oputs.drv
+URL: nar/03p31d54qfnda93qwsxdpyx564d0234rjjjlwazp7v0ppyz306mi.nar
+Compression: none
+FileHash: sha256:03p31d54qfnda93qwsxdpyx564d0234rjjjlwazp7v0ppyz306mi
+FileSize: 1072
+NarHash: sha256:03p31d54qfnda93qwsxdpyx564d0234rjjjlwazp7v0ppyz306mi
+NarSize: 1072
+References: blibvc5hp8ky3qi4rpwkxcw501akd418-oputs-builder.drv pz3m6g7iabylyazm40p363y8795vybf9-mescc-tools-1.9.1.drv yjp7zwabw9xcm6g42736mbhlvcddw410-mescc-tools-extra-1.9.1.drv zlsfxdxsnzp1nzzw113avl2v0s5mgjpr-kaem-1.9.1.drv
+CA: text:sha256:0q90zfm2m1nf7zp09g969xz6jjff9jjy5adbybxdv01hid44yz08

@@ -1,0 +1,9 @@
+StorePath: /nix/store/vzs1lypq3dicxrr91h4qkag9f2cqwxzj-dont-link-lm.patch
+URL: nar/0wrj6g58q8f39zicnsw879z0iqy7gk9jgcdxk0vvn8gqlvf9bhwx.nar
+Compression: none
+FileHash: sha256:0wrj6g58q8f39zicnsw879z0iqy7gk9jgcdxk0vvn8gqlvf9bhwx
+FileSize: 2056
+NarHash: sha256:0wrj6g58q8f39zicnsw879z0iqy7gk9jgcdxk0vvn8gqlvf9bhwx
+NarSize: 2056
+References: 
+CA: fixed:r:sha256:0wrj6g58q8f39zicnsw879z0iqy7gk9jgcdxk0vvn8gqlvf9bhwx

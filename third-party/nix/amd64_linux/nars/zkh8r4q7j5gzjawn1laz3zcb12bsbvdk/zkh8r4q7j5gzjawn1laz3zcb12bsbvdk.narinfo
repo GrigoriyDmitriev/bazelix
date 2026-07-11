@@ -1,0 +1,9 @@
+StorePath: /nix/store/zkh8r4q7j5gzjawn1laz3zcb12bsbvdk-setuptools-build-hook.drv
+URL: nar/0gjvw5xr1mxdggllrhfaa6nscv10xw23p2xyc5np1y07n78kg0y7.nar
+Compression: none
+FileHash: sha256:0gjvw5xr1mxdggllrhfaa6nscv10xw23p2xyc5np1y07n78kg0y7
+FileSize: 2680
+NarHash: sha256:0gjvw5xr1mxdggllrhfaa6nscv10xw23p2xyc5np1y07n78kg0y7
+NarSize: 2680
+References: 8q851h0rmva4yww2s1cr5v826xnlxxxg-python3.13-wheel-0.46.1.drv bxlz3hzl8k02rnxpgml6krqkrnpird91-stdenv-linux.drv d8rrzn9gg475brqyfpdaa3w76gzwmvx4-python3-3.13.13.drv fscd8f71wmpwphcmi5mx8qnif2402x9m-run_setup.py g7p7rs03xah2w00a142hzas9h4fkwpck-bash-5.3p9.drv h9vn2sf6z5ikr4cfpsb8scz4z3aiqk6q-setuptools-build-hook.sh k1mkbchvv659cw241d35m2scni4qia4d-python3.13-setuptools-80.10.1.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh
+CA: text:sha256:122r40q4g6bj7mm5z4gn3xkp6z42m1vrggzf271n2p7lqh3v14lz

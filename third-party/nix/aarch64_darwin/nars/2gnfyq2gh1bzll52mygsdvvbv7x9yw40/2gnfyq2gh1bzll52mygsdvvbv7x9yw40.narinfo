@@ -1,0 +1,9 @@
+StorePath: /nix/store/2gnfyq2gh1bzll52mygsdvvbv7x9yw40-macOS-SDK-14.4.drv
+URL: nar/14vnksphch5lsk7877d3znkz1xfdbhibcpjrxc4m0y3v55yk1mg8.nar
+Compression: none
+FileHash: sha256:14vnksphch5lsk7877d3znkz1xfdbhibcpjrxc4m0y3v55yk1mg8
+FileSize: 4832
+NarHash: sha256:14vnksphch5lsk7877d3znkz1xfdbhibcpjrxc4m0y3v55yk1mg8
+NarSize: 4832
+References: 3l4m0b080676vvvzxfpl44j5la5c0442-pbzx-1.0.2.drv 3xn2i4kbc424wjrjk1mw23fbp6zc3im6-mirrors-list.drv 5iyybv91b30k2hjsfjkiq76837lqk1jx-bootstrap-stage0-stdenv-darwin.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh p3zl5ikknwpx2kkfd7as38ch5hiix4jv-bootstrap-tools.drv vvlgjnnch92k53af32iwim3d7jdxai3y-builder.sh zx3y2lfqv6lgci1a4z4nvpd8mzn27psa-cpio-2.15.drv
+CA: text:sha256:0vr284mm61pshffpwn6g5sngypyrs4fnacq0s5m34lnx7bfg90sf

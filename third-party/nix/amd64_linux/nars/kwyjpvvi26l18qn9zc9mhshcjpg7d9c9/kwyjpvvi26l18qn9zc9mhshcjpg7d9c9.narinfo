@@ -1,0 +1,9 @@
+StorePath: /nix/store/kwyjpvvi26l18qn9zc9mhshcjpg7d9c9-ldexpl.c
+URL: nar/1nj2cynic187pdnblm43y10lrci8fk57b46ix21bh97bsfc9a21s.nar
+Compression: none
+FileHash: sha256:1nj2cynic187pdnblm43y10lrci8fk57b46ix21bh97bsfc9a21s
+FileSize: 1136
+NarHash: sha256:1nj2cynic187pdnblm43y10lrci8fk57b46ix21bh97bsfc9a21s
+NarSize: 1136
+References: 
+CA: fixed:r:sha256:1nj2cynic187pdnblm43y10lrci8fk57b46ix21bh97bsfc9a21s

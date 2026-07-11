@@ -1,0 +1,9 @@
+StorePath: /nix/store/ahwp4a1vakchk4xhv7zzbc6d02yrkq27-kmod-31.drv
+URL: nar/0gd04dsgd8k0s252y3v511hlgzxb70z7q2vgvlyvafl7and567qy.nar
+Compression: none
+FileHash: sha256:0gd04dsgd8k0s252y3v511hlgzxb70z7q2vgvlyvafl7and567qy
+FileSize: 4384
+NarHash: sha256:0gd04dsgd8k0s252y3v511hlgzxb70z7q2vgvlyvafl7and567qy
+NarSize: 4384
+References: 5akrq0li1rniv47m6lnw9sdq2g8wnq8a-libtool-2.5.4.drv 7frp2lgc7k36y21pjf8gpb9scjmqp40a-source.drv 7mq8skw5qdwpypgy5jcci2qxvhmslnvm-pkg-config-wrapper-0.29.2.drv arkr4zrn4qm53qkq822cps1jb6pas5wg-musl.patch.drv cv2dkbpkdfwmxh9hah5305367akpy210-libxslt-1.1.45.drv g3slpbbchvcdvbialj8lq8plaxs111gv-docbook-xsl-nons-1.79.2.drv g7p7rs03xah2w00a142hzas9h4fkwpck-bash-5.3p9.drv i4q069m3d29gi7dw1ijhjrp4hxw1c2l4-module-dir.patch l0x59a9gpwqh6rxxx2sxbl5nd72r4bc8-stdenv-linux.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh lbhbg7ijl1cyrp0302c1mf4w9npbvi0s-automake-1.18.1.drv lh22l9xs424zlfz9zni2g0c7249iv7wd-zstd-1.5.7.drv nbvvyd2hwj5w97dfdj1dn6zq7qxgdbf2-autoconf-2.73.drv nmmw7vvi81ibrswxb5b7dhy5n70chyhs-docbook-xml-4.3.drv pw3f7sq1xmvl8whygy50kwb6jvdh6mbl-xz-5.8.3.drv shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh vh94ppnrbqmlmvy13xwyiz1wygmv2n0x-gtk-doc-1.35.1.drv yj26bbn5klsnwsv6rxl17gay5b27bdcc-docbook-xml-4.2.drv
+CA: text:sha256:07gvrhj8r8wmmarlislnhvf106f2lgz3x55g58d4hxj0k1f880j8

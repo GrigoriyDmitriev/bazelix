@@ -1,0 +1,9 @@
+StorePath: /nix/store/fszrkxdsgplm2bgldyf2d3j8fs5dmq67-06-initialize-the-symlink-flag.patch
+URL: nar/1dsd8hgwpmszw9wapxddavyhiv79idx9vabvdsvnv65d9bibamyh.nar
+Compression: none
+FileHash: sha256:1dsd8hgwpmszw9wapxddavyhiv79idx9vabvdsvnv65d9bibamyh
+FileSize: 632
+NarHash: sha256:1dsd8hgwpmszw9wapxddavyhiv79idx9vabvdsvnv65d9bibamyh
+NarSize: 632
+References: 
+CA: fixed:r:sha256:1dsd8hgwpmszw9wapxddavyhiv79idx9vabvdsvnv65d9bibamyh

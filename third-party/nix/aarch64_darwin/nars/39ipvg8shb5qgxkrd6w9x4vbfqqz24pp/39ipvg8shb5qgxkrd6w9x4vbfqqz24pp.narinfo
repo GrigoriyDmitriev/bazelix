@@ -1,0 +1,9 @@
+StorePath: /nix/store/39ipvg8shb5qgxkrd6w9x4vbfqqz24pp-0006-Fix-more-non-Darwin-stuff.patch
+URL: nar/1cyi1pfkm4lixr6kjz113imbmw6fk3hg4505vmmnsapffz85rbr7.nar
+Compression: none
+FileHash: sha256:1cyi1pfkm4lixr6kjz113imbmw6fk3hg4505vmmnsapffz85rbr7
+FileSize: 1168
+NarHash: sha256:1cyi1pfkm4lixr6kjz113imbmw6fk3hg4505vmmnsapffz85rbr7
+NarSize: 1168
+References: 
+CA: fixed:r:sha256:1cyi1pfkm4lixr6kjz113imbmw6fk3hg4505vmmnsapffz85rbr7

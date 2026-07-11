@@ -1,0 +1,9 @@
+StorePath: /nix/store/h7ijrlrjxvy87frncwpqivqxn9zaqx5x-patch-2.8.tar.xz.drv
+URL: nar/1ymrfj9v2fgzbsa83ramhil4j4fq8cv0zcg9r17ng9ixgqkiqja1.nar
+Compression: none
+FileHash: sha256:1ymrfj9v2fgzbsa83ramhil4j4fq8cv0zcg9r17ng9ixgqkiqja1
+FileSize: 824
+NarHash: sha256:1ymrfj9v2fgzbsa83ramhil4j4fq8cv0zcg9r17ng9ixgqkiqja1
+NarSize: 824
+References: 
+CA: text:sha256:17njr2lb1p0jdcymq8s2qw79y6783835vgrii4brkpp91vdgw0fs

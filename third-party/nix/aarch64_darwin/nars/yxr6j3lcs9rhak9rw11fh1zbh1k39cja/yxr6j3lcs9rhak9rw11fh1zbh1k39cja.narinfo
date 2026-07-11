@@ -1,0 +1,9 @@
+StorePath: /nix/store/yxr6j3lcs9rhak9rw11fh1zbh1k39cja-lutok-0.4.drv
+URL: nar/0wsvnq04826fv5dll5ns3nqchywnf4sqfm6cfjzpvc7qnsp4jms6.nar
+Compression: none
+FileHash: sha256:0wsvnq04826fv5dll5ns3nqchywnf4sqfm6cfjzpvc7qnsp4jms6
+FileSize: 2856
+NarHash: sha256:0wsvnq04826fv5dll5ns3nqchywnf4sqfm6cfjzpvc7qnsp4jms6
+NarSize: 2856
+References: l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh mhq2akmsax4zhpi8776wasjki4mfqxb1-pkgconf-wrapper-2.5.1.drv mvc9z61iknh764c0kyc75sxb2jbd30ig-lua-5.2.4.drv p3zl5ikknwpx2kkfd7as38ch5hiix4jv-bootstrap-tools.drv pl8p6d220nqc4ynw23rciqpimcy5nv3d-atf-0.23.drv shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh si5xi5adcpz9wkvcisix1g24s2b9ciiz-bootstrap-stage1-stdenv-darwin.drv wxv3844414miz46la5pfymx2wwdv2i7v-autoreconf-hook.drv zx7jaw4pjajk5lnyr4w1s3kb80bxglw6-source.drv
+CA: text:sha256:1lqiyd8yfj83qjiqvwkhmd1rjp71cmbvwbmzv7sl2fmk7259hwmq

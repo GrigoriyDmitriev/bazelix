@@ -1,0 +1,9 @@
+StorePath: /nix/store/hb8sgmkg9n1n05dg80v08njjgjcra3js-binutils-patchelfed-ld-wrapper-2.46.drv
+URL: nar/1si7jixqw333sc7c336hfjl8kqaqv6bvrdz3c6a4ja0dl65gvyga.nar
+Compression: none
+FileHash: sha256:1si7jixqw333sc7c336hfjl8kqaqv6bvrdz3c6a4ja0dl65gvyga
+FileSize: 7440
+NarHash: sha256:1si7jixqw333sc7c336hfjl8kqaqv6bvrdz3c6a4ja0dl65gvyga
+NarSize: 7440
+References: 4dld0775zm21fbclv6rx3v6c6mfqvsvf-expand-response-params.drv 6b9v7v02npab086yaba2j4yfqrph5mgp-utils.bash 6xizqkp4bnhydwc7ihyqi93171gbj5n4-darwin-sdk-setup.bash 8fhj67p4n5lcp9lkl19vdcrlcbl3jcsi-add-hardening.sh 8ky82wqb2hrwww20kbq2v3vlwvn0bddi-glibc-2.42-67.drv db0z1k8vqx455ypsma6c8s698kd2fzxc-bootstrap-stage-xgcc-stdenv-linux.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh mrzpfh0ml9k07sw019ydagbb2z1q4sxz-add-flags.sh paaqz9ad8p8ravgs8hw3kzypqc3fwqws-ld-wrapper.sh ra09d7l6r1ld4jk1xbl9rmii31g753bb-gnugrep-static-3.12.drv rchrgid6xky2qmz58srsa0qn24bszxj3-setup-hook.sh shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh v9034cqc4h5bm10z4vz3n1q2n55grv5y-role.bash wnxgw60200xipx9j0as9l264x1qb6cja-binutils-patchelfed-ld-2.46.drv z1a6zj82v13glfvrfnhjkpic03y4kppc-bash-static-5.3.drv zfhd21zxiy48dijslxzcmsj1c2z2hnwv-coreutils-static-9.10.drv
+CA: text:sha256:036q2yjwr209378x3gnqq3vw5l8x9p59nkkskaa8925fanaxqwpz

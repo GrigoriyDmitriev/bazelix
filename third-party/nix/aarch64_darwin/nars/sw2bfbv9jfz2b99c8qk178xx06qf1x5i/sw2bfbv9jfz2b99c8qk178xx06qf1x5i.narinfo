@@ -1,0 +1,9 @@
+StorePath: /nix/store/sw2bfbv9jfz2b99c8qk178xx06qf1x5i-0002-Fix-ISO-2022-out-of-bounds-write-with-encoded-charac.patch
+URL: nar/0l92qxgjh6h2cp8q2x0nv3gr7xl48p5b7xczxdx803p4dz9in0dy.nar
+Compression: none
+FileHash: sha256:0l92qxgjh6h2cp8q2x0nv3gr7xl48p5b7xczxdx803p4dz9in0dy
+FileSize: 1424
+NarHash: sha256:0l92qxgjh6h2cp8q2x0nv3gr7xl48p5b7xczxdx803p4dz9in0dy
+NarSize: 1424
+References: 
+CA: fixed:r:sha256:0l92qxgjh6h2cp8q2x0nv3gr7xl48p5b7xczxdx803p4dz9in0dy

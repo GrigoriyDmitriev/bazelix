@@ -1,0 +1,9 @@
+StorePath: /nix/store/nr843fdsa5jd0ib9dhyg68xsxfka8zyk-printf.drv
+URL: nar/12xf52l60ms1s8p2h6v2yabf7zxzdwy6kzjpxfpxbw4zhz9z40d2.nar
+Compression: none
+FileHash: sha256:12xf52l60ms1s8p2h6v2yabf7zxzdwy6kzjpxfpxbw4zhz9z40d2
+FileSize: 1072
+NarHash: sha256:12xf52l60ms1s8p2h6v2yabf7zxzdwy6kzjpxfpxbw4zhz9z40d2
+NarSize: 1072
+References: cv6mdrwwydc2927kkz3i29b6k9k639bd-printf-builder.drv pz3m6g7iabylyazm40p363y8795vybf9-mescc-tools-1.9.1.drv yjp7zwabw9xcm6g42736mbhlvcddw410-mescc-tools-extra-1.9.1.drv zlsfxdxsnzp1nzzw113avl2v0s5mgjpr-kaem-1.9.1.drv
+CA: text:sha256:1rxm39kd0b97v6w0y815qnjpvrz9sb3qwddqb8mnr7j0ldw87sz1

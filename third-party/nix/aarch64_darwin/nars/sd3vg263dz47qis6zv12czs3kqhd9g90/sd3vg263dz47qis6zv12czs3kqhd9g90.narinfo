@@ -1,0 +1,9 @@
+StorePath: /nix/store/sd3vg263dz47qis6zv12czs3kqhd9g90-perl-5.42.0.drv
+URL: nar/10mhlpcgc6mipg8fz3w6lavlm9kx84hnlzh397593ika3nsq4776.nar
+Compression: none
+FileHash: sha256:10mhlpcgc6mipg8fz3w6lavlm9kx84hnlzh397593ika3nsq4776
+FileSize: 7920
+NarHash: sha256:10mhlpcgc6mipg8fz3w6lavlm9kx84hnlzh397593ika3nsq4776
+NarSize: 7920
+References: 1lqhs5i9dhlmk0xr458pzn0gh2alnjlv-clang-21.1.8.drv 3ifi7476gv5ikllxbkzkchaisf5ds93y-CVE-2026-8376.patch 3vpxyh65zmhc52dv8fn0kxwp9lhnml2g-Compress-Raw-Zlib-2.222.tar.gz.drv 6dd4aj4q0n602yg42cqz46g76plb7wif-no-sys-dirs.patch 87sqj49g66k5yi1sf51mih5hf61cfb2q-bash-5.3p9.drv c2ibyb2xa6xn7bj412mng6whyjhfqp5v-bootstrap-stage4-stdenv-darwin.drv d8vzr66kr2a1zyydkygqaqqkqvyml5zq-Archive-Tar-3.12.tar.gz.drv dc23cvi7sq447cc4ij9cg11r7lngxjrr-perl-5.42.0.tar.gz.drv dm81j9qdcdr4c458pqbc9wvq9ymgzk4m-setup-hook.sh ibqr7n0c1i9klzn5hmnkv6rqp46kx56z-apple-sdk-14.4.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh m6vy5dw3cw56xz82p8angdj9z52b46m6-zlib-1.3.2.drv m6x64qfmas1dy15p23qrd3k0xzbvdsmi-IO-Compress-2.220.tar.gz.drv m9m4rkvrspf7qqn5sjk21gsmcapbgzm3-Compress-Raw-Bzip2-2.218.tar.gz.drv n315a3g9bcxlypqzbm36nzrrg40h6lcj-cpp-precomp.patch shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh v588j279096g4q8lw0jq4ndafhaxmp3w-libSystem-B.drv v5kh92yc6184igxqgc0pixchr708mwvm-HTTP-Tiny-0.094.tar.gz.drv y9jnqjvjdmzvwbix6pypyfxqrp7k61v4-clang-wrapper-21.1.8.drv
+CA: text:sha256:1m53fsgvrdf5nxprwqwm11binjx01dbdy8kb5jb7kp589qsbpsqc

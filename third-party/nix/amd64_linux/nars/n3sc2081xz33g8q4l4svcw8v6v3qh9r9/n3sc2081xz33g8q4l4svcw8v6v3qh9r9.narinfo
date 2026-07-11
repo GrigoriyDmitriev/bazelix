@@ -1,0 +1,9 @@
+StorePath: /nix/store/n3sc2081xz33g8q4l4svcw8v6v3qh9r9-eval-apply.drv
+URL: nar/012z9lvbwd2d359fd1kzm67xcy91fvg2l05nq6r9gavyn5qqn8x3.nar
+Compression: none
+FileHash: sha256:012z9lvbwd2d359fd1kzm67xcy91fvg2l05nq6r9gavyn5qqn8x3
+FileSize: 1096
+NarHash: sha256:012z9lvbwd2d359fd1kzm67xcy91fvg2l05nq6r9gavyn5qqn8x3
+NarSize: 1096
+References: pz3m6g7iabylyazm40p363y8795vybf9-mescc-tools-1.9.1.drv vda3dxp2568dwv487kb113qqmylby9g7-eval-apply-builder.drv yjp7zwabw9xcm6g42736mbhlvcddw410-mescc-tools-extra-1.9.1.drv zlsfxdxsnzp1nzzw113avl2v0s5mgjpr-kaem-1.9.1.drv
+CA: text:sha256:0lisjhrcyqy07fdvq9zbnsw2cqvnyqhsj58cny157g1scnd9f17b

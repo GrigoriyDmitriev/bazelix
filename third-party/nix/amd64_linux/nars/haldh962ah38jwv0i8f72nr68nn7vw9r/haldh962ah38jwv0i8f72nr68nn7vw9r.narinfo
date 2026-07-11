@@ -1,0 +1,9 @@
+StorePath: /nix/store/haldh962ah38jwv0i8f72nr68nn7vw9r-Python-3.14.4.tar.xz.drv
+URL: nar/01404j2h9cd86as6ivbb0rzjcy2mk7ril92mshxnkjmyf3xnaknf.nar
+Compression: none
+FileHash: sha256:01404j2h9cd86as6ivbb0rzjcy2mk7ril92mshxnkjmyf3xnaknf
+FileSize: 864
+NarHash: sha256:01404j2h9cd86as6ivbb0rzjcy2mk7ril92mshxnkjmyf3xnaknf
+NarSize: 864
+References: 
+CA: text:sha256:0rlwn32ww2kqbs5zwz5y1gwdrwhzf0av4a2az6ynamh22562ak7k

@@ -1,0 +1,9 @@
+StorePath: /nix/store/hk1vvlxvkn14s65vw776m3d65kgn9y0n-patchutils-0.4.2.tar.xz.drv
+URL: nar/0k3x5aryjdwwkdpjzrav91gq4fyzqv7kixwz9yjc3x0cy5q70z7a.nar
+Compression: none
+FileHash: sha256:0k3x5aryjdwwkdpjzrav91gq4fyzqv7kixwz9yjc3x0cy5q70z7a
+FileSize: 3928
+NarHash: sha256:0k3x5aryjdwwkdpjzrav91gq4fyzqv7kixwz9yjc3x0cy5q70z7a
+NarSize: 3928
+References: 3xn2i4kbc424wjrjk1mw23fbp6zc3im6-mirrors-list.drv 5iyybv91b30k2hjsfjkiq76837lqk1jx-bootstrap-stage0-stdenv-darwin.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh p3zl5ikknwpx2kkfd7as38ch5hiix4jv-bootstrap-tools.drv vvlgjnnch92k53af32iwim3d7jdxai3y-builder.sh
+CA: text:sha256:1cw7h49a63a6lqr7fsg7vqyan46gh9kw7g7n2891wpi3y3vy7g4i

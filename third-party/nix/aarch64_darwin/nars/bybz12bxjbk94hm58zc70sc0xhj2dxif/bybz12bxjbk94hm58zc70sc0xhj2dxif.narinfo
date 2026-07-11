@@ -1,0 +1,9 @@
+StorePath: /nix/store/bybz12bxjbk94hm58zc70sc0xhj2dxif-add-darwin-ldflags-before.sh
+URL: nar/0d6rgf4wdxzp7i3162xxilvrg7m9y1n8xhw1kr2swahh2nqaavkw.nar
+Compression: none
+FileHash: sha256:0d6rgf4wdxzp7i3162xxilvrg7m9y1n8xhw1kr2swahh2nqaavkw
+FileSize: 3176
+NarHash: sha256:0d6rgf4wdxzp7i3162xxilvrg7m9y1n8xhw1kr2swahh2nqaavkw
+NarSize: 3176
+References: 
+CA: fixed:r:sha256:0d6rgf4wdxzp7i3162xxilvrg7m9y1n8xhw1kr2swahh2nqaavkw

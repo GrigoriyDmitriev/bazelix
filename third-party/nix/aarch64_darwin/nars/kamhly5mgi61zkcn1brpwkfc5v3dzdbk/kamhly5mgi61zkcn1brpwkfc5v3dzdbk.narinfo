@@ -1,0 +1,9 @@
+StorePath: /nix/store/kamhly5mgi61zkcn1brpwkfc5v3dzdbk-signing-utils.drv
+URL: nar/0ds5ncn1y5f2ssqi5zclsj8104np4f8fp9sddzfk56gr8v4g2hmc.nar
+Compression: none
+FileHash: sha256:0ds5ncn1y5f2ssqi5zclsj8104np4f8fp9sddzfk56gr8v4g2hmc
+FileSize: 2152
+NarHash: sha256:0ds5ncn1y5f2ssqi5zclsj8104np4f8fp9sddzfk56gr8v4g2hmc
+NarSize: 2152
+References: 4dq81yma6drk9701h17h64zx47r7p5n8-utils.sh 5iyybv91b30k2hjsfjkiq76837lqk1jx-bootstrap-stage0-stdenv-darwin.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh p3zl5ikknwpx2kkfd7as38ch5hiix4jv-bootstrap-tools.drv shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh
+CA: text:sha256:04bmvzd3y9qryim113552svd706wb81dv2dff0rgal7s8sdkf2zx

@@ -1,0 +1,9 @@
+StorePath: /nix/store/1251pqqm160rg644497gpay9rpayljis-prune-libtool-files.drv
+URL: nar/13d2ml47jbvj9m021s3kba0dh9r7kj6hx79pk7ab0c0782364xws.nar
+Compression: none
+FileHash: sha256:13d2ml47jbvj9m021s3kba0dh9r7kj6hx79pk7ab0c0782364xws
+FileSize: 2168
+NarHash: sha256:13d2ml47jbvj9m021s3kba0dh9r7kj6hx79pk7ab0c0782364xws
+NarSize: 2168
+References: 87sqj49g66k5yi1sf51mih5hf61cfb2q-bash-5.3p9.drv cickvswrvann041nqxb0rxilc46svw1n-prune-libtool-files.sh hwnbm0fr95vv6fz8mzp78nhyjjdfqv8v-stdenv-darwin.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh
+CA: text:sha256:0il05jjz8nhprl417bv304mj1i6ibjvxnpsbm29q892hxsiypy5s

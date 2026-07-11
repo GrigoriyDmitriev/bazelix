@@ -1,0 +1,9 @@
+StorePath: /nix/store/fslvmm29rxbvmrl8mssmh3f252k65xmd-fdputs.drv
+URL: nar/1xibxpm1ss31rnc4ijngyqhs28bcnyhk5ihczjca2n3wgja28n8q.nar
+Compression: none
+FileHash: sha256:1xibxpm1ss31rnc4ijngyqhs28bcnyhk5ihczjca2n3wgja28n8q
+FileSize: 1072
+NarHash: sha256:1xibxpm1ss31rnc4ijngyqhs28bcnyhk5ihczjca2n3wgja28n8q
+NarSize: 1072
+References: pz3m6g7iabylyazm40p363y8795vybf9-mescc-tools-1.9.1.drv yjp7zwabw9xcm6g42736mbhlvcddw410-mescc-tools-extra-1.9.1.drv z5i7na9qpvfx6wx5phib8gwhqd1kyp99-fdputs-builder.drv zlsfxdxsnzp1nzzw113avl2v0s5mgjpr-kaem-1.9.1.drv
+CA: text:sha256:0d9qjm85gcqiz6pj7pz5w1a3iih3xfxl209mvrsp31jkahpns0f7

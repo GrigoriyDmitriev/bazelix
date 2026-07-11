@@ -1,0 +1,9 @@
+StorePath: /nix/store/j11bnypa9ci6v6cmzk520kr0cj7bkik3-nss-cacert-3.123.drv
+URL: nar/12r6hz45z97m5kq0ypj8vip45jawbz5sngvs610bpjk0nmr7kfwi.nar
+Compression: none
+FileHash: sha256:12r6hz45z97m5kq0ypj8vip45jawbz5sngvs610bpjk0nmr7kfwi
+FileSize: 3856
+NarHash: sha256:12r6hz45z97m5kq0ypj8vip45jawbz5sngvs610bpjk0nmr7kfwi
+NarSize: 3856
+References: 7i5zks40c5b2lip80g81nw2s7xp48a8r-cacert-extra-certificates-bundle.crt.drv 7z9l0jz46slb9yxcvybkqfqd3vbavn2w-python3.13-buildcatrust-0.5.1.drv g7p7rs03xah2w00a142hzas9h4fkwpck-bash-5.3p9.drv jz6yi8j4gpjk0y3ggil7h2dd3bim689w-setup-hook.sh l0x59a9gpwqh6rxxx2sxbl5nd72r4bc8-stdenv-linux.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh ndi15dcgk6qfz6g8jrd4mrdan4i7js15-certdata.txt.drv shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh ywrp0b1pbk385np7f6hdlrnl3rpssp1i-cacert-blocklist.txt.drv
+CA: text:sha256:0hqlc2w337nf3nrngnadx4ifcmhkfg3cls3kxiryg6074hj7nzi7

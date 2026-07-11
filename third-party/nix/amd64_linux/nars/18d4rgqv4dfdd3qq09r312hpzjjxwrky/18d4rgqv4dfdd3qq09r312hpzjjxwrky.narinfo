@@ -1,0 +1,9 @@
+StorePath: /nix/store/18d4rgqv4dfdd3qq09r312hpzjjxwrky-gcc-4.6.4.drv
+URL: nar/0xs952yibl0cjm58vqp9h21kj20dfk40hcs5as81brbxvzsccjax.nar
+Compression: none
+FileHash: sha256:0xs952yibl0cjm58vqp9h21kj20dfk40hcs5as81brbxvzsccjax
+FileSize: 5320
+NarHash: sha256:0xs952yibl0cjm58vqp9h21kj20dfk40hcs5as81brbxvzsccjax
+NarSize: 5320
+References: 37zapxlhmx12r050xsjw39n4vw3nck3a-mpc-1.0.3.tar.gz.drv 41kp7bkyk4g0lk2xq45hiqn268nbmx8a-gawk-5.3.2.drv 4hfq6p045k7knv86fc57kq5cnf2djia6-tinycc-musl-unstable-2025-12-03-libs.drv 6b0xnqkbv7qnbbbc7zhqwahygjf7mc2i-findutils-4.10.0.drv 70acbfgbz5cxsx4sqzcnj8qaqhb4i9ay-bash-builder.sh 7bqlyrbj1r9ddcmm825g9zzhrgwxy9fw-no-system-headers.patch 9gwpvw0ssr7xmfzvy97c6f493fhc2f7r-diffutils-3.8.drv bv4a5fw05q4ysq24wy0z06bd5jysq1p2-gzip-1.2.4.drv cxpi1vdfflr3zh9xhgsqz44vqjk0jfk8-mpfr-2.4.2.tar.gz.drv ia4sjsi3cl16751r14yfv92603830nnn-gmp-4.3.2.tar.gz.drv j1aiw0pfh51nyay8zavyx3adq86xdnkl-tinycc-musl-unstable-2025-12-03-compiler.drv jm8c5a9ysfm3fckryllnl6pd3nm1hd17-bootstrap-coreutils-musl-9.10.drv jvn6rxfx2j66k0svyl5njyqzq2nh0v5s-gnutar-musl-1.12.drv l3c18sdal1zr6930p31awpmz1ncs68wy-gcc-core-4.6.4.tar.gz.drv l6a6rj0gy31gp6k7k80qzn4ni0yvyzgh-gnumake-musl-4.4.1.drv s2g0la1392ys0bp34d0m38kmlzwi30v1-binutils-2.46.0.drv sb1sw1wqkaswx04a9pds57ms69gfi2ya-gnugrep-2.4.drv v8jl1cziqai2qqgn0axr9cv3masm5nb5-bash-5.3.drv xlhf3ibq6r6qy2myin330ay7qscfzi1g-gnused-4.2.drv yp4zsyn8fp1v5y8zpvp430lv339lvr7p-gcc-g++-4.6.4.tar.gz.drv zmvpmmh7i1qba20c97v4cl6yi7zqpv3a-gnupatch-2.5.9.drv
+CA: text:sha256:0rl33s0fch7ll9f5zh8gk8bgfginprsbwym3pjdkdaa46qvispjw

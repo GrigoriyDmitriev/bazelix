@@ -1,0 +1,9 @@
+StorePath: /nix/store/g7jmdngkf5j7gwvrzks08lcxcgvhr59m-openssl-3.6.2.tar.gz.drv
+URL: nar/06a76panz65v16nr0wm6hn4s0qrvncmf1fpl28dax0al6fp11afj.nar
+Compression: none
+FileHash: sha256:06a76panz65v16nr0wm6hn4s0qrvncmf1fpl28dax0al6fp11afj
+FileSize: 3656
+NarHash: sha256:06a76panz65v16nr0wm6hn4s0qrvncmf1fpl28dax0al6fp11afj
+NarSize: 3656
+References: bxlz3hzl8k02rnxpgml6krqkrnpird91-stdenv-linux.drv dmlz8q7zbs07dsmk8b5h55y8j1wjlap4-mirrors-list.drv g7p7rs03xah2w00a142hzas9h4fkwpck-bash-5.3p9.drv gsp9c4c01sf6zqhv5qmrxwa2ch3v6rw4-curl-8.20.0.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh vvlgjnnch92k53af32iwim3d7jdxai3y-builder.sh
+CA: text:sha256:1yc5aarfazar2nc0361rf6mmd6y07mikxfbv1vdmljakir6ibb8a

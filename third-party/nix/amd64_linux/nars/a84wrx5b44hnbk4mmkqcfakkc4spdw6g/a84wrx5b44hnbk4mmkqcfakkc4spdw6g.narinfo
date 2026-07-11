@@ -1,0 +1,9 @@
+StorePath: /nix/store/a84wrx5b44hnbk4mmkqcfakkc4spdw6g-ExtUtils-InstallPaths-0.012.tar.gz.drv
+URL: nar/01ridlqqvzadx1h802prb3034nx3101jnxskgzrj802yj5k5cx1n.nar
+Compression: none
+FileHash: sha256:01ridlqqvzadx1h802prb3034nx3101jnxskgzrj802yj5k5cx1n
+FileSize: 3680
+NarHash: sha256:01ridlqqvzadx1h802prb3034nx3101jnxskgzrj802yj5k5cx1n
+NarSize: 3680
+References: bxlz3hzl8k02rnxpgml6krqkrnpird91-stdenv-linux.drv dmlz8q7zbs07dsmk8b5h55y8j1wjlap4-mirrors-list.drv g7p7rs03xah2w00a142hzas9h4fkwpck-bash-5.3p9.drv gsp9c4c01sf6zqhv5qmrxwa2ch3v6rw4-curl-8.20.0.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh vvlgjnnch92k53af32iwim3d7jdxai3y-builder.sh
+CA: text:sha256:0kcdvmm3y6ak707xvrfbdm8m3rnvpvmnlr5i3663g2gv5g9rydsi

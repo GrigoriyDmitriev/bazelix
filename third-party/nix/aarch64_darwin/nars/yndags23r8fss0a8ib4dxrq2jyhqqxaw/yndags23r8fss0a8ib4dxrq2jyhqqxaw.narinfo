@@ -1,0 +1,9 @@
+StorePath: /nix/store/yndags23r8fss0a8ib4dxrq2jyhqqxaw-fix-darwin-dylib-names.sh
+URL: nar/1kp50chsvsyrkr9f29cbnszrp2hpxyw9c4qfz6m0zswck0iz1lwn.nar
+Compression: none
+FileHash: sha256:1kp50chsvsyrkr9f29cbnszrp2hpxyw9c4qfz6m0zswck0iz1lwn
+FileSize: 1664
+NarHash: sha256:1kp50chsvsyrkr9f29cbnszrp2hpxyw9c4qfz6m0zswck0iz1lwn
+NarSize: 1664
+References: 
+CA: fixed:r:sha256:1kp50chsvsyrkr9f29cbnszrp2hpxyw9c4qfz6m0zswck0iz1lwn

@@ -1,0 +1,9 @@
+StorePath: /nix/store/03ajmy97mrmvcm6fb8xkri0pnxwhlk06-ninja-1.13.2.drv
+URL: nar/00p2k1lcc3hlz1df0c3qd0hd9jpji17zlywyjh2g0cz0wqskinw3.nar
+Compression: none
+FileHash: sha256:00p2k1lcc3hlz1df0c3qd0hd9jpji17zlywyjh2g0cz0wqskinw3
+FileSize: 4144
+NarHash: sha256:00p2k1lcc3hlz1df0c3qd0hd9jpji17zlywyjh2g0cz0wqskinw3
+NarSize: 4144
+References: 8bkccziw4ni0q1a5dpw54r90fw2csi3l-source.drv 9h0nl9zxc373ccn2amfps2w32kb03v2i-setup-hook.sh bmwhgbaq6jk87imr4nsldixk9ccc1vl4-gcc-wrapper-15.2.0.drv cv2dkbpkdfwmxh9hah5305367akpy210-libxslt-1.1.45.drv d8rrzn9gg475brqyfpdaa3w76gzwmvx4-python3-3.13.13.drv fw7yyzr7iby63y0qr5dl9j9y4538gb7z-0001-spawn-sh-instead-of-bin-sh.patch g3slpbbchvcdvbialj8lq8plaxs111gv-docbook-xsl-nons-1.79.2.drv g7p7rs03xah2w00a142hzas9h4fkwpck-bash-5.3p9.drv l0x59a9gpwqh6rxxx2sxbl5nd72r4bc8-stdenv-linux.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh l9va2lw1a7cm6gpny3q2az6hq7k1ymic-asciidoc-10.2.1.drv nhwyvax1vdfd9hkvwb8cjhfsw8q19sd7-re2c-4.5.1.drv qb24cljj8v5hd58zc10hnp1p7zq9gixd-docbook-xml-4.5.drv shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh xk8m6ai5q00gr0h3vm8afc5dk1plpw9i-install-shell-files.drv
+CA: text:sha256:092qm3cng7ijhxw5aqpkzp41r1a4vdkagdlypjmsck25nzhkkz7h

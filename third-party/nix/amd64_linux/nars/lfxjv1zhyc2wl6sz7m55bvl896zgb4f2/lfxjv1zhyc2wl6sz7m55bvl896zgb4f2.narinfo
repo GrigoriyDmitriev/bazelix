@@ -1,0 +1,9 @@
+StorePath: /nix/store/lfxjv1zhyc2wl6sz7m55bvl896zgb4f2-symlink.drv
+URL: nar/09q242qgzycdg8n8yysjsfnzcxs8gbmg9g4k98nzngp97zylrv3f.nar
+Compression: none
+FileHash: sha256:09q242qgzycdg8n8yysjsfnzcxs8gbmg9g4k98nzngp97zylrv3f
+FileSize: 1080
+NarHash: sha256:09q242qgzycdg8n8yysjsfnzcxs8gbmg9g4k98nzngp97zylrv3f
+NarSize: 1080
+References: pz3m6g7iabylyazm40p363y8795vybf9-mescc-tools-1.9.1.drv yjp7zwabw9xcm6g42736mbhlvcddw410-mescc-tools-extra-1.9.1.drv zlsfxdxsnzp1nzzw113avl2v0s5mgjpr-kaem-1.9.1.drv zm0h1rwqw0jc93rhhsfzqnfw0lk6k3r5-symlink-builder.drv
+CA: text:sha256:1wv0ac5gb3iqniq44v0ykz3rv175visq9bz9ckzmf45yw8q4jj60

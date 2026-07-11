@@ -1,0 +1,9 @@
+StorePath: /nix/store/6xizqkp4bnhydwc7ihyqi93171gbj5n4-darwin-sdk-setup.bash
+URL: nar/0jrzg59r57xfqr04hcixvz0032pk3wdfpd1n581ac6isan6l03cf.nar
+Compression: none
+FileHash: sha256:0jrzg59r57xfqr04hcixvz0032pk3wdfpd1n581ac6isan6l03cf
+FileSize: 1024
+NarHash: sha256:0jrzg59r57xfqr04hcixvz0032pk3wdfpd1n581ac6isan6l03cf
+NarSize: 1024
+References: 
+CA: fixed:r:sha256:0jrzg59r57xfqr04hcixvz0032pk3wdfpd1n581ac6isan6l03cf

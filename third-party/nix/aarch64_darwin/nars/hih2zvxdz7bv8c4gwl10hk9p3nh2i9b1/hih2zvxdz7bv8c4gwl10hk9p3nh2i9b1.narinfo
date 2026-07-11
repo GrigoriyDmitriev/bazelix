@@ -1,0 +1,9 @@
+StorePath: /nix/store/hih2zvxdz7bv8c4gwl10hk9p3nh2i9b1-hello-output.drv
+URL: nar/0gbp9i5y36xqgc91w10pqsfc8njyiv2xyvhvalkfyxwhbh4as781.nar
+Compression: none
+FileHash: sha256:0gbp9i5y36xqgc91w10pqsfc8njyiv2xyvhvalkfyxwhbh4as781
+FileSize: 1912
+NarHash: sha256:0gbp9i5y36xqgc91w10pqsfc8njyiv2xyvhvalkfyxwhbh4as781
+NarSize: 1912
+References: 87sqj49g66k5yi1sf51mih5hf61cfb2q-bash-5.3p9.drv gsnnaglyb9vpvqcgw3i4czy3n892smms-hello-2.12.3.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh vm3i040rkmzzpxfl3b4p5gzqvc1ng5zb-stdenv-darwin.drv
+CA: text:sha256:00iib1dsfip2pqkf7n4if9nnjn939dd4bns10213djrsx5113c49

@@ -1,0 +1,9 @@
+StorePath: /nix/store/48mmmqibs3din0xihs6hsas1yi2daf4q-libresolv-93.drv
+URL: nar/10wv3wp331955cr40zp2rzkqmwpx7rxhaawcmrjc3h9cck2hr3n6.nar
+Compression: none
+FileHash: sha256:10wv3wp331955cr40zp2rzkqmwpx7rxhaawcmrjc3h9cck2hr3n6
+FileSize: 4528
+NarHash: sha256:10wv3wp331955cr40zp2rzkqmwpx7rxhaawcmrjc3h9cck2hr3n6
+NarSize: 4528
+References: 62n0lsgnpc3iffgkwc86f868nlz1xbjj-source.drv cr19qpgp51wdzr10y98648nj0s42ca8m-source.drv dlndvx0aywrawpwrw9c1fil91jn8p8kz-xcode-project-check-hook.drv dq7h7i68jfzj5xbdqfi1xxi10dxjwc3f-source.drv fadjxrf02sj3m3xrm2allfvgfkj9spkq-source.drv fh8zsjjqz743cs3grwb47y6x0d8v2361-meson.build.in g0x18zgydy1xyiwnyqirzlp68jddp0zq-source.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh p3zl5ikknwpx2kkfd7as38ch5hiix4jv-bootstrap-tools.drv qn1r0anhhgn6d4b3nrm1pd2asg2j5cdi-libresolv-deps-private-headers.drv r5vn3hvq58asq660qqxlshxvck6cvlki-ninja-1.13.2.drv rlx1api3brqd38xakyig1lmrpbriacwc-meson-1.10.2.drv shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh si5xi5adcpz9wkvcisix1g24s2b9ciiz-bootstrap-stage1-stdenv-darwin.drv
+CA: text:sha256:1m15v68j7npz09ijswrcr0n7k8mq4p3aiyrp71h85p357x1kklvf

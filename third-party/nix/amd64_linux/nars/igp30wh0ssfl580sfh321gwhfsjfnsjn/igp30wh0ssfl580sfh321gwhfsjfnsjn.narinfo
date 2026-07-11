@@ -1,0 +1,9 @@
+StorePath: /nix/store/igp30wh0ssfl580sfh321gwhfsjfnsjn-__raise.drv
+URL: nar/0rrijlwkda4j2fip4d4a7kn1g2jhzak59bsrzmbi2drwazgx4v0n.nar
+Compression: none
+FileHash: sha256:0rrijlwkda4j2fip4d4a7kn1g2jhzak59bsrzmbi2drwazgx4v0n
+FileSize: 1080
+NarHash: sha256:0rrijlwkda4j2fip4d4a7kn1g2jhzak59bsrzmbi2drwazgx4v0n
+NarSize: 1080
+References: as2v8bpjgrwp7mji129lcpbhs2w0805a-__raise-builder.drv pz3m6g7iabylyazm40p363y8795vybf9-mescc-tools-1.9.1.drv yjp7zwabw9xcm6g42736mbhlvcddw410-mescc-tools-extra-1.9.1.drv zlsfxdxsnzp1nzzw113avl2v0s5mgjpr-kaem-1.9.1.drv
+CA: text:sha256:0750qpfjdwn9wb1ik5gafrdj38ysyla1ndvdr2j02shq96x8h5jn

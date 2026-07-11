@@ -1,0 +1,9 @@
+StorePath: /nix/store/ma479p2ss57bs6afjmhhi1xg27vin41s-gcc-10.4.0.tar.xz.drv
+URL: nar/0jcm4m199x6pz0ax46j6p3a976k4z0zgidvjb94gkw3iyakhapga.nar
+Compression: none
+FileHash: sha256:0jcm4m199x6pz0ax46j6p3a976k4z0zgidvjb94gkw3iyakhapga
+FileSize: 848
+NarHash: sha256:0jcm4m199x6pz0ax46j6p3a976k4z0zgidvjb94gkw3iyakhapga
+NarSize: 848
+References: 
+CA: text:sha256:0fa0klfsbizj482gj60y4zdnjhp37cwl810585vk9j3ikscdpklj

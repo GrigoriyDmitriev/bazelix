@@ -1,0 +1,9 @@
+StorePath: /nix/store/r5vn3hvq58asq660qqxlshxvck6cvlki-ninja-1.13.2.drv
+URL: nar/0jl1jcdgigi29vz198r62fqvq2svsl9qvslq7z0i0g3lwsli63ax.nar
+Compression: none
+FileHash: sha256:0jl1jcdgigi29vz198r62fqvq2svsl9qvslq7z0i0g3lwsli63ax
+FileSize: 3640
+NarHash: sha256:0jl1jcdgigi29vz198r62fqvq2svsl9qvslq7z0i0g3lwsli63ax
+NarSize: 3640
+References: 8qcyzlciykvrjkzk4shfjjicxgnv2kfz-source.drv 9h0nl9zxc373ccn2amfps2w32kb03v2i-setup-hook.sh cvbnm50li5rsd1v8dnkszx0gr6xishh5-bootstrap-stage0-clang-wrapper-boot.drv f72kbf2mykji7nkyjfdrnym06ymy01c1-re2c-4.5.1.drv fw7yyzr7iby63y0qr5dl9j9y4538gb7z-0001-spawn-sh-instead-of-bin-sh.patch l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh p3zl5ikknwpx2kkfd7as38ch5hiix4jv-bootstrap-tools.drv qb7zamihb7ywsbk8cfqznqvj02057rbf-python3-3.13.13.drv r2r808hb2adsi967xbn9c6lz90x1gplr-install-shell-files.drv shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh si5xi5adcpz9wkvcisix1g24s2b9ciiz-bootstrap-stage1-stdenv-darwin.drv
+CA: text:sha256:0gqmvarx6r08lbzkzhgd5771y334237gniy6nqfvlxgpmzk4w7cy

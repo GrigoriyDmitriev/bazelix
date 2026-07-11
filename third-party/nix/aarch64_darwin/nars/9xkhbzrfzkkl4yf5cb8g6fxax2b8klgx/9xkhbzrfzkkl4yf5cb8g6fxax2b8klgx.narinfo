@@ -1,0 +1,9 @@
+StorePath: /nix/store/9xkhbzrfzkkl4yf5cb8g6fxax2b8klgx-trove_classifiers-2026.4.28.13.tar.gz.drv
+URL: nar/03dsldpd1wvdd1rmy6ayrnfm5ki9gwpm9clmaxwa0k9j3058cgws.nar
+Compression: none
+FileHash: sha256:03dsldpd1wvdd1rmy6ayrnfm5ki9gwpm9clmaxwa0k9j3058cgws
+FileSize: 3992
+NarHash: sha256:03dsldpd1wvdd1rmy6ayrnfm5ki9gwpm9clmaxwa0k9j3058cgws
+NarSize: 3992
+References: 2x42nh03jl983ym83xq1g0zx2aqyan0a-curl-8.20.0.drv 42irwap5c3jg2cr8gdycr91slhdw1rvi-mirrors-list.drv 87sqj49g66k5yi1sf51mih5hf61cfb2q-bash-5.3p9.drv hwnbm0fr95vv6fz8mzp78nhyjjdfqv8v-stdenv-darwin.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh vvlgjnnch92k53af32iwim3d7jdxai3y-builder.sh
+CA: text:sha256:0arilqxpbnckgx5wjarwa1drs0hipfcwqb1rjcbh3pk1zqhn80w2

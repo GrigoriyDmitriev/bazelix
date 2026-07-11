@@ -1,0 +1,9 @@
+StorePath: /nix/store/p51vwfqqg4mpcbx7clmc0ijdzh9j2x2m-0018-Use-STL-containers-instead-of-LLVM-containers.patch
+URL: nar/0l5p0n756a6r4giq9qsz943rb278glzihw0g9dz2m2s2jawipjd7.nar
+Compression: none
+FileHash: sha256:0l5p0n756a6r4giq9qsz943rb278glzihw0g9dz2m2s2jawipjd7
+FileSize: 1192
+NarHash: sha256:0l5p0n756a6r4giq9qsz943rb278glzihw0g9dz2m2s2jawipjd7
+NarSize: 1192
+References: 
+CA: fixed:r:sha256:0l5p0n756a6r4giq9qsz943rb278glzihw0g9dz2m2s2jawipjd7

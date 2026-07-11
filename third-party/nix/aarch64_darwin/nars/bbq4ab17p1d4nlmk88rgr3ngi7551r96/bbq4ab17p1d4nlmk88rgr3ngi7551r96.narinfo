@@ -1,0 +1,9 @@
+StorePath: /nix/store/bbq4ab17p1d4nlmk88rgr3ngi7551r96-meson.build.in
+URL: nar/0y99bla48pblbrg9vyji0l106gllza4hk1b28pr7agcih75fa8ic.nar
+Compression: none
+FileHash: sha256:0y99bla48pblbrg9vyji0l106gllza4hk1b28pr7agcih75fa8ic
+FileSize: 1144
+NarHash: sha256:0y99bla48pblbrg9vyji0l106gllza4hk1b28pr7agcih75fa8ic
+NarSize: 1144
+References: 
+CA: fixed:r:sha256:0y99bla48pblbrg9vyji0l106gllza4hk1b28pr7agcih75fa8ic

@@ -1,0 +1,9 @@
+StorePath: /nix/store/ssxs0kj7akqn4yjmin0y3j7gpr0kf0fk-catch_conflicts.py
+URL: nar/10f655nwdhlq26n700k2j3fj2ja6k77zzfmp6dw7kpilak6qf1m0.nar
+Compression: none
+FileHash: sha256:10f655nwdhlq26n700k2j3fj2ja6k77zzfmp6dw7kpilak6qf1m0
+FileSize: 3128
+NarHash: sha256:10f655nwdhlq26n700k2j3fj2ja6k77zzfmp6dw7kpilak6qf1m0
+NarSize: 3128
+References: 
+CA: fixed:r:sha256:10f655nwdhlq26n700k2j3fj2ja6k77zzfmp6dw7kpilak6qf1m0

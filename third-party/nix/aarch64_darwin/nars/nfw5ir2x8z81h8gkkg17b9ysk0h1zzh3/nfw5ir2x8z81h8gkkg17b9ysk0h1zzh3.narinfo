@@ -1,0 +1,9 @@
+StorePath: /nix/store/nfw5ir2x8z81h8gkkg17b9ysk0h1zzh3-0013-Set-the-version-string-in-the-build.patch
+URL: nar/1rpq8fn7fmhwky40h9c06kc49vgqmhq5zpi5rm9pxkq2bq4y0zzj.nar
+Compression: none
+FileHash: sha256:1rpq8fn7fmhwky40h9c06kc49vgqmhq5zpi5rm9pxkq2bq4y0zzj
+FileSize: 1200
+NarHash: sha256:1rpq8fn7fmhwky40h9c06kc49vgqmhq5zpi5rm9pxkq2bq4y0zzj
+NarSize: 1200
+References: 
+CA: fixed:r:sha256:1rpq8fn7fmhwky40h9c06kc49vgqmhq5zpi5rm9pxkq2bq4y0zzj

@@ -1,0 +1,9 @@
+StorePath: /nix/store/k62yhwjfg3hqpil1vlqpl8k11zs1lyyw-apple-sdk-14.4.drv
+URL: nar/0rm7adpv3vqy4z69p6n3agzxlakha7s2nn1ncqdvw09q2avqlskw.nar
+Compression: none
+FileHash: sha256:0rm7adpv3vqy4z69p6n3agzxlakha7s2nn1ncqdvw09q2avqlskw
+FileSize: 14232
+NarHash: sha256:0rm7adpv3vqy4z69p6n3agzxlakha7s2nn1ncqdvw09q2avqlskw
+NarSize: 14232
+References: 1r01a126xrp1jpqcaydaddsbc1b1agqf-sdk-hook.sh.drv 2gnfyq2gh1bzll52mygsdvvbv7x9yw40-macOS-SDK-14.4.drv 4j4l1gkzxsw1m4p014frf42bbzmza8zs-bash-5.3p9.drv 7pzpdmk3f88yp18kdlxi18s3fdjx6xix-jq-1.8.1.drv a7c1gdmvqa5p0m80mm9ncvnai8dacwqw-bootstrap-stage2-stdenv-darwin.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh ly3y159avx0qmjkh40f6gi0rzx0bc67s-llvm-21.1.8.drv shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh v9034cqc4h5bm10z4vz3n1q2n55grv5y-role.bash xsha8nwwl8l7hj4xs227sk0jpvp4fi5c-CoreSymbolication-0-unstable-2018-06-17.drv
+CA: text:sha256:0wi2fr63794hv3nxm13p2m4f5whg68qpbk0c3jc8lhdlgjg9yh1z

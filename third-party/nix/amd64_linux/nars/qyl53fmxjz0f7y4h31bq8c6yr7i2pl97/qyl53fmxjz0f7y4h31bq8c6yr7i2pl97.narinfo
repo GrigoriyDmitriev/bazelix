@@ -1,0 +1,9 @@
+StorePath: /nix/store/qyl53fmxjz0f7y4h31bq8c6yr7i2pl97-perl5.42.0-HTTP-Daemon-6.17.drv
+URL: nar/1zbvlsq9x247vs3rn9j5wysmqxd3rqb2nw0f7wqpb765zplmg5z7.nar
+Compression: none
+FileHash: sha256:1zbvlsq9x247vs3rn9j5wysmqxd3rqb2nw0f7wqpb765zplmg5z7
+FileSize: 3280
+NarHash: sha256:1zbvlsq9x247vs3rn9j5wysmqxd3rqb2nw0f7wqpb765zplmg5z7
+NarSize: 3280
+References: 119w10l5ic8izi6igxqpq0wdmccs9mbc-builder.sh 1ywk5h0lqy03v0v8hawxbpb3wq6m7270-perl5.42.0-Module-Build-0.4234.drv 32hsbj91fsx4f8ff3imjfx8aa99qrsr7-perl5.42.0-Module-Build-Tiny-0.047.drv 4yd1qh0kfi7zc5a2zvi3s2v47vq174lm-perl-5.42.0.drv g7p7rs03xah2w00a142hzas9h4fkwpck-bash-5.3p9.drv kz2sllm5q23bc5wb7k919lmasb9kgk61-perl5.42.0-HTTP-Message-6.45.drv l0x59a9gpwqh6rxxx2sxbl5nd72r4bc8-stdenv-linux.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh r07dskcpb1dy57sqj6j4i4zass38rn8q-HTTP-Daemon-6.17.tar.gz.drv ydkjy4w22hzgnn0drzhixpr2v4qycnsl-perl5.42.0-Test-Needs-0.002010.drv
+CA: text:sha256:01pc4qrif1rq7x0g8mbpcq2ag9l22l8ydhs05kqsy9sws4adcsvv

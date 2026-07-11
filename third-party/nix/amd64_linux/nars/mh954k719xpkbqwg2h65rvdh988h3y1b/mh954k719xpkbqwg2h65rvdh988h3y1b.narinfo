@@ -1,0 +1,9 @@
+StorePath: /nix/store/mh954k719xpkbqwg2h65rvdh988h3y1b-automake-1.16.5.drv
+URL: nar/07c0hq0r0m9hvrc669y927qkp1fm28synbgkpp6v2agp4c33q9fv.nar
+Compression: none
+FileHash: sha256:07c0hq0r0m9hvrc669y927qkp1fm28synbgkpp6v2agp4c33q9fv
+FileSize: 2424
+NarHash: sha256:07c0hq0r0m9hvrc669y927qkp1fm28synbgkpp6v2agp4c33q9fv
+NarSize: 2424
+References: 4cmjzk8yr6i5vls5d2050p653zzdvmvp-setup-hook.sh 4yd1qh0kfi7zc5a2zvi3s2v47vq174lm-perl-5.42.0.drv g7p7rs03xah2w00a142hzas9h4fkwpck-bash-5.3p9.drv l0x59a9gpwqh6rxxx2sxbl5nd72r4bc8-stdenv-linux.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh nbvvyd2hwj5w97dfdj1dn6zq7qxgdbf2-autoconf-2.73.drv sgppq7c6yjbjvwd02gmdnvjdldyvgf93-update-autotools-gnu-config-scripts-hook.drv shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh wns7ngl1405gw8rqmkisz1p2kq8qnf6g-automake-1.16.5.tar.xz.drv
+CA: text:sha256:0ljpc4i1gzrij6b01q9w6n992l3c6vcbi56prqwrnncg260142rh

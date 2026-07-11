@@ -1,0 +1,9 @@
+StorePath: /nix/store/l5s22qij435ycw3f6is0bwyf5m67fs7m-realpath.drv
+URL: nar/1z213pv3gbycd1qg0a1gf07sf24lfhvqv2jd9mlcsgvzfmiw2xnb.nar
+Compression: none
+FileHash: sha256:1z213pv3gbycd1qg0a1gf07sf24lfhvqv2jd9mlcsgvzfmiw2xnb
+FileSize: 1080
+NarHash: sha256:1z213pv3gbycd1qg0a1gf07sf24lfhvqv2jd9mlcsgvzfmiw2xnb
+NarSize: 1080
+References: pz3m6g7iabylyazm40p363y8795vybf9-mescc-tools-1.9.1.drv yjp7zwabw9xcm6g42736mbhlvcddw410-mescc-tools-extra-1.9.1.drv ymd4zqgir8lilx0q7l1djvgjp6v8cjyp-realpath-builder.drv zlsfxdxsnzp1nzzw113avl2v0s5mgjpr-kaem-1.9.1.drv
+CA: text:sha256:008m095w8wqjs5jgk4mic629i0jhrvxqhmvwi42bf04wd4b7qsfp

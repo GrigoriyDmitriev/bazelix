@@ -1,0 +1,9 @@
+StorePath: /nix/store/x4rc6l1hkkgqp9xibfc49vkl01sanywg-darwin-binary-paths.patch.drv
+URL: nar/1dcgipm8nph4jiqzfby8lqh323pc1x4r4napbha0y81nkmprk8h8.nar
+Compression: none
+FileHash: sha256:1dcgipm8nph4jiqzfby8lqh323pc1x4r4napbha0y81nkmprk8h8
+FileSize: 2936
+NarHash: sha256:1dcgipm8nph4jiqzfby8lqh323pc1x4r4napbha0y81nkmprk8h8
+NarSize: 2936
+References: 87sqj49g66k5yi1sf51mih5hf61cfb2q-bash-5.3p9.drv fdyrc6krlbndrcqn7s1d9lzlq8vs7r8b-DarwinTools-1.drv hwnbm0fr95vv6fz8mzp78nhyjjdfqv8v-stdenv-darwin.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh ng1qyn6yhh6gvcp4ikqk9j3gvqk5kg9n-darwin-binary-paths.patch shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh w9aw4d6551cj4z0jr6rq1psx43llfrjj-system_cmds-1039.drv
+CA: text:sha256:0vcqy9viyq02nm8fgm3k3ix3skabnkqzim2li7c3zkyxnj7z2j0b

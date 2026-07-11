@@ -1,0 +1,9 @@
+StorePath: /nix/store/46bpjwsba5nmf83qmsw8zgsvr0p3ssx9-001-fix-rpath.patch.drv
+URL: nar/1d90gpb6ls1ahi7ynqivrj2q6bxvhlrqkqb5spw2vzh38lg1cjbf.nar
+Compression: none
+FileHash: sha256:1d90gpb6ls1ahi7ynqivrj2q6bxvhlrqkqb5spw2vzh38lg1cjbf
+FileSize: 2336
+NarHash: sha256:1d90gpb6ls1ahi7ynqivrj2q6bxvhlrqkqb5spw2vzh38lg1cjbf
+NarSize: 2336
+References: 56lkv35h4hbjg79a5snyxm4rbvarh50i-001-fix-rpath.patch bxlz3hzl8k02rnxpgml6krqkrnpird91-stdenv-linux.drv g7p7rs03xah2w00a142hzas9h4fkwpck-bash-5.3p9.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh
+CA: text:sha256:1d7f39dvhl0ijyi97ps9w08yhd49byyx72g2m6pcgz3qh17kqaya

@@ -1,0 +1,9 @@
+StorePath: /nix/store/lpw1q2ska8qrwyc4fnwfb0iliklcygrv-bzip2-1.0.6.2-autoconfiscated.patch
+URL: nar/1mv21rq48i8sclljl0hnbyanaih3ffy4pgjxr641qh59v2plmdmv.nar
+Compression: none
+FileHash: sha256:1mv21rq48i8sclljl0hnbyanaih3ffy4pgjxr641qh59v2plmdmv
+FileSize: 12984
+NarHash: sha256:1mv21rq48i8sclljl0hnbyanaih3ffy4pgjxr641qh59v2plmdmv
+NarSize: 12984
+References: 
+CA: fixed:r:sha256:1mv21rq48i8sclljl0hnbyanaih3ffy4pgjxr641qh59v2plmdmv

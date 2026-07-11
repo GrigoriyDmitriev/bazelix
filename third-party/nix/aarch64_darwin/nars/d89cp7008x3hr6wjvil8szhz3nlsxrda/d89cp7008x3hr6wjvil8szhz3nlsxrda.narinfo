@@ -1,0 +1,9 @@
+StorePath: /nix/store/d89cp7008x3hr6wjvil8szhz3nlsxrda-01-cygwin.patch
+URL: nar/0ycwdqnjq1946607zax3n41nfjz58q4qv63wgk7wppy7sipg0cp0.nar
+Compression: none
+FileHash: sha256:0ycwdqnjq1946607zax3n41nfjz58q4qv63wgk7wppy7sipg0cp0
+FileSize: 816
+NarHash: sha256:0ycwdqnjq1946607zax3n41nfjz58q4qv63wgk7wppy7sipg0cp0
+NarSize: 816
+References: 
+CA: fixed:r:sha256:0ycwdqnjq1946607zax3n41nfjz58q4qv63wgk7wppy7sipg0cp0

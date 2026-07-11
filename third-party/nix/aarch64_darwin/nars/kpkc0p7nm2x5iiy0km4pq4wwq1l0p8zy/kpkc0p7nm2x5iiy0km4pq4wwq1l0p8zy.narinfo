@@ -1,0 +1,9 @@
+StorePath: /nix/store/kpkc0p7nm2x5iiy0km4pq4wwq1l0p8zy-0009-Add-useless-descriptions-to-AC_DEFINE.patch
+URL: nar/0nfc699ad8hq112838k8hg298shrb2dzc5r0lklr31l0zssjrfq8.nar
+Compression: none
+FileHash: sha256:0nfc699ad8hq112838k8hg298shrb2dzc5r0lklr31l0zssjrfq8
+FileSize: 3888
+NarHash: sha256:0nfc699ad8hq112838k8hg298shrb2dzc5r0lklr31l0zssjrfq8
+NarSize: 3888
+References: 
+CA: fixed:r:sha256:0nfc699ad8hq112838k8hg298shrb2dzc5r0lklr31l0zssjrfq8

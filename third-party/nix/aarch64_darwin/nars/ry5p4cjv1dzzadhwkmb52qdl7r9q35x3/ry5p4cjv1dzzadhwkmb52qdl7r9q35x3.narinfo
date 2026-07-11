@@ -1,0 +1,9 @@
+StorePath: /nix/store/ry5p4cjv1dzzadhwkmb52qdl7r9q35x3-unifdef-2.12.drv
+URL: nar/1ajd6ypcfzzd8wcj978vx9j9l2a0vchccd6caj97f722kjrscg8i.nar
+Compression: none
+FileHash: sha256:1ajd6ypcfzzd8wcj978vx9j9l2a0vchccd6caj97f722kjrscg8i
+FileSize: 2160
+NarHash: sha256:1ajd6ypcfzzd8wcj978vx9j9l2a0vchccd6caj97f722kjrscg8i
+NarSize: 2160
+References: ayjx2b7kmwprikiawk9pmccxvyy4sy4k-unifdef-2.12.tar.xz.drv hb0qizyzafw50kk7yc1fw5l1jmwvab9p-unifdef-fix-build-with-gcc15.patch l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh p3zl5ikknwpx2kkfd7as38ch5hiix4jv-bootstrap-tools.drv shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh si5xi5adcpz9wkvcisix1g24s2b9ciiz-bootstrap-stage1-stdenv-darwin.drv
+CA: text:sha256:1w5lwv604r1v6hn0l6y9h3285fxl1cn7djwfraggvsgs4kr1r2k4

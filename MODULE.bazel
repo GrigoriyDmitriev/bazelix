@@ -1,0 +1,13 @@
+# Bazel module for bazelix rules.
+module(
+    name = "bazelix",
+    version = "0.1.0",
+)
+
+bazel_dep(name = "platforms", version = "1.0.0")
+bazel_dep(name = "bazel_skylib", version = "1.7.1")
+
+nix_local_repository = use_repo_rule("//rules:nix.bzl", "nix_local_repository")
+nix_local_repository(name = "nix")
+
+register_toolchains("//toolchains:nix_toolchain_def")

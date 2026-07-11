@@ -1,0 +1,9 @@
+StorePath: /nix/store/7jd211p7jrrwnmzkhh09h7sk92s5vgir-perl5.42.0-HTTP-CookieJar-0.014.drv
+URL: nar/0g5ngp32zx1bzy1i259rf9z9r3m6x3vy7n16fr8hdjbhlzrsrfsg.nar
+Compression: none
+FileHash: sha256:0g5ngp32zx1bzy1i259rf9z9r3m6x3vy7n16fr8hdjbhlzrsrfsg
+FileSize: 2960
+NarHash: sha256:0g5ngp32zx1bzy1i259rf9z9r3m6x3vy7n16fr8hdjbhlzrsrfsg
+NarSize: 2960
+References: 119w10l5ic8izi6igxqpq0wdmccs9mbc-builder.sh 4yd1qh0kfi7zc5a2zvi3s2v47vq174lm-perl-5.42.0.drv 7avqmrpx9aiqicsbcz4iy960y92cs2dm-perl5.42.0-Test-Deep-1.204.drv a680w7yc1nhyd72yjp58zi46mgf6qhad-perl5.42.0-URI-5.21.drv g5v7jlynpyxinikypksslf9b5sl8102l-perl5.42.0-HTTP-Date-6.06.drv g7p7rs03xah2w00a142hzas9h4fkwpck-bash-5.3p9.drv kjvrbcilxb2yx0chmv0w6wz6mfsx0zkb-perl5.42.0-Test-Requires-0.11.drv l0x59a9gpwqh6rxxx2sxbl5nd72r4bc8-stdenv-linux.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh sihwmffzws2ykarpkzianmxaxwlwac5d-HTTP-CookieJar-0.014.tar.gz.drv
+CA: text:sha256:0gbdvwbfg3was8hcl83jrza302q3phkg38m3falbxaw0gxw0ja5d

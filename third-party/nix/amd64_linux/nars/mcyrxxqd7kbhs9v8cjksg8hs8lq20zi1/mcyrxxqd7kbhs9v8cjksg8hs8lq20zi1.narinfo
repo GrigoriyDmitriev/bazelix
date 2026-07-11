@@ -1,0 +1,9 @@
+StorePath: /nix/store/mcyrxxqd7kbhs9v8cjksg8hs8lq20zi1-boehm-gc-8.2.12.drv
+URL: nar/17nk38zz6iinw2ambdcpc9js4sb4fq9z4vcmaazg1aqyf8aydy69.nar
+Compression: none
+FileHash: sha256:17nk38zz6iinw2ambdcpc9js4sb4fq9z4vcmaazg1aqyf8aydy69
+FileSize: 2736
+NarHash: sha256:17nk38zz6iinw2ambdcpc9js4sb4fq9z4vcmaazg1aqyf8aydy69
+NarSize: 2736
+References: 3vj9l55cngv3jcfp4bdxnypfm79qgm0m-source.drv g7p7rs03xah2w00a142hzas9h4fkwpck-bash-5.3p9.drv jsmjmnb4ry9yysx3snavw80rq968a7d5-autoreconf-hook.drv l0x59a9gpwqh6rxxx2sxbl5nd72r4bc8-stdenv-linux.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh r989dk196nl9frhnfsa1lb7knhbyjxw6-separate-debug-info.sh shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh
+CA: text:sha256:0769bf3yfxs1mgzjbibwaj6qzv5bkr85sadzq7a22gd08c4nxg0x

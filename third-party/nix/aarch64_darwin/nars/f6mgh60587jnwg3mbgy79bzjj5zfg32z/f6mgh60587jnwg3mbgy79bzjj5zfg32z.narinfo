@@ -1,0 +1,9 @@
+StorePath: /nix/store/f6mgh60587jnwg3mbgy79bzjj5zfg32z-0001-Fix-build-issues-with-misc-redo_prebinding.c.patch
+URL: nar/1f0hk86bi97d8kya90kk3ci4q3ipaif21mpqx0a6q1fhdkf96m06.nar
+Compression: none
+FileHash: sha256:1f0hk86bi97d8kya90kk3ci4q3ipaif21mpqx0a6q1fhdkf96m06
+FileSize: 1712
+NarHash: sha256:1f0hk86bi97d8kya90kk3ci4q3ipaif21mpqx0a6q1fhdkf96m06
+NarSize: 1712
+References: 
+CA: fixed:r:sha256:1f0hk86bi97d8kya90kk3ci4q3ipaif21mpqx0a6q1fhdkf96m06

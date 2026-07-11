@@ -1,0 +1,9 @@
+StorePath: /nix/store/yirk7sw8fm6xr0mql3bi6b4pa0lzr09d-python-relax-deps-hook.drv
+URL: nar/0r41r7q5n8c6svbbr5p6v8grfgrcngh8v8j40p85l0zzr50zsc84.nar
+Compression: none
+FileHash: sha256:0r41r7q5n8c6svbbr5p6v8grfgrcngh8v8j40p85l0zzr50zsc84
+FileSize: 2744
+NarHash: sha256:0r41r7q5n8c6svbbr5p6v8grfgrcngh8v8j40p85l0zzr50zsc84
+NarSize: 2744
+References: 6p0qj8b2dydwhfmfs52nck68if9bc0yc-python3.13-wheel-0.46.1.drv 7pklannin3b2frkshrlrl4k4xm43xhzc-bootstrap-stage1-stdenv-darwin.drv g2bgl0dry6k4crmazzwn3s6870j00p1i-python-relax-deps-hook.sh l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh p3zl5ikknwpx2kkfd7as38ch5hiix4jv-bootstrap-tools.drv qb7zamihb7ywsbk8cfqznqvj02057rbf-python3-3.13.13.drv shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh
+CA: text:sha256:08d8zdrpx4agkkpnn06jjc500r5fwf4m7hdm1yxc46s9nrp9ys2i

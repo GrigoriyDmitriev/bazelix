@@ -1,0 +1,9 @@
+StorePath: /nix/store/scff6n77m9an0n7wzdm221b5diz0k4rj-kaem.hex2-1.9.1.drv
+URL: nar/13s705k0ibdapvv3j3ymlay8w36rkn5irb2kcz8hra29zj0vwhcl.nar
+Compression: none
+FileHash: sha256:13s705k0ibdapvv3j3ymlay8w36rkn5irb2kcz8hra29zj0vwhcl
+FileSize: 1272
+NarHash: sha256:13s705k0ibdapvv3j3ymlay8w36rkn5irb2kcz8hra29zj0vwhcl
+NarSize: 1272
+References: 2kbbzfsz1hzd21yj0h989s3z40cgrp58-stage0-posix-1.9.1-source.drv nqn9nizwqy5201zcv0jn5l7pnjm8i637-kaem-footer.M1-1.9.1.drv zf7smly23scq1jpgwy8lbv6vksd5si6b-M1-1.9.1.drv zp92khnxilvlvdha1wan9c8xh3ns7qsc-kaem.M1-1.9.1.drv
+CA: text:sha256:19vi8hf4kxfsdsaax1izl2x829f39wv3mnafbhpr2ayc2srgpv38

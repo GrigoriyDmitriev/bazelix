@@ -1,0 +1,9 @@
+StorePath: /nix/store/7snfrwmnxcppi47dbd8yasc7yr9h3h3l-0016-Add-dyldinfo-to-the-ld64-build.patch
+URL: nar/16vwm2ffjpfvb9r4cb8xzs50ppg3smf5y1ilgca9rnr1n7kc7m63.nar
+Compression: none
+FileHash: sha256:16vwm2ffjpfvb9r4cb8xzs50ppg3smf5y1ilgca9rnr1n7kc7m63
+FileSize: 984
+NarHash: sha256:16vwm2ffjpfvb9r4cb8xzs50ppg3smf5y1ilgca9rnr1n7kc7m63
+NarSize: 984
+References: 
+CA: fixed:r:sha256:16vwm2ffjpfvb9r4cb8xzs50ppg3smf5y1ilgca9rnr1n7kc7m63

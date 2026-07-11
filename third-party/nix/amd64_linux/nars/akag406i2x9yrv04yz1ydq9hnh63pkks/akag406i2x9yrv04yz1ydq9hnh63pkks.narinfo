@@ -1,0 +1,9 @@
+StorePath: /nix/store/akag406i2x9yrv04yz1ydq9hnh63pkks-zlib-1.3.2.tar.gz.drv
+URL: nar/12qjadk8jycvq4y0sbvd94drlikdcpix92gz5wya5w88yfh7biyj.nar
+Compression: none
+FileHash: sha256:12qjadk8jycvq4y0sbvd94drlikdcpix92gz5wya5w88yfh7biyj
+FileSize: 880
+NarHash: sha256:12qjadk8jycvq4y0sbvd94drlikdcpix92gz5wya5w88yfh7biyj
+NarSize: 880
+References: 
+CA: text:sha256:0ry7w7xahydwq7hsfq3imzm4wr0xdgrhmkjp0yg1g0q2gximywkh

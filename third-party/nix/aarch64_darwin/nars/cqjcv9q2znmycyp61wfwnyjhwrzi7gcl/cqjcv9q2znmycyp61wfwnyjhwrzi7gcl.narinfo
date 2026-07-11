@@ -1,0 +1,9 @@
+StorePath: /nix/store/cqjcv9q2znmycyp61wfwnyjhwrzi7gcl-automake-1.18.patch
+URL: nar/0xw54v5g8jz5ra160n3wrn2l12swc7764r4s9h3wa3pzwp12x03r.nar
+Compression: none
+FileHash: sha256:0xw54v5g8jz5ra160n3wrn2l12swc7764r4s9h3wa3pzwp12x03r
+FileSize: 544
+NarHash: sha256:0xw54v5g8jz5ra160n3wrn2l12swc7764r4s9h3wa3pzwp12x03r
+NarSize: 544
+References: 
+CA: fixed:r:sha256:0xw54v5g8jz5ra160n3wrn2l12swc7764r4s9h3wa3pzwp12x03r

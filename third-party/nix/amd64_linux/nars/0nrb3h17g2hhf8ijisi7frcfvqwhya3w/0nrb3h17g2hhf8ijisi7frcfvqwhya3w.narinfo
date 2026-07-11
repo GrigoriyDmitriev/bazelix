@@ -1,0 +1,9 @@
+StorePath: /nix/store/0nrb3h17g2hhf8ijisi7frcfvqwhya3w-coreutils-9.11.tar.xz.drv
+URL: nar/0xml1x4vkdkbzbfdwb6a3w9rn81nhwgy1717y62pwsds6ci9nb6a.nar
+Compression: none
+FileHash: sha256:0xml1x4vkdkbzbfdwb6a3w9rn81nhwgy1717y62pwsds6ci9nb6a
+FileSize: 864
+NarHash: sha256:0xml1x4vkdkbzbfdwb6a3w9rn81nhwgy1717y62pwsds6ci9nb6a
+NarSize: 864
+References: 
+CA: text:sha256:027lgh3j615vi5vsb4l5vgsdm9g25s66h8lydlg1c848zv761agx

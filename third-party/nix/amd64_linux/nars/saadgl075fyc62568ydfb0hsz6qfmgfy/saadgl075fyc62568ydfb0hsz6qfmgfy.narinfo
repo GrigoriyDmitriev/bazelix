@@ -1,0 +1,9 @@
+StorePath: /nix/store/saadgl075fyc62568ydfb0hsz6qfmgfy-proctab.c
+URL: nar/087y6mjinp2i9zsj6xxsmfk85gnpyw375b8ccs625v09lb9w26sy.nar
+Compression: none
+FileHash: sha256:087y6mjinp2i9zsj6xxsmfk85gnpyw375b8ccs625v09lb9w26sy
+FileSize: 5912
+NarHash: sha256:087y6mjinp2i9zsj6xxsmfk85gnpyw375b8ccs625v09lb9w26sy
+NarSize: 5912
+References: 
+CA: fixed:r:sha256:087y6mjinp2i9zsj6xxsmfk85gnpyw375b8ccs625v09lb9w26sy

@@ -1,0 +1,9 @@
+StorePath: /nix/store/8kjv19935p9x0xwlnxig424r5xb9nb1a-gnused-4.9.drv
+URL: nar/09lpbkc4anyx9qni6cxlfqmzrc7j1q8blxz6dlnbzcy33vlsz9rh.nar
+Compression: none
+FileHash: sha256:09lpbkc4anyx9qni6cxlfqmzrc7j1q8blxz6dlnbzcy33vlsz9rh
+FileSize: 2488
+NarHash: sha256:09lpbkc4anyx9qni6cxlfqmzrc7j1q8blxz6dlnbzcy33vlsz9rh
+NarSize: 2488
+References: d998mvilhj9vfxaa1gq2l2bx8lvsw6vy-sed-4.9.tar.xz.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh lahdr6z387ssb9pvjixvdzf8866b549l-perl-5.42.0.drv p3zl5ikknwpx2kkfd7as38ch5hiix4jv-bootstrap-tools.drv rmzqag2z1khmp2d37fs383xra38k85qc-update-autotools-gnu-config-scripts-hook.drv shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh si5xi5adcpz9wkvcisix1g24s2b9ciiz-bootstrap-stage1-stdenv-darwin.drv
+CA: text:sha256:1nfbv2hqn6j4k1gnwwnbh2781sm1kkkbspmbsy0kl4h0m9r5mz6i

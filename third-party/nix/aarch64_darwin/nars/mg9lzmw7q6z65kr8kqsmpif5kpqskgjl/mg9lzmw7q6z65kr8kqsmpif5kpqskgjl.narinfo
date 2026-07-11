@@ -1,0 +1,9 @@
+StorePath: /nix/store/mg9lzmw7q6z65kr8kqsmpif5kpqskgjl-curl-8.20.0.drv
+URL: nar/1qnlsym458vhx1lpbgw2qjg6fr9jd007z5rih858pblm8pb6z0qh.nar
+Compression: none
+FileHash: sha256:1qnlsym458vhx1lpbgw2qjg6fr9jd007z5rih858pblm8pb6z0qh
+FileSize: 6296
+NarHash: sha256:1qnlsym458vhx1lpbgw2qjg6fr9jd007z5rih858pblm8pb6z0qh
+NarSize: 6296
+References: 03wl7flr4xwydp7kkr4n4qjr6n8292am-libpsl-0.21.5.drv 0c6qppj55m3c4m2gcg36sfgr08iyj91i-fix-wakeup-consumption.patch 1pkpsv1c2kb5dv2zr9q1x8xncma0rcj9-curl-8.20.0.tar.xz.drv 26cxr2dcrx4nj5kh2a2fvymnznrm6pss-brotli-1.2.0.drv 2ya20lcqizdngsg0x61d6fwv4c4h0pr6-nghttp2-1.69.0.drv 3vjmwgj5c8bsd50x001l5i5j3p62vpbi-perl-5.42.0.drv 5pq4fy6cjph4a5l2qx6wi3fkwk7qa368-libidn2-2.3.8.drv 87sqj49g66k5yi1sf51mih5hf61cfb2q-bash-5.3p9.drv 9w4p1fvx3rv4xpq05q2slw0709bz2y7f-zstd-1.5.7.drv bnmsh866s3mg80jsqj8i3glqh1lanwk6-krb5-1.22.2.drv hgfmcqfq0jmdf5vwmjg1l9qgdhbyiyms-pkg-config-wrapper-0.29.2.drv hv2vcmspya5jkdjbvrlkkpr9h6s1igjv-openssl-3.6.2.drv jh123xmwjdph94a28xpyd9451vinvryd-libssh2-1.11.1.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh m6vy5dw3cw56xz82p8angdj9z52b46m6-zlib-1.3.2.drv mrdv7hw3sjb6305jbcdah3skjn66hvnq-ngtcp2-1.22.1.drv shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh vm3i040rkmzzpxfl3b4p5gzqvc1ng5zb-stdenv-darwin.drv z6c3qh5bh4fzka59kdcc6srgdz29zmnk-nghttp3-1.15.0.drv
+CA: text:sha256:0aplhhllqngmlc1cssmk47qrkaqnyzfh0sd626l33wbxf1wad835

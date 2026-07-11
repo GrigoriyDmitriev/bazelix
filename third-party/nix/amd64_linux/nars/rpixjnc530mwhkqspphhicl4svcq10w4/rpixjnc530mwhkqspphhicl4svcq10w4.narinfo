@@ -1,0 +1,9 @@
+StorePath: /nix/store/rpixjnc530mwhkqspphhicl4svcq10w4-rename.drv
+URL: nar/0743dvk8fh53b427dvj702q9i0swm3wqys6n5gavi2dh0xhnja32.nar
+Compression: none
+FileHash: sha256:0743dvk8fh53b427dvj702q9i0swm3wqys6n5gavi2dh0xhnja32
+FileSize: 1072
+NarHash: sha256:0743dvk8fh53b427dvj702q9i0swm3wqys6n5gavi2dh0xhnja32
+NarSize: 1072
+References: 07f6ncaqrcmwjki20pq4y0v1cf31zbz7-rename-builder.drv pz3m6g7iabylyazm40p363y8795vybf9-mescc-tools-1.9.1.drv yjp7zwabw9xcm6g42736mbhlvcddw410-mescc-tools-extra-1.9.1.drv zlsfxdxsnzp1nzzw113avl2v0s5mgjpr-kaem-1.9.1.drv
+CA: text:sha256:1ibfcm0nkcdfx2adhhjdiriywj6w8gnl1msrdbry2vc7cf05ymml

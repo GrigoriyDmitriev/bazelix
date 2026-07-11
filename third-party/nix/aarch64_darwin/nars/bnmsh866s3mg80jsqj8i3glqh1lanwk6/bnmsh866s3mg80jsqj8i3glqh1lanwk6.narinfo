@@ -1,0 +1,9 @@
+StorePath: /nix/store/bnmsh866s3mg80jsqj8i3glqh1lanwk6-krb5-1.22.2.drv
+URL: nar/19c6r1g106nshvyd1m4vc9shlm5r9d134jc0rmy7sbwsimsk9pwh.nar
+Compression: none
+FileHash: sha256:19c6r1g106nshvyd1m4vc9shlm5r9d134jc0rmy7sbwsimsk9pwh
+FileSize: 4712
+NarHash: sha256:19c6r1g106nshvyd1m4vc9shlm5r9d134jc0rmy7sbwsimsk9pwh
+NarSize: 4712
+References: 2i1w0fsxwyff378p4pabvmj0mn52d25i-CVE-2026-40355-and-CVE-2026-40356.patch 3ayflwlj40z8j3spca19l01kna34ivr0-byacc-20241231.drv 3vjmwgj5c8bsd50x001l5i5j3p62vpbi-perl-5.42.0.drv 5wanc10yqgygrqmfjdxqsi2vb7vgkysa-libedit-20251016-3.1.drv 80c1bwqn3d444xaawvbcg3k13cxzscq2-krb5-1.22.2.tar.gz.drv 87sqj49g66k5yi1sf51mih5hf61cfb2q-bash-5.3p9.drv hgfmcqfq0jmdf5vwmjg1l9qgdhbyiyms-pkg-config-wrapper-0.29.2.drv hv2vcmspya5jkdjbvrlkkpr9h6s1igjv-openssl-3.6.2.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh lmvxfbakyg34i5y8khki7khqha1ibgm7-bootstrap_cmds-138.drv shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh vm3i040rkmzzpxfl3b4p5gzqvc1ng5zb-stdenv-darwin.drv
+CA: text:sha256:03j7zjqw90lfgyxk6bbqdfkbyqz4raj7qhnkqi1h2f16nbi9yfq0

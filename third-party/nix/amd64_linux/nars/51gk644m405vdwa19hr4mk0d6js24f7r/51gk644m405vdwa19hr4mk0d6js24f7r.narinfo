@@ -1,0 +1,9 @@
+StorePath: /nix/store/51gk644m405vdwa19hr4mk0d6js24f7r-perl5.42.0-gettext-1.07.drv
+URL: nar/04aydfcqip2w0w436zlmjkf952dl8kynbqb1pcdn8s3wm69z50c0.nar
+Compression: none
+FileHash: sha256:04aydfcqip2w0w436zlmjkf952dl8kynbqb1pcdn8s3wm69z50c0
+FileSize: 2424
+NarHash: sha256:04aydfcqip2w0w436zlmjkf952dl8kynbqb1pcdn8s3wm69z50c0
+NarSize: 2424
+References: 0r9m2h4d0snhr2b0y0g7gi4xnyn4c2fx-gettext-1.07.tar.gz.drv 119w10l5ic8izi6igxqpq0wdmccs9mbc-builder.sh 4yd1qh0kfi7zc5a2zvi3s2v47vq174lm-perl-5.42.0.drv g7p7rs03xah2w00a142hzas9h4fkwpck-bash-5.3p9.drv l0x59a9gpwqh6rxxx2sxbl5nd72r4bc8-stdenv-linux.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh vlyzhn7cj2w0ckcdvfaaim5i7rrsflp5-gettext-1.0.drv
+CA: text:sha256:1zx6ckawqdmc1fc0zkz0a8xqfmfjjlvi9czs33mv1kd5l7p7d443

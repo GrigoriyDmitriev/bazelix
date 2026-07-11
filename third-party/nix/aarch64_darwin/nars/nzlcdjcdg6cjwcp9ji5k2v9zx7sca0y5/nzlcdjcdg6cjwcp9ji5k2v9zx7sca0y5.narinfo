@@ -1,0 +1,9 @@
+StorePath: /nix/store/nzlcdjcdg6cjwcp9ji5k2v9zx7sca0y5-0021-Support-text-based-stubs-with-compatible-architectur.patch
+URL: nar/1lvraay1i4xdl3giphicjcpdn1pjh2vnrn3wzaah17pp6y5f7njr.nar
+Compression: none
+FileHash: sha256:1lvraay1i4xdl3giphicjcpdn1pjh2vnrn3wzaah17pp6y5f7njr
+FileSize: 1256
+NarHash: sha256:1lvraay1i4xdl3giphicjcpdn1pjh2vnrn3wzaah17pp6y5f7njr
+NarSize: 1256
+References: 
+CA: fixed:r:sha256:1lvraay1i4xdl3giphicjcpdn1pjh2vnrn3wzaah17pp6y5f7njr

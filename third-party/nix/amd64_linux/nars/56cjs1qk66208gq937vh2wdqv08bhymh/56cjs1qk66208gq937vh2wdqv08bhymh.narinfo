@@ -1,0 +1,9 @@
+StorePath: /nix/store/56cjs1qk66208gq937vh2wdqv08bhymh-script-fix-memory-leaks.patch.drv
+URL: nar/00p4vnqcdfsis9dzrmrk7ipqm6lv89svf7vgn7vggi4fiw6sx3sl.nar
+Compression: none
+FileHash: sha256:00p4vnqcdfsis9dzrmrk7ipqm6lv89svf7vgn7vggi4fiw6sx3sl
+FileSize: 960
+NarHash: sha256:00p4vnqcdfsis9dzrmrk7ipqm6lv89svf7vgn7vggi4fiw6sx3sl
+NarSize: 960
+References: 
+CA: text:sha256:1vzpbf430mgmyhl4fjp81zy11vgymn1lp6dnv09ls7gl4zj3hwdl

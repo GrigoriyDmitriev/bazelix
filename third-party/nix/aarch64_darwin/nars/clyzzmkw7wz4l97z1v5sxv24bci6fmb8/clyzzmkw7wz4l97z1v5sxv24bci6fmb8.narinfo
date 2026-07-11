@@ -1,0 +1,9 @@
+StorePath: /nix/store/clyzzmkw7wz4l97z1v5sxv24bci6fmb8-python-runtime-deps-check-hook.sh.drv
+URL: nar/073fqwnl056rsysbifdwm11s98qz5jf7hzbrs4rf6j48j7yz6vvb.nar
+Compression: none
+FileHash: sha256:073fqwnl056rsysbifdwm11s98qz5jf7hzbrs4rf6j48j7yz6vvb
+FileSize: 2968
+NarHash: sha256:073fqwnl056rsysbifdwm11s98qz5jf7hzbrs4rf6j48j7yz6vvb
+NarSize: 2968
+References: 3fqlfqqb53qif2b17005n2qvkjq5d8v8-python-runtime-deps-check-hook.py 7pklannin3b2frkshrlrl4k4xm43xhzc-bootstrap-stage1-stdenv-darwin.drv ggi0yb4v4v08pm2nim0hd7ccw0d1i9ip-python-runtime-deps-check-hook.sh l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh p3zl5ikknwpx2kkfd7as38ch5hiix4jv-bootstrap-tools.drv qb7zamihb7ywsbk8cfqznqvj02057rbf-python3-3.13.13.drv qcc8q9d5mafq1zyz3dc082ry2q5g13bl-python3.13-packaging-26.1.drv shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh
+CA: text:sha256:01zx6xks789azs5fwpkgm3xp43f6km2pddpzdswqav8vj86hmwy1

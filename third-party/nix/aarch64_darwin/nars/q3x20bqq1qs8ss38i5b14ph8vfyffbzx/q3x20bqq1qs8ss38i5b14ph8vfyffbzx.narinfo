@@ -1,0 +1,9 @@
+StorePath: /nix/store/q3x20bqq1qs8ss38i5b14ph8vfyffbzx-python3.13-hatchling-1.29.0.drv
+URL: nar/1zwsnz80c0g1iqi53078iicc047al62zfcgmc43v2rm6nfj1wvgf.nar
+Compression: none
+FileHash: sha256:1zwsnz80c0g1iqi53078iicc047al62zfcgmc43v2rm6nfj1wvgf
+FileSize: 5296
+NarHash: sha256:1zwsnz80c0g1iqi53078iicc047al62zfcgmc43v2rm6nfj1wvgf
+NarSize: 5296
+References: 26z8pzry96y9c1vk7xyic0h1padg60y4-ensure-newer-sources-hook.drv 2nrs7vazp8dnr6fnm878y5ssr6gcndmz-python-output-dist-hook.drv 3pbzcbi4x9z316r0dqhz5pgnblv95cad-python3.13-trove-classifiers-2026.4.28.13.drv 55sy5n7fcxjcmy592p4pc91599kqybz7-python3.13-editables-0.5.drv 5jk9rf6jdj3psbfmjrznzsrzj6xlw6x3-wrap-python-hook.drv 7i48lzh0732m2cz0pidikfkmvxa69vv2-python-runtime-deps-check-hook.sh.drv 87sqj49g66k5yi1sf51mih5hf61cfb2q-bash-5.3p9.drv 9yq212m15lyqpzqa5g2wzk1x3bi8v0r2-python-catch-conflicts-hook.drv bdf5f0j4w38cs6c784aw0valj2bvy7nz-pypa-build-hook.sh.drv ffz1bwjdzglryqx0pn3jngal4bz66xfh-python3-3.13.13.drv fppqrh9bclfj6sbxdzdp5ylih0ddai8d-hatchling-1.29.0.tar.gz.drv jb19gvqdpbij0p1swzpzvkdypx5s1wk7-python-imports-check-hook.sh.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh nzjb7qwxac6nchi9v7z6wym2bx47ay07-python3.13-packaging-26.1.drv pg6qgsws53pqbx3qccn5nnw6lvf4cxqp-python3.13-pluggy-1.6.0.drv r05zc57qq16yp2k4y08xm13iapb9cs3p-python3.13-pathspec-1.0.4.drv shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh vm3i040rkmzzpxfl3b4p5gzqvc1ng5zb-stdenv-darwin.drv wmx260j1fnsx6i642sl8yjjpry3rxahp-pypa-install-hook.drv wr4nyd2177014p3l9hssjm27vl30apzn-python-remove-tests-dir-hook.drv y9i1967wgrb91ibmrjqji5l5z807kzlc-python-namespaces-hook.sh.drv yia52hgzi01w89wdiy26qswbhkccizjv-python-remove-bin-bytecode-hook.drv
+CA: text:sha256:1ixw0s66fxh8a1ijrrkp8npafcnaxpfj3hkmzyjv2p2nab4r1f0h

@@ -1,0 +1,9 @@
+StorePath: /nix/store/lzmh114j4j8q5xlbh4z20sfk148j0spy-man-db-2.13.1.drv
+URL: nar/19r6nmvc7jdlaych72v1c6vjcpbv23wwinv9pivyckxvbxyqscys.nar
+Compression: none
+FileHash: sha256:19r6nmvc7jdlaych72v1c6vjcpbv23wwinv9pivyckxvbxyqscys
+FileSize: 5760
+NarHash: sha256:19r6nmvc7jdlaych72v1c6vjcpbv23wwinv9pivyckxvbxyqscys
+NarSize: 5760
+References: 2lsjj0s19h36j608bzsjp7s0z54jhlq2-source.drv 3agcd666pkq8bizznsk490qz88m2ja0v-groff-1.24.1.drv 426mziy0yn9wijy39xhacyajjnbqdngr-make-shell-wrapper-hook.drv 5akrq0li1rniv47m6lnw9sdq2g8wnq8a-libtool-2.5.4.drv 7mq8skw5qdwpypgy5jcci2qxvhmslnvm-pkg-config-wrapper-0.29.2.drv avx2irfzb90ja3h4z1ckrxn8qf6wr8ad-gnulib-20241001.drv c8d7w91ijiiybnd1vjf5sjz7cjh0ys44-gzip-1.14.drv g7p7rs03xah2w00a142hzas9h4fkwpck-bash-5.3p9.drv iw3z02isb0szr1rgl831nmq6nklnk2rs-flex-2.6.4.drv jpznnnk3yi0v85f3fx1b0giqnyrfvsml-glibc-iconv-2.42.drv jvjcrks09a1dgfl2wkdmv1cfibi6a3j1-libpipeline-1.5.8.drv l0x59a9gpwqh6rxxx2sxbl5nd72r4bc8-stdenv-linux.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh lbhbg7ijl1cyrp0302c1mf4w9npbvi0s-automake-1.18.1.drv lh22l9xs424zlfz9zni2g0c7249iv7wd-zstd-1.5.7.drv nbvvyd2hwj5w97dfdj1dn6zq7qxgdbf2-autoconf-2.73.drv p4m9shlpsqrvir464livcdni0y32ah3f-systemwide-man-db-conf.patch shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh vlyzhn7cj2w0ckcdvfaaim5i7rrsflp5-gettext-1.0.drv xxrmd8lv44p9i2qkjmvkiz58qsgmik6i-util-linux-minimal-2.42.drv y86p1zmkfigzvr0xqy6dqn1sazi17j6b-gdbm-1.26.drv
+CA: text:sha256:1fd84rflkiqsz7p2ph6025zhi174wnxwc7z793zh1gm80b5al89q

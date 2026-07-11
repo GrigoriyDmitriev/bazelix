@@ -1,0 +1,9 @@
+StorePath: /nix/store/4x1l3vi4j5045bmmdww4ra1g6v6mmwkl-make-wrapper.sh
+URL: nar/0m745i9fk5g773mkbgy2siajxmkvr56l6q4bvwwxbvf7lhsk7c92.nar
+Compression: none
+FileHash: sha256:0m745i9fk5g773mkbgy2siajxmkvr56l6q4bvwwxbvf7lhsk7c92
+FileSize: 9960
+NarHash: sha256:0m745i9fk5g773mkbgy2siajxmkvr56l6q4bvwwxbvf7lhsk7c92
+NarSize: 9960
+References: 
+CA: fixed:r:sha256:0m745i9fk5g773mkbgy2siajxmkvr56l6q4bvwwxbvf7lhsk7c92

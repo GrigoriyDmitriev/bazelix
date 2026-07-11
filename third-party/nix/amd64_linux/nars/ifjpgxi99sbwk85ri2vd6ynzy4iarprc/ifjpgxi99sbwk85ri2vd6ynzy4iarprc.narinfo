@@ -1,0 +1,9 @@
+StorePath: /nix/store/ifjpgxi99sbwk85ri2vd6ynzy4iarprc-HTML-Parser-3.81.tar.gz.drv
+URL: nar/1lrdf6j66hfv5m2aq9w4zvn9lalsym602dnhp85gz1f1n10r83sy.nar
+Compression: none
+FileHash: sha256:1lrdf6j66hfv5m2aq9w4zvn9lalsym602dnhp85gz1f1n10r83sy
+FileSize: 3640
+NarHash: sha256:1lrdf6j66hfv5m2aq9w4zvn9lalsym602dnhp85gz1f1n10r83sy
+NarSize: 3640
+References: bxlz3hzl8k02rnxpgml6krqkrnpird91-stdenv-linux.drv dmlz8q7zbs07dsmk8b5h55y8j1wjlap4-mirrors-list.drv g7p7rs03xah2w00a142hzas9h4fkwpck-bash-5.3p9.drv gsp9c4c01sf6zqhv5qmrxwa2ch3v6rw4-curl-8.20.0.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh vvlgjnnch92k53af32iwim3d7jdxai3y-builder.sh
+CA: text:sha256:06kcf0myipincqm6c1r2alr7kz3kn82cnp084gx79nv4q3grv84d

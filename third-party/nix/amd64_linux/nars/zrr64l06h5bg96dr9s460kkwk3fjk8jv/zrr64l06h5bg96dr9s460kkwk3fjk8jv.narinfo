@@ -1,0 +1,9 @@
+StorePath: /nix/store/zrr64l06h5bg96dr9s460kkwk3fjk8jv-reader-builder.drv
+URL: nar/18y54z6rja9h06jdzq12vbq3c78051v3inkz851qh109kgz5zfsh.nar
+Compression: none
+FileHash: sha256:18y54z6rja9h06jdzq12vbq3c78051v3inkz851qh109kgz5zfsh
+FileSize: 1512
+NarHash: sha256:18y54z6rja9h06jdzq12vbq3c78051v3inkz851qh109kgz5zfsh
+NarSize: 1512
+References: h6pi2cyw7j5liy0fbzq8i1ippcqwdjd3-mes-src-0.27.1.drv m48r7nsm8wgjy69jg442vc7jjdfmcnl7-write-text-file.kaem yjp7zwabw9xcm6g42736mbhlvcddw410-mescc-tools-extra-1.9.1.drv zlsfxdxsnzp1nzzw113avl2v0s5mgjpr-kaem-1.9.1.drv
+CA: text:sha256:0y85y7vr01qk6i8d2hib0ry1k347gz6hzfvfd06v641fjv0bkmbq

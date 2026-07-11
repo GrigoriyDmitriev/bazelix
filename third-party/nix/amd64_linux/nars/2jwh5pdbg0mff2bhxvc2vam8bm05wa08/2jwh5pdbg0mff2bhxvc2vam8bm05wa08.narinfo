@@ -1,0 +1,9 @@
+StorePath: /nix/store/2jwh5pdbg0mff2bhxvc2vam8bm05wa08-catm-1.9.1.drv
+URL: nar/1jg7cjp3c94gwflv9zjrfrpcy3i633l1azi0h1w0fvcdk9zbpsh5.nar
+Compression: none
+FileHash: sha256:1jg7cjp3c94gwflv9zjrfrpcy3i633l1azi0h1w0fvcdk9zbpsh5
+FileSize: 800
+NarHash: sha256:1jg7cjp3c94gwflv9zjrfrpcy3i633l1azi0h1w0fvcdk9zbpsh5
+NarSize: 800
+References: 2kbbzfsz1hzd21yj0h989s3z40cgrp58-stage0-posix-1.9.1-source.drv rxpmjxrz1xnr2pkamsa59afl929cj57k-hex2-1.9.1.drv
+CA: text:sha256:0dha43qwjwx781az1r6mspmd9wms4yr4rcixr2p4lbw5cwdpiwvy

@@ -1,0 +1,9 @@
+StorePath: /nix/store/0rjn4fs706rp2zf5xfyycf1pfqnkjmgg-linux-6.5.6.tar.xz.drv
+URL: nar/0rxynl5x6hvnjd2dbx3sdj3d8kcdyglqy90q0rd01ng36963cm8q.nar
+Compression: none
+FileHash: sha256:0rxynl5x6hvnjd2dbx3sdj3d8kcdyglqy90q0rd01ng36963cm8q
+FileSize: 864
+NarHash: sha256:0rxynl5x6hvnjd2dbx3sdj3d8kcdyglqy90q0rd01ng36963cm8q
+NarSize: 864
+References: 
+CA: text:sha256:1kqg8fz4g9a763mi5pfq1cmfm70nzqyiwbxwpiavv2wk7s6zhi0l

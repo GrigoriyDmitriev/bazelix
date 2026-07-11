@@ -1,0 +1,9 @@
+StorePath: /nix/store/5sq339xgg1yq8risiy1b6kq4wlrf8va3-0004-enable-cross-compilation.patch
+URL: nar/19f6nfw238byhgwivshpbaakzhz2yagr5y32f48jjafd64q90rpz.nar
+Compression: none
+FileHash: sha256:19f6nfw238byhgwivshpbaakzhz2yagr5y32f48jjafd64q90rpz
+FileSize: 6760
+NarHash: sha256:19f6nfw238byhgwivshpbaakzhz2yagr5y32f48jjafd64q90rpz
+NarSize: 6760
+References: 
+CA: fixed:r:sha256:19f6nfw238byhgwivshpbaakzhz2yagr5y32f48jjafd64q90rpz

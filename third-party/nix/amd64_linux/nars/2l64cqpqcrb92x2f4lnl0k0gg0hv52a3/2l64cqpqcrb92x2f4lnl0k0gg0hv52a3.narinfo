@@ -1,0 +1,9 @@
+StorePath: /nix/store/2l64cqpqcrb92x2f4lnl0k0gg0hv52a3-tcc-empty-ar.patch
+URL: nar/0cfya5qlk4f57y0jmb18z99h2m39j15202sscrxa1q432k901bc4.nar
+Compression: none
+FileHash: sha256:0cfya5qlk4f57y0jmb18z99h2m39j15202sscrxa1q432k901bc4
+FileSize: 320
+NarHash: sha256:0cfya5qlk4f57y0jmb18z99h2m39j15202sscrxa1q432k901bc4
+NarSize: 320
+References: 
+CA: fixed:r:sha256:0cfya5qlk4f57y0jmb18z99h2m39j15202sscrxa1q432k901bc4

@@ -1,0 +1,9 @@
+StorePath: /nix/store/pxxi73ah5w9h8987s2fdwspybf6jabvh-grep-2.4.tar.gz.drv
+URL: nar/1i8wk8cn3ljb0k2h791is9pzry7phlrnjshb62r1lg2g0dvv3cz8.nar
+Compression: none
+FileHash: sha256:1i8wk8cn3ljb0k2h791is9pzry7phlrnjshb62r1lg2g0dvv3cz8
+FileSize: 824
+NarHash: sha256:1i8wk8cn3ljb0k2h791is9pzry7phlrnjshb62r1lg2g0dvv3cz8
+NarSize: 824
+References: 
+CA: text:sha256:17nmnrybihzsgg5ny8b9ixw43r0zm4x7m4845s7gisyjdcv3z9ik

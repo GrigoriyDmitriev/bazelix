@@ -1,0 +1,9 @@
+StorePath: /nix/store/rvcb8pzv5f8ax35ggc1hdk2vh5n6fq25-gzip-1.2.4.tar.gz.drv
+URL: nar/0w4a584rszk8ai6i63jc8dr48y5nga3f2znc0jinsi4cn6zxsm5l.nar
+Compression: none
+FileHash: sha256:0w4a584rszk8ai6i63jc8dr48y5nga3f2znc0jinsi4cn6zxsm5l
+FileSize: 840
+NarHash: sha256:0w4a584rszk8ai6i63jc8dr48y5nga3f2znc0jinsi4cn6zxsm5l
+NarSize: 840
+References: 
+CA: text:sha256:14ljj18kfw4gg9vkqrmlhjkz2ngk4yqkal2ja21f5hf5gfig4p1s

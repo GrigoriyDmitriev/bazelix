@@ -1,0 +1,9 @@
+StorePath: /nix/store/59h75001a3qznnqjbxadn0isbxc4ipxq-libxslt-1.1.45.drv
+URL: nar/1axndpz83sap9sq8dh6s3d665913czwbf2v88431b24g5babqn3c.nar
+Compression: none
+FileHash: sha256:1axndpz83sap9sq8dh6s3d665913czwbf2v88431b24g5babqn3c
+FileSize: 3744
+NarHash: sha256:1axndpz83sap9sq8dh6s3d665913czwbf2v88431b24g5babqn3c
+NarSize: 3744
+References: 0vwh9awgi3v5s68mbx60b462cd1hfskj-libxslt-1.1.45.tar.xz.drv 87sqj49g66k5yi1sf51mih5hf61cfb2q-bash-5.3p9.drv 9nck30zg0dni9apxf0k8xz77j4naz6y8-gettext-1.0.drv csz6pb79ig0901195svb0d83m7j7sv9f-libxml2-2.15.3.drv hgfmcqfq0jmdf5vwmjg1l9qgdhbyiyms-pkg-config-wrapper-0.29.2.drv id4ng0365zcsav1lx4zh7q3bdqgw0vnh-77-Use-a-dedicated-node-type-to-maintain-the-list-of-cached-rv-ts.patch l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh lwyzlsspqbyzx76lqavhprrm0cna7ifh-find-xml-catalogs-hook.drv shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh vm3i040rkmzzpxfl3b4p5gzqvc1ng5zb-stdenv-darwin.drv w6rpayb0lc5pbl79wavdqspvhyr14vy9-autoreconf-hook.drv
+CA: text:sha256:0ajr6k6giy6rbsgwcnk8l5nri2kv663jqy0v6wxr3ynz0cd671mk

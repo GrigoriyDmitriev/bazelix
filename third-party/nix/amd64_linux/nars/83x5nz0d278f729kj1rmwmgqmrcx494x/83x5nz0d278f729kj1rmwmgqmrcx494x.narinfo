@@ -1,0 +1,9 @@
+StorePath: /nix/store/83x5nz0d278f729kj1rmwmgqmrcx494x-gnused-get-version-4.2.drv
+URL: nar/1sl55arwbqlb82jwvfdi8i2ni2nzksd78i8cd6285ynmc7g5yw1r.nar
+Compression: none
+FileHash: sha256:1sl55arwbqlb82jwvfdi8i2ni2nzksd78i8cd6285ynmc7g5yw1r
+FileSize: 1376
+NarHash: sha256:1sl55arwbqlb82jwvfdi8i2ni2nzksd78i8cd6285ynmc7g5yw1r
+NarSize: 1376
+References: 54jdq8vp944qn49b18harrbjw34dlxcp-bash-2.05b.drv 9hvp9axa7zm732xi5jvg8pckvfk6ixcj-bash-builder.sh d9hngw468h7b7fpcyx284kqwdgcn3gzy-bootstrap-coreutils-5.0.drv xlhf3ibq6r6qy2myin330ay7qscfzi1g-gnused-4.2.drv yjp7zwabw9xcm6g42736mbhlvcddw410-mescc-tools-extra-1.9.1.drv
+CA: text:sha256:0fhsm8a11sxb8xkg73gyzw94dxrvz8zcn3yqa0vn4axxvhwba550

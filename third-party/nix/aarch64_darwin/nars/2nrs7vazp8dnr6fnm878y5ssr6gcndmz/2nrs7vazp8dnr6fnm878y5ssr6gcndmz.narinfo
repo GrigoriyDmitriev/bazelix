@@ -1,0 +1,9 @@
+StorePath: /nix/store/2nrs7vazp8dnr6fnm878y5ssr6gcndmz-python-output-dist-hook.drv
+URL: nar/0fxi4kj6ywabpj5fb99mlfykda3yw2sn87zn3g9svjv33i0vlpim.nar
+Compression: none
+FileHash: sha256:0fxi4kj6ywabpj5fb99mlfykda3yw2sn87zn3g9svjv33i0vlpim
+FileSize: 2192
+NarHash: sha256:0fxi4kj6ywabpj5fb99mlfykda3yw2sn87zn3g9svjv33i0vlpim
+NarSize: 2192
+References: 87sqj49g66k5yi1sf51mih5hf61cfb2q-bash-5.3p9.drv hwnbm0fr95vv6fz8mzp78nhyjjdfqv8v-stdenv-darwin.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh m6ba0cx9xqdji0dr54prys33vlk8asrm-python-output-dist-hook.sh shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh
+CA: text:sha256:1l2v431yx6di14gczpm8p9p94vfbbmnb8r38g1213j9wsh99qfv5

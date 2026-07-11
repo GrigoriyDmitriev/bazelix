@@ -1,0 +1,9 @@
+StorePath: /nix/store/8aj97sdqz7m771sw8x4vcs57l5j1izma-file-5.47.drv
+URL: nar/1ymh1jj83gswicimjlzg23y0gz4y4r5hsy1jgfkjwz6snsv7rfl1.nar
+Compression: none
+FileHash: sha256:1ymh1jj83gswicimjlzg23y0gz4y4r5hsy1jgfkjwz6snsv7rfl1
+FileSize: 2808
+NarHash: sha256:1ymh1jj83gswicimjlzg23y0gz4y4r5hsy1jgfkjwz6snsv7rfl1
+NarSize: 2808
+References: 3zr3j8vqf10syrsd6hrxf163a15hgq03-file-5.47.tar.gz.drv 92yhjpd6g9n92dxn52xv2f29h55g6n4z-zlib-1.3.2.drv c97lni7llcvf2fgyang2iq7csaykyxrj-0001-PR-745-streamout-Don-t-flush-when-trying-to-set-nega.patch g2r1gl4ddyamsv8zvq1v1bnq7qw4j90b-0002-PR-725-inliniac-Revert-previous-and-always-set-offse.patch g7p7rs03xah2w00a142hzas9h4fkwpck-bash-5.3p9.drv l0x59a9gpwqh6rxxx2sxbl5nd72r4bc8-stdenv-linux.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh sgppq7c6yjbjvwd02gmdnvjdldyvgf93-update-autotools-gnu-config-scripts-hook.drv shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh
+CA: text:sha256:18nm4mnfpdma46fbb1f90s4z5dg5hphgcrgd261a31pr6ri64ki2

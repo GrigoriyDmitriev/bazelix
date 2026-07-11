@@ -1,0 +1,9 @@
+StorePath: /nix/store/30vp5c32rqb6zhishsl4jz4bphdyg4w9-gnumake-musl-get-version-4.4.1.drv
+URL: nar/01lk1akzpvngxqyj4nzdkk2nzgkimvzih8v1lr9lff4rbzlh49x4.nar
+Compression: none
+FileHash: sha256:01lk1akzpvngxqyj4nzdkk2nzgkimvzih8v1lr9lff4rbzlh49x4
+FileSize: 1416
+NarHash: sha256:01lk1akzpvngxqyj4nzdkk2nzgkimvzih8v1lr9lff4rbzlh49x4
+NarSize: 1416
+References: 54jdq8vp944qn49b18harrbjw34dlxcp-bash-2.05b.drv 9hvp9axa7zm732xi5jvg8pckvfk6ixcj-bash-builder.sh d9hngw468h7b7fpcyx284kqwdgcn3gzy-bootstrap-coreutils-5.0.drv l6a6rj0gy31gp6k7k80qzn4ni0yvyzgh-gnumake-musl-4.4.1.drv yjp7zwabw9xcm6g42736mbhlvcddw410-mescc-tools-extra-1.9.1.drv
+CA: text:sha256:15vwqbv6drlqkmqm1d9g6gwvbf8yjl2mhnxpy1sbx1qgwll59f6d

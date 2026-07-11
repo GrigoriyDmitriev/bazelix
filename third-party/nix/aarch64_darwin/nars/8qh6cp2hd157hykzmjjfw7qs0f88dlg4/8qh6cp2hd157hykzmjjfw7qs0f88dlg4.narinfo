@@ -1,0 +1,9 @@
+StorePath: /nix/store/8qh6cp2hd157hykzmjjfw7qs0f88dlg4-bash53-006.drv
+URL: nar/15sx6xywmn7qbb3cyan6xwspjs4jzm4qhc3q5ccj67ncsxrrjliy.nar
+Compression: none
+FileHash: sha256:15sx6xywmn7qbb3cyan6xwspjs4jzm4qhc3q5ccj67ncsxrrjliy
+FileSize: 3896
+NarHash: sha256:15sx6xywmn7qbb3cyan6xwspjs4jzm4qhc3q5ccj67ncsxrrjliy
+NarSize: 3896
+References: 3xn2i4kbc424wjrjk1mw23fbp6zc3im6-mirrors-list.drv 5iyybv91b30k2hjsfjkiq76837lqk1jx-bootstrap-stage0-stdenv-darwin.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh p3zl5ikknwpx2kkfd7as38ch5hiix4jv-bootstrap-tools.drv vvlgjnnch92k53af32iwim3d7jdxai3y-builder.sh
+CA: text:sha256:12ng42qs1a0j2jk660cw75zjla1j1ly9hjn8n2lknh762ba2lqb8

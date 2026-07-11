@@ -1,0 +1,9 @@
+StorePath: /nix/store/kqi6x4rd1a8q3dm1w6r03xy3czsiq1r6-config_tccdefs.h
+URL: nar/0cmmiff5gyjr3a331hhcsrqh6d93cj8ld4q9b5s9i9nbwprxi1cv.nar
+Compression: none
+FileHash: sha256:0cmmiff5gyjr3a331hhcsrqh6d93cj8ld4q9b5s9i9nbwprxi1cv
+FileSize: 144
+NarHash: sha256:0cmmiff5gyjr3a331hhcsrqh6d93cj8ld4q9b5s9i9nbwprxi1cv
+NarSize: 144
+References: 
+CA: text:sha256:181cvyk1v1j53klxdk90066m85cdzv4vm1016yfabl9jydzg380h

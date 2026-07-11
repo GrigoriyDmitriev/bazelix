@@ -1,0 +1,9 @@
+StorePath: /nix/store/x7s8n5cd93py6hxzx3hgga322ffcvd25-libmpc-1.4.0.drv
+URL: nar/147x5jkyl54ixgnx6flhf0n6rpazcmb4d65dvvzvyvmskc5vyh1w.nar
+Compression: none
+FileHash: sha256:147x5jkyl54ixgnx6flhf0n6rpazcmb4d65dvvzvyvmskc5vyh1w
+FileSize: 2240
+NarHash: sha256:147x5jkyl54ixgnx6flhf0n6rpazcmb4d65dvvzvyvmskc5vyh1w
+NarSize: 2240
+References: 28ynjcjss9m1w5wx6zdbig3k0551i5hx-gmp-6.3.0.drv hzisswpz8nrmfgc5hgcvv9qlijlpazcx-update-autotools-gnu-config-scripts-hook.drv kv577c7qpn57nn2mv7wixhqn7vm1q1lr-bootstrap-stage-xgcc-stdenv-linux.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh r5yk7nin7qyfhnvd04pcvzmcwqadgrbs-mpc-1.4.0.tar.xz.drv sanzvc0fmx3nq26axi9925wk6rb5zmk1-mpfr-4.2.2.drv shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh z1a6zj82v13glfvrfnhjkpic03y4kppc-bash-static-5.3.drv
+CA: text:sha256:03k0zs3g6i77ymr9n8gmy4ag32i5f23dd3zcn03nrv82z8c81i0i

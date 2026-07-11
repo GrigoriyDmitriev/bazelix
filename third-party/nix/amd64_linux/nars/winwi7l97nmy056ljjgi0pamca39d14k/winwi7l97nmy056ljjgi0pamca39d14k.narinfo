@@ -1,0 +1,9 @@
+StorePath: /nix/store/winwi7l97nmy056ljjgi0pamca39d14k-findutils-4.10.0.tar.xz.drv
+URL: nar/1c71zc7ifqblwy54yivw5x1pr16nix9rqqxchdfn6k328lk1frg4.nar
+Compression: none
+FileHash: sha256:1c71zc7ifqblwy54yivw5x1pr16nix9rqqxchdfn6k328lk1frg4
+FileSize: 872
+NarHash: sha256:1c71zc7ifqblwy54yivw5x1pr16nix9rqqxchdfn6k328lk1frg4
+NarSize: 872
+References: 
+CA: text:sha256:0yvdzl00slivijhdypl6rs15xkd6jrwyy0mzb73c16igx4ajn6a9

@@ -1,0 +1,9 @@
+StorePath: /nix/store/8mvcwn96881p7v9zgjgl6n37128ppfig-armv6-no-ldrexd-strexd.patch
+URL: nar/1ra4myaqj9h4hh1g620lniv1vmjw3jh7h355kh8ig71rva3ifs22.nar
+Compression: none
+FileHash: sha256:1ra4myaqj9h4hh1g620lniv1vmjw3jh7h355kh8ig71rva3ifs22
+FileSize: 6312
+NarHash: sha256:1ra4myaqj9h4hh1g620lniv1vmjw3jh7h355kh8ig71rva3ifs22
+NarSize: 6312
+References: 
+CA: fixed:r:sha256:1ra4myaqj9h4hh1g620lniv1vmjw3jh7h355kh8ig71rva3ifs22

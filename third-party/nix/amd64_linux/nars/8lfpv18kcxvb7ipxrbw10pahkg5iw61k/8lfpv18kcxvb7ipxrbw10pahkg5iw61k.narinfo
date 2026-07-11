@@ -1,0 +1,9 @@
+StorePath: /nix/store/8lfpv18kcxvb7ipxrbw10pahkg5iw61k-linux-6.18.7.tar.xz.drv
+URL: nar/096gvvwf0h15p7dava4g4csm9xlpzrv09ziqzfph6rnqz597q2sy.nar
+Compression: none
+FileHash: sha256:096gvvwf0h15p7dava4g4csm9xlpzrv09ziqzfph6rnqz597q2sy
+FileSize: 872
+NarHash: sha256:096gvvwf0h15p7dava4g4csm9xlpzrv09ziqzfph6rnqz597q2sy
+NarSize: 872
+References: 
+CA: text:sha256:0w26q216x2algsdya0vyy9sdrpnp0lshbwpin69gsfbpql6zayhd

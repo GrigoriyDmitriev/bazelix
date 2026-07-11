@@ -1,0 +1,9 @@
+StorePath: /nix/store/3xs5n9hmbbmc5qis9zzs764ilbjk0v72-libidn2-2.3.8.tar.gz.drv
+URL: nar/13yy4kmzichri2fchv71gli1hsqbfyr0rjcaw6znyhc6i66mnzn2.nar
+Compression: none
+FileHash: sha256:13yy4kmzichri2fchv71gli1hsqbfyr0rjcaw6znyhc6i66mnzn2
+FileSize: 848
+NarHash: sha256:13yy4kmzichri2fchv71gli1hsqbfyr0rjcaw6znyhc6i66mnzn2
+NarSize: 848
+References: 
+CA: text:sha256:1dsha7i63yf8d3dsa93i8c9a8pf1mwjlbjm8aybl6i7b4g5fbgkh

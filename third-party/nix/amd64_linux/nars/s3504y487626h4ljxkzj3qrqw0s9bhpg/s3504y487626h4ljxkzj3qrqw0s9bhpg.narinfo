@@ -1,0 +1,9 @@
+StorePath: /nix/store/s3504y487626h4ljxkzj3qrqw0s9bhpg-glibc-locales-2.42-67.drv
+URL: nar/15g0i15qc4ij8chz8pfl66sdad6sd7yw74wyib59kgmbb13nhf6i.nar
+Compression: none
+FileHash: sha256:15g0i15qc4ij8chz8pfl66sdad6sd7yw74wyib59kgmbb13nhf6i
+FileSize: 7936
+NarHash: sha256:15g0i15qc4ij8chz8pfl66sdad6sd7yw74wyib59kgmbb13nhf6i
+NarSize: 7936
+References: 001gp43bjqzx60cg345n2slzg7131za8-nix-nss-open-files.patch 0hlkwjhq7qp23rrql3fx983m0fb66w88-python3-minimal-3.13.13.drv 0mb1pqwqkz9sk1fwgn897zlwzhhgfpbf-0001-Revert-Remove-all-usage-of-BASH-or-BASH-in-installed.patch 2mfik62djk2ff137xlhhhrsk5l9d8vwa-glibc-2.42.tar.xz.drv 43b9m8jsp2sybz9n2yfjs5fpcv2x5ir3-2.42-master.patch 62qh08ij1zvw5lxj69n98lzv0byda0di-0002-Makeconfig-make-inst_complocaledir-overridable.patch 67r71jcdqv82sxzsb3bzwcwvz1ij9imh-binutils-2.46.drv 7kw224hdyxd7115lrqh9a4dv2x8msq2s-fix-x64-abi.patch 8ky82wqb2hrwww20kbq2v3vlwvn0bddi-glibc-2.42-67.drv ar9cflhsxqdaaicabxppb0jjkm5b0xvp-linux-headers-6.18.7.drv b1w7zbvm39ff1i52iyjggyvw2rdxz104-dont-use-system-ld-so-cache.patch bmwhgbaq6jk87imr4nsldixk9ccc1vl4-gcc-wrapper-15.2.0.drv f1qmmr4f6mi99xr5bvfrqmynjx9j038p-0001-localedata-allow-reproducible-parallel-install-of-lo.patch fiq7dnghkj9p46a8zlwp2clydk8hkk8a-locales-setup-hook.sh.drv g7p7rs03xah2w00a142hzas9h4fkwpck-bash-5.3p9.drv l0x59a9gpwqh6rxxx2sxbl5nd72r4bc8-stdenv-linux.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh llr530f1l6c470xkl2w80k2kkfqddmpm-fix_path_attribute_in_getconf.patch mnglr8rr7nl444h7p50ysyq8qd0fm1lm-dont-use-system-ld-so-preload.patch nc5hqqizlj7042vvhvx121kzf4nwh35p-nix-locale-archive.patch nknz8ri8dklpxl4gflr6sln7z6djfvz4-bison-3.8.2.drv shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh sj0qllprnrmk1cqnnk57vvn2cqgjynbx-reenable_DT_HASH.patch sjq210j20ij4gf71kz3xy82w8284f42l-libidn2-2.3.8.drv vlyzhn7cj2w0ckcdvfaaim5i7rrsflp5-gettext-1.0.drv
+CA: text:sha256:13m147ncl1nsaqyjsz83z6ivq1y7prn8rc2phlq5rrvynyjvxwy9

@@ -1,0 +1,9 @@
+StorePath: /nix/store/ncp4s7n5ghjmrfm58jpwhix42q0rkq01-python-imports-check-hook.sh
+URL: nar/01nc0z039xz24rmc8mfvlgn8pp73vdg1s2p8s4540zygjsrqjh0b.nar
+Compression: none
+FileHash: sha256:01nc0z039xz24rmc8mfvlgn8pp73vdg1s2p8s4540zygjsrqjh0b
+FileSize: 1360
+NarHash: sha256:01nc0z039xz24rmc8mfvlgn8pp73vdg1s2p8s4540zygjsrqjh0b
+NarSize: 1360
+References: 
+CA: fixed:r:sha256:01nc0z039xz24rmc8mfvlgn8pp73vdg1s2p8s4540zygjsrqjh0b

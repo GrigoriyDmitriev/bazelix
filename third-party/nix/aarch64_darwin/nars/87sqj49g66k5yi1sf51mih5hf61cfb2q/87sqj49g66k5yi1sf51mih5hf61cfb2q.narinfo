@@ -1,0 +1,9 @@
+StorePath: /nix/store/87sqj49g66k5yi1sf51mih5hf61cfb2q-bash-5.3p9.drv
+URL: nar/1mllfpp53k380bkjigrq78ajhzzan58krjlqvd9v5l3jsasd1vnj.nar
+Compression: none
+FileHash: sha256:1mllfpp53k380bkjigrq78ajhzzan58krjlqvd9v5l3jsasd1vnj
+FileSize: 5344
+NarHash: sha256:1mllfpp53k380bkjigrq78ajhzzan58krjlqvd9v5l3jsasd1vnj
+NarSize: 5344
+References: 0qs1ml4w98zp4kw6zvp7b9l286sqkxq9-bash53-007.drv 4j4l1gkzxsw1m4p014frf42bbzmza8zs-bash-5.3p9.drv 8qh6cp2hd157hykzmjjfw7qs0f88dlg4-bash53-006.drv 9n39bky3mhmsgfnpb0v5nci1sn8klnrb-cctools-binutils-darwin-wrapper-1010.6.drv bsnlnyfjy2paxgd90z6bm21w7wkm79q4-bash53-002.drv gazhr92bqzjblm0haihvgg1yps9acpdn-clang-wrapper-21.1.8.drv hsm7am7zdmg290rqj52sgc1qsgljzl08-bash53-004.drv j5ld85qblan1v300z8lhnfqim0f8wm6j-bootstrap-stage2-stdenv-darwin.drv jbc0sk7yh3ac196hinsvz87szgq1gqlf-update-autotools-gnu-config-scripts-hook.drv k3447cqrzm4804yvjdjraghdjvn5fd0r-bash53-005.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh lxxv3k3ri1g07ny3g7d3vvwdqzzd2zc5-bash53-003.drv mgn8vidfm9scl57g9dl0gq84m8lfa5zw-bison-3.8.2.drv mjzvwdp4s1c1rsj83ap85f1vrri6wj7s-bash53-008.drv r8qlwwmiqmk2h0yra48agh5x6f5gp69p-bash53-001.drv shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh ski632zgxcnnl2ipk74lcpl8ygbzz52i-bash-5.3.tar.gz.drv xz9hfg9kx1i8v40w0am7yn5nlaypf6m5-bash53-009.drv yq0lz1byj4v2rym2ng23a3nj4n6pvqdj-pgrp-pipe-5.patch
+CA: text:sha256:1vrikkasalsfixp7klkmgv974frr3m2nq1v7r1wsgzz6a0wvabmq

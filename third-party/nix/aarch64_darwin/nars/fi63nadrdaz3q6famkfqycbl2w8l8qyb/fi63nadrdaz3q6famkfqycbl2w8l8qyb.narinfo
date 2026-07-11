@@ -1,0 +1,9 @@
+StorePath: /nix/store/fi63nadrdaz3q6famkfqycbl2w8l8qyb-libbfd-plugin-api-header.drv
+URL: nar/0a3lf5dd6ijsnn8bb8n487kf5gzb8aq718zx3krsnqnzpd8sb8z6.nar
+Compression: none
+FileHash: sha256:0a3lf5dd6ijsnn8bb8n487kf5gzb8aq718zx3krsnqnzpd8sb8z6
+FileSize: 2232
+NarHash: sha256:0a3lf5dd6ijsnn8bb8n487kf5gzb8aq718zx3krsnqnzpd8sb8z6
+NarSize: 2232
+References: 87sqj49g66k5yi1sf51mih5hf61cfb2q-bash-5.3p9.drv aqj6kry6y3m0a1y1rzg972sfw5cn3pz6-bootstrap-stage3-stdenv-darwin.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh lprgka0i5vl9v9lww5qwc8la4gx1n5hm-binutils-with-gold-2.46.tar.bz2.drv shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh
+CA: text:sha256:05hgmki0bf0pm1ryyma6z63mmayj4w764lm0rk8z6gcd6bacih1l

@@ -1,0 +1,9 @@
+StorePath: /nix/store/aspfvh0wlsi4w6kva34p3m9kkcxr7vym-sort-locale.patch.drv
+URL: nar/1brwnm1175i7r15ks589mj9a5pxcpy66f7r7vvr3f07bmhx0azaz.nar
+Compression: none
+FileHash: sha256:1brwnm1175i7r15ks589mj9a5pxcpy66f7r7vvr3f07bmhx0azaz
+FileSize: 1008
+NarHash: sha256:1brwnm1175i7r15ks589mj9a5pxcpy66f7r7vvr3f07bmhx0azaz
+NarSize: 1008
+References: 
+CA: text:sha256:0dl7bz67lira344rpcp1cp7i9ww2hhy14xv9n22zf60ghncq06fb

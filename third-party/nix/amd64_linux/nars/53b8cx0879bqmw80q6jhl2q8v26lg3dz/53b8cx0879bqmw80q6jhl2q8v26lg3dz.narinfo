@@ -1,0 +1,9 @@
+StorePath: /nix/store/53b8cx0879bqmw80q6jhl2q8v26lg3dz-fstat.drv
+URL: nar/0hb898ncs5q8098rvm17acxyrbsvi4bwkb83w279c34af02fg9sa.nar
+Compression: none
+FileHash: sha256:0hb898ncs5q8098rvm17acxyrbsvi4bwkb83w279c34af02fg9sa
+FileSize: 1072
+NarHash: sha256:0hb898ncs5q8098rvm17acxyrbsvi4bwkb83w279c34af02fg9sa
+NarSize: 1072
+References: 5y5rhx8xkvnb1rv27ygq7qx2jh721n6c-fstat-builder.drv pz3m6g7iabylyazm40p363y8795vybf9-mescc-tools-1.9.1.drv yjp7zwabw9xcm6g42736mbhlvcddw410-mescc-tools-extra-1.9.1.drv zlsfxdxsnzp1nzzw113avl2v0s5mgjpr-kaem-1.9.1.drv
+CA: text:sha256:02rjz0a67zrf3h5qam87pvdvp94i2vzy1vfksfaxyb273w5rg60l

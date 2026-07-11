@@ -1,0 +1,9 @@
+StorePath: /nix/store/98bvwkn5mp2g5nmb2007jvfxbh79z35s-gawk-static-get-version-5.3.2.drv
+URL: nar/0zvl5n5yh22c9mp91sqjx6wyj57hq4hif9pr290q8w1nfprbvqb3.nar
+Compression: none
+FileHash: sha256:0zvl5n5yh22c9mp91sqjx6wyj57hq4hif9pr290q8w1nfprbvqb3
+FileSize: 1256
+NarHash: sha256:0zvl5n5yh22c9mp91sqjx6wyj57hq4hif9pr290q8w1nfprbvqb3
+NarSize: 1256
+References: 70acbfgbz5cxsx4sqzcnj8qaqhb4i9ay-bash-builder.sh jm8c5a9ysfm3fckryllnl6pd3nm1hd17-bootstrap-coreutils-musl-9.10.drv v8jl1cziqai2qqgn0axr9cv3masm5nb5-bash-5.3.drv w4dgzqw1gnzy5irzw00hn25jbsqhqywf-gawk-static-5.3.2.drv
+CA: text:sha256:131j730frcvgd4n39cmfbgic2407nywvy6s30qwandnpqcg4ksdx

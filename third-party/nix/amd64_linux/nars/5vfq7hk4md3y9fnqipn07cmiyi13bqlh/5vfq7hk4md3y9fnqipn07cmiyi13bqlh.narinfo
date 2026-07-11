@@ -1,0 +1,9 @@
+StorePath: /nix/store/5vfq7hk4md3y9fnqipn07cmiyi13bqlh-memcpy.drv
+URL: nar/0ybpn0qcpkb35ix4kvxxp3q7jz1whac83cvx6pwb4afs7agd40sd.nar
+Compression: none
+FileHash: sha256:0ybpn0qcpkb35ix4kvxxp3q7jz1whac83cvx6pwb4afs7agd40sd
+FileSize: 1072
+NarHash: sha256:0ybpn0qcpkb35ix4kvxxp3q7jz1whac83cvx6pwb4afs7agd40sd
+NarSize: 1072
+References: 8szf5lgh88ymz0wjd7f62lww0ki0kl5r-memcpy-builder.drv pz3m6g7iabylyazm40p363y8795vybf9-mescc-tools-1.9.1.drv yjp7zwabw9xcm6g42736mbhlvcddw410-mescc-tools-extra-1.9.1.drv zlsfxdxsnzp1nzzw113avl2v0s5mgjpr-kaem-1.9.1.drv
+CA: text:sha256:0w2j8xnsx6rws3ffnvprnp8fasar70mbdawln9rcwmkv5qjzx2bw

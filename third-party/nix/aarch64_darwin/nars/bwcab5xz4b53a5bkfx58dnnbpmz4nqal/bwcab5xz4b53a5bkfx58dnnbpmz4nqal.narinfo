@@ -1,0 +1,9 @@
+StorePath: /nix/store/bwcab5xz4b53a5bkfx58dnnbpmz4nqal-autoreconf-hook.drv
+URL: nar/1gyp59bgyhyf0q7w1670413zvicbhhyipcmyw7v4nr7wnmp973ml.nar
+Compression: none
+FileHash: sha256:1gyp59bgyhyf0q7w1670413zvicbhhyipcmyw7v4nr7wnmp973ml
+FileSize: 2696
+NarHash: sha256:1gyp59bgyhyf0q7w1670413zvicbhhyipcmyw7v4nr7wnmp973ml
+NarSize: 2696
+References: 15dd025zsx0g7y9hjs7rikzfp3jm0jih-libtool-2.5.4.drv 7g9cz895z4zydfpxr87yki6hsb0i37dk-autoconf-2.73.drv 87sqj49g66k5yi1sf51mih5hf61cfb2q-bash-5.3p9.drv aqj6kry6y3m0a1y1rzg972sfw5cn3pz6-bootstrap-stage3-stdenv-darwin.drv d1x49ysj83qh0s1vgsp82x8ab2a1567j-automake-1.18.1.drv f2d6rc3zwrxg9d1036b1lsqx26q5y65g-gettext-1.0.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh ppm26x60zvaqzapqjnp540rislz3ml48-autoreconf.sh shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh
+CA: text:sha256:1iyixsplglj7dlw1kbsd09nqqjvwlrxq1jvzjmj1k30imvc9mqg0

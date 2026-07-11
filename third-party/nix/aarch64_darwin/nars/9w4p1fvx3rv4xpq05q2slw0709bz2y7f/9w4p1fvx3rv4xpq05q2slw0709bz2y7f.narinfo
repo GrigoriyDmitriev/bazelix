@@ -1,0 +1,9 @@
+StorePath: /nix/store/9w4p1fvx3rv4xpq05q2slw0709bz2y7f-zstd-1.5.7.drv
+URL: nar/1mi0vwbkjrqadnj63yq24s8yz93l704sllzr5haai258zs66wdn8.nar
+Compression: none
+FileHash: sha256:1mi0vwbkjrqadnj63yq24s8yz93l704sllzr5haai258zs66wdn8
+FileSize: 4456
+NarHash: sha256:1mi0vwbkjrqadnj63yq24s8yz93l704sllzr5haai258zs66wdn8
+NarSize: 4456
+References: 6k4n3g5jahyxqn6m7bdviydxibzp7xx1-playtests-darwin.patch 7f04bab34kwcv1n9832zz1v1j9lrdmqm-gnugrep-3.12.drv 87sqj49g66k5yi1sf51mih5hf61cfb2q-bash-5.3p9.drv axqa2kndjp6zyidp7sy9sm9k490rkai6-fix-darwin-dylib-names-hook.drv gjbgj8a03brrfa6rbs4zsr2ih4m7rbri-source.drv jdm9jaq9g516mhy7j7nhbq40i22kjqmx-file-5.47.drv l5k3lk0db5d1sd6h08lpvy6d9fqjyz3j-cmake-minimal-4.1.2.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh vm3i040rkmzzpxfl3b4p5gzqvc1ng5zb-stdenv-darwin.drv wwsmlcdci7ny46pihpqyvi0lzzavzfjl-man-fix.patch.drv
+CA: text:sha256:09q3pndyn72mlqz33sx93bm5jlwdjlk7nxz11551m6fwx1wkg61n

@@ -1,0 +1,9 @@
+StorePath: /nix/store/hklwj38xvcaf4zbify884y5dk8d1vq43-cc-wrapper.sh
+URL: nar/12crpiyjvnx7y9d8qmm5xba06rbbn14i2xbvcfslrp0pwf1jnwg3.nar
+Compression: none
+FileHash: sha256:12crpiyjvnx7y9d8qmm5xba06rbbn14i2xbvcfslrp0pwf1jnwg3
+FileSize: 9528
+NarHash: sha256:12crpiyjvnx7y9d8qmm5xba06rbbn14i2xbvcfslrp0pwf1jnwg3
+NarSize: 9528
+References: 
+CA: fixed:r:sha256:12crpiyjvnx7y9d8qmm5xba06rbbn14i2xbvcfslrp0pwf1jnwg3

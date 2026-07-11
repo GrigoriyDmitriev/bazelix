@@ -1,0 +1,9 @@
+StorePath: /nix/store/irkbdz86bxcbd2c206gqx4m1csj09g53-libiconv-113.drv
+URL: nar/169psp3rr450w5db6916izm3l2691i5mz80ch3v6bbxn4nx68fyp.nar
+Compression: none
+FileHash: sha256:169psp3rr450w5db6916izm3l2691i5mz80ch3v6bbxn4nx68fyp
+FileSize: 4768
+NarHash: sha256:169psp3rr450w5db6916izm3l2691i5mz80ch3v6bbxn4nx68fyp
+NarSize: 4768
+References: 3arv9ycnwpj3qcb05spjhyff417d3mxj-0001-Support-static-module-loading.patch 4j4l1gkzxsw1m4p014frf42bbzmza8zs-bash-5.3p9.drv 5q4h797siw8l0zj2ivlgyymmif24f7rr-source.drv 6g5hvigh68wg1j9bpiqrrn75l6jwzwbr-xcode-project-check-hook.drv 6wajvaiid5h7c9yxgcligs8bl9v5h9mv-meson.build.in 90gm4fhg7c7pmm16im1295vxsgm2rrc4-meson.options c0zicjjx64409l73fa648hh4x45h3dp4-atf-0.23.drv fs3yzwjlx81qw5na95ya212r3sfd8qdg-nixpkgs_test.c j5ld85qblan1v300z8lhnfqim0f8wm6j-bootstrap-stage2-stdenv-darwin.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh mhq2akmsax4zhpi8776wasjki4mfqxb1-pkgconf-wrapper-2.5.1.drv r5vn3hvq58asq660qqxlshxvck6cvlki-ninja-1.13.2.drv rlx1api3brqd38xakyig1lmrpbriacwc-meson-1.10.2.drv shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh sw2bfbv9jfz2b99c8qk178xx06qf1x5i-0002-Fix-ISO-2022-out-of-bounds-write-with-encoded-charac.patch
+CA: text:sha256:1d74a45yv14fdxx7z5k8nrxx8bril8hg8cvsnrj3wl9cximzi3mc

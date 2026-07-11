@@ -1,0 +1,9 @@
+StorePath: /nix/store/90gm4fhg7c7pmm16im1295vxsgm2rrc4-meson.options
+URL: nar/02srdzd9qsbf7w7291hn156xrjvg516m1jk5xc73slz5bxf4fm7z.nar
+Compression: none
+FileHash: sha256:02srdzd9qsbf7w7291hn156xrjvg516m1jk5xc73slz5bxf4fm7z
+FileSize: 152
+NarHash: sha256:02srdzd9qsbf7w7291hn156xrjvg516m1jk5xc73slz5bxf4fm7z
+NarSize: 152
+References: 
+CA: fixed:r:sha256:02srdzd9qsbf7w7291hn156xrjvg516m1jk5xc73slz5bxf4fm7z

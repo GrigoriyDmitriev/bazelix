@@ -1,0 +1,9 @@
+StorePath: /nix/store/28x04lk2i4zy13bidwmj5ylbx3v880n4-tinycc-musl-unstable-2025-12-03.drv
+URL: nar/1ii76cgq234b48nffmbf3xhrmi1xn5rsn3f5cwm7riszj5ypq31v.nar
+Compression: none
+FileHash: sha256:1ii76cgq234b48nffmbf3xhrmi1xn5rsn3f5cwm7riszj5ypq31v
+FileSize: 5360
+NarHash: sha256:1ii76cgq234b48nffmbf3xhrmi1xn5rsn3f5cwm7riszj5ypq31v
+NarSize: 5360
+References: 1vgxf29abq71i0mh3m5839my4664jfmh-tinycc-mes-unstable-2025-12-03.drv 54jdq8vp944qn49b18harrbjw34dlxcp-bash-2.05b.drv 7bq69blihkvvqq5np4liiszw674bcqqj-tinycc-mes-libs-unstable-2025-12-03.drv 9hvp9axa7zm732xi5jvg8pckvfk6ixcj-bash-builder.sh bv4a5fw05q4ysq24wy0z06bd5jysq1p2-gzip-1.2.4.drv caakpwmdf9gpgdinaqrikc7vr8y62mf6-static-link.patch d1simrxi41d15h88m043y00yd400fpd4-cb41cbfe717e4c00d7bb70035cda5ee5f0ff9341.tar.gz.drv d9hngw468h7b7fpcyx284kqwdgcn3gzy-bootstrap-coreutils-5.0.drv pshx4r5vypzz5cjy5ikscgjyzhv2s99x-gnutar-1.12.drv yiv6sqyjk4mgai8fsbq0imh3vzca8ag0-musl-1.2.6.drv yjp7zwabw9xcm6g42736mbhlvcddw410-mescc-tools-extra-1.9.1.drv zmvpmmh7i1qba20c97v4cl6yi7zqpv3a-gnupatch-2.5.9.drv
+CA: text:sha256:1bmmd9z7iz4is0xqsaca77dgalfj5shy7hlfd1vrj15hiz1di6g4

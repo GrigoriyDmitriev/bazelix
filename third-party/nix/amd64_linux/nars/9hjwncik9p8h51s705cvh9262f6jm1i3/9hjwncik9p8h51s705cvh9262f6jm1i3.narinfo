@@ -1,0 +1,9 @@
+StorePath: /nix/store/9hjwncik9p8h51s705cvh9262f6jm1i3-eputc.drv
+URL: nar/1adpl3xighv0851s78kdibh5cknf83knqnvq565hqk2pda99id8r.nar
+Compression: none
+FileHash: sha256:1adpl3xighv0851s78kdibh5cknf83knqnvq565hqk2pda99id8r
+FileSize: 1072
+NarHash: sha256:1adpl3xighv0851s78kdibh5cknf83knqnvq565hqk2pda99id8r
+NarSize: 1072
+References: hf1vsgpn7231y185ckq6z2lc6v34b3kq-eputc-builder.drv pz3m6g7iabylyazm40p363y8795vybf9-mescc-tools-1.9.1.drv yjp7zwabw9xcm6g42736mbhlvcddw410-mescc-tools-extra-1.9.1.drv zlsfxdxsnzp1nzzw113avl2v0s5mgjpr-kaem-1.9.1.drv
+CA: text:sha256:01j79rrdivq8lcvrxk8v2whvwnkia0316p6rzp5a71a0qpdrvs1y

@@ -1,0 +1,9 @@
+StorePath: /nix/store/q9s85vj63f9yjynihh2sw4ljj4vzvmqb-copyfile-230.0.1.0.1.drv
+URL: nar/0c5lwl5v39vsznj3zhd45ga51k0aiqlmy4c672jjyakbhwkf5grl.nar
+Compression: none
+FileHash: sha256:0c5lwl5v39vsznj3zhd45ga51k0aiqlmy4c672jjyakbhwkf5grl
+FileSize: 3520
+NarHash: sha256:0c5lwl5v39vsznj3zhd45ga51k0aiqlmy4c672jjyakbhwkf5grl
+NarSize: 3520
+References: 1hgksnymsd8vpih31cdqb70bi1d59acp-source.drv 4j4l1gkzxsw1m4p014frf42bbzmza8zs-bash-5.3p9.drv 6g5hvigh68wg1j9bpiqrrn75l6jwzwbr-xcode-project-check-hook.drv g2c6sspydh9hp9vq1v7w3fvmpla40j0f-copyfile-deps-private-headers.drv j5ld85qblan1v300z8lhnfqim0f8wm6j-bootstrap-stage2-stdenv-darwin.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh r5vn3hvq58asq660qqxlshxvck6cvlki-ninja-1.13.2.drv rlx1api3brqd38xakyig1lmrpbriacwc-meson-1.10.2.drv s046piarfqid5ry32kfdi2a7hrnjz5vi-meson.build.in shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh
+CA: text:sha256:03imxmvji4b4x8h9ciqh1k44rklzipidzg7gjb0f1vg44355lp8n

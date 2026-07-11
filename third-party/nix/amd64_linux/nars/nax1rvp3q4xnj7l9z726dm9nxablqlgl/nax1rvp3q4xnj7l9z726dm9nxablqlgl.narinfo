@@ -1,0 +1,9 @@
+StorePath: /nix/store/nax1rvp3q4xnj7l9z726dm9nxablqlgl-tolower.drv
+URL: nar/0w9sbyqrn3qpzji8zkpvdz86c6b27c6hva8wwd8pi3si4d5xlp56.nar
+Compression: none
+FileHash: sha256:0w9sbyqrn3qpzji8zkpvdz86c6b27c6hva8wwd8pi3si4d5xlp56
+FileSize: 1080
+NarHash: sha256:0w9sbyqrn3qpzji8zkpvdz86c6b27c6hva8wwd8pi3si4d5xlp56
+NarSize: 1080
+References: dfly1dzyy8qx8y260mz1cgq0p2wnvnr4-tolower-builder.drv pz3m6g7iabylyazm40p363y8795vybf9-mescc-tools-1.9.1.drv yjp7zwabw9xcm6g42736mbhlvcddw410-mescc-tools-extra-1.9.1.drv zlsfxdxsnzp1nzzw113avl2v0s5mgjpr-kaem-1.9.1.drv
+CA: text:sha256:0zwfd0x84jlrqkdc95mkhz1dfvs1vvdn3hrfhw1z66xpr5i0zj7q

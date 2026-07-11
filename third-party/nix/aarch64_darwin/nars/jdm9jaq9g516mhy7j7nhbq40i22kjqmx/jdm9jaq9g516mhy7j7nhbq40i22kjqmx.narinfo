@@ -1,0 +1,9 @@
+StorePath: /nix/store/jdm9jaq9g516mhy7j7nhbq40i22kjqmx-file-5.47.drv
+URL: nar/0vlkh8rmq24iyll2dnnhbkvsvllnqdg1cxkhz7z4fmjxb5241wyx.nar
+Compression: none
+FileHash: sha256:0vlkh8rmq24iyll2dnnhbkvsvllnqdg1cxkhz7z4fmjxb5241wyx
+FileSize: 3112
+NarHash: sha256:0vlkh8rmq24iyll2dnnhbkvsvllnqdg1cxkhz7z4fmjxb5241wyx
+NarSize: 3112
+References: 0xzfkdq7rn7ha5i75q287yi490z356c2-file-5.47.tar.gz.drv 3gikjvcg6faajrr3v60zvcnmhs4xm36a-update-autotools-gnu-config-scripts-hook.drv 87sqj49g66k5yi1sf51mih5hf61cfb2q-bash-5.3p9.drv c2ibyb2xa6xn7bj412mng6whyjhfqp5v-bootstrap-stage4-stdenv-darwin.drv c97lni7llcvf2fgyang2iq7csaykyxrj-0001-PR-745-streamout-Don-t-flush-when-trying-to-set-nega.patch g2r1gl4ddyamsv8zvq1v1bnq7qw4j90b-0002-PR-725-inliniac-Revert-previous-and-always-set-offse.patch l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh m6vy5dw3cw56xz82p8angdj9z52b46m6-zlib-1.3.2.drv shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh
+CA: text:sha256:1bl3yjab04impxyv2y0kz10jxdp59rid3cysb5xsf4n13j5iqmbh

@@ -1,0 +1,9 @@
+StorePath: /nix/store/n8dz4dpyiimivwsjc7prpy86warw6psi-perl5.42.0-File-ShareDir-1.118.drv
+URL: nar/1ljrh9izliswx48az57xji7la0nm3b91p2wgq4yj2r5qhfva9pqa.nar
+Compression: none
+FileHash: sha256:1ljrh9izliswx48az57xji7la0nm3b91p2wgq4yj2r5qhfva9pqa
+FileSize: 2664
+NarHash: sha256:1ljrh9izliswx48az57xji7la0nm3b91p2wgq4yj2r5qhfva9pqa
+NarSize: 2664
+References: 0za8lj7gw9ac3j04brh3x92wzl1qlkm7-perl5.42.0-File-ShareDir-Install-0.14.drv 119w10l5ic8izi6igxqpq0wdmccs9mbc-builder.sh 4yd1qh0kfi7zc5a2zvi3s2v47vq174lm-perl-5.42.0.drv 82v2q0r7lpjllkhvmzkdyzj67jxjg03z-File-ShareDir-1.118.tar.gz.drv g7p7rs03xah2w00a142hzas9h4fkwpck-bash-5.3p9.drv l0x59a9gpwqh6rxxx2sxbl5nd72r4bc8-stdenv-linux.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh sly60g14knjvvaym23zp93z24pgmf3v1-perl5.42.0-Class-Inspector-1.36.drv
+CA: text:sha256:09wiglvg2cl1nj9d32ln4sb5h49xg7ampswgbfh1m26b2mqq1m3m

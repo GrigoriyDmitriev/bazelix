@@ -1,0 +1,9 @@
+StorePath: /nix/store/9hvp9axa7zm732xi5jvg8pckvfk6ixcj-bash-builder.sh
+URL: nar/04lakb1cgn8fcqkya921ggf1cqych6h849p001ivgrcpmj434g2w.nar
+Compression: none
+FileHash: sha256:04lakb1cgn8fcqkya921ggf1cqych6h849p001ivgrcpmj434g2w
+FileSize: 560
+NarHash: sha256:04lakb1cgn8fcqkya921ggf1cqych6h849p001ivgrcpmj434g2w
+NarSize: 560
+References: 
+CA: text:sha256:013z5n6s7x9m8vafg2h2czrwhk0h10xghbigwlf21hlkgzsqbjwd

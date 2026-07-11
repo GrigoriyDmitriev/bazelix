@@ -1,0 +1,9 @@
+StorePath: /nix/store/gim3gxx5jkkwk05r355cs023qra55pj1-0002-Update-for-modern-liblzma5-versions.patch
+URL: nar/15dsx84afnz48wdayc2r8hvjswnrah0rgakah4b950aw97qzgb7m.nar
+Compression: none
+FileHash: sha256:15dsx84afnz48wdayc2r8hvjswnrah0rgakah4b950aw97qzgb7m
+FileSize: 6136
+NarHash: sha256:15dsx84afnz48wdayc2r8hvjswnrah0rgakah4b950aw97qzgb7m
+NarSize: 6136
+References: 
+CA: fixed:r:sha256:15dsx84afnz48wdayc2r8hvjswnrah0rgakah4b950aw97qzgb7m

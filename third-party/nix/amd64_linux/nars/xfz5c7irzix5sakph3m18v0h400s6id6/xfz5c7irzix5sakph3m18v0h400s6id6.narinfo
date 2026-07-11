@@ -1,0 +1,9 @@
+StorePath: /nix/store/xfz5c7irzix5sakph3m18v0h400s6id6-uniq-fopen.patch.drv
+URL: nar/0nxpbd5ykzhmfnark2kygryg77sdl6mdpddsy2jij13gc697k3g9.nar
+Compression: none
+FileHash: sha256:0nxpbd5ykzhmfnark2kygryg77sdl6mdpddsy2jij13gc697k3g9
+FileSize: 1000
+NarHash: sha256:0nxpbd5ykzhmfnark2kygryg77sdl6mdpddsy2jij13gc697k3g9
+NarSize: 1000
+References: 
+CA: text:sha256:0s8ms8icmvwf02psri6dfrjhp47gm29gq0sk3pzq1gmzmcy621kg

@@ -1,0 +1,9 @@
+StorePath: /nix/store/6kxn0zj4ipzpg2p4csxzy64njknwydy6-autoconf-2.69.tar.xz.drv
+URL: nar/1pb0rp33mb1prp68z38gw8s9zqld321yax3r24l8grb8hj25qhby.nar
+Compression: none
+FileHash: sha256:1pb0rp33mb1prp68z38gw8s9zqld321yax3r24l8grb8hj25qhby
+FileSize: 864
+NarHash: sha256:1pb0rp33mb1prp68z38gw8s9zqld321yax3r24l8grb8hj25qhby
+NarSize: 864
+References: 
+CA: text:sha256:0zdkqfc78xy2vwzp4c7vl5dnd234rdim8fzgmy9zx3cahbr3046c

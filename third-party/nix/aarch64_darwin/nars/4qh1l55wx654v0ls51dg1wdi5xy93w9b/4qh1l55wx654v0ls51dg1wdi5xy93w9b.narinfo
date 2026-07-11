@@ -1,0 +1,9 @@
+StorePath: /nix/store/4qh1l55wx654v0ls51dg1wdi5xy93w9b-purity.patch
+URL: nar/1q4m4wqv0qxmw0a4x6llc4wk1zv5pw0j6dwin8lhbb1x1g2i3dz4.nar
+Compression: none
+FileHash: sha256:1q4m4wqv0qxmw0a4x6llc4wk1zv5pw0j6dwin8lhbb1x1g2i3dz4
+FileSize: 984
+NarHash: sha256:1q4m4wqv0qxmw0a4x6llc4wk1zv5pw0j6dwin8lhbb1x1g2i3dz4
+NarSize: 984
+References: 
+CA: fixed:r:sha256:1q4m4wqv0qxmw0a4x6llc4wk1zv5pw0j6dwin8lhbb1x1g2i3dz4

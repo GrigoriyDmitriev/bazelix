@@ -1,0 +1,9 @@
+StorePath: /nix/store/9dh6yj0xma2rsc8c2ylqhqvr6gvy6g78-strlen-builder.drv
+URL: nar/0jdafckmx76qzlifx0wfkwql3picp54pcy4b2bf27racy20dr3sb.nar
+Compression: none
+FileHash: sha256:0jdafckmx76qzlifx0wfkwql3picp54pcy4b2bf27racy20dr3sb
+FileSize: 1520
+NarHash: sha256:0jdafckmx76qzlifx0wfkwql3picp54pcy4b2bf27racy20dr3sb
+NarSize: 1520
+References: h6pi2cyw7j5liy0fbzq8i1ippcqwdjd3-mes-src-0.27.1.drv m48r7nsm8wgjy69jg442vc7jjdfmcnl7-write-text-file.kaem yjp7zwabw9xcm6g42736mbhlvcddw410-mescc-tools-extra-1.9.1.drv zlsfxdxsnzp1nzzw113avl2v0s5mgjpr-kaem-1.9.1.drv
+CA: text:sha256:0ncp7q5jqvac50crm2q293fgn7mdxw5lakdjzfcc3zwnl96nv89f

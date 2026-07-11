@@ -1,0 +1,9 @@
+StorePath: /nix/store/gmfyzxz6qrvkfa3dcp5jncc08xxah59v-0008-Provide-mach-compatibility-headers-based-on-LLVM-s-h.patch
+URL: nar/07hc2whdin4a510i15s74hw58ny9cqb69gfb58khv6is321jy2hk.nar
+Compression: none
+FileHash: sha256:07hc2whdin4a510i15s74hw58ny9cqb69gfb58khv6is321jy2hk
+FileSize: 24552
+NarHash: sha256:07hc2whdin4a510i15s74hw58ny9cqb69gfb58khv6is321jy2hk
+NarSize: 24552
+References: 
+CA: fixed:r:sha256:07hc2whdin4a510i15s74hw58ny9cqb69gfb58khv6is321jy2hk

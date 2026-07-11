@@ -1,0 +1,9 @@
+StorePath: /nix/store/bamwxswxacs3cjdcydv0z7bj22d7g2kc-config.guess-948ae97.drv
+URL: nar/0px1546ppdsl9f0895j4yndl77jf04x8m0zvl8ibrl62gmfcchbz.nar
+Compression: none
+FileHash: sha256:0px1546ppdsl9f0895j4yndl77jf04x8m0zvl8ibrl62gmfcchbz
+FileSize: 960
+NarHash: sha256:0px1546ppdsl9f0895j4yndl77jf04x8m0zvl8ibrl62gmfcchbz
+NarSize: 960
+References: 
+CA: text:sha256:12ymx91iz9jrmc59y7rh0ykccc3krgsknjvzk6l3rxc162i3v6cf

@@ -1,0 +1,9 @@
+StorePath: /nix/store/vxdnn960ra9if78giw220xrpvqcwi5n4-python-remove-bin-bytecode-hook.sh
+URL: nar/0cakbwrhf3krq797zmal26gf5hcq45b1pbgc44dnwqdgn325vy9d.nar
+Compression: none
+FileHash: sha256:0cakbwrhf3krq797zmal26gf5hcq45b1pbgc44dnwqdgn325vy9d
+FileSize: 744
+NarHash: sha256:0cakbwrhf3krq797zmal26gf5hcq45b1pbgc44dnwqdgn325vy9d
+NarSize: 744
+References: 
+CA: fixed:r:sha256:0cakbwrhf3krq797zmal26gf5hcq45b1pbgc44dnwqdgn325vy9d

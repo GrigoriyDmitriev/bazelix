@@ -1,0 +1,9 @@
+StorePath: /nix/store/2cm45zg1k42c30wp23xycv42dp8zx4jx-update-autotools-gnu-config-scripts-hook.drv
+URL: nar/1sq8vnf3h0inqwp145ssr4p38df0lmvhjg8vbhgvip1qc37w9rya.nar
+Compression: none
+FileHash: sha256:1sq8vnf3h0inqwp145ssr4p38df0lmvhjg8vbhgvip1qc37w9rya
+FileSize: 2360
+NarHash: sha256:1sq8vnf3h0inqwp145ssr4p38df0lmvhjg8vbhgvip1qc37w9rya
+NarSize: 2360
+References: 96rvfw5vlv1hwwm9sdxhdkkpjyym6p2x-update-autotools-gnu-config-scripts.sh js9rxpv5slavi0zmyz3wd1n67b443vn4-bootstrap-stage4-stdenv-linux.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh z1a6zj82v13glfvrfnhjkpic03y4kppc-bash-static-5.3.drv zvlbh7pfk7ws2w5dgzn8mh4p6qi06f3p-gnu-config-2024-01-01.drv
+CA: text:sha256:05ajbvsdpcvhy39vlhvfx7g2zv4xyz08amxbc1mqcwk5499s1gn5

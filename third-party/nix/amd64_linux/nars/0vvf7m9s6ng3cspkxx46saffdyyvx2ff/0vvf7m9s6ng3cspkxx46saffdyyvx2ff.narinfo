@@ -1,0 +1,9 @@
+StorePath: /nix/store/0vvf7m9s6ng3cspkxx46saffdyyvx2ff-langinfo.patch
+URL: nar/08yljr7s42k1a5x2bpq06c6mjgd2z2ncwdvi1zrz5zlb73lyvhhj.nar
+Compression: none
+FileHash: sha256:08yljr7s42k1a5x2bpq06c6mjgd2z2ncwdvi1zrz5zlb73lyvhhj
+FileSize: 2296
+NarHash: sha256:08yljr7s42k1a5x2bpq06c6mjgd2z2ncwdvi1zrz5zlb73lyvhhj
+NarSize: 2296
+References: 
+CA: fixed:r:sha256:08yljr7s42k1a5x2bpq06c6mjgd2z2ncwdvi1zrz5zlb73lyvhhj

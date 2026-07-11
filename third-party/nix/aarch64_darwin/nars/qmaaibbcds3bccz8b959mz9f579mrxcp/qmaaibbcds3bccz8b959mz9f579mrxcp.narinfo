@@ -1,0 +1,9 @@
+StorePath: /nix/store/qmaaibbcds3bccz8b959mz9f579mrxcp-004-unconditional-ksh-test.diff
+URL: nar/1mgham51ha3kq5mp2v6ck8r381nsqd39cf0568qqqf0wn0d4cahh.nar
+Compression: none
+FileHash: sha256:1mgham51ha3kq5mp2v6ck8r381nsqd39cf0568qqqf0wn0d4cahh
+FileSize: 464
+NarHash: sha256:1mgham51ha3kq5mp2v6ck8r381nsqd39cf0568qqqf0wn0d4cahh
+NarSize: 464
+References: 
+CA: fixed:r:sha256:1mgham51ha3kq5mp2v6ck8r381nsqd39cf0568qqqf0wn0d4cahh

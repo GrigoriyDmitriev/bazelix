@@ -1,0 +1,9 @@
+StorePath: /nix/store/j6vpikcvv4ry0pwalvpz1m65k2wckavl-docbook2texi.patch
+URL: nar/0rpl0mjbwq1sbbj256kx2zwbag9mcz19d2iwwsf6542i7nxrva5p.nar
+Compression: none
+FileHash: sha256:0rpl0mjbwq1sbbj256kx2zwbag9mcz19d2iwwsf6542i7nxrva5p
+FileSize: 1392
+NarHash: sha256:0rpl0mjbwq1sbbj256kx2zwbag9mcz19d2iwwsf6542i7nxrva5p
+NarSize: 1392
+References: 
+CA: fixed:r:sha256:0rpl0mjbwq1sbbj256kx2zwbag9mcz19d2iwwsf6542i7nxrva5p

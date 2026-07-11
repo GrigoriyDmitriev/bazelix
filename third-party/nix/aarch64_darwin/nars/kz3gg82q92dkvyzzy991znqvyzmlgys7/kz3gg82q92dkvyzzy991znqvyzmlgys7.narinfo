@@ -1,0 +1,9 @@
+StorePath: /nix/store/kz3gg82q92dkvyzzy991znqvyzmlgys7-libxcrypt-4.5.2.tar.xz.drv
+URL: nar/0qj1yfgzlsqvp93267zxd3izd47j31gri9lws610kc7vka7lzx7d.nar
+Compression: none
+FileHash: sha256:0qj1yfgzlsqvp93267zxd3izd47j31gri9lws610kc7vka7lzx7d
+FileSize: 3936
+NarHash: sha256:0qj1yfgzlsqvp93267zxd3izd47j31gri9lws610kc7vka7lzx7d
+NarSize: 3936
+References: 3xn2i4kbc424wjrjk1mw23fbp6zc3im6-mirrors-list.drv 5iyybv91b30k2hjsfjkiq76837lqk1jx-bootstrap-stage0-stdenv-darwin.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh p3zl5ikknwpx2kkfd7as38ch5hiix4jv-bootstrap-tools.drv vvlgjnnch92k53af32iwim3d7jdxai3y-builder.sh
+CA: text:sha256:1v5l6jjbing6ghbvy1i0awha0qmw4llkc3v8n4wkmji10sls9bky

@@ -1,0 +1,9 @@
+StorePath: /nix/store/4y9lq0nhr4fy3q957d9c52j12k9xh84s-pkgs-config-setup-hook.drv
+URL: nar/105pi90h933zk8bfz3q1n5a9qrp63lhdjw34yyavgrykmz74c7cp.nar
+Compression: none
+FileHash: sha256:105pi90h933zk8bfz3q1n5a9qrp63lhdjw34yyavgrykmz74c7cp
+FileSize: 2048
+NarHash: sha256:105pi90h933zk8bfz3q1n5a9qrp63lhdjw34yyavgrykmz74c7cp
+NarSize: 2048
+References: bxlz3hzl8k02rnxpgml6krqkrnpird91-stdenv-linux.drv c4akajrb4jg50k72jw7zfbyv8z139ri0-setup-hook.sh g7p7rs03xah2w00a142hzas9h4fkwpck-bash-5.3p9.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh
+CA: text:sha256:0kz5m59663zfyhjqzgw1983f62c0jamcr9i86hx9yaar0vpf9xsz

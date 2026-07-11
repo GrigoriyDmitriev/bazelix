@@ -1,0 +1,9 @@
+StorePath: /nix/store/i6miffzi2w6041bs8fk8n4495aidp15i-linux-pam-1.7.1.drv
+URL: nar/038vf3hk7jx0xij7js3nb03r5vmzcwqsbkd5m1c25d3zrad5a7cm.nar
+Compression: none
+FileHash: sha256:038vf3hk7jx0xij7js3nb03r5vmzcwqsbkd5m1c25d3zrad5a7cm
+FileSize: 5456
+NarHash: sha256:038vf3hk7jx0xij7js3nb03r5vmzcwqsbkd5m1c25d3zrad5a7cm
+NarSize: 5456
+References: 03ajmy97mrmvcm6fb8xkri0pnxwhlk06-ninja-1.13.2.drv 3zl09dvbsgry19zkxrqsx3pps3f7y0ig-source.drv 4h9di1nhk7clpbnsfhf8v9llv0ilpnpr-db-4.8.30.drv 6cgb46lcvnzjasl1qx1rkds76v00kyrl-find-xml-catalogs-hook.drv 7mq8skw5qdwpypgy5jcci2qxvhmslnvm-pkg-config-wrapper-0.29.2.drv bmwhgbaq6jk87imr4nsldixk9ccc1vl4-gcc-wrapper-15.2.0.drv cv2dkbpkdfwmxh9hah5305367akpy210-libxslt-1.1.45.drv dky9cbfdkvn5q9r9dz1pwkxbqvrycfjg-systemd-minimal-libs-260.2.drv dyc6zck7wfyh1l8c0qphc1lfipp8fap7-bash-interactive-5.3p9.drv g7p7rs03xah2w00a142hzas9h4fkwpck-bash-5.3p9.drv hc0jiwrk1p0y3cxxv0hdhp4lnk1dp11v-docbook-xsl-ns-1.79.2.drv iw3z02isb0szr1rgl831nmq6nklnk2rs-flex-2.6.4.drv izz9i3xnzgl16525amm9kk87ds24sjc9-audit-4.1.4.drv jvv0c1bp9kv44a00g63wj21iq1vwvwag-libxcrypt-4.5.2.drv l0x59a9gpwqh6rxxx2sxbl5nd72r4bc8-stdenv-linux.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh lb3wlzxv4lkh2x03snnr20vhg9vbzi07-meson-1.10.2.drv pl273yyx1kv6ylikbh639snq59j8h96g-libxml2-2.15.3.drv rnfscgcynwbijmznzmwwvvdj2sqi5f03-docbook5-5.0.1.drv shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh vlyzhn7cj2w0ckcdvfaaim5i7rrsflp5-gettext-1.0.drv vrj6h3qkh9mr41xfxby1wyd4j6zb3fi8-w3m-0.5.6.drv
+CA: text:sha256:08g0qsdnmjhpji9y41zhnsywib5svlrl8x40zb398j4i260m5fhs

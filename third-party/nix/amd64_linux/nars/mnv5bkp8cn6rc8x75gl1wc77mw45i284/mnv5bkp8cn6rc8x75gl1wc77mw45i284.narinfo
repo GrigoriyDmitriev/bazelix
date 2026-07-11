@@ -1,0 +1,9 @@
+StorePath: /nix/store/mnv5bkp8cn6rc8x75gl1wc77mw45i284-which-2.23.drv
+URL: nar/1q3k5gy4ywvvrhhb54c4pkmpm0rn7x6m88j9r0j9wfmg2ky41f7q.nar
+Compression: none
+FileHash: sha256:1q3k5gy4ywvvrhhb54c4pkmpm0rn7x6m88j9r0j9wfmg2ky41f7q
+FileSize: 2232
+NarHash: sha256:1q3k5gy4ywvvrhhb54c4pkmpm0rn7x6m88j9r0j9wfmg2ky41f7q
+NarSize: 2232
+References: 7kaj69537nv722pgrifzyic4a3wpi7nf-gcc15.patch g39zbiv8d8qbgzkqk2s03zdfc39b1j4a-which-2.23.tar.gz.drv kv577c7qpn57nn2mv7wixhqn7vm1q1lr-bootstrap-stage-xgcc-stdenv-linux.drv l622p70vy8k5sh7y5wizi5f2mic6ynpg-source-stdenv.sh shkw4qm9qcw5sc5n1k5jznc83ny02r39-default-builder.sh z1a6zj82v13glfvrfnhjkpic03y4kppc-bash-static-5.3.drv
+CA: text:sha256:05mqs26lrgrlhz4wn6c8ydv9pkrkaph9lw9bd6gbl7kjkr3d4qpm
